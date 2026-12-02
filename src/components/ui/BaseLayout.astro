@@ -83,6 +83,7 @@ const themeColorSync = `(()=>{const m=document.querySelector('meta[name="theme-c
       a 404 on a favicon is silent in the browser. Found by the internal-link
       assertion in `check:site`.
     */}
+    <link rel="icon" href={fileHref('favicon.ico')} sizes="32x32" />
     <link rel="icon" href={fileHref('favicon.svg')} type="image/svg+xml" />
     <link rel="apple-touch-icon" href={fileHref('apple-touch-icon.png')} />
     <link rel="manifest" href={fileHref('site.webmanifest')} />
