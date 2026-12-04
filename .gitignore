@@ -36,3 +36,5 @@ reference/
 
 # --- Authoring caches (not committed: copies of other people's indexes) ---
 .cache/
+tests/e2e/.results/
+tests/e2e/.report/
