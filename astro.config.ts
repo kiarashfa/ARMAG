@@ -1,5 +1,7 @@
 // @ts-check
+import { existsSync, readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
+import { parseEnv } from 'node:util';
 
 import { defineConfig } from 'astro/config';
 import { unified } from '@astrojs/markdown-remark';
@@ -13,6 +15,18 @@ import responsiveImages from './src/integrations/responsive-images.ts';
 import { aliasRedirects } from './src/integrations/alias-redirects.ts';
 import rehypeCrosslink from './src/integrations/rehype-crosslink.ts';
 import rehypeGlossary from './src/integrations/rehype-glossary.ts';
+
+/*
+ * Cloud save ids (public by design, never secrets): from `.env` locally, from the GitHub
+ * repository variables in CI (`.github/workflows/deploy.yml`). The browser code reads them as
+ * `PUBLIC_` copies; a missing id hides that provider's button.
+ */
+const ENV_FILE = new URL('./.env', import.meta.url);
+const LOCAL_ENV = existsSync(ENV_FILE) ? parseEnv(readFileSync(ENV_FILE, 'utf8')) : {};
+for (const name of ['GOOGLE_CLIENT_ID', 'DROPBOX_APP_KEY']) {
+  const value = process.env[name] || LOCAL_ENV[name];
+  if (value) process.env[`PUBLIC_${name}`] = value;
+}
 
 /**
  * While the site lives on the github.io subdomain, `site` is the
@@ -32,7 +46,8 @@ export const BASE = '/ARMAG';
 /**
  * Paths kept out of the sitemap.
  *
- * `/armory/` carries the visitor's own state. It is `noindex` in the document
+ * `/armory/` and `/user/` (the profile and the Dropbox return page) carry the visitor's own
+ * state. Each is `noindex` in the document
  * head and it is **not** disallowed in `robots.txt`, which is the whole point:
  * a blocked page is never fetched, so the `noindex` on it is never read, and
  * it can sit in the index as "fetched but not indexed" forever. Excluding it
@@ -41,7 +56,7 @@ export const BASE = '/ARMAG';
  * Exported so `check-site.mjs` asserts against this list rather than a second
  * copy that could drift out of step with it.
  */
-export const NOINDEX_PATHS = ['/armory/'];
+export const NOINDEX_PATHS = ['/armory/', '/user/'];
 
 const CONTENT_ROOT = fileURLToPath(new URL('./src/content', import.meta.url));
 

@@ -23,6 +23,9 @@
    */
   import { untrack } from 'svelte';
 
+  import { cloudState, markChanged } from '../../lib/cloud/state.ts';
+  import { ARMORY_REPLACED_EVENT, stampChange } from '../../lib/storage/armory-sync.ts';
+
   import {
     addEntry,
     armoryStore,
@@ -133,12 +136,24 @@
   /* ── Persistence ────────────────────────────────────────────────────── */
 
   function persist(next: ArmoryState) {
-    state = { ...next, updatedAt: today() };
+    // Stamped so cloud save can tell which device changed what, and keep a bay emptied on purpose empty.
+    state = { ...stampChange($state.snapshot(state), next, Date.now()), updatedAt: today() };
     const outcome = armoryStore.write($state.snapshot(state));
     if (outcome === 'unavailable') {
       notice =
         'Your browser will not let this site store anything, so nothing here will be remembered after you leave. Take a backup before you close the tab.';
+      return;
     }
+    // Tells cloud save there is something new to keep (and updates the dot in the header).
+    markChanged();
+  }
+
+  /** The armory changed behind this page's back: cloud save merged a copy in, or another tab wrote. */
+  function reload() {
+    const result = armoryStore.read();
+    if (result.value) state = result.value;
+    if (selectedUid && !state.entries.some((entry) => entry.uid === selectedUid))
+      selectedUid = null;
   }
 
   /*
@@ -179,6 +194,17 @@
       }
     });
 
+    const onStorage = (event: StorageEvent) => {
+      if (event.key === armoryStore.key) reload();
+    };
+    addEventListener(ARMORY_REPLACED_EVENT, reload);
+    addEventListener('storage', onStorage);
+
+    // The armory is only ever changed on this page, so this is where cloud save keeps it current
+    // (and looks for a save from another device). The cloud code loads only when one is connected.
+    if (cloudState())
+      void import('../../lib/cloud/index.ts').then((cloud) => cloud.startAutoSave());
+
     fetch(catalogueSrc)
       .then((response) => (response.ok ? response.json() : Promise.reject(new Error('not ok'))))
       .then((payload: { rows: CatalogueRowLite[] }) => {
@@ -187,6 +213,11 @@
       .catch(() => {
         catalogue = [];
       });
+
+    return () => {
+      removeEventListener(ARMORY_REPLACED_EVENT, reload);
+      removeEventListener('storage', onStorage);
+    };
   });
 
   /** The entry payload for the open bay, fetched once and remembered. */

@@ -198,6 +198,26 @@ const iconControl =
         </span>
       </button>
 
+      {/*
+        Your profile, with a small dot while a cloud save is connected: green when saved, amber
+        when changes are waiting, red when the cloud needs a sign-in. The dot is painted by the
+        script below from the connection kept in this browser, so the page is the same for
+        everyone and the dot is hidden until there is one.
+      */}
+      <a
+        href={href('user')}
+        class={`${iconControl} relative`}
+        aria-label="Your profile"
+        data-profile-link
+      >
+        <Icon name="user" />
+        <i
+          aria-hidden="true"
+          data-cloud-dot
+          class="absolute -right-0.5 -top-0.5 hidden size-2.5 rounded-full border-2 border-surface-0 data-[dot=auth]:bg-status-conflicting data-[dot=pending]:bg-status-estimated data-[dot=saved]:bg-status-verified data-[dot]:block"
+        ></i>
+      </a>
+
       <a href={href('about')} class={iconControl} aria-label="About ARMAG">
         <Icon name="info" />
       </a>
@@ -207,7 +227,31 @@ const iconControl =
 
 <script>
   import { initHeaderSearch } from '../../lib/header-search.ts';
+  import { cloudDot, cloudState, onCloudChange, PROVIDERS } from '../../lib/cloud/state.ts';
   initHeaderSearch();
+
+  // The dot on the profile link follows the cloud connection kept in this browser.
+  const link = document.querySelector<HTMLElement>('[data-profile-link]');
+  const dotEl = link?.querySelector<HTMLElement>('[data-cloud-dot]');
+  const TITLES = {
+    saved: 'saved',
+    pending: 'changes waiting to be saved',
+    auth: 'needs you to sign in again',
+  } as const;
+  const paintDot = () => {
+    if (!link || !dotEl) return;
+    const cloud = cloudState();
+    const dot = cloudDot(cloud);
+    if (cloud && dot) {
+      dotEl.dataset['dot'] = dot;
+      link.title = `Your profile: ${PROVIDERS[cloud.provider]}, ${TITLES[dot]}`;
+    } else {
+      delete dotEl.dataset['dot'];
+      link.removeAttribute('title');
+    }
+  };
+  paintDot();
+  onCloudChange(paintDot);
 </script>
 
 <script is:inline>

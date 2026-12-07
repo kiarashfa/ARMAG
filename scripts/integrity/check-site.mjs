@@ -99,12 +99,20 @@ const display = (file) => path.relative(root, file).split(path.sep).join('/');
  */
 const MIN_SECRET_LENGTH = 12;
 
+/**
+ * Ids that are public by design. Cloud save needs them in the browser to start a Google or
+ * Dropbox sign-in (they identify the app, they do not unlock anything), so they are in `.env`
+ * for the build and are expected in `dist/`. Every other value in `.env` is still a secret.
+ */
+const PUBLIC_BY_DESIGN = new Set(['GOOGLE_CLIENT_ID', 'DROPBOX_APP_KEY']);
+
 const secrets = [];
 if (existsSync(envFile)) {
   for (const line of (await readFile(envFile, 'utf8')).split(/\r?\n/)) {
     const match = /^\s*([A-Za-z_][A-Za-z0-9_]*)\s*=\s*(.*)$/.exec(line);
     if (!match) continue;
     const name = match[1];
+    if (PUBLIC_BY_DESIGN.has(name)) continue;
     const value = match[2].trim().replace(/^["']|["']$/g, '');
     if (value.length >= MIN_SECRET_LENGTH) secrets.push({ name, value });
   }
@@ -288,12 +296,13 @@ async function moduleGraph(entries) {
 }
 
 /**
- * `/armory/` is exempt, for a stated reason:
+ * `/armory/` and `/user/` are exempt, for a stated reason:
  * it validates a hostile input — a blob that may have been hand-edited or
  * restored from someone else's backup — with the *same* Zod schema the rest of
  * the site is built on, and about 60 kB of its weight is that schema. A
  * hand-written client validator would be smaller and would drift from the real
- * one, which is a worse failure than the budget it saves.
+ * one, which is a worse failure than the budget it saves. `/user/` is the same case: cloud save
+ * merges the cloud copy into the armory with that schema.
  */
 const budgetExempt = thresholds.site.jsBudgetExemptPaths;
 

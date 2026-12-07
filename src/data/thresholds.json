@@ -47,9 +47,9 @@
   },
 
   "site": {
-    "note": "the design states the performance budgets \"so they are checkable\"; `check:site` is where they are checked. `jsBudgetBytes` is the uncompressed weight of every module a page loads, followed transitively, plus its inline scripts. `/armory/` is exempt because it validates a hostile input with the same Zod schema the rest of the site is built on, and about 60 kB of its weight is that schema — a smaller hand-written validator would drift from the real one.",
+    "note": "the design states the performance budgets \"so they are checkable\"; `check:site` is where they are checked. `jsBudgetBytes` is the uncompressed weight of every module a page loads, followed transitively, plus its inline scripts. `/armory/` is exempt because it validates a hostile input with the same Zod schema the rest of the site is built on, and about 60 kB of its weight is that schema — a smaller hand-written validator would drift from the real one. `/user/` is exempt for the same reason: cloud save merges the cloud copy into the armory with that schema.",
     "jsBudgetBytes": 102400,
-    "jsBudgetExemptPaths": ["/armory/"]
+    "jsBudgetExemptPaths": ["/armory/", "/user/"]
   },
 
   "assets": {

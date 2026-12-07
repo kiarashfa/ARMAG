@@ -89,6 +89,12 @@ export const armoryEntry = z.object({
   nickname: z.string().max(60).optional(),
   addedAt: isoDate,
   ownership: ownership.optional(),
+  /**
+   * When this entry last changed in any browser (ms since 1970). Cloud save
+   * uses it to pick the newer copy of an entry two devices both edited. It is
+   * stamped by `stampChange()` when the entry is written and never shown.
+   */
+  changedAt: z.number().int().nonnegative().optional(),
 });
 export type ArmoryEntry = z.infer<typeof armoryEntry>;
 
@@ -103,6 +109,20 @@ export const armoryStateSchema = z
     /** The visitor's unit preference, kept with their other state. */
     units: z.enum(['metric', 'imperial']).default('metric'),
     updatedAt: isoDate.optional(),
+    /**
+     * Entries emptied on purpose, so a cloud merge keeps the deletion instead of
+     * bringing the entry back from another device. Newest first, capped.
+     */
+    removed: z
+      .array(z.object({ uid: z.string().min(1), at: z.number().int().nonnegative() }))
+      .optional(),
+    /** When capacity and units were last chosen (ms), for the same merge. */
+    stamps: z
+      .object({
+        capacity: z.number().int().nonnegative().optional(),
+        units: z.number().int().nonnegative().optional(),
+      })
+      .optional(),
   })
   .superRefine((state, ctx) => {
     const slots = state.entries.map((e) => e.slot);
