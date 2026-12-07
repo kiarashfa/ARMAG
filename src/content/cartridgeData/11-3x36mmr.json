@@ -1,0 +1,79 @@
+{
+  "id": "11-3x36mmr",
+  "name": "11.3×36mmR",
+  "wikidataId": "Q28448761",
+  "aliases": [
+    {
+      "name": "11mm Montenegrin",
+      "kind": "nickname",
+      "note": "The name by which the round is commonly known, as the Wikipedia lead gives it."
+    }
+  ],
+  "caseType": "rimmed",
+  "standard": "none",
+  "caseLength": {
+    "value": 35.56,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-11-3-36mmr",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1263653589",
+    "sourceNote": "Case length from the Wikipedia infobox, which credits Frank C. Barnes's Cartridges of the World (1972). The book is not checked here."
+  },
+  "overallLength": {
+    "value": 43.94,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-11-3-36mmr",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1263653589",
+    "sourceNote": "Overall length from the Wikipedia infobox, which credits Frank C. Barnes's Cartridges of the World (1972). The book is not checked here."
+  },
+  "bulletDiameter": {
+    "value": 11.3,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-11-3-36mmr",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1263653589",
+    "sourceNote": "Bullet diameter from the Wikipedia infobox, which credits Frank C. Barnes's Cartridges of the World (1972). The book is not checked here."
+  },
+  "neckDiameter": {
+    "value": 11.99,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-11-3-36mmr",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1263653589",
+    "sourceNote": "Neck diameter from the Wikipedia infobox, which credits Frank C. Barnes's Cartridges of the World (1972). The book is not checked here."
+  },
+  "baseDiameter": {
+    "value": 12.45,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-11-3-36mmr",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1263653589",
+    "sourceNote": "Base diameter from the Wikipedia infobox, which credits Frank C. Barnes's Cartridges of the World (1972). The book is not checked here."
+  },
+  "rimDiameter": {
+    "value": 14.1,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-11-3-36mmr",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1263653589",
+    "sourceNote": "Rim diameter from the Wikipedia infobox, which credits Frank C. Barnes's Cartridges of the World (1972). The book is not checked here."
+  },
+  "loads": [],
+  "images": [],
+  "lastVerified": "2026-12-07",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-11-3-36mmr",
+      "type": "wikipedia",
+      "title": "11.3×36mmR",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1263653589",
+      "lang": "en",
+      "revision": "1263653589",
+      "accessed": "2026-12-07",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

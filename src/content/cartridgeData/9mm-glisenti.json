@@ -1,0 +1,103 @@
+{
+  "id": "9mm-glisenti",
+  "name": "9mm Glisenti",
+  "wikidataId": "Q277453",
+  "aliases": [],
+  "caseType": "rimless",
+  "standard": "none",
+  "caseLength": {
+    "value": 19.15,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-9mm-glisenti",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1375317249",
+    "sourceNote": "Case length from the Wikipedia infobox, which gives no drawing or test source. The article says the round is dimensionally identical to the 9x19mm Parabellum, so the figure is the same as that round's case length."
+  },
+  "overallLength": {
+    "value": 29.21,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-9mm-glisenti",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1375317249",
+    "sourceNote": "Overall length from the Wikipedia infobox, with no drawing or test source cited. It is the same as the 9x19mm Parabellum figure the article gives."
+  },
+  "bulletDiameter": {
+    "value": 9.02,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-9mm-glisenti",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1375317249",
+    "sourceNote": "Bullet diameter from the Wikipedia infobox, with no drawing or test source cited."
+  },
+  "neckDiameter": {
+    "value": 9.65,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-9mm-glisenti",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1375317249",
+    "sourceNote": "Neck diameter from the Wikipedia infobox, with no drawing or test source cited."
+  },
+  "baseDiameter": {
+    "value": 9.96,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-9mm-glisenti",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1375317249",
+    "sourceNote": "Base diameter from the Wikipedia infobox, with no drawing or test source cited."
+  },
+  "rimDiameter": {
+    "value": 9.98,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-9mm-glisenti",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1375317249",
+    "sourceNote": "Head diameter from the Wikipedia infobox, which lists the round as rimless, with no drawing or test source cited."
+  },
+  "loads": [
+    {
+      "id": "fmj",
+      "name": "FMJ",
+      "bulletMass": {
+        "value": 8,
+        "unit": "g",
+        "status": "estimated",
+        "source": "wp-9mm-glisenti",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1375317249",
+        "sourceNote": "Full-metal-jacket bullet mass from the Wikipedia infobox, with no test source cited. The infobox gives no test barrel, so no velocity is recorded for this load."
+      },
+      "velocityByBarrel": []
+    }
+  ],
+  "images": [
+    {
+      "src": "images/cartridges/9mm-glisenti/hero.webp",
+      "alt": "A single brass pistol cartridge standing upright on a pale surface against a grey background. It has a round-nosed, brass-coloured bullet, a straight tapered case and a plain rim at its base.",
+      "caption": "A single 9mm Glisenti round, standing upright. The photograph shows a loaded round rather than a fired case or a specific load.",
+      "width": 369,
+      "height": 386,
+      "credit": {
+        "author": "Ken",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:9mm_Glisenti.jpg",
+        "title": "File:9mm Glisenti.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-07",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-9mm-glisenti",
+      "type": "wikipedia",
+      "title": "9mm Glisenti",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1375317249",
+      "lang": "en",
+      "revision": "1375317249",
+      "accessed": "2026-12-07",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "id": "pss-silent-pistol",
+  "name": "PSS silent pistol",
+  "kind": "model",
+  "wikidataId": "Q2101367",
+  "makerRef": "tula-arms-plant",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    {
+      "name": "6P28",
+      "kind": "military",
+      "note": "The GRAU index for the pistol, as given in the Wikipedia lead."
+    }
+  ],
+  "lineage": {},
+  "type": "pistol",
+  "action": "self-loading",
+  "operatingSystem": "floating-chamber",
+  "designedIn": "soviet-union",
+  "producedIn": [
+    "russia"
+  ],
+  "introduced": 1983,
+  "fireModes": [
+    "semi"
+  ],
+  "feedSystem": [
+    "detachable-box"
+  ],
+  "roles": [],
+  "length": {
+    "value": null,
+    "unit": "mm",
+    "status": "conflicting-sources",
+    "source": "modern-firearms-pss",
+    "sourceUrl": "https://modernfirearms.net/en/handguns/handguns-en/russia-semi-automatic-pistols/pss-besshumnyj-eng/",
+    "sourceNote": "Modern Firearms gives an overall length of 170 mm, and the SA Defence Journal gives 6.7 in, which is about 170 mm. Wikipedia's infobox gives 165 mm (6.50 in). The sources do not agree, so no single figure is recorded."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "7-62x41mm-sp-4",
+      "capacity": {
+        "value": 6,
+        "unit": "",
+        "status": "verified",
+        "source": "modern-firearms-pss",
+        "sourceUrl": "https://modernfirearms.net/en/handguns/handguns-en/russia-semi-automatic-pistols/pss-besshumnyj-eng/",
+        "sourceNote": "Six-round magazine as published. The Forgotten Weapons article and the Wikipedia infobox give the same count."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/pss-silent-pistol/hero.webp",
+      "alt": "A blued Soviet pistol with a grooved slide lying on khaki cloth, seen from the right side at an angle. The fixed rear sight sits at the rear of the slide, and the grip is covered in dark, textured material with the magazine projecting below it.",
+      "caption": "A PSS in right-side view with its magazine in place, photographed on khaki cloth.",
+      "width": 1600,
+      "height": 1067,
+      "credit": {
+        "author": "Vitaly V. Kuzmin",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Пистолет_самозарядный_специальный_ПСС_02.jpg",
+        "title": "File:Пистолет самозарядный специальный ПСС 02.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "src": "images/guns/pss-silent-pistol/magazine-and-rounds.webp",
+      "alt": "A black pistol lying on weathered wooden boards, with its magazine pulled out and lying beneath the frame so that the spring and follower show through its open side. Three copper-coloured cartridges lie to the left of the grip.",
+      "caption": "The pistol with its magazine withdrawn, beside three SP-4 rounds, the captive-piston cartridge the pistol fires.",
+      "width": 1200,
+      "height": 800,
+      "credit": {
+        "author": "Vitaly V. Kuzmin",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:PSS_Silent_Pistol_(543-46).jpg",
+        "title": "File:PSS Silent Pistol (543-46).jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-07",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-pss-silent-pistol",
+      "type": "wikipedia",
+      "title": "PSS silent pistol",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1384874898",
+      "lang": "en",
+      "revision": "1384874898",
+      "accessed": "2026-12-07",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "modern-firearms-pss",
+      "type": "web",
+      "title": "PSS silent special pistol (USSR/Russia)",
+      "publisher": "Modern Firearms",
+      "url": "https://modernfirearms.net/en/handguns/handguns-en/russia-semi-automatic-pistols/pss-besshumnyj-eng/",
+      "lang": "en",
+      "accessed": "2026-12-07"
+    },
+    {
+      "key": "forgotten-weapons-pss",
+      "type": "web",
+      "title": "PSS: Russia's Silent Captive Piston Handgun",
+      "publisher": "Forgotten Weapons",
+      "url": "https://www.forgottenweapons.com/pss-russias-silent-captive-piston-handgun/",
+      "lang": "en",
+      "accessed": "2026-12-07"
+    },
+    {
+      "key": "sa-defence-journal-pss",
+      "type": "web",
+      "title": "Functioning of the Soviet PSS Pistol with SP4 Captive Piston Ammunition",
+      "publisher": "SA Defence Journal",
+      "url": "https://sadefensejournal.com/functioning-of-the-soviet-pss-pistol-with-sp4-captive-piston-aummunition/",
+      "lang": "en",
+      "accessed": "2026-12-07"
+    }
+  ]
+}

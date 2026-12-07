@@ -1,0 +1,92 @@
+{
+  "id": "kalashnikov-concern-am-17",
+  "name": "Kalashnikov Concern AM-17",
+  "kind": "model",
+  "wikidataId": "Q85738930",
+  "makerRef": "kalashnikov-concern",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    {
+      "name": "6P74",
+      "kind": "military",
+      "note": "The GRAU index of the carbine."
+    }
+  ],
+  "lineage": {},
+  "type": "carbine",
+  "action": "self-loading",
+  "operatingSystem": "gas-short-stroke",
+  "fireModes": [],
+  "feedSystem": ["detachable-box"],
+  "roles": ["assault-rifle", "law-enforcement"],
+  "designedIn": "russia",
+  "producedIn": ["russia"],
+  "introduced": 2025,
+  "massEmpty": {
+    "value": 2.5,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-kalashnikov-concern-am-17",
+    "sourceNote": "The 2.5 kg weight in the encyclopedia article's infobox. The infobox does not say whether the magazine is included."
+  },
+  "length": {
+    "value": 750,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-kalashnikov-concern-am-17",
+    "sourceNote": "The overall length with the stock extended, as the encyclopedia article's infobox gives it."
+  },
+  "lengthFolded": {
+    "value": 490,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-kalashnikov-concern-am-17",
+    "sourceNote": "The overall length with the stock folded, as the encyclopedia article's infobox gives it."
+  },
+  "barrelLength": {
+    "value": 230,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-kalashnikov-concern-am-17",
+    "sourceNote": "The 230 mm barrel figure in the encyclopedia article's infobox."
+  },
+  "cyclicRate": {
+    "value": 850,
+    "unit": "rpm",
+    "status": "estimated",
+    "source": "wp-kalashnikov-concern-am-17",
+    "sourceNote": "The midpoint of the published rate of 850 rounds a minute with a tolerance of plus or minus 50, as the encyclopedia infobox gives it from the manufacturer's news page."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "5-45x39mm",
+      "capacity": {
+        "value": 30,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-kalashnikov-concern-am-17",
+        "sourceNote": "The 30 round detachable box magazine in the encyclopedia article's infobox."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [],
+  "lastVerified": "2026-12-07",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-kalashnikov-concern-am-17",
+      "type": "wikipedia",
+      "title": "Kalashnikov Concern AM-17",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1360404440",
+      "lang": "en",
+      "revision": "1360404440",
+      "license": "CC BY-SA 4.0",
+      "accessed": "2026-12-07"
+    }
+  ]
+}

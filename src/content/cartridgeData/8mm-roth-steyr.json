@@ -1,0 +1,127 @@
+{
+  "id": "8mm-roth-steyr",
+  "name": "8mm Roth–Steyr",
+  "wikidataId": "Q4645272",
+  "aliases": [],
+  "caseType": "rimless",
+  "standard": "none",
+  "caseLength": {
+    "value": 18.65,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-8mm-roth-steyr",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1371444878",
+    "sourceNote": "Case length from the Wikipedia infobox, which cites no drawing."
+  },
+  "overallLength": {
+    "value": 29,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-8mm-roth-steyr",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1371444878",
+    "sourceNote": "Overall length from the Wikipedia infobox, which cites no drawing or test source."
+  },
+  "bulletDiameter": {
+    "value": 8.16,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-8mm-roth-steyr",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1371444878",
+    "sourceNote": "Bullet diameter from the Wikipedia infobox, which cites no drawing or test source."
+  },
+  "neckDiameter": {
+    "value": 8.8,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-8mm-roth-steyr",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1371444878",
+    "sourceNote": "Neck diameter from the Wikipedia infobox, which cites no drawing or test source."
+  },
+  "baseDiameter": {
+    "value": 8.85,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-8mm-roth-steyr",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1371444878",
+    "sourceNote": "Base diameter from the Wikipedia infobox, which cites no drawing or test source."
+  },
+  "rimDiameter": {
+    "value": 8.85,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-8mm-roth-steyr",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1371444878",
+    "sourceNote": "Head diameter from the Wikipedia infobox, which lists the round as rimless and cites no drawing or test source."
+  },
+  "loads": [
+    {
+      "id": "fmj-116-gr",
+      "name": "FMJ, 116 gr",
+      "bulletMass": {
+        "value": 7.5,
+        "unit": "g",
+        "status": "estimated",
+        "source": "wp-8mm-roth-steyr",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1371444878",
+        "sourceNote": "Full-metal-jacket bullet mass of 116 grains, rounded to 7.5 g, from the infobox's ballistic data, which the article takes from a 1943 book on automatic pistols. The book is not checked here. No test barrel is stated, so no velocity is recorded."
+      },
+      "velocityByBarrel": []
+    },
+    {
+      "id": "fmj-113-gr",
+      "name": "FMJ, 113 gr",
+      "bulletMass": {
+        "value": 7.3,
+        "unit": "g",
+        "status": "estimated",
+        "source": "wp-8mm-roth-steyr",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1371444878",
+        "sourceNote": "Full-metal-jacket bullet mass of 113 grains, rounded to 7.3 g, from the infobox's ballistic data, which the article takes from a 1943 book on automatic pistols. The book is not checked here. No test barrel is stated, so no velocity is recorded."
+      },
+      "velocityByBarrel": []
+    }
+  ],
+  "images": [
+    {
+      "src": "images/cartridges/8mm-roth-steyr/hero.webp",
+      "alt": "A single brass rimless pistol cartridge lying on a pale surface beside a clear plastic ruler marked in centimetres. The case is straight and the bullet is a full-metal-jacket round with a rounded nose.",
+      "caption": "A single 8mm Roth–Steyr full-metal-jacket round, shown beside a ruler for scale. It is a loaded round, not a fired case.",
+      "width": 1600,
+      "height": 916,
+      "credit": {
+        "author": "Malis",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:8mm_Steyr_-_FMJ_-_2.jpg",
+        "title": "File:8mm Steyr - FMJ - 2.jpg",
+        "licenseType": "public-domain"
+      }
+    },
+    {
+      "src": "images/cartridges/8mm-roth-steyr/charger-rounds.webp",
+      "alt": "Ten brass cartridges standing in a row in a dark steel charger. Each round has a grey, steel-looking bullet jacket with a rounded nose, and the charger's rail runs across the top of the rounds.",
+      "caption": "Ten 8mm Roth–Steyr rounds in a steel charger of the kind made for the Roth–Steyr M1907 pistol, the ten-round charger the article describes.",
+      "width": 1200,
+      "height": 407,
+      "credit": {
+        "author": "VLAD at municion.org",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinta1G.jpg",
+        "title": "File:Pinta1G.jpg",
+        "licenseType": "public-domain"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-07",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-8mm-roth-steyr",
+      "type": "wikipedia",
+      "title": "8mm Roth–Steyr",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1371444878",
+      "lang": "en",
+      "revision": "1371444878",
+      "accessed": "2026-12-07",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

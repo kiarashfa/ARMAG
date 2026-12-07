@@ -1,0 +1,143 @@
+{
+  "id": "vickers-50-machine-gun",
+  "name": "Vickers .50 machine gun",
+  "kind": "model",
+  "wikidataId": "Q4346348",
+  "makerRef": "vickers-armstrongs",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    { "name": "Gun, Machine, Vickers, .5-in", "kind": "military" }
+  ],
+  "lineage": {},
+  "type": "machine-gun",
+  "action": "self-loading",
+  "operatingSystem": "recoil-operated",
+  "designedIn": "united-kingdom",
+  "producedIn": ["united-kingdom"],
+  "introduced": 1932,
+  "productionYears": { "start": 1933, "end": 1938 },
+  "fireModes": ["automatic"],
+  "feedSystem": ["belt"],
+  "roles": [],
+  "massEmpty": {
+    "value": null,
+    "unit": "kg",
+    "status": "conflicting-sources",
+    "source": "navweaps-vickers-mk3",
+    "sourceUrl": "https://www.navweaps.com/Weapons/WNBR_5-62_mk3.htm",
+    "sourceNote": "Navweaps gives 25.4 kg (56 lb) for the Mark III naval gun, without its cooling water. Wikipedia's infobox gives 28.6 kg (63 lb), excluding 10 lb of cooling water, for the Mark V, and cites no source for it. The two are different marks, so no single figure is recorded."
+  },
+  "length": {
+    "value": 1330,
+    "unit": "mm",
+    "status": "verified",
+    "source": "rmg-vickers-mk-iii",
+    "sourceUrl": "https://www.rmg.co.uk/collections/objects/rmgc-object-2609",
+    "sourceNote": "Overall dimension of the Mark III object in the Royal Museums Greenwich catalogue (160 x 1330 x 130 mm)."
+  },
+  "barrelLength": {
+    "value": 794,
+    "unit": "mm",
+    "status": "verified",
+    "source": "navweaps-vickers-mk3",
+    "sourceUrl": "https://www.navweaps.com/Weapons/WNBR_5-62_mk3.htm",
+    "sourceNote": "Bore length of the Mark III naval gun, given as 31.25 in (79.4 cm)."
+  },
+  "cyclicRate": {
+    "value": null,
+    "unit": "rpm",
+    "status": "conflicting-sources",
+    "source": "navweaps-vickers-mk3",
+    "sourceUrl": "https://www.navweaps.com/Weapons/WNBR_5-62_mk3.htm",
+    "sourceNote": "The published rates differ by mark and mounting. Navweaps gives 600 to 700 rounds a minute cyclic for the Mark III naval gun, and 450 with a delay pawl. Small Arms Review gives 450 rounds a minute for the army gun. Wikipedia's infobox gives 500 to 600 for the Mark V, and cites no source for it. No single rate is recorded."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "12-7x81mmsr",
+      "capacity": {
+        "value": 200,
+        "unit": "",
+        "status": "verified",
+        "source": "rmg-vickers-mk-iii",
+        "sourceUrl": "https://www.rmg.co.uk/collections/objects/rmgc-object-2609",
+        "sourceNote": "Belt capacity of the Mark III naval gun, as the Royal Museums Greenwich catalogue describes its link belt."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/vickers-50-machine-gun/hero.webp",
+      "alt": "A Vickers .50 machine gun on a low display mount in a museum, its long dark barrel and heavy receiver set against a painted battle scene",
+      "caption": "A Vickers .50 machine gun on display at the Polish Army Museum, Warsaw. The photograph does not show which mark it is.",
+      "width": 800,
+      "height": 600,
+      "credit": {
+        "author": "Halibutt",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:MWP_Vickers_HMG.JPG",
+        "title": "File:MWP Vickers HMG.JPG",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+      }
+    },
+    {
+      "src": "images/guns/vickers-50-machine-gun/in-service.webp",
+      "alt": "A crewman in a leather coat looks up from a quadruple gun mounting on an open warship deck, its four long barrels and round ammunition drums raised above a circular base",
+      "caption": "A crewman of the destroyer HMS Vanity at a quadruple Mark III mounting of 0.5-inch Vickers machine guns, 1940.",
+      "width": 1200,
+      "height": 915,
+      "credit": {
+        "author": "Sidney James Beadell",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:HMS_Vanity_Vickers_.50_guns_1940_IWM_A_1249.jpg",
+        "title": "File:HMS Vanity Vickers .50 guns 1940 IWM A 1249.jpg",
+        "licenseType": "public-domain"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-07",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-vickers-50-machine-gun",
+      "type": "wikipedia",
+      "title": "Vickers .50 machine gun",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1376172927",
+      "lang": "en",
+      "revision": "1376172927",
+      "accessed": "2026-12-07",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "navweaps-vickers-mk3",
+      "type": "web",
+      "title": "British 0.50\"/62 (12.7 mm) Mark III",
+      "publisher": "NavWeaps",
+      "url": "https://www.navweaps.com/Weapons/WNBR_5-62_mk3.htm",
+      "lang": "en",
+      "accessed": "2026-12-07"
+    },
+    {
+      "key": "rmg-vickers-mk-iii",
+      "type": "web",
+      "title": "Vickers Mark III machine gun (object rmgc-object-2609)",
+      "publisher": "Royal Museums Greenwich",
+      "url": "https://www.rmg.co.uk/collections/objects/rmgc-object-2609",
+      "lang": "en",
+      "accessed": "2026-12-07"
+    },
+    {
+      "key": "sar-the-other-5-inch-guns",
+      "type": "periodical",
+      "title": "The Other .5 Inch Guns",
+      "publisher": "Small Arms Review",
+      "url": "https://smallarmsreview.com/?p=20874",
+      "lang": "en",
+      "accessed": "2026-12-07"
+    }
+  ]
+}

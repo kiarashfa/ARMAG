@@ -1,0 +1,120 @@
+{
+  "id": "winchester-model-1905",
+  "name": "Winchester Model 1905",
+  "kind": "model",
+  "wikidataId": "Q8023827",
+  "makerRef": "winchester-repeating-arms",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [],
+  "lineage": {},
+  "type": "rifle",
+  "action": "self-loading",
+  "operatingSystem": "blowback-simple",
+  "fireModes": ["semi"],
+  "feedSystem": ["detachable-box"],
+  "roles": [],
+  "designedIn": "united-states",
+  "producedIn": ["united-states"],
+  "introduced": 1905,
+  "productionYears": {
+    "start": 1905,
+    "end": 1920
+  },
+  "productionTotal": {
+    "value": 29113,
+    "unit": "",
+    "status": "estimated",
+    "sourceNote": "The unit count in the encyclopedia article's infobox."
+  },
+  "massEmpty": {
+    "value": 3.4,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-winchester-model-1905",
+    "sourceNote": "The midpoint of the 7 to 8 pound range the infobox gives, converted. The infobox does not say whether the magazine is included."
+  },
+  "length": {
+    "value": 1016,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-winchester-model-1905",
+    "sourceNote": "The 40 inch overall length in the encyclopedia article's infobox, converted."
+  },
+  "barrelLength": {
+    "value": 558.8,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-winchester-model-1905",
+    "sourceNote": "The 22 inch barrel length in the encyclopedia article's infobox, converted."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "32-winchester-self-loading",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "The infobox gives 5 and 10 round detachable box magazines without saying which chambering each one holds."
+      },
+      "primary": true
+    },
+    {
+      "cartridgeRef": "35-winchester-self-loading",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "The infobox gives 5 and 10 round detachable box magazines without saying which chambering each one holds."
+      },
+      "primary": false
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/winchester-model-1905/hero.webp",
+      "alt": "A Winchester Model 1905 semi-automatic rifle with a wooden stock and a dark receiver, lying on a grey cloth with a coil spring beside it",
+      "caption": "A Winchester Model 1905 self-loading rifle, shown in full from the side.",
+      "width": 1600,
+      "height": 520,
+      "credit": {
+        "author": "The Smithsonian Institution",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Winchester_Model_1905_Semiauto_Rifle-NMAH-AHB2015q114744.jpg",
+        "title": "File:Winchester Model 1905 Semiauto Rifle-NMAH-AHB2015q114744.jpg",
+        "licenseType": "public-domain"
+      }
+    },
+    {
+      "src": "images/guns/winchester-model-1905/detail.webp",
+      "alt": "A Winchester Model 1905 taken down into its stock and trigger assembly, with the receiver cover above and a detachable box magazine lying apart",
+      "caption": "A Model 1905 taken down, with its detachable box magazine removed.",
+      "width": 1200,
+      "height": 860,
+      "credit": {
+        "author": "Hmaag",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Winchester_SL_05_Take_Down.JPG",
+        "title": "File:Winchester SL 05 Take Down.JPG",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-07",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-winchester-model-1905",
+      "type": "wikipedia",
+      "title": "Winchester Model 1905",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1358531711",
+      "lang": "en",
+      "revision": "1358531711",
+      "license": "CC BY-SA 4.0",
+      "accessed": "2026-12-07"
+    }
+  ]
+}

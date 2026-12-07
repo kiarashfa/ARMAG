@@ -1,0 +1,114 @@
+{
+  "id": "12-7x81mmsr",
+  "name": "12.7x81mmSR",
+  "wikidataId": "Q3597229",
+  "aliases": [
+    {
+      "name": ".5 in. V/565 Vickers-Armstrong",
+      "kind": "military",
+      "note": "The Vickers designation for the export loading, which the article gives as V/565."
+    },
+    {
+      "name": "12.7mm Type 1",
+      "kind": "military",
+      "note": "The Japanese service designation for the round."
+    },
+    {
+      "name": "12.7 x 81 SR",
+      "kind": "metric",
+      "note": "The same dimensions written with spaces."
+    }
+  ],
+  "designedBy": "Vickers",
+  "standard": "none",
+  "caseType": "semi-rimmed",
+  "caseShape": "bottleneck",
+  "bulletDiameter": {
+    "value": 13.05,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-12-7-81mmsr",
+    "sourceNote": "The bullet diameter in the encyclopedia article's cartridge infobox. No dimension drawing is cited for it."
+  },
+  "caseLength": {
+    "value": 81.2,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-12-7-81mmsr",
+    "sourceNote": "The case length in the encyclopedia article's cartridge infobox. No dimension drawing is cited for it."
+  },
+  "overallLength": {
+    "value": 107.2,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-12-7-81mmsr",
+    "sourceNote": "The overall length in the encyclopedia article's cartridge infobox. No dimension drawing is cited for it."
+  },
+  "neckDiameter": {
+    "value": 13.8,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-12-7-81mmsr",
+    "sourceNote": "The neck diameter in the encyclopedia article's cartridge infobox. No dimension drawing is cited for it."
+  },
+  "baseDiameter": {
+    "value": 18.32,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-12-7-81mmsr",
+    "sourceNote": "The base diameter in the encyclopedia article's cartridge infobox. No dimension drawing is cited for it."
+  },
+  "rimDiameter": {
+    "value": 19.55,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-12-7-81mmsr",
+    "sourceNote": "The rim diameter in the encyclopedia article's cartridge infobox. No dimension drawing is cited for it."
+  },
+  "loads": [
+    {
+      "id": "export-565-grain",
+      "name": "Export loading, 565 grain bullet",
+      "bulletMass": {
+        "value": 36.6,
+        "unit": "g",
+        "status": "estimated",
+        "source": "wp-12-7-81mmsr",
+        "sourceNote": "The encyclopedia article gives the bullet as 565 grains, which converts to 36.6 g. The article's infobox gives the same mass."
+      },
+      "velocityByBarrel": []
+    }
+  ],
+  "images": [
+    {
+      "src": "images/cartridges/12-7x81mmsr/hero.webp",
+      "alt": "Four 12.7x81mmSR rounds standing upright side by side on a pale background, with brass cases and differently coloured tips and casemouth markings",
+      "caption": "Four Japanese-made 12.7x81mmSR rounds, differing in bullet tip colour and casemouth marking.",
+      "width": 1269,
+      "height": 1600,
+      "credit": {
+        "author": "DannyH NVBMB",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:12,7x81mmSR_Ho-103_cartridges.jpg",
+        "title": "File:12,7x81mmSR Ho-103 cartridges.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-07",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-12-7-81mmsr",
+      "type": "wikipedia",
+      "title": "12.7×81mmSR",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1359636673",
+      "lang": "en",
+      "revision": "1359636673",
+      "license": "CC BY-SA 4.0",
+      "accessed": "2026-12-07"
+    }
+  ]
+}

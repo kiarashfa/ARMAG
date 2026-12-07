@@ -1,0 +1,116 @@
+{
+  "id": "sks",
+  "name": "SKS",
+  "kind": "model",
+  "wikidataId": "Q482594",
+  "makerRef": "tula-arms-plant",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    { "name": "Самозарядный карабин Симонова", "kind": "native" },
+    { "name": "SKS-45", "kind": "military", "note": "The 1949 Tula model, with a spike bayonet." }
+  ],
+  "lineage": {},
+  "type": "carbine",
+  "action": "self-loading",
+  "operatingSystem": "gas-short-stroke",
+  "designedIn": "soviet-union",
+  "producedIn": ["soviet-union", "china", "yugoslavia", "romania"],
+  "introduced": 1949,
+  "productionYears": { "start": 1949, "end": 1958 },
+  "fireModes": ["semi"],
+  "feedSystem": ["fixed-box", "stripper"],
+  "roles": [],
+  "massEmpty": {
+    "value": 3.8,
+    "unit": "kg",
+    "status": "verified",
+    "source": "sas-simonov-sks",
+    "sourceUrl": "https://www.smallarmssurvey.org/sites/default/files/SAS-weapons-rifles-Simonov-SKS.pdf",
+    "sourceNote": "Unloaded weight, as the Small Arms Survey weapon identification sheet gives it."
+  },
+  "length": {
+    "value": 1023,
+    "unit": "mm",
+    "status": "verified",
+    "source": "sas-simonov-sks",
+    "sourceUrl": "https://www.smallarmssurvey.org/sites/default/files/SAS-weapons-rifles-Simonov-SKS.pdf",
+    "sourceNote": "Overall length, as the Small Arms Survey weapon identification sheet gives it. The sheet does not say whether the bayonet is folded."
+  },
+  "barrelLength": {
+    "value": 524,
+    "unit": "mm",
+    "status": "verified",
+    "source": "sas-simonov-sks",
+    "sourceUrl": "https://www.smallarmssurvey.org/sites/default/files/SAS-weapons-rifles-Simonov-SKS.pdf",
+    "sourceNote": "Barrel length, as the Small Arms Survey weapon identification sheet gives it."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "7-62x39mm",
+      "capacity": {
+        "value": 10,
+        "unit": "",
+        "status": "verified",
+        "source": "sas-simonov-sks",
+        "sourceUrl": "https://www.smallarmssurvey.org/sites/default/files/SAS-weapons-rifles-Simonov-SKS.pdf",
+        "sourceNote": "The fixed internal box magazine of the standard Soviet model, as the Small Arms Survey weapon identification sheet gives it."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/sks/hero.webp",
+      "alt": "An SKS carbine with a wooden stock and a folding bayonet extended from under the barrel, shown in two views, one above the other, against a plain grey ground",
+      "caption": "An SKS in the Swedish Army Museum collection, shown from both sides with its folding bayonet extended.",
+      "width": 1600,
+      "height": 702,
+      "credit": {
+        "author": "Armémuseum (The Swedish Army Museum)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:SKS_-_Ryssland_-_AM.045810.jpg",
+        "title": "File:SKS - Ryssland - AM.045810.jpg",
+        "licenseType": "public-domain"
+      }
+    },
+    {
+      "src": "images/guns/sks/field-strip.webp",
+      "alt": "A rifle with a wooden stock lies on a wooden floor, with its bolt carrier, gas tube and wooden upper handguard, a spring and a rod laid out in a row above it",
+      "caption": "An SKS field stripped on a wooden floor, with its bolt carrier, gas tube, upper handguard and return spring laid out above the receiver.",
+      "width": 1200,
+      "height": 425,
+      "credit": {
+        "author": "BigBattles",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:SKS_field_strip.jpg",
+        "title": "File:SKS field strip.jpg",
+        "licenseType": "public-domain"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-07",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-sks",
+      "type": "wikipedia",
+      "title": "SKS",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1389863103",
+      "lang": "en",
+      "revision": "1389863103",
+      "accessed": "2026-12-07",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "sas-simonov-sks",
+      "type": "web",
+      "title": "Weapon Identification Sheet: Simonov SKS (& close derivatives)",
+      "publisher": "Small Arms Survey",
+      "url": "https://www.smallarmssurvey.org/sites/default/files/SAS-weapons-rifles-Simonov-SKS.pdf",
+      "lang": "en",
+      "accessed": "2026-12-07"
+    }
+  ]
+}

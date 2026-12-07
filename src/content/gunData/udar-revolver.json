@@ -1,0 +1,128 @@
+{
+  "id": "udar-revolver",
+  "name": "Udar revolver",
+  "nativeName": "У-94 «Удар»",
+  "kind": "model",
+  "wikidataId": "Q4386272",
+  "makerRef": "kbp-instrument-design-bureau",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    {
+      "name": "U-94",
+      "kind": "military",
+      "note": "The designation the Wikipedia lead and the Modern Firearms page give for the revolver, alongside the name UDAR."
+    }
+  ],
+  "lineage": {},
+  "type": "revolver",
+  "action": "revolver",
+  "operatingSystem": "manual",
+  "designedIn": "russia",
+  "producedIn": [
+    "russia"
+  ],
+  "introduced": 1994,
+  "fireModes": [],
+  "feedSystem": [
+    "cylinder"
+  ],
+  "roles": [
+    "law-enforcement",
+    "personal-defence"
+  ],
+  "massEmpty": {
+    "value": 0.92,
+    "unit": "kg",
+    "status": "verified",
+    "source": "modern-firearms-u94-udar",
+    "sourceUrl": "https://modernfirearms.net/en/handguns/double-action-revolvers/russia-double-action-revolvers/u-94-udar-eng/",
+    "sourceNote": "Unloaded weight as published, 920 g. Wikipedia's infobox gives the same figure as empty, and the Zonawar specification table lists 0.92 kg empty."
+  },
+  "length": {
+    "value": 173,
+    "unit": "mm",
+    "status": "verified",
+    "source": "modern-firearms-u94-udar",
+    "sourceUrl": "https://modernfirearms.net/en/handguns/double-action-revolvers/russia-double-action-revolvers/u-94-udar-eng/",
+    "sourceNote": "Overall length as published. Wikipedia's infobox gives the same 173 mm."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "12-3x50mmr",
+      "capacity": {
+        "value": 5,
+        "unit": "",
+        "status": "verified",
+        "source": "modern-firearms-u94-udar",
+        "sourceUrl": "https://modernfirearms.net/en/handguns/double-action-revolvers/russia-double-action-revolvers/u-94-udar-eng/",
+        "sourceNote": "Five-round cylinder as published. Wikipedia's infobox gives a five-round cylinder too."
+      },
+      "primary": true
+    },
+    {
+      "cartridgeRef": "12-3x22mmr",
+      "capacity": {
+        "value": 5,
+        "unit": "",
+        "status": "verified",
+        "source": "modern-firearms-u94-udar",
+        "sourceUrl": "https://modernfirearms.net/en/handguns/double-action-revolvers/russia-double-action-revolvers/u-94-udar-eng/",
+        "sourceNote": "Five-round cylinder as published for the Udar-S. The same page's table gives five rounds for every model it lists."
+      },
+      "primary": false
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/udar-revolver/hero.webp",
+      "alt": "A black double-action revolver with a rounded, angular frame, shown from the left side on a red cloth. The side-opening cylinder is partly visible through the frame, the grip is a dark synthetic panel with a textured thumb area, and the frame carries a stamped line of lettering.",
+      "caption": "A U-94S in a museum display, with the frame marked 12.3 mm and U-94S. Wikipedia gives U94S as the designation of the Udar-S, a version designed for private security.",
+      "width": 1600,
+      "height": 1067,
+      "credit": {
+        "author": "Vitaly V. Kuzmin",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:U-94S_Udar_revolver_in_Tula_State_Arms_Museum_-_2016_01.jpg",
+        "title": "File:U-94S Udar revolver in Tula State Arms Museum - 2016 01.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-07",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-udar-revolver",
+      "type": "wikipedia",
+      "title": "Udar revolver",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1350048226",
+      "lang": "en",
+      "revision": "1350048226",
+      "accessed": "2026-12-07",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "modern-firearms-u94-udar",
+      "type": "web",
+      "title": "U-94 \"Udar\"",
+      "publisher": "Modern Firearms",
+      "url": "https://modernfirearms.net/en/handguns/double-action-revolvers/russia-double-action-revolvers/u-94-udar-eng/",
+      "lang": "en",
+      "accessed": "2026-12-07"
+    },
+    {
+      "key": "zonawar-udar",
+      "type": "web",
+      "title": "UDAR & UDAR-S",
+      "publisher": "Zonawar",
+      "url": "http://zonawar.ru/rash_guns/rg_revolver_udar_eng.html",
+      "lang": "en",
+      "accessed": "2026-12-07"
+    }
+  ]
+}

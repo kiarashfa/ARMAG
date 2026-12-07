@@ -1,0 +1,110 @@
+{
+  "id": "32-winchester-self-loading",
+  "name": ".32 Winchester Self-Loading",
+  "wikidataId": "Q4545270",
+  "aliases": [
+    {
+      "name": ".32 WSL",
+      "kind": "commercial",
+      "note": "The abbreviation used for the cartridge."
+    },
+    {
+      "name": ".32SL",
+      "kind": "commercial",
+      "note": "The short form the Winchester Model 1905 article uses for the chambering."
+    }
+  ],
+  "designedBy": "Winchester Repeating Arms Company",
+  "standard": "none",
+  "caseType": "semi-rimmed",
+  "caseShape": "straight",
+  "bulletDiameter": {
+    "value": 8.15,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-32-winchester-self-loading",
+    "sourceNote": "Converted from the infobox's .321 inch bullet diameter."
+  },
+  "caseLength": {
+    "value": 31.5,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-32-winchester-self-loading",
+    "sourceNote": "Converted from the infobox's 1.24 inch case length."
+  },
+  "overallLength": {
+    "value": 47.75,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-32-winchester-self-loading",
+    "sourceNote": "Converted from the infobox's 1.88 inch overall length."
+  },
+  "rimDiameter": {
+    "value": 9.91,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-32-winchester-self-loading",
+    "sourceNote": "Converted from the infobox's .390 inch rim diameter."
+  },
+  "neckDiameter": {
+    "value": 8.81,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-32-winchester-self-loading",
+    "sourceNote": "Converted from the infobox's .347 inch neck diameter."
+  },
+  "baseDiameter": {
+    "value": 8.86,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-32-winchester-self-loading",
+    "sourceNote": "Converted from the infobox's .349 inch base diameter."
+  },
+  "loads": [
+    {
+      "id": "165-grain",
+      "name": "165 grain bullet",
+      "bulletMass": {
+        "value": 10.69,
+        "unit": "g",
+        "status": "estimated",
+        "source": "wp-32-winchester-self-loading",
+        "sourceNote": "165 grains from the infobox, converted. The infobox cites Townsend Whelen's The American Rifle (1918), a book with no link, so the figure is estimated."
+      },
+      "velocityByBarrel": [
+        {
+          "barrelLength": {
+            "value": 558.8,
+            "unit": "mm",
+            "status": "estimated",
+            "source": "wp-32-winchester-self-loading",
+            "sourceNote": "The 22 inch test barrel the infobox gives, converted. The source is Townsend Whelen's The American Rifle (1918), a book with no link, so the figure is estimated."
+          },
+          "velocity": {
+            "value": 424.3,
+            "unit": "m/s",
+            "status": "estimated",
+            "source": "wp-32-winchester-self-loading",
+            "sourceNote": "1,392 ft/s from the infobox, converted. It is sourced there to Townsend Whelen's The American Rifle (1918), a book with no link, so it is estimated."
+          }
+        }
+      ]
+    }
+  ],
+  "images": [],
+  "lastVerified": "2026-12-07",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-32-winchester-self-loading",
+      "type": "wikipedia",
+      "title": ".32 Winchester Self-Loading",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1260643634",
+      "lang": "en",
+      "revision": "1260643634",
+      "license": "CC BY-SA 4.0",
+      "accessed": "2026-12-07"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "id": "12-3x50mmr",
+  "name": "12.3x50mmR",
+  "standard": "none",
+  "boreDiameter": {
+    "value": null,
+    "unit": "mm",
+    "status": "conflicting-sources",
+    "source": "wp-udar-revolver",
+    "sourceNote": "The article's introduction gives the shell as 12.3 mm (0.484 in, 41-gauge). Its design section gives the bore as 12.5 mm, 12.7 mm, 32-gauge (about 13.36 mm) or 36-gauge (about 12.85 mm), and says the figure has been described in each of these ways."
+  },
+  "caseType": "shotshell",
+  "caseLength": {
+    "value": null,
+    "unit": "mm",
+    "status": "placeholder",
+    "sourceNote": "No published case length for this round was found. The 50 in the name is the designation, not a measurement the sources give."
+  },
+  "overallLength": {
+    "value": null,
+    "unit": "mm",
+    "status": "placeholder",
+    "sourceNote": "No published overall length for this round was found."
+  },
+  "loads": [],
+  "lastVerified": "2026-12-07",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-udar-revolver",
+      "type": "wikipedia",
+      "title": "Udar revolver",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1350048226",
+      "lang": "en",
+      "revision": "1350048226",
+      "license": "CC BY-SA 4.0",
+      "accessed": "2026-12-07"
+    },
+    {
+      "key": "modern-firearms-u94-udar",
+      "type": "web",
+      "title": "U-94 \"Udar\"",
+      "publisher": "Modern Firearms",
+      "url": "https://modernfirearms.net/en/handguns/double-action-revolvers/russia-double-action-revolvers/u-94-udar-eng/",
+      "lang": "en",
+      "accessed": "2026-12-07"
+    },
+    {
+      "key": "zonawar-udar",
+      "type": "web",
+      "title": "UDAR & UDAR-S",
+      "publisher": "Zonawar",
+      "url": "http://zonawar.ru/rash_guns/rg_revolver_udar_eng.html",
+      "lang": "en",
+      "accessed": "2026-12-07"
+    }
+  ],
+  "images": []
+}

@@ -1,0 +1,108 @@
+{
+  "id": "ots-12-tiss",
+  "name": "OTs-12 Tiss",
+  "kind": "model",
+  "wikidataId": "Q2557985",
+  "makerRef": "tskib-soo",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    {
+      "name": "ОЦ-12 «Тисс»",
+      "kind": "native",
+      "note": "The Russian designation, with Tiss meaning yew."
+    }
+  ],
+  "lineage": {},
+  "type": "carbine",
+  "action": "self-loading",
+  "operatingSystem": "gas-long-stroke",
+  "fireModes": ["automatic"],
+  "feedSystem": ["detachable-box"],
+  "roles": [],
+  "designedIn": "russia",
+  "producedIn": ["russia"],
+  "introduced": 1993,
+  "massEmpty": {
+    "value": 2.5,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-ots-12-tiss",
+    "sourceNote": "The 2.5 kg weight the encyclopedia article gives as empty. It does not say whether the magazine is included."
+  },
+  "length": {
+    "value": 730,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-ots-12-tiss",
+    "sourceNote": "The overall length given in the encyclopedia article. The article does not say which stock position this is."
+  },
+  "lengthFolded": {
+    "value": 490,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-ots-12-tiss",
+    "sourceNote": "The overall length with the stock folded, as the encyclopedia article gives it."
+  },
+  "barrelLength": {
+    "value": 206.5,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-ots-12-tiss",
+    "sourceNote": "The barrel length in the encyclopedia article's specifications."
+  },
+  "cyclicRate": {
+    "value": 800,
+    "unit": "rpm",
+    "status": "estimated",
+    "source": "wp-ots-12-tiss",
+    "sourceNote": "The 800 rounds a minute given in the encyclopedia article's specifications. No test report is cited for it."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "9x39mm",
+      "capacity": {
+        "value": 20,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-ots-12-tiss",
+        "sourceNote": "The 20 round detachable box magazine given in the encyclopedia article's specifications."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/ots-12-tiss/hero.webp",
+      "alt": "A side view of an OTs-12 Tiss on a white background, with its side-folding wire stock extended, a wooden handguard and a detachable box magazine",
+      "caption": "An OTs-12 Tiss, shown from the left side with its stock extended.",
+      "width": 1200,
+      "height": 420,
+      "credit": {
+        "author": "V8555",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:OTs-12_Tiss.jpg",
+        "title": "File:OTs-12 Tiss.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-07",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-ots-12-tiss",
+      "type": "wikipedia",
+      "title": "OTs-12 Tiss",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1259567490",
+      "lang": "en",
+      "revision": "1259567490",
+      "license": "CC BY-SA 4.0",
+      "accessed": "2026-12-07"
+    }
+  ]
+}

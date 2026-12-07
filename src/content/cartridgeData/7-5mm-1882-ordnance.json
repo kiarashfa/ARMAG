@@ -1,0 +1,112 @@
+{
+  "id": "7-5mm-1882-ordnance",
+  "name": "7.5mm 1882 Ordnance",
+  "wikidataId": "Q2818187",
+  "aliases": [
+    {
+      "name": "7.5x23mmR",
+      "kind": "military",
+      "note": "The designation the Wikipedia article gives for the round, in its lead."
+    }
+  ],
+  "caseType": "rimmed",
+  "standard": "none",
+  "caseLength": {
+    "value": 22.8,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-7-5mm-1882-ordnance",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1304420897",
+    "sourceNote": "Case length from the Wikipedia infobox, which cites no drawing. The article as a whole carries citation-needed tags, so the figure is an estimate."
+  },
+  "overallLength": {
+    "value": 34.6,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-7-5mm-1882-ordnance",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1304420897",
+    "sourceNote": "Overall length from the Wikipedia infobox, which cites no drawing. The article as a whole carries citation-needed tags, so the figure is an estimate."
+  },
+  "bulletDiameter": {
+    "value": 8,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-7-5mm-1882-ordnance",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1304420897",
+    "sourceNote": "Bullet diameter of the Swiss loading, from the Wikipedia infobox. The infobox gives 8.30 mm for the Swedish loading, so the two differ by national loading."
+  },
+  "neckDiameter": {
+    "value": 8.4,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-7-5mm-1882-ordnance",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1304420897",
+    "sourceNote": "Neck diameter from the Wikipedia infobox, which cites no drawing."
+  },
+  "baseDiameter": {
+    "value": 8.4,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-7-5mm-1882-ordnance",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1304420897",
+    "sourceNote": "Base diameter from the Wikipedia infobox, which cites no drawing."
+  },
+  "rimDiameter": {
+    "value": 10.4,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-7-5mm-1882-ordnance",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1304420897",
+    "sourceNote": "Rim diameter from the Wikipedia infobox, which cites no drawing."
+  },
+  "loads": [
+    {
+      "id": "fmj-104-gr",
+      "name": "FMJ, 104 gr",
+      "bulletMass": {
+        "value": 6.7,
+        "unit": "g",
+        "status": "estimated",
+        "source": "wp-7-5mm-1882-ordnance",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1304420897",
+        "sourceNote": "Full-metal-jacket bullet mass of 104 grains, rounded to 6.7 g, from the Wikipedia infobox."
+      },
+      "velocityByBarrel": [
+        {
+          "barrelLength": {
+            "value": 150,
+            "unit": "mm",
+            "status": "estimated",
+            "source": "wp-7-5mm-1882-ordnance",
+            "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1304420897",
+            "sourceNote": "Test barrel of 15 cm, as the Wikipedia infobox gives it, citing a 2nd edition of Ammo Encyclopedia by Michael Brussard. The book is not checked here."
+          },
+          "velocity": {
+            "value": 220,
+            "unit": "m/s",
+            "status": "estimated",
+            "source": "wp-7-5mm-1882-ordnance",
+            "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1304420897",
+            "sourceNote": "Velocity from the same infobox entry, with the 15 cm test barrel above. It is a single published figure from a book, not a manufacturer's test."
+          }
+        }
+      ]
+    }
+  ],
+  "images": [],
+  "lastVerified": "2026-12-07",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-7-5mm-1882-ordnance",
+      "type": "wikipedia",
+      "title": "7.5mm 1882 Ordnance",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1304420897",
+      "lang": "en",
+      "revision": "1304420897",
+      "accessed": "2026-12-07",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

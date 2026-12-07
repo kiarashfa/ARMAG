@@ -30,6 +30,16 @@
       "description": "Barrel and breech recoil locked together the full stroke."
     },
     {
+      "id": "recoil-operated",
+      "label": "Recoil-operated, unspecified",
+      "description": "Recoil energy cycles the action, but the sources do not say whether the barrel travels a short or a long distance."
+    },
+    {
+      "id": "floating-chamber",
+      "label": "Floating chamber",
+      "description": "The barrel is fixed and a separate chamber travels a few millimetres rearward with the slide."
+    },
+    {
       "id": "blowback-simple",
       "label": "Blowback, simple",
       "description": "Breech held only by bolt mass and spring."

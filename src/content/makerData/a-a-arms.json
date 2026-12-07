@@ -1,0 +1,20 @@
+{
+  "id": "a-a-arms",
+  "name": "A. A. Arms",
+  "country": "united-states",
+  "lastVerified": "2026-12-07",
+  "reviewStatus": "compiled",
+  "references": [
+    {
+      "key": "wp-kimel-ap-9",
+      "type": "wikipedia",
+      "title": "Kimel AP-9",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1362105960",
+      "lang": "en",
+      "revision": "1362105960",
+      "accessed": "2026-12-07",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

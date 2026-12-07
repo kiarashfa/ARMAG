@@ -23,6 +23,10 @@
     "brugger-thomet-apc556": "No id, deliberately. The cited article 'Brügger & Thomet APC' resolves to Q11818651, the whole APC family; the APC556 has no Wikidata item of its own and is a separate entry here because it is gas-operated and chambered for 5.56x45mm NATO, unlike the blowback APC9. A family id on this model would be a wrong join.",
     "brugger-thomet-apc308": "No id, deliberately. The cited article 'Brügger & Thomet APC' resolves to Q11818651, the whole APC family; the APC308 has no Wikidata item of its own and is a separate entry here because it is gas-operated and chambered for 7.62x51mm NATO, unlike the blowback APC9. A family id on this model would be a wrong join.",
     "likaweld": "No id, deliberately. Q8064394 is the Zagi M-91 submachine gun, not Likaweld the company that built it; no Wikidata item covers the firm itself, and its only free source is the article about the gun. The same case as ar57-llc and industrias-trejo.",
-    "pfeifer-waffen": "No id, deliberately. Q7179784 is the Pfeifer Zeliska revolver, not Pfeifer Waffen the company that makes it; no Wikidata item covers the firm itself, and its only free source is the article about the revolver. The same case as ar57-llc and industrias-trejo."
+    "pfeifer-waffen": "No id, deliberately. Q7179784 is the Pfeifer Zeliska revolver, not Pfeifer Waffen the company that makes it; no Wikidata item covers the firm itself, and its only free source is the article about the revolver. The same case as ar57-llc and industrias-trejo.",
+    "12-3x22mmr": "No id, deliberately. The cartridge has no Wikidata item of its own; its only free source is the article about the Udar revolver that fires it (Q4386272, the gun).",
+    "7-62x41mm-sp-4": "No id, deliberately. The cartridge has no Wikidata item of its own; its only free source is the article about the PSS silent pistol that fires it (Q2101367, the gun).",
+    "12-3x50mmr": "No id, deliberately. The cartridge has no Wikidata item of its own; its only free source is the article about the Udar revolver that fires it (Q4386272, the gun).",
+    "a-a-arms": "No id, deliberately. A.A. Arms has no Wikidata item of its own; its only free source is the article about the Kimel AP-9 (Q4653173, the pistol). The same case as ar57-llc."
   }
 }

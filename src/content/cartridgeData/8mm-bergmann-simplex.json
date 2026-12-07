@@ -1,0 +1,82 @@
+{
+  "id": "8mm-bergmann-simplex",
+  "name": "8mm Bergmann-Simplex",
+  "wikidataId": "Q85850259",
+  "aliases": [
+    {
+      "name": "8x18mm Simplex",
+      "kind": "metric",
+      "note": "The metric designation the article gives alongside the trade name."
+    },
+    {
+      "name": "8mm Bergmann Nº 6",
+      "kind": "commercial",
+      "note": "The name the article gives for the same round."
+    }
+  ],
+  "designedBy": "Theodor Bergmann",
+  "standard": "none",
+  "caseType": "rimless",
+  "caseShape": "straight",
+  "bulletDiameter": {
+    "value": 8.0,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-bergmann-simplex-8mm-cartridge",
+    "sourceNote": "The nominal 8 mm calibre the sources give for the round. No measured bullet diameter is published."
+  },
+  "caseLength": {
+    "value": 18.0,
+    "unit": "mm",
+    "status": "verified",
+    "source": "web-forgotten-weapons-simplex",
+    "sourceUrl": "https://www.forgottenweapons.com/early-automatic-pistols/bergmann-simplex/",
+    "sourceNote": "Case length as stated in the Forgotten Weapons article on the Simplex."
+  },
+  "overallLength": {
+    "value": null,
+    "unit": "mm",
+    "status": "placeholder",
+    "sourceNote": "No published overall cartridge length was found."
+  },
+  "loads": [
+    {
+      "id": "original-71-grain",
+      "name": "Original 71 grain bullet",
+      "bulletMass": {
+        "value": 4.6,
+        "unit": "g",
+        "status": "verified",
+        "source": "web-forgotten-weapons-simplex",
+        "sourceUrl": "https://www.forgottenweapons.com/early-automatic-pistols/bergmann-simplex/",
+        "sourceNote": "A 71 grain bullet as stated in the Forgotten Weapons article, converted to grams."
+      },
+      "velocityByBarrel": []
+    }
+  ],
+  "images": [],
+  "lastVerified": "2026-12-07",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-bergmann-simplex-8mm-cartridge",
+      "type": "wikipedia",
+      "title": "Bergmann-Simplex 8mm cartridge",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1276956599",
+      "lang": "en",
+      "revision": "1276956599",
+      "license": "CC BY-SA 4.0",
+      "accessed": "2026-12-07"
+    },
+    {
+      "key": "web-forgotten-weapons-simplex",
+      "type": "web",
+      "title": "Bergmann Simplex",
+      "publisher": "Forgotten Weapons",
+      "url": "https://www.forgottenweapons.com/early-automatic-pistols/bergmann-simplex/",
+      "lang": "en",
+      "accessed": "2026-12-07"
+    }
+  ]
+}

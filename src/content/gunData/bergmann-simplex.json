@@ -1,0 +1,107 @@
+{
+  "id": "bergmann-simplex",
+  "name": "Bergmann Simplex",
+  "kind": "model",
+  "wikidataId": "Q4891704",
+  "makerRef": "theodor-bergmann",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    {
+      "name": "Bergmann Selbstlade Pistole Modell 1901",
+      "kind": "commercial",
+      "note": "The name under which the pistol was first introduced."
+    }
+  ],
+  "lineage": {},
+  "type": "pistol",
+  "action": "self-loading",
+  "operatingSystem": "blowback-simple",
+  "fireModes": ["semi"],
+  "feedSystem": ["detachable-box"],
+  "roles": [],
+  "designedIn": "german-empire",
+  "producedIn": ["austria", "belgium"],
+  "introduced": 1901,
+  "productionYears": {
+    "start": 1897,
+    "end": 1914
+  },
+  "massEmpty": {
+    "value": 0.907,
+    "unit": "kg",
+    "status": "estimated",
+    "sourceNote": "Converted from the infobox's 32 ounces. The article does not say whether the magazine is included."
+  },
+  "length": {
+    "value": 217,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-bergmann-simplex",
+    "sourceNote": "The metric length in the encyclopedia infobox. The same infobox gives 8.5 inches, which converts to 215.9 mm."
+  },
+  "barrelLength": {
+    "value": 89,
+    "unit": "mm",
+    "status": "verified",
+    "source": "web-forgotten-weapons-simplex",
+    "sourceUrl": "https://www.forgottenweapons.com/early-automatic-pistols/bergmann-simplex/",
+    "sourceNote": "A fixed barrel of 3.5 inches (89 mm), as stated in the Forgotten Weapons article."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "8mm-bergmann-simplex",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "conflicting-sources",
+        "source": "wp-bergmann-simplex",
+        "sourceNote": "The encyclopedia infobox gives a 5- or 8-round detachable box magazine, and the article's text gives a magazine of 6 or 8 rounds."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/bergmann-simplex/hero.webp",
+      "alt": "The left side of a Bergmann Simplex pistol on a grey cloth, with a fixed barrel, a front-mounted box magazine and a grip that reads Simplex",
+      "caption": "A Bergmann Simplex, left side, of the early 1900s, with the magazine in its housing in front of the trigger.",
+      "width": 1600,
+      "height": 1060,
+      "credit": {
+        "author": "Self Loader",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bergmann-Simplex_8mm_Bergman-Simplex_S-n_636_L_DSC_9353.jpg",
+        "title": "File:Bergmann-Simplex 8mm Bergman-Simplex S-n 636 L DSC 9353.jpg",
+        "licenseType": "cc-by",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-07",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-bergmann-simplex",
+      "type": "wikipedia",
+      "title": "Bergmann Simplex",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1311984265",
+      "lang": "en",
+      "revision": "1311984265",
+      "license": "CC BY-SA 4.0",
+      "accessed": "2026-12-07"
+    },
+    {
+      "key": "web-forgotten-weapons-simplex",
+      "type": "web",
+      "title": "Bergmann Simplex",
+      "publisher": "Forgotten Weapons",
+      "url": "https://www.forgottenweapons.com/early-automatic-pistols/bergmann-simplex/",
+      "lang": "en",
+      "accessed": "2026-12-07"
+    }
+  ]
+}

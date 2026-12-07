@@ -1,0 +1,109 @@
+{
+  "id": "35-winchester-self-loading",
+  "name": ".35 Winchester Self-Loading",
+  "wikidataId": "Q4545303",
+  "aliases": [
+    {
+      "name": ".35 WSL",
+      "kind": "commercial",
+      "note": "The abbreviation used for the cartridge."
+    },
+    {
+      "name": ".35SL",
+      "kind": "commercial",
+      "note": "The short form the Winchester Model 1905 article uses for the chambering."
+    }
+  ],
+  "designedBy": "Winchester Repeating Arms Company",
+  "standard": "none",
+  "caseType": "semi-rimmed",
+  "caseShape": "straight",
+  "bulletDiameter": {
+    "value": 8.92,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-35-winchester-self-loading",
+    "sourceNote": "Converted from the infobox's .351 inch bullet diameter."
+  },
+  "caseLength": {
+    "value": 29.31,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-35-winchester-self-loading",
+    "sourceNote": "Converted from the infobox's 1.154 inch case length."
+  },
+  "overallLength": {
+    "value": 41.91,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-35-winchester-self-loading",
+    "sourceNote": "Converted from the infobox's 1.65 inch overall length."
+  },
+  "rimDiameter": {
+    "value": 10.29,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-35-winchester-self-loading",
+    "sourceNote": "Converted from the infobox's .405 inch rim diameter."
+  },
+  "neckDiameter": {
+    "value": 9.58,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-35-winchester-self-loading",
+    "sourceNote": "Converted from the infobox's .377 inch neck diameter."
+  },
+  "baseDiameter": {
+    "value": 9.68,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-35-winchester-self-loading",
+    "sourceNote": "Converted from the infobox's .381 inch base diameter."
+  },
+  "loads": [
+    {
+      "id": "180-grain",
+      "name": "180 grain bullet",
+      "bulletMass": {
+        "value": 11.66,
+        "unit": "g",
+        "status": "estimated",
+        "source": "wp-35-winchester-self-loading",
+        "sourceNote": "180 grains from the encyclopedia article's infobox, converted. The infobox names no source for the figure, so it is estimated."
+      },
+      "velocityByBarrel": []
+    }
+  ],
+  "images": [
+    {
+      "src": "images/cartridges/35-winchester-self-loading/hero.webp",
+      "alt": "A single brass cartridge lying on a white background, with its bullet at the right end and its flange at the left",
+      "caption": "A .35 Winchester Self-Loading cartridge, shown on its own.",
+      "width": 650,
+      "height": 270,
+      "credit": {
+        "author": "Marco Pividori",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:35_Winchester_Self-Loading_cartridge.png",
+        "title": "File:35 Winchester Self-Loading cartridge.png",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-07",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-35-winchester-self-loading",
+      "type": "wikipedia",
+      "title": ".35 Winchester Self-Loading",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1358075860",
+      "lang": "en",
+      "revision": "1358075860",
+      "license": "CC BY-SA 4.0",
+      "accessed": "2026-12-07"
+    }
+  ]
+}

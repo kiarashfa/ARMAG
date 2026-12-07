@@ -1,0 +1,137 @@
+{
+  "id": "7-62x41mm-sp-4",
+  "name": "7.62x41mm SP-4",
+  "nativeName": "СП-4",
+  "aliases": [
+    {
+      "name": "SP-4",
+      "kind": "military",
+      "note": "The Russian designation of the captive-piston round, used in both the PSS and the OTs-38 Stechkin articles."
+    }
+  ],
+  "standard": "none",
+  "caseType": "rimless",
+  "caseLength": {
+    "value": 41.3,
+    "unit": "mm",
+    "status": "verified",
+    "source": "web-worldweapon-sp-4",
+    "sourceUrl": "http://worldweapon.info/patron-762x415-sp-4",
+    "sourceNote": "Case length as listed in the dimension table of a Russian-language reference page."
+  },
+  "overallLength": {
+    "value": 41.92,
+    "unit": "mm",
+    "status": "verified",
+    "source": "web-worldweapon-sp-4",
+    "sourceUrl": "http://worldweapon.info/patron-762x415-sp-4",
+    "sourceNote": "Overall cartridge length as listed in the dimension table of a Russian-language reference page."
+  },
+  "bulletDiameter": {
+    "value": 7.835,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "web-worldweapon-sp-4",
+    "sourceNote": "Midpoint of the 7.82 to 7.85 mm range the dimension table gives for the bullet's driving band. The page publishes a range, not one figure."
+  },
+  "rimDiameter": {
+    "value": 11.93,
+    "unit": "mm",
+    "status": "verified",
+    "source": "web-worldweapon-sp-4",
+    "sourceUrl": "http://worldweapon.info/patron-762x415-sp-4",
+    "sourceNote": "Case flange diameter as listed in the dimension table."
+  },
+  "neckDiameter": {
+    "value": 9.49,
+    "unit": "mm",
+    "status": "verified",
+    "source": "web-worldweapon-sp-4",
+    "sourceUrl": "http://worldweapon.info/patron-762x415-sp-4",
+    "sourceNote": "Neck diameter as listed in the dimension table."
+  },
+  "baseDiameter": {
+    "value": 11.93,
+    "unit": "mm",
+    "status": "verified",
+    "source": "web-worldweapon-sp-4",
+    "sourceUrl": "http://worldweapon.info/patron-762x415-sp-4",
+    "sourceNote": "Case base diameter as listed in the dimension table."
+  },
+  "loads": [
+    {
+      "id": "sp-4-captive-piston",
+      "name": "SP-4 captive piston",
+      "bulletMass": {
+        "value": 10.0,
+        "unit": "g",
+        "status": "verified",
+        "source": "web-worldweapon-sp-4",
+        "sourceUrl": "http://worldweapon.info/patron-762x415-sp-4",
+        "sourceNote": "Projectile mass as listed in the dimension table."
+      },
+      "velocityByBarrel": []
+    }
+  ],
+  "images": [
+    {
+      "src": "images/cartridges/7-62x41mm-sp-4/hero.webp",
+      "alt": "Three spent SP-4 cartridge cases standing upright on a worn wooden board, photographed from above at the mouth, where the steel piston is visible seated in each case",
+      "caption": "Three fired SP-4 rounds. The piston is left at the mouth of each case after firing.",
+      "width": 1600,
+      "height": 1030,
+      "credit": {
+        "author": "Vitaly V. Kuzmin",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:SP-4_rounds_after_the_shooting.jpg",
+        "title": "File:SP-4 rounds after the shooting.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-07",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-pss-silent-pistol",
+      "type": "wikipedia",
+      "title": "PSS silent pistol",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1384874898",
+      "lang": "en",
+      "revision": "1384874898",
+      "license": "CC BY-SA 4.0",
+      "accessed": "2026-12-07"
+    },
+    {
+      "key": "wp-ots-38-stechkin-silent-revolver",
+      "type": "wikipedia",
+      "title": "OTs-38 Stechkin silent revolver",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1339922182",
+      "lang": "en",
+      "revision": "1339922182",
+      "license": "CC BY-SA 4.0",
+      "accessed": "2026-12-07"
+    },
+    {
+      "key": "web-sa-defence-journal-pss",
+      "type": "web",
+      "title": "Functioning of the Soviet PSS Pistol with SP4 Captive Piston Ammunition",
+      "publisher": "SA Defence Journal",
+      "url": "https://sadefensejournal.com/functioning-of-the-soviet-pss-pistol-with-sp4-captive-piston-aummunition/",
+      "lang": "en",
+      "accessed": "2026-12-07"
+    },
+    {
+      "key": "web-worldweapon-sp-4",
+      "type": "web",
+      "title": "SP-4 (7.62x41.5 mm) cartridge dimension table",
+      "publisher": "worldweapon.info",
+      "url": "http://worldweapon.info/patron-762x415-sp-4",
+      "lang": "ru",
+      "accessed": "2026-12-07"
+    }
+  ]
+}
