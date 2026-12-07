@@ -1,12 +1,12 @@
 <script lang="ts">
   /**
    * Cloud save on the profile page: connect Google Drive or Dropbox, see when it last saved,
-   * save now or disconnect.
+   * save now or disconnect. `compact` is the first-visit version: just the two connect buttons.
    *
-   * Everything shown here comes from the connection kept in this browser (`lib/cloud/state.ts`)
-   * and from the status the cloud code announces on `window`, so the section stays true when
-   * another tab saves. The states, top to bottom: not connected; connected and saved; changes
-   * waiting; the provider needs a sign-in again; the last save failed.
+   * Everything shown comes from the connection kept in this browser (`lib/cloud/state.ts`) and
+   * from the status the cloud code announces on `window`, so it stays true when another tab saves.
+   * The states: not connected; connected and saved; changes waiting; the provider needs a sign-in
+   * again; the last save failed (it is retried).
    */
   import { onMount } from 'svelte';
 
@@ -29,7 +29,10 @@
   } from '../../lib/cloud/state.ts';
   import type { SyncStatus } from '../../lib/cloud/types.ts';
 
-  let { onresult }: { onresult: (message: string, error?: boolean) => void } = $props();
+  let {
+    compact = false,
+    onresult,
+  }: { compact?: boolean; onresult: (message: string, error?: boolean) => void } = $props();
 
   let cloud = $state<CloudState | null>(null);
   let dot = $state<ReturnType<typeof cloudDot>>(null);
@@ -40,9 +43,9 @@
 
   const order = (['google', 'dropbox'] as const).filter((p) => AVAILABLE[p]);
 
-  const HOME: Record<Provider, string> = {
-    google: 'A hidden app folder in your Drive. ARMAG sees only its own file.',
-    dropbox: 'Its own app folder in your Dropbox. ARMAG sees only that folder.',
+  const WHERE: Record<Provider, string> = {
+    google: 'A hidden folder in your Google Drive that only ARMAG can use',
+    dropbox: "ARMAG's own folder in your Dropbox (Apps)",
   };
 
   const read = () => {
@@ -102,7 +105,7 @@
       return;
     }
     busy = 'dropbox';
-    onresult('Opening Dropbox…');
+    onresult('Connecting Dropbox');
     connectDropbox().catch((error: unknown) => {
       busy = null;
       onresult(error instanceof Error ? error.message : 'Dropbox could not be opened.', true);
@@ -124,16 +127,18 @@
   const line = $derived.by(() => {
     if (!cloud) return '';
     const where = PROVIDERS[cloud.provider];
-    if (status === 'saving' || busy) return `Saving to ${where}…`;
-    if (dot === 'auth') return `${where} needs you to sign in again.`;
-    if (status === 'error' && problem) return problem;
-    if (dot === 'pending') return 'Changes waiting to be saved.';
-    return cloud.savedAt ? `Saved to ${where} · ${ago(cloud.savedAt)}` : `Connected to ${where}.`;
+    if (status === 'saving' || busy) return `Saving to ${where}`;
+    if (dot === 'auth') return `${where} needs you to connect again`;
+    if (status === 'error' || cloud.problem === 'error')
+      return `Could not reach ${where}, will try again`;
+    if (dot === 'pending') return `Changes waiting for ${where}`;
+    return cloud.savedAt ? `Saved to ${where} ${ago(cloud.savedAt)}` : `Connected to ${where}`;
   });
-  const tone = $derived(status === 'error' && dot !== 'auth' ? 'error' : (dot ?? 'saved'));
+  const failing = $derived(status === 'error' || cloud?.problem === 'error');
+  const tone = $derived(dot === 'auth' || failing ? 'bad' : dot === 'pending' ? 'warn' : 'ok');
 
   const button =
-    'type-data inline-flex items-center gap-2 rounded border border-line-strong bg-surface-2 px-3 py-1.5 text-sm text-ink hover:bg-surface-3 disabled:cursor-default disabled:opacity-60';
+    'inline-flex items-center gap-2 rounded border border-line-strong bg-surface-2 px-3 py-1.5 text-sm text-ink hover:bg-surface-3 disabled:cursor-default disabled:opacity-60';
 </script>
 
 {#snippet logo(provider: Provider)}
@@ -169,62 +174,57 @@
   {/if}
 {/snippet}
 
+{#snippet connectButtons()}
+  {#each order as p (p)}
+    <button
+      type="button"
+      class={button}
+      disabled={busy !== null}
+      onpointerenter={warm}
+      onfocus={warm}
+      onclick={() => connect(p)}
+    >
+      {@render logo(p)}
+      {busy === p ? `Connecting ${PROVIDERS[p]}` : `Connect ${PROVIDERS[p]}`}
+    </button>
+  {/each}
+{/snippet}
+
 {#if order.length === 0}
   <p class="type-body text-sm text-ink-secondary" data-testid="cloud-unavailable">
-    Cloud save is not switched on in this copy of ARMAG. Your armory still works, and a backup file
-    works everywhere.
+    Cloud save is not available in this copy of ARMAG. The save file works everywhere.
   </p>
+{:else if compact}
+  <div class="mt-4 flex flex-col items-start gap-2">{@render connectButtons()}</div>
 {:else if !cloud}
   <p class="type-body text-sm text-ink-secondary">
-    Keep your armory in your own cloud. It saves by itself after each change and follows you to your
-    other devices. ARMAG keeps one file in a private app folder of your account and never sees
-    anything else there.
+    Keep your save in your own Google Drive or Dropbox, and open it on any device. ARMAG can only
+    see its own private folder there, nothing else.
   </p>
-  <div class="mt-4 flex flex-wrap gap-2">
-    {#each order as p (p)}
-      <button
-        type="button"
-        class={button}
-        disabled={busy !== null}
-        onpointerenter={warm}
-        onfocus={warm}
-        onclick={() => connect(p)}
-      >
-        {@render logo(p)}
-        {busy === p ? 'Connecting…' : `Connect ${PROVIDERS[p]}`}
-      </button>
-    {/each}
-  </div>
+  <div class="mt-4 flex flex-wrap gap-2">{@render connectButtons()}</div>
+  <p class="type-data mt-3 text-xs text-ink-muted">
+    Off until you connect. It then updates by itself a few seconds after each change.
+  </p>
 {:else}
   <div
-    class="flex items-center gap-3 rounded border border-line-strong p-3"
-    title={HOME[cloud.provider]}
-  >
-    {@render logo(cloud.provider)}
-    <div class="min-w-0">
-      <p class="type-heading text-sm text-ink">{PROVIDERS[cloud.provider]}</p>
-      <p class="type-data text-xs break-words text-ink-secondary">
-        Connected{cloud.account?.email ? ` as ${cloud.account.email}` : ''}
-      </p>
-    </div>
-  </div>
-
-  <p
-    class="type-data mt-3 flex items-center gap-2.5 rounded bg-surface-2 px-3 py-2 text-sm text-ink"
+    class="mt-1 flex items-center gap-3 rounded bg-surface-2 px-3 py-2.5"
     data-tone={tone}
+    data-testid="cloud-status"
   >
     <i
       aria-hidden="true"
-      class="size-2.5 shrink-0 rounded-full {tone === 'saved'
+      class="size-2.5 shrink-0 rounded-full {tone === 'ok'
         ? 'bg-status-verified'
-        : tone === 'pending'
+        : tone === 'warn'
           ? 'bg-status-estimated'
           : 'bg-status-conflicting'}"
     ></i>
-    <span>{line}</span>
-  </p>
-
-  <div class="mt-3 flex flex-wrap gap-2">
+    <div class="min-w-0 flex-1">
+      <p class="type-data text-sm font-semibold text-ink">{line}</p>
+      <p class="type-data text-xs text-ink-muted">
+        {failing && problem ? problem : 'Updates by itself a few seconds after each change'}
+      </p>
+    </div>
     <button
       type="button"
       class={button}
@@ -234,11 +234,23 @@
     >
       {dot === 'auth' ? 'Sign in again' : 'Save now'}
     </button>
+  </div>
+
+  <dl class="type-data mt-3 grid grid-cols-[auto_1fr] gap-x-5 gap-y-1 text-sm">
+    {#if cloud.account}
+      <dt class="text-ink-muted">Account</dt>
+      <dd class="break-words text-ink">{cloud.account.email || cloud.account.name}</dd>
+    {/if}
+    <dt class="text-ink-muted">Where</dt>
+    <dd class="text-ink">{WHERE[cloud.provider]}</dd>
+    <dt class="text-ink-muted">Last saved</dt>
+    <dd class="text-ink">
+      {cloud.syncedAt || cloud.savedAt ? ago(cloud.syncedAt ?? cloud.savedAt) : 'Not yet'}
+    </dd>
+  </dl>
+  <div class="mt-4 flex flex-wrap gap-2">
     <button type="button" class={button} disabled={busy !== null} onclick={unlink}>
       Disconnect
     </button>
   </div>
-  <p class="type-data mt-3 text-xs text-ink-muted">
-    Saves by itself a few seconds after each change. Disconnecting leaves your save in your cloud.
-  </p>
 {/if}

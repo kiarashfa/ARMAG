@@ -8,7 +8,7 @@
  */
 import BaseLayout from '../components/ui/BaseLayout.astro';
 import Profile from '../components/islands/Profile.svelte';
-import { href } from '../lib/content/href.ts';
+import { fileHref, href } from '../lib/content/href.ts';
 ---
 
 <BaseLayout
@@ -19,11 +19,17 @@ import { href } from '../lib/content/href.ts';
   <div class="mx-auto max-w-(--layout-max) px-(--layout-gutter) py-8">
     <h1 class="type-display text-display text-ink">Your profile</h1>
     <p class="type-body mt-4 text-lg text-ink-secondary">
-      ARMAG has no account. Your profile is what this browser keeps for you, and an optional cloud
-      save that carries it to your other devices.
+      Your name, your picture and where your armory is kept. All of it lives in your save file,
+      never on an ARMAG server.
     </p>
 
-    <Profile client:only="svelte" armoryPath={href('armory')} aboutPath={href('about')} />
+    <Profile
+      client:only="svelte"
+      armoryPath={href('armory')}
+      aboutPath={href('about')}
+      photosSrc={fileHref('profile-photos.json')}
+      creditsPath={href('attributions')}
+    />
 
     <noscript>
       <p class="type-data mt-6 rounded-lg border border-line bg-surface-1 p-4 text-sm text-ink-secondary">

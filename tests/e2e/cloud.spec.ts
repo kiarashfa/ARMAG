@@ -13,7 +13,7 @@ const FILE = 'armag-save.json';
 const PKCE = 'armag:dropbox-pkce';
 const CLOUD = 'armag:cloud';
 
-const notice = (page: Page) => page.getByRole('status');
+const notice = (page: Page) => page.getByTestId('notice');
 
 const stored = (page: Page, key: string) =>
   page.evaluate((k) => JSON.parse(localStorage.getItem(k) ?? 'null'), key);
@@ -40,7 +40,7 @@ function otherDevice(
   change: (s: { entries: unknown[]; removed?: unknown }) => void,
 ) {
   const theirs = JSON.parse(cloud.files.get(FILE)?.text ?? '{}');
-  change(theirs);
+  change(theirs.armory);
   return JSON.stringify(theirs);
 }
 
@@ -52,7 +52,7 @@ test.describe('cloud save', () => {
     await expect(page).toHaveURL(/\/ARMAG\/user\/$/);
     expect(cloud.tokenBodies[0]).toContain('code_verifier=verifier-1');
     expect(cloud.uploads).toHaveLength(1);
-    expect(JSON.parse(cloud.uploads[0] ?? '{}').entries[0].gunRef).toBe('ak-102');
+    expect(JSON.parse(cloud.uploads[0] ?? '{}').armory.entries[0].gunRef).toBe('ak-102');
     expect(await stored(page, CLOUD)).toMatchObject({
       provider: 'dropbox',
       refresh: 'refresh-1',
@@ -60,8 +60,8 @@ test.describe('cloud save', () => {
       account: { email: 'sam@example.com' },
     });
     // The page shows the connection and when it saved.
-    await expect(page.getByTestId('cloud-card')).toContainText('Connected as sam@example.com');
-    await expect(page.getByTestId('cloud-card')).toContainText(/Saved to Dropbox · (just now|\d)/);
+    await expect(page.getByTestId('cloud-card')).toContainText('sam@example.com');
+    await expect(page.getByTestId('cloud-card')).toContainText(/Saved to Dropbox (just now|\d)/);
   });
 
   test('the Dropbox redirect address is the registered page, with its trailing slash', async ({
@@ -91,7 +91,7 @@ test.describe('cloud save', () => {
     await page.goto('./user/');
     await page.getByRole('button', { name: 'Connect Google Drive' }).click();
     await expect(notice(page)).toContainText('Saved to Google Drive');
-    expect(JSON.parse(cloud.uploads[0] ?? '{}').entries[0].gunRef).toBe('ak-102');
+    expect(JSON.parse(cloud.uploads[0] ?? '{}').armory.entries[0].gunRef).toBe('ak-102');
     expect(await stored(page, CLOUD)).toMatchObject({ provider: 'google' });
   });
 
@@ -122,7 +122,7 @@ test.describe('cloud save', () => {
       'ak-104',
     ]);
     await expect
-      .poll(() => JSON.parse(cloud.files.get(FILE)?.text ?? '{}').entries?.length)
+      .poll(() => JSON.parse(cloud.files.get(FILE)?.text ?? '{}').armory?.entries?.length)
       .toBe(2);
     expect(await stored(page, CLOUD)).toMatchObject({ rev: cloud.files.get(FILE)?.rev });
   });
@@ -153,7 +153,7 @@ test.describe('cloud save', () => {
     // Adding a second arm is a change: a few seconds later it is in the cloud, with no click.
     await page.goto('./armory/?add=ak-104');
     await expect
-      .poll(() => JSON.parse(cloud.files.get(FILE)?.text ?? '{}').entries?.length, {
+      .poll(() => JSON.parse(cloud.files.get(FILE)?.text ?? '{}').armory?.entries?.length, {
         timeout: 25_000,
       })
       .toBe(2);
@@ -181,7 +181,7 @@ test.describe('cloud save', () => {
     await expect
       .poll(async () => (await stored(page, CLOUD))?.problem, { timeout: 15_000 })
       .toBe('auth');
-    await expect(page.getByTestId('cloud-card')).toContainText('needs you to sign in again');
+    await expect(page.getByTestId('cloud-card')).toContainText('needs you to connect again');
     await expect(page.getByRole('button', { name: 'Sign in again' })).toBeVisible();
     // The header dot says the same from every page.
     await page.goto('./');

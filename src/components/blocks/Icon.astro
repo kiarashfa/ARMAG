@@ -13,7 +13,7 @@
  * icon that announces itself beside a label reads the same thing twice.
  */
 interface Props {
-  name: 'search' | 'close' | 'compare' | 'ruler' | 'sun' | 'moon' | 'info' | 'armory' | 'user';
+  name: 'search' | 'close' | 'compare' | 'ruler' | 'sun' | 'moon' | 'info' | 'armory';
   class?: string;
 }
 
@@ -32,8 +32,6 @@ const PATHS: Record<Props['name'], string> = {
   info: 'M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18ZM12 11v5M12 7.6v.4',
   // A cabinet: the arms stood in a rack, which is what an armory is.
   armory: 'M4 3h16v18H4zM9 3v18M15 3v18',
-  // A head and shoulders: your profile.
-  user: 'M12 4a4 4 0 1 0 0 8 4 4 0 0 0 0-8ZM4.5 21a7.5 7.5 0 0 1 15 0',
 };
 ---
 
