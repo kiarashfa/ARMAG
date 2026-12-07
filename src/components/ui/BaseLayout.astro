@@ -9,6 +9,7 @@
 import Header from './Header.astro';
 import JsonLd from '../blocks/JsonLd.astro';
 import Footer from './Footer.astro';
+import Backdrop from './Backdrop.astro';
 import ConsentBar from '../ConsentBar.astro';
 import CompareTray from '../islands/CompareTray.svelte';
 import { absoluteUrl, fileHref, href } from '../../lib/content/href.ts';
@@ -122,7 +123,8 @@ const themeColorSync = `(()=>{const m=document.querySelector('meta[name="theme-c
     <slot name="head" />
   </head>
 
-  <body class="type-body flex min-h-dvh flex-col bg-surface-0 text-ink">
+  <body class="type-body flex min-h-dvh flex-col text-ink">
+    <Backdrop />
     <a
       href="#main"
       class="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-50 focus:rounded focus:bg-surface-2 focus:px-4 focus:py-2 focus:text-ink"
