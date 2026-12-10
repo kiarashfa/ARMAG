@@ -1,0 +1,129 @@
+{
+  "id": "pindad-ss1",
+  "name": "Pindad SS1",
+  "nativeName": "Senapan Serbu 1",
+  "kind": "model",
+  "wikidataId": "Q2507768",
+  "makerRef": "pindad",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [],
+  "lineage": {},
+  "type": "rifle",
+  "action": "self-loading",
+  "operatingSystem": "gas-operated",
+  "designedIn": "indonesia",
+  "producedIn": ["indonesia"],
+  "introduced": 1991,
+  "productionYears": { "start": 1984, "end": null },
+  "fireModes": ["semi", "burst", "automatic"],
+  "feedSystem": ["detachable-box"],
+  "roles": ["assault-rifle", "service-rifle"],
+  "length": {
+    "value": 997,
+    "unit": "mm",
+    "status": "verified",
+    "source": "kkip-ss1-card",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pindad_SS1-V1.jpg",
+    "sourceNote": "With the butt extended."
+  },
+  "lengthFolded": {
+    "value": 753,
+    "unit": "mm",
+    "status": "verified",
+    "source": "kkip-ss1-card",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pindad_SS1-V1.jpg",
+    "sourceNote": "With the butt folded."
+  },
+  "barrelLength": {
+    "value": 449,
+    "unit": "mm",
+    "status": "verified",
+    "source": "kkip-ss1-card",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pindad_SS1-V1.jpg"
+  },
+  "cyclicRate": {
+    "value": null,
+    "unit": "rpm",
+    "status": "conflicting-sources",
+    "source": "kkip-ss1-card",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pindad_SS1-V1.jpg",
+    "sourceNote": "The official specification card gives a cyclic rate of 720 to 760 rounds per minute. Wikipedia's infobox gives 600 to 650. Neither range is recorded as a single figure."
+  },
+  "effectiveRange": {
+    "value": null,
+    "unit": "m",
+    "status": "conflicting-sources",
+    "source": "kkip-ss1-card",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pindad_SS1-V1.jpg",
+    "sourceNote": "The official specification card gives 400 m. Wikipedia's infobox gives 450 m."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "5-56x45mm-nato",
+      "capacity": {
+        "value": 30,
+        "unit": "",
+        "status": "verified",
+        "source": "kkip-ss1-card",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pindad_SS1-V1.jpg",
+        "sourceNote": "The card gives 30 rounds for a full magazine."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/pindad-ss1/hero.webp",
+      "alt": "A black Pindad SS1 assault rifle in right-side profile on a white background, showing the receiver, pistol grip and a curved magazine",
+      "caption": "A right-side profile of an SS1 rifle on a plain white ground. The file does not name the variant shown.",
+      "width": 778,
+      "height": 258,
+      "credit": {
+        "author": "Unknown author Unknown author",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pindad-ss1.jpg",
+        "title": "File:Pindad-ss1.jpg",
+        "licenseType": "public-domain"
+      }
+    },
+    {
+      "src": "images/guns/pindad-ss1/in-service.webp",
+      "alt": "Air Force commandos in orange berets and camouflage uniforms march in column, carrying rifles at the ready, with the SS1 at the left and SS2 rifles in the centre and on the right",
+      "caption": "Kopasgat soldiers of the Indonesian Air Force on the march with an SS1-V1 (left) and two SS2-V4 rifles (middle and right).",
+      "width": 1080,
+      "height": 824,
+      "credit": {
+        "author": "Pindad",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kopasgat_from_the_Indonesian_Air_Force_with_SS1_and_SS2_assault_rifle.jpg",
+        "title": "File:Kopasgat from the Indonesian Air Force with SS1 and SS2 assault rifle.jpg",
+        "licenseType": "public-domain"
+      }
+    }
+  ],
+  "references": [
+    {
+      "key": "wp-pindad-ss1",
+      "type": "wikipedia",
+      "title": "Pindad SS1",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1365583320",
+      "lang": "en",
+      "revision": "1365583320",
+      "accessed": "2026-12-10",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "kkip-ss1-card",
+      "type": "web",
+      "title": "Pindad SS1-V1 Cal. 5.56×45mm (specification card)",
+      "publisher": "Komite Kebijakan Industri Pertahanan Republik Indonesia, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Pindad_SS1-V1.jpg",
+      "lang": "en",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "lastVerified": "2026-12-10",
+  "reviewStatus": "draft"
+}

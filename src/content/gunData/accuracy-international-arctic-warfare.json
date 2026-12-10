@@ -1,0 +1,143 @@
+{
+  "id": "accuracy-international-arctic-warfare",
+  "name": "Accuracy International Arctic Warfare",
+  "kind": "model",
+  "wikidataId": "Q638202",
+  "makerRef": "accuracy-international",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [],
+  "lineage": {},
+  "type": "rifle",
+  "action": "bolt",
+  "operatingSystem": "manual",
+  "designedIn": "united-kingdom",
+  "producedIn": ["united-kingdom"],
+  "introduced": 1982,
+  "fireModes": ["single-shot"],
+  "feedSystem": ["detachable-box"],
+  "roles": ["sniper", "law-enforcement"],
+  "massEmpty": {
+    "value": 6.5,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-accuracy-international-arctic-warfare",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388378469",
+    "sourceNote": "From the Wikipedia infobox, which gives no citation for it. It does not say whether a magazine is included."
+  },
+  "length": {
+    "value": 1180,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-accuracy-international-arctic-warfare",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388378469",
+    "sourceNote": "From the Wikipedia infobox, which gives no citation for it."
+  },
+  "barrelLength": {
+    "value": 660,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-accuracy-international-arctic-warfare",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388378469",
+    "sourceNote": "From the Wikipedia infobox, which gives no citation for it."
+  },
+  "effectiveRange": {
+    "value": 800,
+    "unit": "m",
+    "status": "estimated",
+    "source": "wp-accuracy-international-arctic-warfare",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388378469",
+    "sourceNote": "Around 800 metres with the Schmidt & Bender 6x42 scope, from the Wikipedia article's text, which gives no citation for it."
+  },
+  "triggerPull": {
+    "value": 15,
+    "unit": "N",
+    "status": "estimated",
+    "source": "wp-accuracy-international-arctic-warfare",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388378469",
+    "sourceNote": "Midpoint of the 10 to 20 newton adjustable range given in the Wikipedia article's text, which gives no citation for it."
+  },
+  "riflingTwist": {
+    "value": 304.8,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-accuracy-international-arctic-warfare",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388378469",
+    "sourceNote": "One turn in 12 inches for the .308 Winchester and 7.62mm NATO barrels, from the Wikipedia article's text, which gives no citation for it. Converted here."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "7-62x51mm-nato",
+      "capacity": {
+        "value": 10,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-accuracy-international-arctic-warfare",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388378469",
+        "sourceNote": "The 10-round double-stack detachable box magazine the Wikipedia infobox gives for the .308 rifle, uncited there."
+      },
+      "primary": true
+    },
+    {
+      "cartridgeRef": "308-winchester",
+      "capacity": {
+        "value": 10,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-accuracy-international-arctic-warfare",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388378469",
+        "sourceNote": "The same 10-round double-stack magazine, which the Wikipedia infobox gives for the .308 rifle, uncited there."
+      },
+      "primary": false
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/accuracy-international-arctic-warfare/hero.webp",
+      "alt": "A bolt-action rifle with a scope mounted on its action, lying on a blue background beside a single cartridge.",
+      "caption": "An Accuracy International AW in .308 calibre, described on Commons as the L118A1, used by the French GIGN.",
+      "width": 1600,
+      "height": 648,
+      "credit": {
+        "author": "Domenjod",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:GIGN64_Domenjod_160622.jpg",
+        "title": "File:GIGN64 Domenjod 160622.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "src": "images/guns/accuracy-international-arctic-warfare/peruvian-sniper.webp",
+      "alt": "A sniper in a leafy camouflage suit and face veil aims a bolt-action rifle with a scope, with helmeted soldiers standing behind him.",
+      "caption": "A sniper of the Peruvian Armed Forces with an Accuracy International Arctic Warfare rifle.",
+      "width": 1117,
+      "height": 1200,
+      "credit": {
+        "author": "Galeria del Ministerio de Defensa del Perú",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Peruvian_Sniper_-_Accuracy_International_Arctic_Warfare.jpg",
+        "title": "File:Peruvian Sniper - Accuracy International Arctic Warfare.jpg",
+        "licenseType": "cc-by",
+        "licenseVersion": "2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-10",
+  "reviewStatus": "compiled",
+  "references": [
+    {
+      "key": "wp-accuracy-international-arctic-warfare",
+      "type": "wikipedia",
+      "title": "Accuracy International Arctic Warfare",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1388378469",
+      "lang": "en",
+      "revision": "1388378469",
+      "accessed": "2026-12-10",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "benelli-armi",
+  "name": "Benelli Armi",
+  "wikidataId": "Q324171",
+  "country": "italy",
+  "dissolved": null,
+  "lastVerified": "2026-12-10",
+  "reviewStatus": "compiled",
+  "references": [
+    {
+      "key": "wp-benelli-armi",
+      "type": "wikipedia",
+      "title": "Benelli Armi",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1390608577",
+      "lang": "en",
+      "revision": "1390608577",
+      "license": "CC BY-SA 4.0",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "logo": {
+    "src": "images/makers/benelli-armi/logo.webp",
+    "alt": "The Benelli wordmark: the word Benelli in large red letters, with a red bar and curved stroke on the left of the first letter.",
+    "caption": "The Benelli Armi wordmark, rendered from the file linked on the company's Wikipedia article.",
+    "width": 960,
+    "height": 177,
+    "credit": {
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1390608577",
+      "licenseType": "trademark-nominative-use",
+      "licenseNote": "The mark is its owner's trademark, reproduced here to identify the manufacturer whose entry it appears on, which is nominative use. Taken from the Wikipedia article about the company."
+    }
+  }
+}

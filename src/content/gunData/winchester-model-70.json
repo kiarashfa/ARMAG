@@ -1,0 +1,378 @@
+{
+  "id": "winchester-model-70",
+  "name": "Winchester Model 70",
+  "kind": "model",
+  "wikidataId": "Q2814565",
+  "makerRef": "winchester-repeating-arms",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [],
+  "lineage": {},
+  "type": "rifle",
+  "action": "bolt",
+  "operatingSystem": "manual",
+  "designedIn": "united-states",
+  "producedIn": [
+    "united-states"
+  ],
+  "introduced": 1936,
+  "fireModes": [
+    "single-shot"
+  ],
+  "feedSystem": [
+    "fixed-box"
+  ],
+  "roles": [
+    "hunting"
+  ],
+  "barrelLength": {
+    "value": 609.6,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-winchester-model-70",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388108609",
+    "sourceNote": "The midpoint of the 20 to 28 inch barrel range the infobox gives, without a citation. The range is not a single published figure."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "6-5mm-creedmoor",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "The published capacities are grouped by calibre class and do not give a figure for this chambering."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "6-5x55mm-swedish",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "The published capacities are grouped by calibre class and do not give a figure for this chambering."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "7mm-08-remington",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "The published capacities are grouped by calibre class and do not give a figure for this chambering."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "7mm-remington-magnum",
+      "capacity": {
+        "value": 3,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-winchester-model-70",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388108609",
+        "sourceNote": "The Wikipedia infobox gives a 3 round capacity for magnum calibres, without a citation."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "7mm-winchester-short-magnum",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "The published capacities are grouped by calibre class and do not give a figure for this chambering."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "22-250-remington",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "The published capacities are grouped by calibre class and do not give a figure for this chambering."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "223-remington",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "The published capacities are grouped by calibre class and do not give a figure for this chambering."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "243-winchester",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "The published capacities are grouped by calibre class and do not give a figure for this chambering."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "270-winchester",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "The published capacities are grouped by calibre class and do not give a figure for this chambering."
+      },
+      "primary": true
+    },
+    {
+      "cartridgeRef": "270-winchester-short-magnum",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "The published capacities are grouped by calibre class and do not give a figure for this chambering."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "30-06-springfield",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "The published capacities are grouped by calibre class and do not give a figure for this chambering."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "300-winchester-magnum",
+      "capacity": {
+        "value": 3,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-winchester-model-70",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388108609",
+        "sourceNote": "The Wikipedia infobox gives a 3 round capacity for magnum calibres, without a citation."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "300-winchester-short-magnum",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "The published capacities are grouped by calibre class and do not give a figure for this chambering."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "308-winchester",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "The published capacities are grouped by calibre class and do not give a figure for this chambering."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "458-winchester-magnum",
+      "capacity": {
+        "value": 3,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-winchester-model-70",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388108609",
+        "sourceNote": "The Wikipedia infobox gives a 3 round capacity for magnum calibres, without a citation."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "6-8-western",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "The published capacities are grouped by calibre class and do not give a figure for this chambering."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "204-ruger",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "The published capacities are grouped by calibre class and do not give a figure for this chambering."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "223-winchester-super-short-magnum",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "The published capacities are grouped by calibre class and do not give a figure for this chambering."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "243-winchester-super-short-magnum",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "The published capacities are grouped by calibre class and do not give a figure for this chambering."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "25-06-remington",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "The published capacities are grouped by calibre class and do not give a figure for this chambering."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "25-winchester-super-short-magnum",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "The published capacities are grouped by calibre class and do not give a figure for this chambering."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "264-winchester-magnum",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "The published capacities are grouped by calibre class and do not give a figure for this chambering."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "280-remington",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "The published capacities are grouped by calibre class and do not give a figure for this chambering."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "325-winchester-short-magnum",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "The published capacities are grouped by calibre class and do not give a figure for this chambering."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "338-winchester-magnum",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "The published capacities are grouped by calibre class and do not give a figure for this chambering."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "375-h-h-magnum",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "The published capacities are grouped by calibre class and do not give a figure for this chambering."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "416-remington-magnum",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "The published capacities are grouped by calibre class and do not give a figure for this chambering."
+      },
+      "primary": false
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/winchester-model-70/hero.webp",
+      "alt": "A bolt-action rifle with a walnut stock, a telescopic sight on a one-piece mount and a long barrel, lying on a grey carpet.",
+      "caption": "A Winchester Model 70 with a telescopic sight and a 24 inch barrel.",
+      "width": 1600,
+      "height": 375,
+      "credit": {
+        "author": "Meniscus at English Wikipedia",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Winchestermodel70.jpg",
+        "title": "File:Winchestermodel70.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+      }
+    },
+    {
+      "src": "images/guns/winchester-model-70/pre-1964.webp",
+      "alt": "A bolt-action rifle with a walnut stock, a telescopic sight on a mount above the receiver and a tan leather sling, shown on a white background.",
+      "caption": "A pre-1964 Winchester Model 70 with a telescopic sight and a leather sling.",
+      "width": 1024,
+      "height": 260,
+      "credit": {
+        "author": "Alaska Senate Majority",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pre-1964_Winchester_Model_70_2.jpg",
+        "title": "File:Pre-1964 Winchester Model 70 2.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+      }
+    },
+    {
+      "src": "images/guns/winchester-model-70/mauser-bolt.webp",
+      "alt": "Two views of a rifle bolt with a checkered knob on the handle, a long cylindrical body and a claw extractor, on a green background.",
+      "caption": "The bolt of a Model 70 Classic Featherweight in .300 WSM, made in 2003, shown from the side and from the front.",
+      "width": 1200,
+      "height": 945,
+      "credit": {
+        "author": "Efeesh",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Winchester_Model_70_Classic_Featherweight_.300_WSM%27s_Mauser-style_bolt.png",
+        "title": "File:Winchester Model 70 Classic Featherweight .300 WSM's Mauser-style bolt.png",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-10",
+  "reviewStatus": "compiled",
+  "references": [
+    {
+      "key": "wp-winchester-model-70",
+      "type": "wikipedia",
+      "title": "Winchester Model 70",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1388108609",
+      "lang": "en",
+      "revision": "1388108609",
+      "accessed": "2026-12-10",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

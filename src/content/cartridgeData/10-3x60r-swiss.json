@@ -1,0 +1,81 @@
+{
+  "id": "10-3x60r-swiss",
+  "name": "10.3×60R Swiss",
+  "aliases": [
+    { "name": "10,3 x 60 R", "kind": "commercial", "note": "The C.I.P. designation, which lists the cartridge under Switzerland." }
+  ],
+  "standard": "cip",
+  "caseType": "rimmed",
+  "bulletDiameter": {
+    "value": 10.54,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-10-3-x-60-r",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/10-3-x-60-r-250401-en.pdf",
+    "sourceNote": "C.I.P. TDCC table 2 datasheet, field G1"
+  },
+  "caseLength": {
+    "value": 60.8,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-10-3-x-60-r",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/10-3-x-60-r-250401-en.pdf",
+    "sourceNote": "C.I.P. TDCC table 2 datasheet, field L3"
+  },
+  "overallLength": {
+    "value": 85.0,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-10-3-x-60-r",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/10-3-x-60-r-250401-en.pdf",
+    "sourceNote": "C.I.P. TDCC table 2 datasheet, field L6"
+  },
+  "rimDiameter": {
+    "value": 15.7,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-10-3-x-60-r",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/10-3-x-60-r-250401-en.pdf",
+    "sourceNote": "C.I.P. TDCC table 2 datasheet, field R1"
+  },
+  "neckDiameter": {
+    "value": 11.26,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-10-3-x-60-r",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/10-3-x-60-r-250401-en.pdf",
+    "sourceNote": "C.I.P. TDCC table 2 datasheet, field H2"
+  },
+  "baseDiameter": {
+    "value": 13.85,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-10-3-x-60-r",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/10-3-x-60-r-250401-en.pdf",
+    "sourceNote": "C.I.P. TDCC table 2 datasheet, field P1"
+  },
+  "maxPressure": {
+    "value": 270.0,
+    "unit": "MPa",
+    "status": "verified",
+    "source": "cip-10-3-x-60-r",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/10-3-x-60-r-250401-en.pdf",
+    "sourceNote": "C.I.P. TDCC table 2 datasheet, Pmax 2700 bar; 1 bar = 0.1 MPa exactly."
+  },
+  "pressureStandard": "cip",
+  "loads": [],
+  "images": [],
+  "lastVerified": "2026-12-10",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "cip-10-3-x-60-r",
+      "type": "standards-body",
+      "title": "C.I.P. TDCC datasheet: 10,3 x 60 R (table 2)",
+      "publisher": "Commission Internationale Permanente pour l'Épreuve des Armes à Feu Portatives",
+      "url": "https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/10-3-x-60-r-250401-en.pdf",
+      "revision": "2025-05-13",
+      "accessed": "2026-12-10"
+    }
+  ]
+}

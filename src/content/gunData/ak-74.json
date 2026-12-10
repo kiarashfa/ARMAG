@@ -1,0 +1,235 @@
+{
+  "id": "ak-74",
+  "name": "AK-74",
+  "kind": "model",
+  "wikidataId": "Q156229",
+  "makerRef": "izhmash",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    {
+      "name": "Avtomat Kalashnikova obraztsa 1974 goda",
+      "kind": "native"
+    }
+  ],
+  "lineage": {
+    "successorOf": "akm"
+  },
+  "type": "rifle",
+  "action": "self-loading",
+  "operatingSystem": "gas-long-stroke",
+  "designedIn": "soviet-union",
+  "producedIn": [
+    "soviet-union",
+    "russia"
+  ],
+  "introduced": 1974,
+  "fireModes": [
+    "semi",
+    "automatic"
+  ],
+  "feedSystem": [
+    "detachable-box"
+  ],
+  "roles": [
+    "service-rifle",
+    "assault-rifle"
+  ],
+  "massEmpty": {
+    "value": 3.4,
+    "unit": "kg",
+    "status": "verified",
+    "source": "sas-ak-74",
+    "sourceUrl": "https://www.smallarmssurvey.org/sites/default/files/SAS-weapons-assault-rifles-Kalashnikov-AK-74.pdf",
+    "sourceNote": "AK-74 as the identification sheet gives it: unloaded weight."
+  },
+  "length": {
+    "value": 945,
+    "unit": "mm",
+    "status": "verified",
+    "source": "sas-ak-74",
+    "sourceUrl": "https://www.smallarmssurvey.org/sites/default/files/SAS-weapons-assault-rifles-Kalashnikov-AK-74.pdf",
+    "sourceNote": "AK-74 with its fixed stock, from the identification sheet."
+  },
+  "barrelLength": {
+    "value": null,
+    "unit": "mm",
+    "status": "conflicting-sources",
+    "source": "sas-ak-74",
+    "sourceUrl": "https://www.smallarmssurvey.org/sites/default/files/SAS-weapons-assault-rifles-Kalashnikov-AK-74.pdf",
+    "sourceNote": "The identification sheet gives 477 mm and Wikipedia's infobox gives 415 mm without a citation. The sheet does not define its barrel measurement, so neither figure is recorded as the barrel length."
+  },
+  "riflingTwist": {
+    "value": 200,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-ak-74",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1390308192",
+    "sourceNote": "From the text of the Wikipedia article, which gives a 1:7.87 in twist (200 mm per turn) without a citation for that figure."
+  },
+  "riflingGrooves": 4,
+  "twistDirection": "right",
+  "cyclicRate": {
+    "value": 650,
+    "unit": "rpm",
+    "status": "verified",
+    "source": "sas-ak-74",
+    "sourceUrl": "https://www.smallarmssurvey.org/sites/default/files/SAS-weapons-assault-rifles-Kalashnikov-AK-74.pdf",
+    "sourceNote": "The identification sheet's rate of fire for the AK-74, which the Wikipedia infobox also gives as the cyclic rate."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "5-45x39mm",
+      "capacity": {
+        "value": 30,
+        "unit": "",
+        "status": "verified",
+        "source": "sas-ak-74",
+        "sourceUrl": "https://www.smallarmssurvey.org/sites/default/files/SAS-weapons-assault-rifles-Kalashnikov-AK-74.pdf",
+        "sourceNote": "The identification sheet's feed device: a 30-round detachable box magazine."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [
+    {
+      "id": "aks-74",
+      "name": "AKS-74",
+      "summary": "The folding-stock version of the AK-74, with the same action, barrel and 5.45mm chambering and a stock that folds alongside the receiver.",
+      "overrides": {
+        "massEmpty": {
+          "value": 3.35,
+          "unit": "kg",
+          "status": "verified",
+          "source": "sas-ak-74",
+          "sourceUrl": "https://www.smallarmssurvey.org/sites/default/files/SAS-weapons-assault-rifles-Kalashnikov-AK-74.pdf",
+          "sourceNote": "AKS-74, as the identification sheet gives it: unloaded weight."
+        },
+        "length": {
+          "value": 933,
+          "unit": "mm",
+          "status": "verified",
+          "source": "sas-ak-74",
+          "sourceUrl": "https://www.smallarmssurvey.org/sites/default/files/SAS-weapons-assault-rifles-Kalashnikov-AK-74.pdf",
+          "sourceNote": "Folding stock extended, from the identification sheet, which gives this figure beside the folding-stock AKS-74's weight."
+        },
+        "lengthFolded": {
+          "value": 695,
+          "unit": "mm",
+          "status": "verified",
+          "source": "sas-ak-74",
+          "sourceUrl": "https://www.smallarmssurvey.org/sites/default/files/SAS-weapons-assault-rifles-Kalashnikov-AK-74.pdf",
+          "sourceNote": "Folding stock closed, from the identification sheet."
+        }
+      }
+    },
+    {
+      "id": "ak-74m",
+      "name": "AK-74M",
+      "summary": "The later version that the Wikipedia infobox dates from 1991 and lists with its own width, height and folded length. It keeps the AK-74's action and 5.45mm chambering.",
+      "overrides": {
+        "length": {
+          "value": 943,
+          "unit": "mm",
+          "status": "estimated",
+          "source": "wp-ak-74",
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1390308192",
+          "sourceNote": "AK-74M with the stock extended, from the Wikipedia infobox, uncited there."
+        },
+        "lengthFolded": {
+          "value": 700,
+          "unit": "mm",
+          "status": "estimated",
+          "source": "wp-ak-74",
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1390308192",
+          "sourceNote": "AK-74M with the stock folded, from the Wikipedia infobox, uncited there."
+        },
+        "width": {
+          "value": 70,
+          "unit": "mm",
+          "status": "estimated",
+          "source": "wp-ak-74",
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1390308192",
+          "sourceNote": "AK-74M, from the Wikipedia infobox, uncited there."
+        },
+        "height": {
+          "value": 195,
+          "unit": "mm",
+          "status": "estimated",
+          "source": "wp-ak-74",
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1390308192",
+          "sourceNote": "AK-74M, from the Wikipedia infobox, uncited there."
+        }
+      }
+    }
+  ],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/ak-74/hero.webp",
+      "alt": "A rifle with a black receiver, wooden stock and handguard, a brown wooden pistol grip and an orange-brown polymer magazine, shown in side view on a white ground.",
+      "caption": "An early AK-74 with a 30-round magazine of AG-4S polymer and laminated wood furniture.",
+      "width": 820,
+      "height": 310,
+      "credit": {
+        "author": "Сергей Сандалов (sAg-) ( https://forum.guns.ru/forummessage/396/1987340.html )",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ak74l_noBG.png",
+        "title": "File:Ak74l noBG.png",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "src": "images/guns/ak-74/disassembled.webp",
+      "alt": "A rifle with wooden furniture laid out with its receiver cover, return spring, bolt carrier, bolt and muzzle device separated from it, and a tan magazine lying beneath it on a white ground.",
+      "caption": "An AK-74 field-stripped into its major parts, with the magazine set beside the receiver. The photograph is a United States Army image.",
+      "width": 1200,
+      "height": 608,
+      "credit": {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:AK-74_DA-ST-89-06610.jpg",
+        "title": "File:AK-74 DA-ST-89-06610.jpg",
+        "licenseType": "public-domain"
+      }
+    },
+    {
+      "src": "images/guns/ak-74/range-firing.webp",
+      "alt": "Soldiers in camouflage uniforms and helmets fire rifles of the AK-74 pattern from a firing position with green-painted walls.",
+      "caption": "Soldiers fire AK-74 pattern rifles from a firing position. The image is small, so the furniture and markings cannot be checked at this size.",
+      "width": 550,
+      "height": 390,
+      "credit": {
+        "author": "Министерство обороны Российской Федерации/Russian Ministry of Defense",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Soldiers_shooting_AKS-74.jpg",
+        "title": "File:Soldiers shooting AKS-74.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-10",
+  "reviewStatus": "compiled",
+  "references": [
+    {
+      "key": "wp-ak-74",
+      "type": "wikipedia",
+      "title": "AK-74",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1390308192",
+      "lang": "en",
+      "revision": "1390308192",
+      "accessed": "2026-12-10",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "sas-ak-74",
+      "type": "web",
+      "title": "Weapon Identification Sheet: Kalashnikov AK-74",
+      "publisher": "Small Arms Survey",
+      "url": "https://www.smallarmssurvey.org/sites/default/files/SAS-weapons-assault-rifles-Kalashnikov-AK-74.pdf",
+      "lang": "en",
+      "accessed": "2026-12-10"
+    }
+  ]
+}

@@ -1,0 +1,173 @@
+{
+  "id": "m1917-enfield",
+  "name": "M1917 Enfield",
+  "kind": "model",
+  "wikidataId": "Q282267",
+  "makerRef": null,
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    {
+      "name": "U.S. Rifle, Model of 1917, Caliber .30",
+      "kind": "military",
+      "market": "US"
+    }
+  ],
+  "lineage": {
+    "derivedFrom": "pattern-1914-enfield"
+  },
+  "type": "rifle",
+  "action": "bolt",
+  "operatingSystem": "manual",
+  "designedIn": "united-states",
+  "producedIn": [
+    "united-states"
+  ],
+  "introduced": 1917,
+  "productionYears": {
+    "start": 1917,
+    "end": 1919
+  },
+  "fireModes": [
+    "single-shot"
+  ],
+  "feedSystem": [
+    "fixed-box",
+    "stripper"
+  ],
+  "roles": [
+    "service-rifle"
+  ],
+  "massEmpty": {
+    "value": 4.17,
+    "unit": "kg",
+    "status": "verified",
+    "source": "fm-23-6",
+    "sourceUrl": "https://archive.org/stream/FM23-61943/FM23-61943_djvu.txt",
+    "sourceNote": "The 1943 Basic Field Manual gives 9.187 lb as the weight without bayonet. Converted here."
+  },
+  "length": {
+    "value": 1176.02,
+    "unit": "mm",
+    "status": "verified",
+    "source": "fm-23-6",
+    "sourceUrl": "https://archive.org/stream/FM23-61943/FM23-61943_djvu.txt",
+    "sourceNote": "The 1943 Basic Field Manual gives an overall length of 46.3 inches without bayonet. Converted here."
+  },
+  "barrelLength": {
+    "value": 660.4,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-m1917-enfield",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1384432740",
+    "sourceNote": "Wikipedia's infobox gives a 26-inch barrel with no citation there. The manual text read for this entry does not state a barrel length. Converted here."
+  },
+  "sightGraduation": {
+    "value": 1463.04,
+    "unit": "m",
+    "status": "verified",
+    "source": "fm-23-6",
+    "sourceUrl": "https://archive.org/stream/FM23-61943/FM23-61943_djvu.txt",
+    "sourceNote": "The 1943 Basic Field Manual gives a leaf graduated to 1,600 yards. Converted here."
+  },
+  "riflingGrooves": 5,
+  "chamberings": [
+    {
+      "cartridgeRef": "30-06-springfield",
+      "capacity": {
+        "value": 6,
+        "unit": "",
+        "status": "verified",
+        "source": "fm-23-6",
+        "sourceUrl": "https://archive.org/stream/FM23-61943/FM23-61943_djvu.txt",
+        "sourceNote": "The 1943 Basic Field Manual gives a six-round magazine, loaded from clips of five rounds."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/m1917-enfield/hero.webp",
+      "alt": "Two views of a bolt-action rifle with a plain wooden stock, a barrel band with a sling swivel, and a rear ladder sight, shown on a grey ground.",
+      "caption": "An M1917 Enfield in the collection of the Swedish Army Museum, shown in two views.",
+      "width": 1600,
+      "height": 815,
+      "credit": {
+        "author": "Armémuseum (The Swedish Army Museum)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:M1917_Enfield_-_USA_-_30-06_-_Armémuseum.jpg",
+        "title": "File:M1917 Enfield - USA - 30-06 - Armémuseum.jpg",
+        "licenseType": "public-domain"
+      }
+    },
+    {
+      "src": "images/guns/m1917-enfield/in-use.webp",
+      "alt": "A bolt-action rifle with a sling lies diagonally across a plain background, with a small metal part on the ground beneath its muzzle.",
+      "caption": "An M1917 rifle from the collection of the National Museum of Denmark, which records that it was used by a resistance group in Haslev.",
+      "width": 720,
+      "height": 516,
+      "credit": {
+        "author": "Nationalmuseet, Elisabeth Halgreen",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:M1917_Enfield_1201287.jpg",
+        "title": "File:M1917 Enfield 1201287.jpg",
+        "licenseType": "cc-by",
+        "licenseVersion": "2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.5"
+      }
+    },
+    {
+      "src": "images/guns/m1917-enfield/ladder-sight.webp",
+      "alt": "A close view of a rifle's rear ladder sight with its leaf raised, on the receiver of a bolt-action rifle.",
+      "caption": "The raised ladder rear sight of an M1917 Enfield, shown from close range.",
+      "width": 1200,
+      "height": 842,
+      "credit": {
+        "author": "Bruce Canfield",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:M1917_ladder_sight_Bruce_Canfield.jpg",
+        "title": "File:M1917 ladder sight Bruce Canfield.jpg",
+        "licenseType": "cc-by",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+      }
+    },
+    {
+      "src": "images/guns/m1917-enfield/dvids-firing.webp",
+      "alt": "A man in a cap and ear protection fires a bolt-action rifle from behind a wooden firing box on a dry range under a cloudy sky.",
+      "caption": "A Marine fires a bolt-action rifle on the range at Marine Corps Base Camp Pendleton in 2018. The target placard carries an M1917 label.",
+      "width": 1200,
+      "height": 800,
+      "credit": {
+        "author": "Lance Cpl. Drake Nickels",
+        "sourceUrl": "https://www.dvidshub.net/image/4424380/blast-past",
+        "title": "A blast from the past",
+        "licenseType": "public-domain",
+        "licenseNote": "Work of the United States Government, uncopyrighted under 17 U.S.C. §105: photographed for the Marines (Marine Corps Base Camp Pendleton), VIRIN 180526-M-BH464-222. DVIDS states no separate licence per asset."
+      }
+    }
+  ],
+  "lastVerified": "2026-12-10",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-m1917-enfield",
+      "type": "wikipedia",
+      "title": "M1917 Enfield",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1384432740",
+      "lang": "en",
+      "revision": "1384432740",
+      "accessed": "2026-12-10",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "fm-23-6",
+      "type": "military-manual",
+      "title": "Basic Field Manual: U.S. Rifle, Caliber .30, M1917",
+      "publisher": "War Department (Government Printing Office)",
+      "url": "https://archive.org/details/FM23-61943",
+      "revision": "FM 23-6, 1943",
+      "accessed": "2026-12-10"
+    }
+  ]
+}

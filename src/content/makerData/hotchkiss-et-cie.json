@@ -1,0 +1,23 @@
+{
+  "id": "hotchkiss-et-cie",
+  "name": "Hotchkiss et Cie",
+  "wikidataId": "Q1630793",
+  "country": "france",
+  "founded": 1867,
+  "dissolved": null,
+  "lastVerified": "2026-12-10",
+  "reviewStatus": "compiled",
+  "references": [
+    {
+      "key": "wp-hotchkiss-et-cie",
+      "type": "wikipedia",
+      "title": "Hotchkiss et Cie",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1374702079",
+      "lang": "en",
+      "revision": "1374702079",
+      "license": "CC BY-SA 4.0",
+      "accessed": "2026-12-10"
+    }
+  ]
+}

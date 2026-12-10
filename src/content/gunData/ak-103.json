@@ -1,0 +1,154 @@
+{
+  "id": "ak-103",
+  "name": "AK-103",
+  "kind": "model",
+  "wikidataId": "Q294043",
+  "makerRef": "izhmash",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [],
+  "lineage": {},
+  "type": "rifle",
+  "action": "self-loading",
+  "operatingSystem": "gas-operated",
+  "designedIn": "russia",
+  "producedIn": [
+    "russia"
+  ],
+  "introduced": 2001,
+  "productionYears": {
+    "start": 1994,
+    "end": null
+  },
+  "fireModes": [
+    "semi",
+    "automatic"
+  ],
+  "feedSystem": [
+    "detachable-box"
+  ],
+  "roles": [
+    "assault-rifle"
+  ],
+  "massEmpty": {
+    "value": null,
+    "unit": "kg",
+    "status": "conflicting-sources",
+    "source": "wp-ak-103",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1389144935",
+    "sourceNote": "The Wikipedia infobox gives 3.6 kg empty, citing the manufacturer. A military reference wiki gives 3.4 kg without magazine, and a comparison table gives 3.3 kg empty. The sources do not agree, so none is recorded."
+  },
+  "length": {
+    "value": 943,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-ak-103",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1389144935",
+    "sourceNote": "The Wikipedia infobox gives 943 mm with the stock extended, citing the manufacturer's product card, which could not be read for this entry."
+  },
+  "lengthFolded": {
+    "value": 705,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-ak-103",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1389144935",
+    "sourceNote": "The Wikipedia infobox gives 705 mm with the stock folded, citing the manufacturer's product card, which could not be read for this entry."
+  },
+  "barrelLength": {
+    "value": 415,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-ak-103",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1389144935",
+    "sourceNote": "The Wikipedia infobox gives a 415 mm barrel, citing the manufacturer's product card, which could not be read for this entry. A second reference source also gives 415 mm."
+  },
+  "cyclicRate": {
+    "value": 600,
+    "unit": "rpm",
+    "status": "estimated",
+    "source": "wp-ak-103",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1389144935",
+    "sourceNote": "The Wikipedia infobox gives 600 rounds per minute with no citation for that figure."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "7-62x39mm",
+      "capacity": {
+        "value": 30,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-ak-103",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1389144935",
+        "sourceNote": "The Wikipedia infobox gives a 30-round detachable box magazine, with no citation for that figure."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [
+    {
+      "id": "ak-103-1",
+      "name": "AK-103-1",
+      "summary": "The semi-automatic-only version of the AK-103, with the same action, cartridge and 30-round magazine.",
+      "overrides": {
+        "fireModes": [
+          "semi"
+        ]
+      }
+    },
+    {
+      "id": "ak-103-2",
+      "name": "AK-103-2",
+      "summary": "The version with a three-round burst, with the same action, cartridge and 30-round magazine.",
+      "overrides": {
+        "fireModes": [
+          "semi",
+          "burst"
+        ]
+      }
+    }
+  ],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/ak-103/hero.webp",
+      "alt": "A rifle with a dark finish and a curved 30-round magazine, held upright against a pegboard wall.",
+      "caption": "An AK-103 assault rifle photographed upright against a pegboard wall.",
+      "width": 1062,
+      "height": 1600,
+      "credit": {
+        "author": "Алла Шарафутдинова",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ak-103-a103.jpg",
+        "title": "File:Ak-103-a103.jpg",
+        "licenseType": "cc0"
+      }
+    },
+    {
+      "src": "images/guns/ak-103/receiver-detail.webp",
+      "alt": "A close view of the top of a dark rifle's receiver, with its sight and the dust cover and rail along the side.",
+      "caption": "A close view of the receiver and sight of an AK-103 rifle.",
+      "width": 1200,
+      "height": 288,
+      "credit": {
+        "author": "U.S. Bureau of Alcohol, Tobacco, Firearms and Explosives",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Izhevsk_AK-103.jpg",
+        "title": "File:Izhevsk AK-103.jpg",
+        "licenseType": "public-domain"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-10",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-ak-103",
+      "type": "wikipedia",
+      "title": "AK-103",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1389144935",
+      "lang": "en",
+      "revision": "1389144935",
+      "accessed": "2026-12-10",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

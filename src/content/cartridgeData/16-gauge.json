@@ -1,0 +1,110 @@
+{
+  "id": "16-gauge",
+  "name": "16 gauge",
+  "aliases": [
+    {
+      "name": "16/70",
+      "kind": "metric",
+      "note": "The C.I.P. designation for the 70 mm shell."
+    }
+  ],
+  "standard": "saami",
+  "caseType": "shotshell",
+  "boreDiameter": {
+    "value": 16.89,
+    "unit": "mm",
+    "status": "verified",
+    "source": "saami-z299-2",
+    "sourceUrl": "https://saami.org/wp-content/uploads/2025/09/ANSI-SAAMI-Z299.2-Shotshell-2019-Approved-2025-09-23.pdf",
+    "sourceNote": "Bore diameter of the SAAMI 16-gauge 2-3/4 in standard smoothbore test barrel, 0.665 in."
+  },
+  "caseLength": {
+    "value": 69.8,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-16-70",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-vii/tabviical-en-page6.pdf",
+    "sourceNote": "Cartridge maximum for the 16/70 shell, dimension l. This is the fired length of the unfolded case, which the chamber must accept."
+  },
+  "overallLength": {
+    "value": null,
+    "unit": "mm",
+    "status": "placeholder",
+    "sourceNote": "No free source publishes a loaded length for a 16-gauge shell, and the figure varies with the crimp and the payload."
+  },
+  "rimDiameter": {
+    "value": 20.65,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-16-70",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-vii/tabviical-en-page6.pdf",
+    "sourceNote": "Cartridge maximum, dimension g."
+  },
+  "baseDiameter": {
+    "value": 18.9,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-16-70",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-vii/tabviical-en-page6.pdf",
+    "sourceNote": "Cartridge maximum, dimension d1."
+  },
+  "maxPressure": {
+    "value": 78.0,
+    "unit": "MPa",
+    "status": "verified",
+    "source": "cip-16-70",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-vii/tabviical-en-page6.pdf",
+    "sourceNote": "Pmax for the 16/70 shell, 780 bar."
+  },
+  "pressureStandard": "cip",
+  "loads": [],
+  "images": [
+    {
+      "src": "images/cartridges/16-gauge/hero.webp",
+      "alt": "Two green plastic shotshells with brass bases lying in an open palm, one with a Remington headstamp",
+      "caption": "Two green-hulled Remington shotshells held in a hand. The file is catalogued as 16 gauge; the gauge is not legible on the shells themselves.",
+      "width": 1233,
+      "height": 926,
+      "credit": {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cartuchos_de_escopeta_calibre_16.jpg",
+        "licenseType": "cc-by-sa",
+        "author": "Mizael Contreras",
+        "title": "File:Cartuchos de escopeta calibre 16.jpg"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-10",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "cip-16-70",
+      "type": "standards-body",
+      "title": "C.I.P. TDCC datasheet, Cal. 16",
+      "publisher": "C.I.P.",
+      "url": "https://bobp.cip-bobp.org/uploads/tdcc/tab-vii/tabviical-en-page6.pdf",
+      "revision": "Tab. VII, dated 1984-06-14, revision 2010-05-26",
+      "accessed": "2026-12-10"
+    },
+    {
+      "key": "saami-z299-2",
+      "type": "standards-body",
+      "title": "ANSI/SAAMI Z299.2, Shotshell Ammunition",
+      "publisher": "SAAMI",
+      "url": "https://saami.org/wp-content/uploads/2025/09/ANSI-SAAMI-Z299.2-Shotshell-2019-Approved-2025-09-23.pdf",
+      "revision": "Z299.2-2019, approved 2025-09-23",
+      "accessed": "2026-12-10",
+      "note": "Section III, 16-gauge 2-3/4 inch standard smoothbore test barrel."
+    },
+    {
+      "key": "wp-gauge-firearms",
+      "type": "wikipedia",
+      "title": "Gauge (firearms)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1389420571",
+      "lang": "en",
+      "revision": "1389420571",
+      "accessed": "2026-12-10",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

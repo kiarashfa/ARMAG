@@ -1,0 +1,114 @@
+{
+  "id": "insas-rifle",
+  "name": "INSAS rifle",
+  "kind": "model",
+  "wikidataId": "Q1356080",
+  "makerRef": "ordnance-factories-board",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [],
+  "lineage": {},
+  "type": "rifle",
+  "action": "self-loading",
+  "operatingSystem": "gas-long-stroke",
+  "designedIn": "india",
+  "producedIn": [
+    "india"
+  ],
+  "introduced": 1998,
+  "fireModes": [
+    "semi",
+    "burst",
+    "automatic"
+  ],
+  "feedSystem": [
+    "detachable-box"
+  ],
+  "roles": [
+    "service-rifle",
+    "assault-rifle"
+  ],
+  "massEmpty": {
+    "value": 4.018,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-insas-rifle",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388630342",
+    "sourceNote": "From the Wikipedia infobox, which gives 4.018 kg without a magazine, with a citation to a standard reference that is not read for this entry."
+  },
+  "length": {
+    "value": 960,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-insas-rifle",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388630342",
+    "sourceNote": "From the Wikipedia infobox, for the rifle. The infobox gives 1050 mm for the light machine gun, which is not recorded here."
+  },
+  "barrelLength": {
+    "value": 464,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-insas-rifle",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388630342",
+    "sourceNote": "From the Wikipedia infobox, for the rifle. The infobox gives 535 mm for the light machine gun, which is not recorded here."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "5-56x45mm-nato",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "The sources give 20 and 30 round detachable box magazines, with no single capacity for the rifle."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/insas-rifle/hero.webp",
+      "alt": "A rifle with a dark receiver, tan wooden-coloured furniture, a folding carry handle on top and a green canvas sling, shown in side view against a white background.",
+      "caption": "An INSAS rifle in 5.56×45mm NATO, with its sling attached.",
+      "width": 1600,
+      "height": 720,
+      "credit": {
+        "author": "original uploader User:Saurabh1212 , retouched by Atirador",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:INSAS_Rifle.jpg",
+        "title": "File:INSAS Rifle.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    },
+    {
+      "src": "images/guns/insas-rifle/paramilitary.webp",
+      "alt": "A uniformed man in an olive shirt and a peaked cap with a green sling, carrying a rifle with tan furniture across his chest as he walks past a yellow wall.",
+      "caption": "A paramilitary soldier carries an INSAS rifle on a sling.",
+      "width": 851,
+      "height": 1200,
+      "credit": {
+        "author": "Abhiak47",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_Indian_Paramilitary_Soldier_with_regular_INSAS.jpg",
+        "title": "File:A Indian Paramilitary Soldier with regular INSAS.jpg",
+        "licenseType": "public-domain"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-10",
+  "reviewStatus": "compiled",
+  "references": [
+    {
+      "key": "wp-insas-rifle",
+      "type": "wikipedia",
+      "title": "INSAS rifle",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1388630342",
+      "lang": "en",
+      "revision": "1388630342",
+      "accessed": "2026-12-10",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

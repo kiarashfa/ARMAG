@@ -1,0 +1,136 @@
+{
+  "id": "6-5x57mm-mauser",
+  "name": "6.5×57mm Mauser",
+  "wikidataId": "Q60786891",
+  "aliases": [
+    { "name": "6,5 × 57", "kind": "commercial", "note": "The C.I.P. designation for the rimless round." },
+    { "name": "M88/57/6.5", "kind": "military", "note": "The name the cartridge was marketed under in the 1920s, per Wikipedia." }
+  ],
+  "designedBy": "Paul Mauser",
+  "standard": "cip",
+  "caseType": "rimless",
+  "caseShape": "bottleneck",
+  "bulletDiameter": {
+    "value": 6.7,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-6-5x57-mauser",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page24.pdf",
+    "sourceNote": "C.I.P. TDCC table 1 datasheet, field G1"
+  },
+  "caseLength": {
+    "value": 56.7,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-6-5x57-mauser",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page24.pdf",
+    "sourceNote": "C.I.P. TDCC table 1 datasheet, field L3"
+  },
+  "overallLength": {
+    "value": 82.0,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-6-5x57-mauser",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page24.pdf",
+    "sourceNote": "C.I.P. TDCC table 1 datasheet, field L6"
+  },
+  "rimDiameter": {
+    "value": 11.95,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-6-5x57-mauser",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page24.pdf",
+    "sourceNote": "C.I.P. TDCC table 1 datasheet, field R1"
+  },
+  "neckDiameter": {
+    "value": 7.65,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-6-5x57-mauser",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page24.pdf",
+    "sourceNote": "C.I.P. TDCC table 1 datasheet, field H2"
+  },
+  "baseDiameter": {
+    "value": 11.9,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-6-5x57-mauser",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page24.pdf",
+    "sourceNote": "C.I.P. TDCC table 1 datasheet, field P1"
+  },
+  "maxPressure": {
+    "value": 390.0,
+    "unit": "MPa",
+    "status": "verified",
+    "source": "cip-6-5x57-mauser",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page24.pdf",
+    "sourceNote": "C.I.P. TDCC table 1 datasheet, Pmax 3900 bar; 1 bar = 0.1 MPa exactly."
+  },
+  "pressureStandard": "cip",
+  "loads": [
+    {
+      "id": "fmj-6g",
+      "name": "6 g full metal jacket bullet",
+      "bulletMass": {
+        "value": 6.0,
+        "unit": "g",
+        "status": "estimated",
+        "source": "wp-6-5x57-mauser",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1361048897",
+        "sourceNote": "6 g full metal jacket bullet as given in Wikipedia's ballistic table, which draws on Cartridges of the World"
+      },
+      "bulletType": "full metal jacket (FMJ)"
+    },
+    {
+      "id": "sp-8-2g",
+      "name": "8.2 g soft point bullet",
+      "bulletMass": {
+        "value": 8.2,
+        "unit": "g",
+        "status": "estimated",
+        "source": "wp-6-5x57-mauser",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1361048897",
+        "sourceNote": "8.2 g soft point bullet as given in Wikipedia's ballistic table, which draws on Cartridges of the World"
+      },
+      "bulletType": "soft point (SP)"
+    },
+    {
+      "id": "sp-10g",
+      "name": "10 g soft point bullet",
+      "bulletMass": {
+        "value": 10.0,
+        "unit": "g",
+        "status": "estimated",
+        "source": "wp-6-5x57-mauser",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1361048897",
+        "sourceNote": "10 g soft point bullet as given in Wikipedia's ballistic table, which draws on Cartridges of the World"
+      },
+      "bulletType": "soft point (SP)"
+    }
+  ],
+  "images": [],
+  "lastVerified": "2026-12-10",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-6-5x57-mauser",
+      "type": "wikipedia",
+      "title": "6.5×57mm Mauser",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1361048897",
+      "lang": "en",
+      "revision": "1361048897",
+      "accessed": "2026-12-10",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "cip-6-5x57-mauser",
+      "type": "standards-body",
+      "title": "C.I.P. TDCC datasheet: 6,5 x 57 (table 1)",
+      "publisher": "Commission Internationale Permanente pour l'Épreuve des Armes à Feu Portatives",
+      "url": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page24.pdf",
+      "revision": "2002-05-15",
+      "accessed": "2026-12-10"
+    }
+  ]
+}

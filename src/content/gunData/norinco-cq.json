@@ -1,0 +1,179 @@
+{
+  "id": "norinco-cq",
+  "name": "Norinco CQ",
+  "kind": "model",
+  "wikidataId": "Q2502456",
+  "makerRef": "norinco",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    {
+      "name": "Type CQ",
+      "kind": "military",
+      "market": "CN"
+    },
+    {
+      "name": "CQ-311",
+      "kind": "military",
+      "market": "CN"
+    },
+    {
+      "name": "CQ 5.56",
+      "kind": "commercial"
+    }
+  ],
+  "lineage": {
+    "cloneOf": "m16-rifle"
+  },
+  "type": "rifle",
+  "action": "self-loading",
+  "operatingSystem": "gas-operated",
+  "designedIn": "china",
+  "producedIn": [
+    "china"
+  ],
+  "introduced": 1983,
+  "productionYears": {
+    "start": 1983,
+    "end": null
+  },
+  "fireModes": [
+    "semi",
+    "automatic"
+  ],
+  "feedSystem": [
+    "detachable-box"
+  ],
+  "roles": [
+    "assault-rifle"
+  ],
+  "massEmpty": {
+    "value": 2.9,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-norinco-cq",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388109883",
+    "sourceNote": "From Wikipedia's infobox, marked as the empty weight. The infobox gives no citation for it and does not say whether a magazine is included."
+  },
+  "length": {
+    "value": 1000,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-norinco-cq",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388109883",
+    "sourceNote": "From Wikipedia's infobox, with no citation and no manufacturer figure behind it."
+  },
+  "barrelLength": {
+    "value": 508,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-norinco-cq",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388109883",
+    "sourceNote": "From Wikipedia's infobox and the variant text, for the CQ 5.56 select-fire rifle. No manufacturer figure was found."
+  },
+  "cyclicRate": {
+    "value": 900,
+    "unit": "rpm",
+    "status": "estimated",
+    "source": "wp-norinco-cq",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388109883",
+    "sourceNote": "From Wikipedia's infobox, for the select-fire version only, with no citation for it."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "5-56x45mm-nato",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "source": "wp-norinco-cq",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388109883",
+        "sourceNote": "The Wikipedia infobox gives 20- or 30-round detachable box magazines, with no single capacity for the rifle, so none is recorded."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [
+    {
+      "id": "cq-m311-1",
+      "name": "CQ M311-1",
+      "summary": "The civilian version of the CQ 5.56, with a semi-automatic-only trigger group and a two-position selector. It is chambered for .223 Remington, and its 1:12 rifling twist suits light commercial loads.",
+      "overrides": {
+        "fireModes": [
+          "semi"
+        ],
+        "chamberings": [
+          {
+            "cartridgeRef": "223-remington",
+            "capacity": {
+              "value": null,
+              "unit": "",
+              "status": "placeholder",
+              "source": "wp-norinco-cq",
+              "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388109883",
+              "sourceNote": "The Wikipedia infobox gives 20- or 30-round detachable box magazines for the family, with no single capacity recorded for this model."
+            },
+            "primary": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "cq-a",
+      "name": "CQ-A",
+      "summary": "A carbine introduced in 2006 and presented at defence expositions, described as a copy of the American M4A1 carbine. A semi-automatic version was sold to civilian shooters in several countries.",
+      "overrides": {}
+    }
+  ],
+  "fits": [
+    {
+      "standard": "magazine-pattern",
+      "value": "STANAG 4179"
+    }
+  ],
+  "images": [
+    {
+      "src": "images/guns/norinco-cq/hero.webp",
+      "alt": "A black assault rifle in profile on a white background, with a fixed carrying handle, a ribbed handguard, a black buttstock and a box magazine.",
+      "caption": "The Norinco Type CQ 5.56×45mm assault rifle, right side, with a fixed carrying handle and a ribbed handguard.",
+      "width": 906,
+      "height": 213,
+      "credit": {
+        "author": "TheTranc at English Wikipedia",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:NORINCO_Type_CQ_5'56x45mm_assault_rifle.jpg",
+        "title": "File:NORINCO Type CQ 5'56x45mm assault rifle.jpg",
+        "licenseType": "public-domain"
+      }
+    },
+    {
+      "src": "images/guns/norinco-cq/cq-a-carbine.webp",
+      "alt": "A black carbine lying on a blue cloth, with a sight mounted on a rail above the receiver, polymer furniture and a black sling attached to the front and rear.",
+      "caption": "A CQ-A carbine with a 20-inch barrel, shown with a sight and polymer furniture fitted to it.",
+      "width": 1200,
+      "height": 486,
+      "credit": {
+        "author": "MuricanAzn7",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Norinco_CQ-A_20_Inch.jpg",
+        "title": "File:Norinco CQ-A 20 Inch.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-10",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-norinco-cq",
+      "type": "wikipedia",
+      "title": "Norinco CQ",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1388109883",
+      "lang": "en",
+      "revision": "1388109883",
+      "accessed": "2026-12-10",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

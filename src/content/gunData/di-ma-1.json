@@ -1,0 +1,126 @@
+{
+  "id": "di-ma-1",
+  "name": "DI MA-1",
+  "kind": "model",
+  "wikidataId": "Q123577604",
+  "makerRef": "myanmar-directorate-of-defence-industries",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    {
+      "name": "MA1",
+      "kind": "nickname"
+    },
+    {
+      "name": "MA-1",
+      "kind": "military",
+      "market": "MM"
+    }
+  ],
+  "lineage": {
+    "derivedFrom": "iwi-galil"
+  },
+  "type": "rifle",
+  "action": "self-loading",
+  "operatingSystem": "gas-operated",
+  "designedIn": "myanmar",
+  "producedIn": [
+    "myanmar"
+  ],
+  "introduced": 2002,
+  "productionYears": {
+    "start": 2002,
+    "end": null
+  },
+  "fireModes": [
+    "semi",
+    "automatic"
+  ],
+  "feedSystem": [
+    "detachable-box"
+  ],
+  "roles": [
+    "service-rifle",
+    "assault-rifle"
+  ],
+  "massEmpty": {
+    "value": null,
+    "unit": "kg",
+    "status": "conflicting-sources",
+    "source": "wp-di-ma-1",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1387681225",
+    "sourceNote": "The Wikipedia infobox gives 4 kg and 4.42 kg without a magazine, and 4.66 kg with one. It does not say which mark each figure describes, and no manufacturer figure is published, so no single weight is recorded."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "5-56x45mm-nato",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "source": "wp-di-ma-1",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1387681225",
+        "sourceNote": "The Wikipedia infobox lists 35-, 50- and 65-round box magazines of the Galil pattern, and a 30-round magazine for later Mk. II rifles. No single capacity is given for the rifle, so none is recorded."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [
+    {
+      "id": "di-ma-2",
+      "name": "MA-2",
+      "summary": "A light machine gun version with a heavy barrel and a bipod, chambered for the same 5.56×45mm NATO cartridge. It was first developed to run on standard box magazines, and it can also use drum magazines.",
+      "overrides": {}
+    },
+    {
+      "id": "di-ma-3",
+      "name": "MA-3",
+      "summary": "A carbine version with a folding metal buttstock, chambered for the same 5.56×45mm NATO cartridge. Early examples were badly made from the materials then used, a problem resolved through the Mk. II.",
+      "overrides": {}
+    }
+  ],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/di-ma-1/hero.webp",
+      "alt": "A close view of a dark rifle held in the hands of two people in camouflage uniform, with a black polymer box magazine fitted below the receiver.",
+      "caption": "A close view of an MA-3 rifle with a black box magazine, held by a defector from the Myanmar Army.",
+      "credit": {
+        "author": "Myanmar Now",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:MA-3_rifle_closeup.png",
+        "title": "File:MA-3 rifle closeup.png",
+        "licenseType": "cc-by",
+        "licenseVersion": "3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+      }
+    },
+    {
+      "src": "images/guns/di-ma-1/in-use-ma-3.webp",
+      "alt": "A man in camouflage and a helmet stands at the side of a road, holding a dark rifle with a black box magazine across his body, with a second armed fighter behind him.",
+      "caption": "A Karen National Liberation Army fighter on a roadside post with a captured MA-3 rifle.",
+      "credit": {
+        "author": "Myanmar Pressphoto Agency",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Karen_National_Liberation_Army_fighter_with_MA-3_rifle.png",
+        "title": "File:Karen National Liberation Army fighter with MA-3 rifle.png",
+        "licenseType": "cc-by",
+        "licenseVersion": "3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-10",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-di-ma-1",
+      "type": "wikipedia",
+      "title": "DI MA-1",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1387681225",
+      "lang": "en",
+      "revision": "1387681225",
+      "accessed": "2026-12-10",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

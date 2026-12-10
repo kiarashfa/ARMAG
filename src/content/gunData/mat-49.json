@@ -1,0 +1,158 @@
+{
+  "id": "mat-49",
+  "name": "MAT-49",
+  "kind": "model",
+  "wikidataId": "Q742435",
+  "makerRef": "manufacture-nationale-d-armes-de-tulle",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    {
+      "name": "Pistolet-mitrailleur modèle 1949",
+      "kind": "military",
+      "market": "FR"
+    }
+  ],
+  "lineage": {},
+  "type": "submachine-gun",
+  "action": "self-loading",
+  "operatingSystem": "blowback-simple",
+  "designedIn": "france",
+  "producedIn": [
+    "france"
+  ],
+  "introduced": 1949,
+  "productionYears": {
+    "start": 1949,
+    "end": 1973
+  },
+  "fireModes": [
+    "automatic"
+  ],
+  "feedSystem": [
+    "detachable-box"
+  ],
+  "roles": [
+    "personal-defence"
+  ],
+  "massEmpty": {
+    "value": 3.5,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-mat-49",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1383314535",
+    "sourceNote": "From Wikipedia's infobox and text, which give the weight without a magazine. No manufacturer figure was found."
+  },
+  "length": {
+    "value": 720,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-mat-49",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1383314535",
+    "sourceNote": "From Wikipedia's infobox and text, for the wire stock extended. No manufacturer figure was found."
+  },
+  "lengthFolded": {
+    "value": 460,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-mat-49",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1383314535",
+    "sourceNote": "From Wikipedia's infobox, for the wire stock retracted. No manufacturer figure was found."
+  },
+  "barrelLength": {
+    "value": 230,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-mat-49",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1383314535",
+    "sourceNote": "From Wikipedia's infobox and text. No manufacturer figure was found."
+  },
+  "cyclicRate": {
+    "value": 600,
+    "unit": "rpm",
+    "status": "estimated",
+    "source": "wp-mat-49",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1383314535",
+    "sourceNote": "From Wikipedia's infobox and text, with no citation for it. No manufacturer figure was found."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "9x19mm-parabellum",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "source": "wp-mat-49",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1383314535",
+        "sourceNote": "The sources give a 20-round single-column magazine for desert use and a 32-round magazine as issued, with no single capacity, so none is recorded."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [
+    {
+      "id": "mat-49-54",
+      "name": "MAT-49/54",
+      "summary": "A gendarmerie version with an extended barrel and a fixed wooden stock with a sling bar. Some were built with two triggers for single shots and automatic fire, but most fired automatic only.",
+      "overrides": {}
+    }
+  ],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/mat-49/hero.webp",
+      "alt": "A dark submachine gun in profile on a white background, with a box magazine hanging below the pistol grip and a flip-up rear sight on the receiver.",
+      "caption": "A MAT-49 submachine gun, shown on a white background.",
+      "width": 500,
+      "height": 237,
+      "credit": {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Submachine_gun_MAT_49.jpg",
+        "title": "File:Submachine gun MAT 49.jpg",
+        "licenseType": "public-domain"
+      }
+    },
+    {
+      "src": "images/guns/mat-49/museum-display.webp",
+      "alt": "A dark submachine gun with a wire stock extended to the rear, a perforated barrel shroud and a box magazine, displayed on a grey panel beside a German museum label.",
+      "caption": "A MAT-49 with its wire stock extended, in a museum case with a German label reading Maschinenpistole M 1949, 9 mm Para, France.",
+      "width": 1200,
+      "height": 900,
+      "credit": {
+        "author": "Bunkerfunker",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:MP_IMG_1690.JPG",
+        "title": "File:MP IMG 1690.JPG",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    },
+    {
+      "src": "images/guns/mat-49/kolwezi-1978.webp",
+      "alt": "Two soldiers in camouflage stand beside a large military truck with a white door panel and a large tyre, each holding a submachine gun across the body.",
+      "caption": "Two paratroopers armed with MAT-49 submachine guns beside a GMC truck, photographed at Kolwezi in 1978.",
+      "width": 331,
+      "height": 255,
+      "credit": {
+        "author": "davric",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Deux_légionnaires_parachutistes_armés_de_MAT_49_lors_de_la_bataille_de_Kolwezi_en_1978_devant_un_camion_GMC.jpg",
+        "title": "File:Deux légionnaires parachutistes armés de MAT 49 lors de la bataille de Kolwezi en 1978 devant un camion GMC.jpg",
+        "licenseType": "public-domain"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-10",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-mat-49",
+      "type": "wikipedia",
+      "title": "MAT-49",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1383314535",
+      "lang": "en",
+      "revision": "1383314535",
+      "accessed": "2026-12-10",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

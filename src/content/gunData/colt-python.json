@@ -1,0 +1,129 @@
+{
+  "id": "colt-python",
+  "name": "Colt Python",
+  "kind": "model",
+  "wikidataId": "Q15726",
+  "makerRef": "colt",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [],
+  "lineage": {},
+  "type": "revolver",
+  "action": "revolver",
+  "operatingSystem": "manual",
+  "designedIn": "united-states",
+  "producedIn": [
+    "united-states"
+  ],
+  "introduced": 1955,
+  "productionYears": {
+    "start": 1955,
+    "end": 2005
+  },
+  "fireModes": [
+    "single-shot"
+  ],
+  "feedSystem": [
+    "cylinder"
+  ],
+  "roles": [
+    "target",
+    "law-enforcement"
+  ],
+  "massEmpty": {
+    "value": null,
+    "unit": "kg",
+    "status": "placeholder",
+    "sourceNote": "The Wikipedia infobox gives 38 to 48 ounces across the barrel lengths, with no breakdown by barrel, so no single weight is recorded."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "357-magnum",
+      "capacity": {
+        "value": 6,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-colt-python",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1384572136",
+        "sourceNote": "The Wikipedia infobox gives a six-round cylinder, with no citation for that figure."
+      },
+      "primary": true
+    },
+    {
+      "cartridgeRef": "38-special",
+      "capacity": {
+        "value": 6,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-colt-python",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1384572136",
+        "sourceNote": "The Wikipedia article says an 8-inch barrel Python chambered for .38 Special was introduced in 1980. The six-round cylinder is the one the infobox gives for the revolver, with no citation for that figure."
+      },
+      "primary": false
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/colt-python/hero.webp",
+      "alt": "A polished nickel-finished revolver with wooden grips and a long barrel, shown in profile on a white background.",
+      "caption": "A second-generation Colt Python with a 4-inch barrel and a nickel finish, on a white background.",
+      "width": 1600,
+      "height": 990,
+      "credit": {
+        "author": "Coati077",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Colt_Python_2020_4_inch.jpg",
+        "title": "File:Colt Python 2020 4 inch.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "src": "images/guns/colt-python/barrel-lengths.webp",
+      "alt": "Three dark-blued revolvers with wooden grips, lying side by side, each with a different barrel length.",
+      "caption": "Three Colt Pythons with barrels of different lengths, showing the range of barrel lengths the model was offered with.",
+      "width": 1200,
+      "height": 1148,
+      "credit": {
+        "author": "Stephen Z",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flickr_-_~Steve_Z~_-_Colt_Pythons.jpg",
+        "title": "File:Flickr - ~Steve Z~ - Colt Pythons.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+      }
+    },
+    {
+      "src": "images/guns/colt-python/cylinder-detail.webp",
+      "alt": "A close view of a revolver's six-chamber cylinder, seen from the front, with the barrel and a wooden grip behind it.",
+      "caption": "The six-chamber cylinder of a nickel-finished Colt Python, seen from the front.",
+      "width": 1200,
+      "height": 878,
+      "credit": {
+        "author": "Rama",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Colt_Python_IMG_6785.jpg",
+        "title": "File:Colt Python IMG 6785.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-10",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-colt-python",
+      "type": "wikipedia",
+      "title": "Colt Python",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1384572136",
+      "lang": "en",
+      "revision": "1384572136",
+      "accessed": "2026-12-10",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

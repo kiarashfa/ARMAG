@@ -1,0 +1,23 @@
+{
+  "id": "manufacture-nationale-d-armes-de-tulle",
+  "name": "Manufacture Nationale d'Armes de Tulle",
+  "wikidataId": "Q17194713",
+  "country": "france",
+  "founded": 1690,
+  "dissolved": null,
+  "lastVerified": "2026-12-10",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-manufacture-nationale-d-armes-de-tulle",
+      "type": "wikipedia",
+      "title": "Manufacture Nationale d'Armes de Tulle",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1387940037",
+      "lang": "en",
+      "revision": "1387940037",
+      "accessed": "2026-12-10",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

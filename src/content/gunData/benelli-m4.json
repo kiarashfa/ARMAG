@@ -1,0 +1,150 @@
+{
+  "id": "benelli-m4",
+  "name": "Benelli M4",
+  "kind": "model",
+  "wikidataId": "Q1076688",
+  "makerRef": "benelli-armi",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    {
+      "name": "M1014",
+      "kind": "military",
+      "market": "US"
+    },
+    {
+      "name": "M4 Super 90",
+      "kind": "commercial",
+      "market": "IT"
+    }
+  ],
+  "lineage": {},
+  "type": "shotgun",
+  "action": "self-loading",
+  "operatingSystem": "gas-short-stroke",
+  "designedIn": "italy",
+  "producedIn": [
+    "italy"
+  ],
+  "introduced": 1999,
+  "productionYears": {
+    "start": 1999,
+    "end": null
+  },
+  "fireModes": [
+    "semi"
+  ],
+  "feedSystem": [
+    "tube"
+  ],
+  "roles": [
+    "personal-defence",
+    "law-enforcement"
+  ],
+  "massEmpty": {
+    "value": 3.82,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-benelli-m4",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1390624030",
+    "sourceNote": "The Wikipedia infobox gives 3.82 kg with no citation for that figure, and does not say whether a magazine is included."
+  },
+  "length": {
+    "value": 1010,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-benelli-m4",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1390624030",
+    "sourceNote": "The Wikipedia infobox gives 1010 mm with the stock extended, with no citation for that figure."
+  },
+  "lengthFolded": {
+    "value": 889,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-benelli-m4",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1390624030",
+    "sourceNote": "The Wikipedia infobox gives 889 mm with the stock retracted, with no citation for that figure."
+  },
+  "barrelLength": {
+    "value": 470,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-benelli-m4",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1390624030",
+    "sourceNote": "The Wikipedia infobox gives a 470 mm barrel with no citation for that figure."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "12-gauge",
+      "capacity": {
+        "value": 7,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-benelli-m4",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1390624030",
+        "sourceNote": "The Wikipedia infobox gives a tubular magazine of 7+1 for military and law enforcement use, and 5+1 for the civilian version, with no citation. The military figure is recorded here, without the round in the chamber."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/benelli-m4/irish-army.webp",
+      "alt": "A soldier in camouflage uniform holds a semi-automatic shotgun with a dark finish at the ready, standing on a grass field.",
+      "caption": "A soldier of the Irish Army with a Benelli M4 shotgun, in a photograph released to Wikimedia Commons.",
+      "width": 853,
+      "height": 1200,
+      "credit": {
+        "author": "Eamonnslattery",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Irish_Army_Using_Benelli_M4.jpg",
+        "title": "File:Irish Army Using Benelli M4.jpg",
+        "licenseType": "public-domain"
+      }
+    },
+    {
+      "src": "images/guns/benelli-m4/rail-detail.webp",
+      "alt": "A close view of a dark shotgun's barrel and receiver with an accessory rail and a foregrip fitted beneath it.",
+      "caption": "An Irish Army Benelli M4 fitted with a Rail Interface System, a close view of the accessory rail on the fore-end.",
+      "width": 1200,
+      "height": 1159,
+      "credit": {
+        "author": "Eamonnslattery",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Irish_Benelli_M4_with_RIS_(Rail_Interface_System).JPG",
+        "title": "File:Irish Benelli M4 with RIS (Rail Interface System).JPG",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    },
+    {
+      "src": "images/guns/benelli-m4/marines-qualify.webp",
+      "alt": "A man in a green flight suit, ear defenders and glasses fires a dark shotgun with a sling on a dry range, a hillside behind him.",
+      "caption": "A police special response team officer fires a shotgun of this type on a range, in a photograph by the US Marine Corps.",
+      "width": 1200,
+      "height": 800,
+      "credit": {
+        "author": "Lance Cpl. Drake Nickels",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:200617-M-BH464-1479_-_SRT_Marines_qualify_on_multiple_weapons_(Image_2_of_11).jpg",
+        "title": "File:200617-M-BH464-1479 - SRT Marines qualify on multiple weapons (Image 2 of 11).jpg",
+        "licenseType": "public-domain"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-10",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-benelli-m4",
+      "type": "wikipedia",
+      "title": "Benelli M4",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1390624030",
+      "lang": "en",
+      "revision": "1390624030",
+      "accessed": "2026-12-10",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

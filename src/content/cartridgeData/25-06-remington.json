@@ -1,0 +1,158 @@
+{
+  "id": "25-06-remington",
+  "name": ".25-06 Remington",
+  "wikidataId": "Q4545210",
+  "aliases": [
+    {
+      "name": "25-06 Remington",
+      "kind": "commercial",
+      "note": "The designation without the leading decimal point."
+    },
+    {
+      "name": "25-06 Rem.",
+      "kind": "commercial",
+      "note": "The C.I.P. designation."
+    }
+  ],
+  "designedBy": "Remington Arms Company",
+  "introduced": 1969,
+  "standard": "cip",
+  "caseType": "rimless",
+  "caseShape": "bottleneck",
+  "bulletDiameter": {
+    "value": 6.54,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-25-06-rem",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page92.pdf",
+    "sourceNote": "Dimension G1."
+  },
+  "neckDiameter": {
+    "value": 7.37,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-25-06-rem",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page92.pdf",
+    "sourceNote": "Dimension H2."
+  },
+  "baseDiameter": {
+    "value": 11.96,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-25-06-rem",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page92.pdf",
+    "sourceNote": "Dimension P1."
+  },
+  "rimDiameter": {
+    "value": 12.01,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-25-06-rem",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page92.pdf",
+    "sourceNote": "Dimension R1."
+  },
+  "caseLength": {
+    "value": 63.35,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-25-06-rem",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page92.pdf",
+    "sourceNote": "Cartridge maximum, dimension L3."
+  },
+  "overallLength": {
+    "value": 82.55,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-25-06-rem",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page92.pdf",
+    "sourceNote": "Cartridge maximum, dimension L6."
+  },
+  "maxPressure": {
+    "value": 440,
+    "unit": "MPa",
+    "status": "verified",
+    "source": "cip-25-06-rem",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page92.pdf",
+    "sourceNote": "Pmax 4400 bar."
+  },
+  "pressureStandard": "cip",
+  "loads": [
+    {
+      "id": "remington-core-lokt-100gr-pspcl",
+      "name": "Remington Core-Lokt 100 gr Pointed Soft Point",
+      "manufacturer": "Remington",
+      "bulletType": "Pointed Soft Point Core-Lokt",
+      "bulletMass": {
+        "value": 6.5,
+        "unit": "g",
+        "status": "verified",
+        "source": "remington-25-06-core-lokt-100",
+        "sourceUrl": "https://www.remington.com/rifle/core-lokt/29-21507.html",
+        "sourceNote": "100 grains as the manufacturer's listing gives it, converted."
+      },
+      "velocityByBarrel": [
+        {
+          "barrelLength": {
+            "value": 609.6,
+            "unit": "mm",
+            "status": "estimated",
+            "sourceNote": "The 24-inch test barrel the Wikipedia infobox gives beside the figure, converted. The infobox cites an archived Remington ballistics page for it."
+          },
+          "velocity": {
+            "value": 984.5,
+            "unit": "m/s",
+            "status": "estimated",
+            "sourceNote": "3,230 ft/s from the Wikipedia infobox, converted. The manufacturer's current listing repeats 3,230 ft/s but gives no test barrel length."
+          }
+        }
+      ]
+    }
+  ],
+  "images": [
+    {
+      "src": "images/cartridges/25-06-remington/hero.webp",
+      "alt": "A single brass rifle cartridge standing upright on a pale background with a pointed soft-point bullet, beside its fired case lying on its side at the right",
+      "caption": "A .25-06 Remington cartridge beside a fired case.",
+      "width": 540,
+      "height": 535,
+      "credit": {
+        "author": "Ryan D. Larson",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:25-06_Remington.JPG",
+        "title": "File:25-06 Remington.JPG",
+        "licenseType": "public-domain"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-10",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-25-06-remington",
+      "type": "wikipedia",
+      "title": ".25-06 Remington",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1388218174",
+      "lang": "en",
+      "revision": "1388218174",
+      "accessed": "2026-12-10",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "cip-25-06-rem",
+      "type": "standards-body",
+      "title": "C.I.P. TDCC datasheet: 25-06 Rem.",
+      "publisher": "Commission Internationale Permanente pour l'Épreuve des Armes à Feu Portatives",
+      "url": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page92.pdf",
+      "revision": "2008-09-23",
+      "accessed": "2026-12-10"
+    },
+    {
+      "key": "remington-25-06-core-lokt-100",
+      "type": "manufacturer-spec",
+      "title": "Core-Lokt .25-06 Rem 100 gr Pointed Soft Point",
+      "publisher": "Remington",
+      "url": "https://www.remington.com/rifle/core-lokt/29-21507.html",
+      "accessed": "2026-12-10"
+    }
+  ]
+}

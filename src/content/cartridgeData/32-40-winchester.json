@@ -1,0 +1,143 @@
+{
+  "id": "32-40-winchester",
+  "name": ".32-40 Winchester",
+  "wikidataId": "Q4545263",
+  "aliases": [
+    { "name": ".32-40 Ballard", "kind": "commercial", "note": "The name the Wikipedia article uses for the same cartridge." },
+    { "name": "8.1×54mmR", "kind": "metric" }
+  ],
+  "introduced": 1884,
+  "standard": "cip",
+  "caseType": "rimmed",
+  "caseShape": "straight",
+  "bulletDiameter": {
+    "value": 8.15,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-32-40-win",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/tabiical-en-page82.pdf",
+    "sourceNote": "C.I.P. TDCC table 2 datasheet, field G1"
+  },
+  "caseLength": {
+    "value": 54.1,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-32-40-win",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/tabiical-en-page82.pdf",
+    "sourceNote": "C.I.P. TDCC table 2 datasheet, field L3"
+  },
+  "overallLength": {
+    "value": 63.5,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-32-40-win",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/tabiical-en-page82.pdf",
+    "sourceNote": "C.I.P. TDCC table 2 datasheet, field L6"
+  },
+  "rimDiameter": {
+    "value": 12.85,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-32-40-win",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/tabiical-en-page82.pdf",
+    "sourceNote": "C.I.P. TDCC table 2 datasheet, field R1"
+  },
+  "neckDiameter": {
+    "value": 8.61,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-32-40-win",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/tabiical-en-page82.pdf",
+    "sourceNote": "C.I.P. TDCC table 2 datasheet, field H2"
+  },
+  "baseDiameter": {
+    "value": 10.77,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-32-40-win",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/tabiical-en-page82.pdf",
+    "sourceNote": "C.I.P. TDCC table 2 datasheet, field P1"
+  },
+  "maxPressure": {
+    "value": 235.0,
+    "unit": "MPa",
+    "status": "verified",
+    "source": "cip-32-40-win",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/tabiical-en-page82.pdf",
+    "sourceNote": "C.I.P. TDCC table 2 datasheet, Pmax 2350 bar; 1 bar = 0.1 MPa exactly."
+  },
+  "pressureStandard": "cip",
+  "loads": [
+    {
+      "id": "original-factory-165gr",
+      "name": "Original factory loading, 165 gr bullet",
+      "bulletMass": {
+        "value": 10.69,
+        "unit": "g",
+        "status": "estimated",
+        "source": "wp-32-40-ballard",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1297680865",
+        "sourceNote": "165 gr as given in the Wikipedia infobox, converted to grams"
+      },
+      "velocityByBarrel": [
+        {
+          "barrelLength": {
+            "value": 508,
+            "unit": "mm",
+            "status": "estimated",
+            "source": "wp-32-40-ballard",
+            "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1297680865",
+            "sourceNote": "20 in test barrel as given in the Wikipedia infobox, converted to millimetres"
+          },
+          "velocity": {
+            "value": 438.91,
+            "unit": "m/s",
+            "status": "estimated",
+            "source": "wp-32-40-ballard",
+            "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1297680865",
+            "sourceNote": "1440 ft/s as given in the Wikipedia infobox for the original black-powder factory loading; not a modern factory figure"
+          }
+        }
+      ]
+    }
+  ],
+  "images": [
+    {
+      "src": "images/cartridges/32-40-winchester/hero.webp",
+      "alt": "Three rifle cartridges standing upright on a pale background: a brass round at left, a nickel-plated rimmed case with a copper-jacketed soft-point bullet in the centre, and a nickel-plated round with a dark-tipped bullet at right.",
+      "caption": "The .32-40 Winchester (centre), with a flat-tipped soft-point bullet, between a .223 Remington (left) and a .270 Winchester (right) for size. The photograph shows the cartridge only, not a rifle.",
+      "width": 1600,
+      "height": 1210,
+      "credit": {
+        "author": "GravastarZ",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:223remmington_32-40ballard_270winchester.jpg",
+        "title": "File:223remmington 32-40ballard 270winchester.jpg",
+        "licenseType": "public-domain"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-10",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-32-40-ballard",
+      "type": "wikipedia",
+      "title": ".32-40 Ballard",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1297680865",
+      "lang": "en",
+      "revision": "1297680865",
+      "accessed": "2026-12-10",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "cip-32-40-win",
+      "type": "standards-body",
+      "title": "C.I.P. TDCC datasheet: 32-40 Win. (table 2)",
+      "publisher": "Commission Internationale Permanente pour l'Épreuve des Armes à Feu Portatives",
+      "url": "https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/tabiical-en-page82.pdf",
+      "revision": "2002-05-15",
+      "accessed": "2026-12-10"
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "id": "6-5x53mmr",
+  "name": "6.5×53mmR",
+  "wikidataId": "Q15964376",
+  "aliases": [
+    {
+      "name": "6.5×53.5mmR",
+      "kind": "metric",
+      "note": "The name the Wikipedia article gives as the more correct form of the designation."
+    },
+    {
+      "name": ".256 Mannlicher",
+      "kind": "imperial",
+      "note": "The imperial designation."
+    }
+  ],
+  "designedBy": "Ferdinand Mannlicher",
+  "introduced": 1893,
+  "standard": "none",
+  "caseType": "rimmed",
+  "caseShape": "bottleneck",
+  "bulletDiameter": {
+    "value": 6.65,
+    "unit": "mm",
+    "status": "estimated",
+    "sourceNote": "From the Wikipedia infobox, uncited there. No free dimensional standard exists for this military round, so the figure is not a C.I.P. or SAAMI value."
+  },
+  "neckDiameter": {
+    "value": 7.55,
+    "unit": "mm",
+    "status": "estimated",
+    "sourceNote": "From the Wikipedia infobox, uncited there. No free dimensional standard exists for this military round."
+  },
+  "baseDiameter": {
+    "value": 11.48,
+    "unit": "mm",
+    "status": "estimated",
+    "sourceNote": "From the Wikipedia infobox, uncited there. No free dimensional standard exists for this military round."
+  },
+  "rimDiameter": {
+    "value": 13.4,
+    "unit": "mm",
+    "status": "estimated",
+    "sourceNote": "From the Wikipedia infobox, uncited there. No free dimensional standard exists for this military round."
+  },
+  "caseLength": {
+    "value": 53.5,
+    "unit": "mm",
+    "status": "estimated",
+    "sourceNote": "From the Wikipedia infobox, uncited there. No free dimensional standard exists for this military round."
+  },
+  "overallLength": {
+    "value": 77.47,
+    "unit": "mm",
+    "status": "estimated",
+    "sourceNote": "From the Wikipedia infobox, uncited there. No free dimensional standard exists for this military round."
+  },
+  "loads": [
+    {
+      "id": "159-gr-rn",
+      "name": "159 gr round nose",
+      "bulletType": "RN",
+      "bulletMass": {
+        "value": 10.3,
+        "unit": "g",
+        "status": "estimated",
+        "sourceNote": "159 grains, converted. From the Wikipedia infobox, which gives it from Melvin Johnson's 1944 book Rifles and Machine Guns, not from a manufacturer."
+      },
+      "velocityByBarrel": []
+    }
+  ],
+  "images": [
+    {
+      "src": "images/cartridges/6-5x53mmr/hero.webp",
+      "alt": "A brass rimmed bottleneck cartridge lying on its side on a pale background, with a round-nosed bullet at the right and the flanged case at the left",
+      "caption": "A rimmed bottleneck cartridge of this type; the file identifies it as Romanian ammunition for the Mannlicher M1893 rifle.",
+      "width": 956,
+      "height": 170,
+      "credit": {
+        "author": "MADSEN 765",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:6.5x53_Mannlicher.jpg",
+        "title": "File:6.5x53 Mannlicher.jpg",
+        "licenseType": "public-domain"
+      }
+    },
+    {
+      "src": "images/cartridges/6-5x53mmr/drawing.webp",
+      "alt": "A printed French-language technical drawing with dimensioned sections of the cartridge case, the bullet and the primer, and a full drawing of the loaded round at the lower right",
+      "caption": "A Romanian drawing of the Model 1893 cartridge in French, with the case, bullet and primer dimensioned.",
+      "width": 848,
+      "height": 1200,
+      "credit": {
+        "author": "Österreichische Waffenfabriksgesellschaft Steyr aka Waffenfabrik Steyr, Austria 1895",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Original_1901_Cartridge_drawing_6,5x53,5R_Mannlicher_Cartridge.jpg",
+        "title": "File:Original 1901 Cartridge drawing 6,5x53,5R Mannlicher Cartridge.jpg",
+        "licenseType": "public-domain"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-10",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-6-5-53mmr",
+      "type": "wikipedia",
+      "title": "6.5×53mmR",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1373268869",
+      "lang": "en",
+      "revision": "1373268869",
+      "accessed": "2026-12-10",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

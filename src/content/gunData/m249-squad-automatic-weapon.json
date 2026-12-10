@@ -1,0 +1,178 @@
+{
+  "id": "m249-squad-automatic-weapon",
+  "name": "M249 Squad Automatic Weapon",
+  "kind": "model",
+  "wikidataId": "Q690620",
+  "makerRef": "fn-herstal",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    {
+      "name": "M249",
+      "kind": "military",
+      "market": "US"
+    }
+  ],
+  "lineage": {
+    "derivedFrom": "fn-minimi"
+  },
+  "type": "machine-gun",
+  "action": "self-loading",
+  "operatingSystem": "gas-long-stroke",
+  "designedIn": "belgium",
+  "producedIn": [
+    "united-states"
+  ],
+  "introduced": 1984,
+  "fireModes": [
+    "automatic"
+  ],
+  "feedSystem": [
+    "belt",
+    "detachable-box"
+  ],
+  "roles": [],
+  "massEmpty": {
+    "value": 7.71,
+    "unit": "kg",
+    "status": "verified",
+    "source": "fn-america-m249",
+    "sourceUrl": "https://fnamerica.com/products/machine-guns/fn-m249-saw/",
+    "sourceNote": "FN America's product page gives 17 lb and does not say whether a belt, magazine or bipod is included. Converted here."
+  },
+  "length": {
+    "value": 1035.05,
+    "unit": "mm",
+    "status": "verified",
+    "source": "fn-america-m249",
+    "sourceUrl": "https://fnamerica.com/products/machine-guns/fn-m249-saw/",
+    "sourceNote": "FN America's product page gives an overall length of 40.75 inches. It does not say which stock configuration this applies to. Converted here."
+  },
+  "height": {
+    "value": 241.3,
+    "unit": "mm",
+    "status": "verified",
+    "source": "fn-america-m249",
+    "sourceUrl": "https://fnamerica.com/products/machine-guns/fn-m249-saw/",
+    "sourceNote": "FN America's product page gives an overall height of 9.5 inches. Converted here."
+  },
+  "barrelLength": {
+    "value": 520.7,
+    "unit": "mm",
+    "status": "verified",
+    "source": "fn-america-m249",
+    "sourceUrl": "https://fnamerica.com/products/machine-guns/fn-m249-saw/",
+    "sourceNote": "FN America's product page gives a 20.5-inch barrel. Converted here. The Wikipedia infobox gives 465 mm, which is the standard Minimi barrel length on FN's own Minimi page, and is not used here."
+  },
+  "riflingTwist": {
+    "value": 177.8,
+    "unit": "mm",
+    "status": "verified",
+    "source": "fn-america-m249",
+    "sourceUrl": "https://fnamerica.com/products/machine-guns/fn-m249-saw/",
+    "sourceNote": "FN America's product page gives a twist of 1:7 right-hand. Converted here."
+  },
+  "twistDirection": "right",
+  "effectiveRange": {
+    "value": 800,
+    "unit": "m",
+    "status": "verified",
+    "source": "fn-america-m249",
+    "sourceUrl": "https://fnamerica.com/products/machine-guns/fn-m249-saw/",
+    "sourceNote": "The effective range FN America's product page gives for the M249."
+  },
+  "cyclicRate": {
+    "value": 775,
+    "unit": "rpm",
+    "status": "verified",
+    "source": "fn-america-m249",
+    "sourceUrl": "https://fnamerica.com/products/machine-guns/fn-m249-saw/",
+    "sourceNote": "FN America's product page gives a rate of fire of 775 rounds per minute. The page does not use the word cyclic."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "5-56x45mm-nato",
+      "capacity": {
+        "value": 200,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-m249-squad-automatic-weapon",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1385254026",
+        "sourceNote": "The 200-round soft pouch that the Wikipedia infobox gives with the M27 linked belt. The gun has no magazine in its belt-fed form, so this is a belt count."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [
+    {
+      "id": "pip",
+      "name": "M249 PIP",
+      "summary": "The version updated under the US military's Product Improvement Program, with a new synthetic stock and modified buffer, a single-position gas regulator, a flash hider from the M16A2, a polymer barrel heat guard and a folding carry handle.",
+      "overrides": {}
+    }
+  ],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/m249-squad-automatic-weapon/hero.webp",
+      "alt": "A black machine gun with a carrying handle on top and a belt box attached below the feed, shown in side view on a white ground.",
+      "caption": "An FN-made M249 Squad Automatic Weapon with its belt box attached, from a US Army photograph of 1985.",
+      "width": 1600,
+      "height": 679,
+      "credit": {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:M249_FN_MINIMI_DA-SC-85-11586_c1.jpg",
+        "title": "File:M249 FN MINIMI DA-SC-85-11586 c1.jpg",
+        "licenseType": "public-domain"
+      }
+    },
+    {
+      "src": "images/guns/m249-squad-automatic-weapon/soft-pack.webp",
+      "alt": "A camouflage-patterned soft pouch with a zipper, shaped to hold a belt of ammunition for a machine gun.",
+      "caption": "The 200-round soft pack that carries the belt for the M249 light machine gun.",
+      "width": 550,
+      "height": 480,
+      "credit": {
+        "author": "PEOSoldier",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Light_machine_gun_soft_pack.jpg",
+        "title": "File:Light machine gun soft pack.jpg",
+        "licenseType": "public-domain"
+      }
+    },
+    {
+      "src": "images/guns/m249-squad-automatic-weapon/shooting-match.webp",
+      "alt": "A soldier in a helmet and camouflage lies prone and fires a machine gun across a range, with spent cartridge cases on the ground in front of him.",
+      "caption": "A US Army soldier fires an M249 at an international machine gun shooting match at the 2012 Australian Army Skill at Arms Meeting in Puckapunyal, Australia.",
+      "width": 1200,
+      "height": 798,
+      "credit": {
+        "author": "TSgt Michael Holzworth",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:U.S._Army_Sgt._Ethan_Hall,_with_the_2nd_Brigade,_25th_Infantry_Division,_fires_an_M249_light_machine_gun_during_an_international_machine_gun_shooting_match_at_the_2012_Australian_Army_Skill_at_Arms_Meeting_120509-F-MQ656-386.jpg",
+        "title": "File:U.S. Army Sgt. Ethan Hall, with the 2nd Brigade, 25th Infantry Division, fires an M249 light machine gun during an international machine gun shooting match at the 2012 Australian Army Skill at Arms Meeting 120509-F-MQ656-386.jpg",
+        "licenseType": "public-domain"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-10",
+  "reviewStatus": "compiled",
+  "references": [
+    {
+      "key": "wp-m249-squad-automatic-weapon",
+      "type": "wikipedia",
+      "title": "M249 Squad Automatic Weapon",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1385254026",
+      "lang": "en",
+      "revision": "1385254026",
+      "accessed": "2026-12-10",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "fn-america-m249",
+      "type": "manufacturer-spec",
+      "title": "FN M249 SAW",
+      "publisher": "FN America",
+      "url": "https://fnamerica.com/products/machine-guns/fn-m249-saw/",
+      "accessed": "2026-12-10"
+    }
+  ]
+}

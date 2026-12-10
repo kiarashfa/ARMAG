@@ -1,0 +1,170 @@
+{
+  "id": "walther-p99",
+  "name": "Walther P99",
+  "kind": "model",
+  "wikidataId": "Q577173",
+  "makerRef": "carl-walther",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [],
+  "lineage": {},
+  "type": "pistol",
+  "action": "self-loading",
+  "operatingSystem": "short-recoil",
+  "designedIn": "germany",
+  "producedIn": [
+    "germany"
+  ],
+  "introduced": 1997,
+  "fireModes": [
+    "semi"
+  ],
+  "feedSystem": [
+    "detachable-box"
+  ],
+  "roles": [
+    "duty-sidearm",
+    "law-enforcement"
+  ],
+  "length": {
+    "value": 180,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-walther-p99",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1382306649",
+    "sourceNote": "From the Wikipedia infobox, for the 9×19mm model. The .40 S&W model is given as 184 mm."
+  },
+  "barrelLength": {
+    "value": 102,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-walther-p99",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1382306649",
+    "sourceNote": "From the Wikipedia infobox, which gives it as the part length for the 9×19mm model. The .40 S&W model is given as 106 mm."
+  },
+  "width": {
+    "value": 29,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-walther-p99",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1382306649",
+    "sourceNote": "From the Wikipedia infobox, for the 9×19mm model. The .40 S&W model is given as 32 mm."
+  },
+  "height": {
+    "value": 135,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-walther-p99",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1382306649",
+    "sourceNote": "From the Wikipedia infobox, which gives no citation for it."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "9x19mm-parabellum",
+      "capacity": {
+        "value": 15,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-walther-p99",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1382306649",
+        "sourceNote": "The article's history says the 9×19mm magazine was reduced from 16 rounds at introduction to 15 rounds later in production. The infobox lists 10, 15, 17 and 20 round magazines, so 15 is the later standard figure, not the only one."
+      },
+      "primary": true
+    },
+    {
+      "cartridgeRef": "40-sw",
+      "capacity": {
+        "value": 11,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-walther-p99",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1382306649",
+        "sourceNote": "The article's history says the .40 S&W magazine was reduced from 12 rounds at introduction to 11 rounds later in production. The infobox lists 10, 12 and 14 round magazines."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "9x21mm",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "The sources name the chambering without giving a magazine capacity for it."
+      },
+      "primary": false
+    }
+  ],
+  "variants": [
+    {
+      "id": "p99q",
+      "name": "P99Q",
+      "summary": "The police duty pistol, with a partly pre-loaded striker mechanism built to the German police technical specification. The article says it was made for police departments and not sold on the civilian market.",
+      "overrides": {}
+    },
+    {
+      "id": "p99-as",
+      "name": "P99 AS",
+      "summary": "A later trigger system with a decocking button recessed in the top of the slide, which sets the pistol to double-action mode from the anti-stress state.",
+      "overrides": {}
+    }
+  ],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/walther-p99/hero.webp",
+      "alt": "A Walther P99 with an olive-coloured polymer frame and a black slide, shown in right-side view on a white ground. The slide is marked 9mmx19 and the frame reads Made in Germany.",
+      "caption": "A first-generation Walther P99 in 9×19mm with an olive polymer frame.",
+      "width": 1600,
+      "height": 1215,
+      "credit": {
+        "author": "Sirimiri",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Walther_P99_9x19mm.JPG",
+        "title": "File:Walther P99 9x19mm.JPG",
+        "licenseType": "public-domain"
+      }
+    },
+    {
+      "src": "images/guns/walther-p99/stripped.webp",
+      "alt": "A Walther P99 field-stripped on a pale surface: the slide marked P99 QA, the barrel and recoil spring, the frame, a magazine and one cartridge laid out separately.",
+      "caption": "A P99 QA with its slide, barrel, recoil spring and frame separated, beside a magazine and a 9mm cartridge.",
+      "width": 1200,
+      "height": 851,
+      "credit": {
+        "author": "Hrd10",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Walther_P99-JH02.jpg",
+        "title": "File:Walther P99-JH02.jpg",
+        "licenseType": "public-domain"
+      }
+    },
+    {
+      "src": "images/guns/walther-p99/police-issue.webp",
+      "alt": "A black Walther P99 in a black holster on a uniformed officer's belt, with the pistol's grip and the marking P99 visible above the holster mouth.",
+      "caption": "A P99 in a holster on the belt of a German police officer, photographed at a North Rhine-Westphalia police event in 2013.",
+      "width": 800,
+      "height": 1200,
+      "credit": {
+        "author": "Dirk Vorderstraße",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Walther_P99_-_Pistole_der_Polizei_NRW_(10585048603).jpg",
+        "title": "File:Walther P99 - Pistole der Polizei NRW (10585048603).jpg",
+        "licenseType": "cc-by",
+        "licenseVersion": "2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-10",
+  "reviewStatus": "compiled",
+  "references": [
+    {
+      "key": "wp-walther-p99",
+      "type": "wikipedia",
+      "title": "Walther P99",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1382306649",
+      "lang": "en",
+      "revision": "1382306649",
+      "accessed": "2026-12-10",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

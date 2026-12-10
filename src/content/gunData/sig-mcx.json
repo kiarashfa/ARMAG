@@ -1,0 +1,192 @@
+{
+  "id": "sig-mcx",
+  "name": "SIG MCX",
+  "kind": "model",
+  "wikidataId": "Q24894226",
+  "makerRef": "sig-sauer-ag",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [],
+  "lineage": {},
+  "type": "carbine",
+  "action": "self-loading",
+  "operatingSystem": "gas-short-stroke",
+  "designedIn": "united-states",
+  "producedIn": [
+    "united-states"
+  ],
+  "introduced": 2015,
+  "fireModes": [
+    "semi",
+    "automatic"
+  ],
+  "feedSystem": [
+    "detachable-box"
+  ],
+  "roles": [
+    "assault-rifle",
+    "law-enforcement"
+  ],
+  "length": {
+    "value": 908,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-sig-mcx",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1381555419",
+    "sourceNote": "From the Wikipedia infobox, for the 406 mm barrel with the stock unfolded. The infobox gives 730 mm for the 229 mm barrel."
+  },
+  "barrelLength": {
+    "value": 406,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-sig-mcx",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1381555419",
+    "sourceNote": "From the Wikipedia infobox, which gives 406 mm as the part length of the standard 16 inch barrel."
+  },
+  "cyclicRate": {
+    "value": 850,
+    "unit": "rpm",
+    "status": "estimated",
+    "source": "wp-sig-mcx",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1381555419",
+    "sourceNote": "The midpoint of the 800 to 900 rounds per minute range the infobox gives without a citation. The range is not a single published figure."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "5-56x45mm-nato",
+      "capacity": {
+        "value": 30,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-sig-mcx",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1381555419",
+        "sourceNote": "From the Wikipedia infobox, which gives a 30 round STANAG detachable box magazine for the family without a citation."
+      },
+      "primary": true
+    },
+    {
+      "cartridgeRef": "300-aac-blackout",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "The sources name the chambering but give no magazine capacity for it."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "7-62x39mm",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "The article describes a conversion between the three calibres using STANAG-compatible magazines for 7.62×39mm, with no capacity given for that chambering."
+      },
+      "primary": false
+    }
+  ],
+  "variants": [
+    {
+      "id": "mcx-virtus",
+      "name": "MCX VIRTUS (Gen II)",
+      "summary": "The second generation, introduced in 2017, with a Matchlite Duo trigger, a five-position folding stock, interchangeable barrels and a special internal recoil system. It is offered as a patrol rifle, a short-barrelled carbine and a pistol.",
+      "overrides": {}
+    },
+    {
+      "id": "mcx-spear-lt",
+      "name": "MCX-SPEAR LT (Gen III)",
+      "summary": "The third generation, introduced in 2022, with a lightened handguard and barrel borrowed from the MCX-SPEAR and a padded side-folding stock. Military versions are sold as the MCX LT.",
+      "overrides": {}
+    },
+    {
+      "id": "mcx-rattler",
+      "name": "MCX Rattler",
+      "summary": "A short-barrelled version in .300 AAC Blackout or 5.56×45mm NATO, with a 140 mm barrel and a compact buttstock option. The article says it is intended as a personal defence weapon.",
+      "overrides": {
+        "barrelLength": {
+          "value": 140,
+          "unit": "mm",
+          "status": "estimated",
+          "source": "wp-sig-mcx",
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1381555419",
+          "sourceNote": "From the Wikipedia article, which gives a 140 mm barrel for this version and cites the maker's product page, which could not be read for this entry."
+        }
+      }
+    }
+  ],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/sig-mcx/hero.webp",
+      "alt": "A black SIG MCX carbine with a long handguard of slotted panels, a folding skeleton stock and a black magazine, lying on sandy ground.",
+      "caption": "A SIG MCX carbine with a folding skeleton stock, photographed on sand.",
+      "width": 1244,
+      "height": 416,
+      "credit": {
+        "author": "Mike Searson",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:SIG-MCX-Rifle.jpeg",
+        "title": "File:SIG-MCX-Rifle.jpeg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "src": "images/guns/sig-mcx/kopasgat.webp",
+      "alt": "An Indonesian soldier in camouflage and a dark helmet kneels behind a tree in dense green foliage, aiming a black carbine with a short handguard and an optic on top.",
+      "caption": "A soldier of the Indonesian Air Force's Kopasgat aims an MCX VIRTUS SBR in a forest during training.",
+      "width": 1080,
+      "height": 810,
+      "credit": {
+        "author": "TNI AU",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kopasgat_soldier_from_the_Indonesian_Air_Force_equipped_with_SIG_MCX_Virtus_SBR.webp",
+        "title": "File:Kopasgat soldier from the Indonesian Air Force equipped with SIG MCX Virtus SBR.webp",
+        "licenseType": "public-domain"
+      }
+    },
+    {
+      "src": "images/guns/sig-mcx/sfg-range.webp",
+      "alt": "A man in a dark blue hooded top and a red and black cap fires a short black carbine with an optic on top and a muzzle device at a paper silhouette target in an indoor range.",
+      "caption": "A soldier of the 7th Special Forces Group fires a SIG MCX Rattler LT at Eglin Air Force Base, Florida, in 2026. This is the Rattler short-barrelled version, not the standard rifle.",
+      "width": 1200,
+      "height": 800,
+      "credit": {
+        "author": "Staff Sgt. Joshua Taeckens",
+        "sourceUrl": "https://www.dvidshub.net/image/9864894",
+        "title": "7th SFG(A) Soldiers prepare for critical task evaluation during special reconnaissance program of instruction",
+        "licenseType": "public-domain",
+        "licenseNote": "Work of the United States Government, uncopyrighted under 17 U.S.C. §105: photographed for the Army (7th Special Forces Group (Airborne)), VIRIN 260804-A-JF826-1307. DVIDS states no separate licence per asset."
+      }
+    },
+    {
+      "src": "images/guns/sig-mcx/idex-kit.webp",
+      "alt": "Three SIG MCX uppers and an M4-to-MCX conversion lower mounted on a wooden display wall, with cards and price tags beneath them.",
+      "caption": "SIG MCX uppers and an M4-to-MCX conversion lower on display at IDEX 2023. The upper cards give the barrel lengths and calibres, including an 11 inch 7.62×39mm upper.",
+      "width": 1200,
+      "height": 900,
+      "credit": {
+        "author": "Mztourist",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:SIG_MCX_conversion_kit_at_IDEX_2023.jpg",
+        "title": "File:SIG MCX conversion kit at IDEX 2023.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-10",
+  "reviewStatus": "compiled",
+  "references": [
+    {
+      "key": "wp-sig-mcx",
+      "type": "wikipedia",
+      "title": "SIG MCX",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1381555419",
+      "lang": "en",
+      "revision": "1381555419",
+      "accessed": "2026-12-10",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

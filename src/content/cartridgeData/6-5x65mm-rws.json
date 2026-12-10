@@ -1,0 +1,81 @@
+{
+  "id": "6-5x65mm-rws",
+  "name": "6.5×65mm RWS",
+  "aliases": [
+    { "name": "6,5 x 65 RWS", "kind": "commercial", "note": "The C.I.P. name for the rimless round." }
+  ],
+  "standard": "cip",
+  "caseType": "rimless",
+  "bulletDiameter": {
+    "value": 6.7,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-6-5x65-rws",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page29.pdf",
+    "sourceNote": "C.I.P. TDCC table 1 datasheet, field G1"
+  },
+  "caseLength": {
+    "value": 65.0,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-6-5x65-rws",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page29.pdf",
+    "sourceNote": "C.I.P. TDCC table 1 datasheet, field L3"
+  },
+  "overallLength": {
+    "value": 85.0,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-6-5x65-rws",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page29.pdf",
+    "sourceNote": "C.I.P. TDCC table 1 datasheet, field L6"
+  },
+  "rimDiameter": {
+    "value": 11.95,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-6-5x65-rws",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page29.pdf",
+    "sourceNote": "C.I.P. TDCC table 1 datasheet, field R1"
+  },
+  "neckDiameter": {
+    "value": 7.57,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-6-5x65-rws",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page29.pdf",
+    "sourceNote": "C.I.P. TDCC table 1 datasheet, field H2"
+  },
+  "baseDiameter": {
+    "value": 12.04,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-6-5x65-rws",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page29.pdf",
+    "sourceNote": "C.I.P. TDCC table 1 datasheet, field P1"
+  },
+  "maxPressure": {
+    "value": 415.0,
+    "unit": "MPa",
+    "status": "verified",
+    "source": "cip-6-5x65-rws",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page29.pdf",
+    "sourceNote": "C.I.P. TDCC table 1 datasheet, Pmax 4150 bar; 1 bar = 0.1 MPa exactly."
+  },
+  "pressureStandard": "cip",
+  "loads": [],
+  "images": [],
+  "lastVerified": "2026-12-10",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "cip-6-5x65-rws",
+      "type": "standards-body",
+      "title": "C.I.P. TDCC datasheet: 6,5 x 65 RWS (table 1)",
+      "publisher": "Commission Internationale Permanente pour l'Épreuve des Armes à Feu Portatives",
+      "url": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page29.pdf",
+      "revision": "2002-05-15",
+      "accessed": "2026-12-10"
+    }
+  ]
+}

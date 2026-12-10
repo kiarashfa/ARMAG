@@ -1,0 +1,180 @@
+{
+  "id": "458-lott",
+  "name": ".458 Lott",
+  "wikidataId": "Q1813388",
+  "aliases": [],
+  "designedBy": "Jack Lott",
+  "introduced": 1989,
+  "productionYears": { "start": 1989, "end": null },
+  "standard": "cip",
+  "caseType": "belted",
+  "caseShape": "straight",
+  "bulletDiameter": {
+    "value": 11.66,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-458-lott",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-iii/458-lott-en.pdf",
+    "sourceNote": "C.I.P. TDCC table 3 datasheet, field G1"
+  },
+  "caseLength": {
+    "value": 71.12,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-458-lott",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-iii/458-lott-en.pdf",
+    "sourceNote": "C.I.P. TDCC table 3 datasheet, field L3"
+  },
+  "overallLength": {
+    "value": 91.44,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-458-lott",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-iii/458-lott-en.pdf",
+    "sourceNote": "C.I.P. TDCC table 3 datasheet, field L6"
+  },
+  "rimDiameter": {
+    "value": 13.51,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-458-lott",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-iii/458-lott-en.pdf",
+    "sourceNote": "C.I.P. TDCC table 3 datasheet, field R1"
+  },
+  "neckDiameter": {
+    "value": 12.22,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-458-lott",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-iii/458-lott-en.pdf",
+    "sourceNote": "C.I.P. TDCC table 3 datasheet, field H2"
+  },
+  "baseDiameter": {
+    "value": 13.03,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-458-lott",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-iii/458-lott-en.pdf",
+    "sourceNote": "C.I.P. TDCC table 3 datasheet, field P1"
+  },
+  "maxPressure": {
+    "value": 430.0,
+    "unit": "MPa",
+    "status": "verified",
+    "source": "cip-458-lott",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-iii/458-lott-en.pdf",
+    "sourceNote": "C.I.P. TDCC table 3 datasheet, Pmax 4300 bar; 1 bar = 0.1 MPa exactly."
+  },
+  "pressureStandard": "cip",
+  "loads": [
+    {
+      "id": "barnes-x-300gr",
+      "name": "Barnes X 300 gr",
+      "manufacturer": "Barnes",
+      "bulletMass": {
+        "value": 19.44,
+        "unit": "g",
+        "status": "estimated",
+        "source": "wp-458-lott",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1384890146",
+        "sourceNote": "300 gr as given in Wikipedia's ballistic table, which draws on Cartridges of the World"
+      },
+      "bulletType": "Barnes X"
+    },
+    {
+      "id": "barnes-x-350gr",
+      "name": "Barnes X 350 gr",
+      "manufacturer": "Barnes",
+      "bulletMass": {
+        "value": 22.68,
+        "unit": "g",
+        "status": "estimated",
+        "source": "wp-458-lott",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1384890146",
+        "sourceNote": "350 gr as given in Wikipedia's ballistic table, which draws on Cartridges of the World"
+      },
+      "bulletType": "Barnes X"
+    },
+    {
+      "id": "barnes-x-400gr",
+      "name": "Barnes X 400 gr",
+      "manufacturer": "Barnes",
+      "bulletMass": {
+        "value": 25.92,
+        "unit": "g",
+        "status": "estimated",
+        "source": "wp-458-lott",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1384890146",
+        "sourceNote": "400 gr as given in Wikipedia's ballistic table, which draws on Cartridges of the World"
+      },
+      "bulletType": "Barnes X"
+    },
+    {
+      "id": "barnes-solid-450gr",
+      "name": "Barnes Solid 450 gr",
+      "manufacturer": "Barnes",
+      "bulletMass": {
+        "value": 29.16,
+        "unit": "g",
+        "status": "estimated",
+        "source": "wp-458-lott",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1384890146",
+        "sourceNote": "450 gr as given in Wikipedia's ballistic table, which draws on Cartridges of the World"
+      },
+      "bulletType": "solid"
+    },
+    {
+      "id": "barnes-solid-500gr",
+      "name": "Barnes Solid 500 gr",
+      "manufacturer": "Barnes",
+      "bulletMass": {
+        "value": 32.4,
+        "unit": "g",
+        "status": "estimated",
+        "source": "wp-458-lott",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1384890146",
+        "sourceNote": "500 gr as given in Wikipedia's ballistic table, which draws on Cartridges of the World"
+      },
+      "bulletType": "solid"
+    }
+  ],
+  "images": [
+    {
+      "src": "images/cartridges/458-lott/hero.webp",
+      "alt": "Two rifle cartridges standing upright on a patterned cloth in front of a bolt-action rifle, with a leather cartridge carrier lying in the foreground. One round is brass and the other is nickel-plated with a copper-tipped bullet.",
+      "caption": "Two rifle cartridges set up in front of a bolt-action rifle, with a leather cartridge carrier in the foreground. The file is titled as .458 Lott rounds, but the photograph shows no calibre marking, so the identity of the two rounds is not confirmed by the image.",
+      "width": 1600,
+      "height": 1067,
+      "credit": {
+        "author": "Lord Mountbatten",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:.458_Lott_Cartridges.jpg",
+        "title": "File:.458 Lott Cartridges.jpg",
+        "licenseType": "public-domain"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-10",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-458-lott",
+      "type": "wikipedia",
+      "title": ".458 Lott",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1384890146",
+      "lang": "en",
+      "revision": "1384890146",
+      "accessed": "2026-12-10",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "cip-458-lott",
+      "type": "standards-body",
+      "title": "C.I.P. TDCC datasheet: 458 Lott (table 3)",
+      "publisher": "Commission Internationale Permanente pour l'Épreuve des Armes à Feu Portatives",
+      "url": "https://bobp.cip-bobp.org/uploads/tdcc/tab-iii/458-lott-en.pdf",
+      "revision": "2006-05-16",
+      "accessed": "2026-12-10"
+    }
+  ]
+}

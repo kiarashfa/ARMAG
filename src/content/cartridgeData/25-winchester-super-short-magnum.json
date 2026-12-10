@@ -1,0 +1,157 @@
+{
+  "id": "25-winchester-super-short-magnum",
+  "name": ".25 Winchester Super Short Magnum",
+  "aliases": [
+    {
+      "name": "25 WSSM",
+      "kind": "commercial",
+      "note": "The abbreviation without the leading decimal point."
+    },
+    {
+      "name": "25 Win. SS Mag.",
+      "kind": "commercial",
+      "note": "The C.I.P. designation."
+    }
+  ],
+  "designedBy": "Winchester and Browning Arms Company",
+  "introduced": 2004,
+  "standard": "cip",
+  "caseType": "rebated-rim",
+  "caseShape": "bottleneck",
+  "bulletDiameter": {
+    "value": 6.54,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-25-win-ss-mag",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/25-win-super-short-mag-en.pdf",
+    "sourceNote": "Dimension G1."
+  },
+  "neckDiameter": {
+    "value": 7.6,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-25-win-ss-mag",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/25-win-super-short-mag-en.pdf",
+    "sourceNote": "Dimension H2."
+  },
+  "baseDiameter": {
+    "value": 14.12,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-25-win-ss-mag",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/25-win-super-short-mag-en.pdf",
+    "sourceNote": "Dimension P1."
+  },
+  "rimDiameter": {
+    "value": 13.59,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-25-win-ss-mag",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/25-win-super-short-mag-en.pdf",
+    "sourceNote": "Dimension R1."
+  },
+  "caseLength": {
+    "value": 42.42,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-25-win-ss-mag",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/25-win-super-short-mag-en.pdf",
+    "sourceNote": "Cartridge maximum, dimension L3."
+  },
+  "overallLength": {
+    "value": 59.94,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-25-win-ss-mag",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/25-win-super-short-mag-en.pdf",
+    "sourceNote": "Cartridge maximum, dimension L6."
+  },
+  "maxPressure": {
+    "value": 440,
+    "unit": "MPa",
+    "status": "verified",
+    "source": "cip-25-win-ss-mag",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/25-win-super-short-mag-en.pdf",
+    "sourceNote": "Pmax 4400 bar."
+  },
+  "pressureStandard": "cip",
+  "loads": [
+    {
+      "id": "winchester-85gr-ballistic-silvertip",
+      "name": "Winchester Ballistic Silvertip 85 gr",
+      "manufacturer": "Winchester",
+      "bulletType": "Ballistic Silvertip",
+      "bulletMass": {
+        "value": 5.5,
+        "unit": "g",
+        "status": "verified",
+        "source": "winchester-25-wssm-85-ballistic-silvertip",
+        "sourceUrl": "https://winchester.com/Products/Ammunition/Rifle/Ballistic-Silvertip",
+        "sourceNote": "85 grains as the manufacturer's listing gives it, converted."
+      },
+      "velocityByBarrel": []
+    }
+  ],
+  "images": [
+    {
+      "src": "images/cartridges/25-winchester-super-short-magnum/hero.webp",
+      "alt": "Cartridges with blue-tipped bullets lying on a wooden table beside a magazine, a green shotgun shell and the receiver of a rifle",
+      "caption": "Winchester .25 WSSM cartridges loaded into a magazine for a custom AR-15, shown beside a shotgun shell and a .223 Remington for scale.",
+      "width": 512,
+      "height": 341,
+      "credit": {
+        "author": "Chrisv pdx at English Wikipedia",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:25_WSSM_cartridge_comparison_AR-15.jpg",
+        "title": "File:25 WSSM cartridge comparison AR-15.jpg",
+        "licenseType": "public-domain"
+      }
+    },
+    {
+      "src": "images/cartridges/25-winchester-super-short-magnum/family.webp",
+      "alt": "Three rifle cartridges with coloured bullet tips standing side by side against a pale background",
+      "caption": "Three WSSM rounds, which the file names from left as .223, .243 and .25 WSSM.",
+      "width": 711,
+      "height": 1200,
+      "credit": {
+        "author": "Dt3ft",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:WSSM_family_only.png",
+        "title": "File:WSSM family only.png",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-10",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-winchester-super-short-magnum",
+      "type": "wikipedia",
+      "title": "Winchester Super Short Magnum",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1326328084",
+      "lang": "en",
+      "revision": "1326328084",
+      "accessed": "2026-12-10",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "cip-25-win-ss-mag",
+      "type": "standards-body",
+      "title": "C.I.P. TDCC datasheet: 25 Win. SS Mag.",
+      "publisher": "Commission Internationale Permanente pour l'Épreuve des Armes à Feu Portatives",
+      "url": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/25-win-super-short-mag-en.pdf",
+      "revision": "2011-05-25",
+      "accessed": "2026-12-10"
+    },
+    {
+      "key": "winchester-25-wssm-85-ballistic-silvertip",
+      "type": "manufacturer-spec",
+      "title": "Winchester Ballistic Silvertip rifle listing",
+      "publisher": "Winchester",
+      "url": "https://winchester.com/Products/Ammunition/Rifle/Ballistic-Silvertip",
+      "accessed": "2026-12-10"
+    }
+  ]
+}

@@ -1,0 +1,233 @@
+{
+  "id": "ruger-mini-14",
+  "name": "Ruger Mini-14",
+  "kind": "model",
+  "wikidataId": "Q1322733",
+  "makerRef": "sturm-ruger",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [],
+  "lineage": {},
+  "type": "rifle",
+  "action": "self-loading",
+  "operatingSystem": "gas-short-stroke",
+  "designedIn": "united-states",
+  "producedIn": [
+    "united-states"
+  ],
+  "introduced": 1973,
+  "fireModes": [
+    "semi"
+  ],
+  "feedSystem": [
+    "detachable-box"
+  ],
+  "roles": [],
+  "length": {
+    "value": 965,
+    "unit": "mm",
+    "status": "verified",
+    "source": "ruger-mini14-5816",
+    "sourceUrl": "https://ruger.com/products/mini14RanchRifle/specSheets/5816.html",
+    "sourceNote": "The maker's specification sheet for the Ranch Rifle, model 5816, gives an overall length of 38 inches, printed as 96.5 cm."
+  },
+  "barrelLength": {
+    "value": 469,
+    "unit": "mm",
+    "status": "verified",
+    "source": "ruger-mini14-5816",
+    "sourceUrl": "https://ruger.com/products/mini14RanchRifle/specSheets/5816.html",
+    "sourceNote": "The maker's specification sheet for model 5816 gives the barrel as 18.50 inches, printed as 46.9 cm."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "5-56x45mm-nato",
+      "capacity": {
+        "value": 20,
+        "unit": "",
+        "status": "verified",
+        "source": "ruger-mini14-5816",
+        "sourceUrl": "https://ruger.com/products/mini14RanchRifle/specSheets/5816.html",
+        "sourceNote": "The maker's specification sheet for model 5816, which is chambered for 5.56 NATO, gives a magazine capacity of 20 rounds."
+      },
+      "primary": true
+    },
+    {
+      "cartridgeRef": "223-remington",
+      "capacity": {
+        "value": 20,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-ruger-mini-14",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1389522527",
+        "sourceNote": "From the Wikipedia article, which says the Ranch Rifle is sold with 20 and 5 round magazines and is chambered in both .223 Remington and 5.56×45mm NATO. The 20 round figure is for the family, not a figure given for .223 alone."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "222-remington",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "The article names the .222 Remington chambering without giving a magazine capacity for it."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "300-aac-blackout",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "The article names the .300 AAC Blackout chambering without giving a magazine capacity for it."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "7-62x39mm",
+      "capacity": {
+        "value": 20,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-ruger-mini-14",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1389522527",
+        "sourceNote": "From the Wikipedia article, which says the Mini Thirty is sold with two 20 round or 5 round box magazines."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "6-8mm-remington-spc",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "The article names the 6.8mm Remington SPC chambering without giving a magazine capacity for it."
+      },
+      "primary": false
+    }
+  ],
+  "variants": [
+    {
+      "id": "tactical-rifle",
+      "name": "Tactical Rifle",
+      "summary": "A version introduced in 2009, with a shorter barrel, a flash suppressor and a choice of fixed or collapsible stock.",
+      "overrides": {
+        "barrelLength": {
+          "value": 409.4,
+          "unit": "mm",
+          "status": "estimated",
+          "source": "wp-ruger-mini-14",
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1389522527",
+          "sourceNote": "From the Wikipedia article, which gives a 16.12 inch barrel for this version, converted here. No manufacturer sheet for this version was read."
+        }
+      }
+    },
+    {
+      "id": "ac-556",
+      "name": "AC-556",
+      "summary": "A selective-fire version introduced in 1979 and marketed for military and law enforcement use. Its selector gives semi-automatic, three-round burst and full-automatic fire.",
+      "overrides": {
+        "fireModes": [
+          "semi",
+          "burst",
+          "automatic"
+        ],
+        "cyclicRate": {
+          "value": 750,
+          "unit": "rpm",
+          "status": "estimated",
+          "source": "hogg-small-arms-20th-century",
+          "sourceUrl": "https://books.google.com/books?id=teAAHt1GaE8C",
+          "sourceNote": "The full-automatic rate for the AC-556, from Ian Hogg's Military Small Arms of the 20th Century (2000), a book, as the article cites it. No manufacturer figure was read."
+        }
+      }
+    },
+    {
+      "id": "mini-thirty",
+      "name": "Mini Thirty",
+      "summary": "The 7.62×39mm version, which Ruger began producing in 1987 and which the article says proved an effective deer rifle. A tactical version in the same chambering was introduced in 2010.",
+      "overrides": {}
+    },
+    {
+      "id": "mini-14-gb",
+      "name": "Mini-14 GB",
+      "summary": "The government barrel model, with a threaded barrel, a flash hider and, in some versions, a bayonet lug. Its stock and magazine options vary.",
+      "overrides": {}
+    }
+  ],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/ruger-mini-14/hero.webp",
+      "alt": "A Ruger Mini-14 with a wooden stock, a flash hider on a long barrel, and a black 30-round magazine with a sling, lying on grey cloth.",
+      "caption": "A Ruger Mini-14 with a wooden stock, a flash hider and a 30 round magazine fitted.",
+      "width": 1600,
+      "height": 574,
+      "credit": {
+        "author": "Jan Hrdonka ( en:User:Hrd10 )",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mini-14-JH01.jpg",
+        "title": "File:Mini-14-JH01.jpg",
+        "licenseType": "public-domain"
+      }
+    },
+    {
+      "src": "images/guns/ruger-mini-14/mini-thirty.webp",
+      "alt": "A Ruger rifle with a wooden stock, a black receiver and a long barrel with a muzzle device, shown on a white background.",
+      "caption": "A Ruger Mini Thirty in 7.62×39mm, photographed on a white background.",
+      "width": 1200,
+      "height": 304,
+      "credit": {
+        "author": "U.S. Bureau of Alcohol, Tobacco, Firearms and Explosives",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ruger_Mini_Thirty.jpg",
+        "title": "File:Ruger Mini Thirty.jpg",
+        "licenseType": "public-domain"
+      }
+    },
+    {
+      "src": "images/guns/ruger-mini-14/gb-model.webp",
+      "alt": "A rifle with a wooden stock, a dark receiver, a sling and a magazine fitted, lying on a light towel, with a flash hider at the end of the barrel.",
+      "caption": "A Ruger Mini-14 GB, the government barrel model, with a wooden stock and a sling.",
+      "width": 1200,
+      "height": 414,
+      "credit": {
+        "author": "Jan Hrdonka",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mini14GB.jpg",
+        "title": "File:Mini14GB.jpg",
+        "licenseType": "public-domain"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-10",
+  "reviewStatus": "compiled",
+  "references": [
+    {
+      "key": "wp-ruger-mini-14",
+      "type": "wikipedia",
+      "title": "Ruger Mini-14",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1389522527",
+      "lang": "en",
+      "revision": "1389522527",
+      "accessed": "2026-12-10",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "ruger-mini14-5816",
+      "type": "manufacturer-spec",
+      "title": "Mini-14 Ranch Rifle, model 5816: specifications",
+      "publisher": "Sturm, Ruger & Co.",
+      "url": "https://ruger.com/products/mini14RanchRifle/specSheets/5816.html",
+      "lang": "en",
+      "accessed": "2026-12-10"
+    },
+    {
+      "key": "hogg-small-arms-20th-century",
+      "type": "book",
+      "title": "Military Small Arms of the 20th Century",
+      "publisher": "Krause Publications",
+      "lang": "en",
+      "accessed": "2026-12-10"
+    }
+  ]
+}

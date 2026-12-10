@@ -1,0 +1,148 @@
+{
+  "id": "mg-3-machine-gun",
+  "name": "MG 3",
+  "kind": "model",
+  "wikidataId": "Q842031",
+  "makerRef": "rheinmetall",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    {
+      "name": "Rheinmetall MG3",
+      "kind": "commercial"
+    }
+  ],
+  "lineage": {
+    "derivedFrom": "mg-42"
+  },
+  "type": "machine-gun",
+  "action": "self-loading",
+  "operatingSystem": "recoil-operated",
+  "designedIn": "germany",
+  "producedIn": [
+    "germany",
+    "italy",
+    "greece",
+    "iran",
+    "pakistan",
+    "spain",
+    "turkey",
+    "sudan"
+  ],
+  "introduced": 1959,
+  "fireModes": [
+    "automatic"
+  ],
+  "feedSystem": [
+    "belt"
+  ],
+  "roles": [
+    "general-purpose"
+  ],
+  "massEmpty": {
+    "value": 11.5,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-mg-3-machine-gun",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1389993703",
+    "sourceNote": "The gun's weight from the Wikipedia infobox, which cites a Bundeswehr manual for it that could not be read for this entry. The figure for the gun on its tripod is not used. It does not say whether a belt is fitted."
+  },
+  "length": {
+    "value": 1225,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-mg-3-machine-gun",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1389993703",
+    "sourceNote": "The overall length with the full stock, from the Wikipedia infobox, which gives no citation for it. The shorter figure without the stock is not used."
+  },
+  "barrelLength": {
+    "value": 565,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-mg-3-machine-gun",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1389993703",
+    "sourceNote": "From the Wikipedia infobox, which gives no citation for it."
+  },
+  "cyclicRate": {
+    "value": 1100,
+    "unit": "rpm",
+    "status": "estimated",
+    "source": "wp-mg-3-machine-gun",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1389993703",
+    "sourceNote": "Midpoint of the 1,000 to 1,200 rounds per minute for the standard-weight bolt, from the Wikipedia infobox, uncited there. The heavier bolt's 800 to 950 range is not used."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "7-62x51mm-nato",
+      "capacity": {
+        "value": 50,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-mg-3-machine-gun",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1389993703",
+        "sourceNote": "The 50-round non-disintegrating DM1 belt the Wikipedia infobox gives, uncited there. The gun has no magazine, so this is a belt count."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/mg-3-machine-gun/hero.webp",
+      "alt": "A grey machine gun with a long barrel and a metal belt of ammunition inserted in its feed tray, resting on a camouflage-patterned surface.",
+      "caption": "An MG3 of the German Army, with a non-disintegrating metal DM1 belt containing inert rounds inserted.",
+      "width": 1600,
+      "height": 1200,
+      "credit": {
+        "author": "KrisfromGermany",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:BundeswehrMG3.jpg",
+        "title": "File:BundeswehrMG3.jpg",
+        "licenseType": "public-domain"
+      }
+    },
+    {
+      "src": "images/guns/mg-3-machine-gun/engineers-2010.webp",
+      "alt": "Soldiers in camouflage behind green sandbags fire a machine gun across a grassy range.",
+      "caption": "Engineers of the 9th Engineer Battalion train on the MG3 with the German Army, in 2010.",
+      "width": 1024,
+      "height": 768,
+      "credit": {
+        "author": "US Army",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:9th_Engineer_Battalion_Training_on_the_MG3_with_the_German_Army,_2010.jpg",
+        "title": "File:9th Engineer Battalion Training on the MG3 with the German Army, 2010.jpg",
+        "licenseType": "public-domain"
+      }
+    },
+    {
+      "src": "images/guns/mg-3-machine-gun/ilu-2012.webp",
+      "alt": "A soldier lies behind a machine gun mounted on a tripod with an optical periscope sight on top, in a grassy field.",
+      "caption": "An MG3 in the stationary heavy machine gun role, on a stabilised tripod with an optical periscope sight, at the ILÜ 2012 exercise.",
+      "width": 1200,
+      "height": 794,
+      "credit": {
+        "author": "synaxonag",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:ILÜ_2012_-_MG3.jpg",
+        "title": "File:ILÜ 2012 - MG3.jpg",
+        "licenseType": "cc-by",
+        "licenseVersion": "2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-10",
+  "reviewStatus": "compiled",
+  "references": [
+    {
+      "key": "wp-mg-3-machine-gun",
+      "type": "wikipedia",
+      "title": "MG3 machine gun",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1389993703",
+      "lang": "en",
+      "revision": "1389993703",
+      "accessed": "2026-12-10",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

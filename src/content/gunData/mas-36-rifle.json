@@ -1,0 +1,124 @@
+{
+  "id": "mas-36-rifle",
+  "name": "MAS-36 rifle",
+  "kind": "model",
+  "wikidataId": "Q1451315",
+  "makerRef": "mas-saint-etienne",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    {
+      "name": "MAS Modèle 36",
+      "kind": "military",
+      "market": "FR"
+    }
+  ],
+  "lineage": {},
+  "type": "rifle",
+  "action": "bolt",
+  "operatingSystem": "manual",
+  "designedIn": "france",
+  "producedIn": [
+    "france"
+  ],
+  "introduced": 1936,
+  "productionYears": {
+    "start": 1937,
+    "end": 1952
+  },
+  "fireModes": [
+    "single-shot"
+  ],
+  "feedSystem": [
+    "fixed-box",
+    "stripper"
+  ],
+  "roles": [
+    "service-rifle"
+  ],
+  "massEmpty": {
+    "value": 3.72,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-mas-36-rifle",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1387414442",
+    "sourceNote": "The Wikipedia infobox gives 3.72 kg unloaded, with no citation for that figure."
+  },
+  "length": {
+    "value": 1020,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-mas-36-rifle",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1387414442",
+    "sourceNote": "The Wikipedia infobox gives an overall length of 1,020 mm, with no citation for that figure."
+  },
+  "barrelLength": {
+    "value": 575,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-mas-36-rifle",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1387414442",
+    "sourceNote": "The Wikipedia infobox gives a barrel length of 575 mm, with no citation for that figure."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "7-5x54mm-french",
+      "capacity": {
+        "value": 5,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-mas-36-rifle",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1387414442",
+        "sourceNote": "The Wikipedia infobox gives a five-round internal box magazine, loaded with five-round stripper clips, with no citation for that figure."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/mas-36-rifle/hero.webp",
+      "alt": "A bolt-action rifle with a wooden stock and a long wooden fore-end, shown diagonally against a white background.",
+      "caption": "A MAS-36 rifle, photographed as an object against a white background.",
+      "width": 1000,
+      "height": 1000,
+      "credit": {
+        "author": "joelogon / Joe Loong, cropped by user Nemo5576",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:MAS36_crop.jpg",
+        "title": "File:MAS36 crop.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+      }
+    },
+    {
+      "src": "images/guns/mas-36-rifle/polish-training-france.webp",
+      "alt": "Several soldiers in steel helmets sit in undergrowth with their rifles held across their knees, in a black-and-white photograph.",
+      "caption": "Polish infantry in training in France, with MAS 36 rifles, in a photograph from the Polish army's training in France before the Second World War.",
+      "width": 1200,
+      "height": 885,
+      "credit": {
+        "author": "Czesław Datka",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cwiczenia_piechoty_polskiej_we_Francji_-_zolnierze_z_karabinami_MAS_36_NAC_18-250-17.jpg",
+        "title": "File:Cwiczenia piechoty polskiej we Francji - zolnierze z karabinami MAS 36 NAC 18-250-17.jpg",
+        "licenseType": "public-domain"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-10",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-mas-36-rifle",
+      "type": "wikipedia",
+      "title": "MAS-36 rifle",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1387414442",
+      "lang": "en",
+      "revision": "1387414442",
+      "accessed": "2026-12-10",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "id": "pps-submachine-gun",
+  "name": "PPS submachine gun",
+  "kind": "model",
+  "wikidataId": "Q752943",
+  "makerRef": null,
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    {
+      "name": "PPS-43",
+      "kind": "military",
+      "market": "SU"
+    }
+  ],
+  "lineage": {},
+  "type": "submachine-gun",
+  "action": "self-loading",
+  "operatingSystem": "blowback-simple",
+  "designedIn": "soviet-union",
+  "producedIn": [
+    "soviet-union",
+    "poland",
+    "china"
+  ],
+  "introduced": 1942,
+  "productionYears": {
+    "start": 1942,
+    "end": null
+  },
+  "fireModes": [
+    "automatic"
+  ],
+  "feedSystem": [
+    "detachable-box"
+  ],
+  "roles": [
+    "personal-defence"
+  ],
+  "massEmpty": {
+    "value": 3.04,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-pps-submachine-gun",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1386281604",
+    "sourceNote": "The Wikipedia infobox gives 3.04 kg for the PPS-43 with no citation, and does not say whether a magazine is included."
+  },
+  "length": {
+    "value": 820,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-pps-submachine-gun",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1386281604",
+    "sourceNote": "The Wikipedia infobox gives 820 mm for the PPS-43 with the stock extended, with no citation for that figure."
+  },
+  "barrelLength": {
+    "value": 243,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-pps-submachine-gun",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1386281604",
+    "sourceNote": "The Wikipedia infobox gives a 243 mm barrel for the PPS-43, with no citation for that figure."
+  },
+  "cyclicRate": {
+    "value": 550,
+    "unit": "rpm",
+    "status": "estimated",
+    "source": "wp-pps-submachine-gun",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1386281604",
+    "sourceNote": "The midpoint of the 500 to 600 rounds per minute range that the Wikipedia infobox gives as the cyclic rate, with no citation for it."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "7-62x25mm-tokarev",
+      "capacity": {
+        "value": 35,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-pps-submachine-gun",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1386281604",
+        "sourceNote": "The Wikipedia infobox gives a 35-round detachable box magazine, with no citation for that figure."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [
+    {
+      "id": "pps-42",
+      "name": "PPS-42",
+      "summary": "The original 1942 version, with a longer barrel and a longer shoulder stock than the PPS-43, the production version that followed in 1943.",
+      "overrides": {
+        "massEmpty": {
+          "value": 2.95,
+          "unit": "kg",
+          "status": "estimated",
+          "source": "wp-pps-submachine-gun",
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1386281604",
+          "sourceNote": "The Wikipedia infobox gives 2.95 kg for the PPS-42, with no citation for that figure."
+        },
+        "length": {
+          "value": 907,
+          "unit": "mm",
+          "status": "estimated",
+          "source": "wp-pps-submachine-gun",
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1386281604",
+          "sourceNote": "The Wikipedia infobox gives 907 mm for the PPS-42 with the stock extended, with no citation for that figure."
+        },
+        "barrelLength": {
+          "value": 273,
+          "unit": "mm",
+          "status": "estimated",
+          "source": "wp-pps-submachine-gun",
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1386281604",
+          "sourceNote": "The Wikipedia infobox gives a 273 mm barrel for the PPS-42, with no citation for that figure."
+        }
+      }
+    }
+  ],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/pps-submachine-gun/hero.webp",
+      "alt": "A submachine gun with a metal receiver, a curved box magazine and a folding stock, shown from the right side against a white cloth.",
+      "caption": "A PPS-43 submachine gun, photographed from the right side.",
+      "width": 1500,
+      "height": 1565,
+      "credit": {
+        "author": "Armurerie-roussel",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:PPS-43_vue_droite.jpg",
+        "title": "File:PPS-43 vue droite.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    },
+    {
+      "src": "images/guns/pps-submachine-gun/finnish-in-use.webp",
+      "alt": "A black-and-white wartime photograph of two men in military caps, one of whom holds a submachine gun with a long box magazine across his chest.",
+      "caption": "A Finnish soldier with a PPS submachine gun in a wartime photograph. Finland is among the users the article lists.",
+      "width": 887,
+      "height": 1200,
+      "credit": {
+        "author": "T. Norjavirta",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Finnish_PPS.jpg",
+        "title": "File:Finnish PPS.jpg",
+        "licenseType": "public-domain"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-10",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-pps-submachine-gun",
+      "type": "wikipedia",
+      "title": "PPS submachine gun",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1386281604",
+      "lang": "en",
+      "revision": "1386281604",
+      "accessed": "2026-12-10",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

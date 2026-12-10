@@ -1,0 +1,139 @@
+{
+  "id": "5-6x57mm",
+  "name": "5.6×57mm",
+  "wikidataId": "Q4639688",
+  "aliases": [
+    { "name": "5,6 × 57", "kind": "commercial", "note": "The C.I.P. designation for the rimless round." }
+  ],
+  "designedBy": "RWS",
+  "introduced": 1964,
+  "standard": "cip",
+  "caseType": "rimless",
+  "caseShape": "bottleneck",
+  "bulletDiameter": {
+    "value": 5.7,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-5-6x57",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page5.pdf",
+    "sourceNote": "C.I.P. TDCC table 1 datasheet, field G1"
+  },
+  "caseLength": {
+    "value": 56.7,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-5-6x57",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page5.pdf",
+    "sourceNote": "C.I.P. TDCC table 1 datasheet, field L3"
+  },
+  "overallLength": {
+    "value": 69.0,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-5-6x57",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page5.pdf",
+    "sourceNote": "C.I.P. TDCC table 1 datasheet, field L6"
+  },
+  "rimDiameter": {
+    "value": 11.95,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-5-6x57",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page5.pdf",
+    "sourceNote": "C.I.P. TDCC table 1 datasheet, field R1"
+  },
+  "neckDiameter": {
+    "value": 7.1,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-5-6x57",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page5.pdf",
+    "sourceNote": "C.I.P. TDCC table 1 datasheet, field H2"
+  },
+  "baseDiameter": {
+    "value": 11.9,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-5-6x57",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page5.pdf",
+    "sourceNote": "C.I.P. TDCC table 1 datasheet, field P1"
+  },
+  "maxPressure": {
+    "value": 440.0,
+    "unit": "MPa",
+    "status": "verified",
+    "source": "cip-5-6x57",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page5.pdf",
+    "sourceNote": "C.I.P. TDCC table 1 datasheet, Pmax 4400 bar; 1 bar = 0.1 MPa exactly."
+  },
+  "pressureStandard": "cip",
+  "loads": [
+    {
+      "id": "rws-74gr-ks",
+      "name": "RWS KS 4,8 g cone point",
+      "manufacturer": "RWS",
+      "bulletMass": {
+        "value": 4.8,
+        "unit": "g",
+        "status": "verified",
+        "source": "rws-5-6x57-ks",
+        "sourceUrl": "https://rws-ammunition.com/en/products/centerfire-rifle-cartridges/rws-5-6x57-ks-4-8g",
+        "sourceNote": "4.8 g as printed on RWS's own product page (about 74 grains)"
+      },
+      "bulletType": "Kegelspitz KS cone point",
+      "velocityByBarrel": [
+        {
+          "barrelLength": {
+            "value": 600,
+            "unit": "mm",
+            "status": "verified",
+            "source": "rws-5-6x57-ks",
+            "sourceUrl": "https://rws-ammunition.com/en/products/centerfire-rifle-cartridges/rws-5-6x57-ks-4-8g",
+            "sourceNote": "barrel length as listed on RWS's own product page"
+          },
+          "velocity": {
+            "value": 1030,
+            "unit": "m/s",
+            "status": "verified",
+            "source": "rws-5-6x57-ks",
+            "sourceUrl": "https://rws-ammunition.com/en/products/centerfire-rifle-cartridges/rws-5-6x57-ks-4-8g",
+            "sourceNote": "V0 of 1030 m/s as printed on RWS's own product page, measured from the 600 mm barrel listed there"
+          }
+        }
+      ]
+    }
+  ],
+  "images": [],
+  "lastVerified": "2026-12-10",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-5-6x57mm",
+      "type": "wikipedia",
+      "title": "5.6×57mm",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1330965499",
+      "lang": "en",
+      "revision": "1330965499",
+      "accessed": "2026-12-10",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "cip-5-6x57",
+      "type": "standards-body",
+      "title": "C.I.P. TDCC datasheet: 5,6 x 57 (table 1)",
+      "publisher": "Commission Internationale Permanente pour l'Épreuve des Armes à Feu Portatives",
+      "url": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page5.pdf",
+      "revision": "2002-05-15",
+      "accessed": "2026-12-10"
+    },
+    {
+      "key": "rws-5-6x57-ks",
+      "type": "manufacturer-spec",
+      "title": "RWS 5,6x57 KS 4,8 g",
+      "publisher": "RWS",
+      "url": "https://rws-ammunition.com/en/products/centerfire-rifle-cartridges/rws-5-6x57-ks-4-8g",
+      "accessed": "2026-12-10"
+    }
+  ]
+}

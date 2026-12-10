@@ -1,0 +1,184 @@
+{
+  "id": "223-winchester-super-short-magnum",
+  "name": ".223 Winchester Super Short Magnum",
+  "wikidataId": "Q4027896",
+  "aliases": [
+    {
+      "name": ".223 WSSM",
+      "kind": "commercial",
+      "note": "The abbreviation the article uses."
+    },
+    {
+      "name": "223 Win. SS Mag.",
+      "kind": "commercial",
+      "note": "The C.I.P. designation."
+    },
+    {
+      "name": "5.56×42mm",
+      "kind": "metric",
+      "note": "The metric designation the article gives beside the imperial one."
+    }
+  ],
+  "designedBy": "Winchester and Browning Arms Company",
+  "introduced": 2003,
+  "standard": "cip",
+  "caseType": "rebated-rim",
+  "caseShape": "bottleneck",
+  "bulletDiameter": {
+    "value": 5.7,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-223-wssm",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page87.pdf",
+    "sourceNote": "Dimension G1."
+  },
+  "neckDiameter": {
+    "value": 6.91,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-223-wssm",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page87.pdf",
+    "sourceNote": "Dimension H2."
+  },
+  "baseDiameter": {
+    "value": 14.12,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-223-wssm",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page87.pdf",
+    "sourceNote": "Dimension P1."
+  },
+  "rimDiameter": {
+    "value": 13.59,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-223-wssm",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page87.pdf",
+    "sourceNote": "Dimension R1."
+  },
+  "caseLength": {
+    "value": 42.42,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-223-wssm",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page87.pdf",
+    "sourceNote": "Cartridge maximum, dimension L3."
+  },
+  "overallLength": {
+    "value": 59.94,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-223-wssm",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page87.pdf",
+    "sourceNote": "Cartridge maximum, dimension L6."
+  },
+  "maxPressure": {
+    "value": 440,
+    "unit": "MPa",
+    "status": "verified",
+    "source": "cip-223-wssm",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page87.pdf",
+    "sourceNote": "Pmax 4400 bar."
+  },
+  "pressureStandard": "cip",
+  "loads": [
+    {
+      "id": "hornady-55gr-v-max-superformance-varmint",
+      "name": "Hornady 55 gr V-MAX Superformance Varmint",
+      "manufacturer": "Hornady",
+      "bulletType": "V-MAX",
+      "bulletMass": {
+        "value": 3.6,
+        "unit": "g",
+        "status": "verified",
+        "source": "hornady-223-wssm-55-v-max",
+        "sourceUrl": "https://www.hornady.com/ammunition/rifle/223-wssm-55-gr-v-max",
+        "sourceNote": "55 grains as the product heading gives it, converted."
+      },
+      "velocityByBarrel": [
+        {
+          "barrelLength": {
+            "value": 609.6,
+            "unit": "mm",
+            "status": "verified",
+            "source": "hornady-223-wssm-55-v-max",
+            "sourceUrl": "https://www.hornady.com/ammunition/rifle/223-wssm-55-gr-v-max",
+            "sourceNote": "The 24-inch test barrel the page states, converted."
+          },
+          "velocity": {
+            "value": 1173.5,
+            "unit": "m/s",
+            "status": "verified",
+            "source": "hornady-223-wssm-55-v-max",
+            "sourceUrl": "https://www.hornady.com/ammunition/rifle/223-wssm-55-gr-v-max",
+            "sourceNote": "3,850 ft/s as published, converted."
+          }
+        }
+      ]
+    }
+  ],
+  "images": [
+    {
+      "src": "images/cartridges/223-winchester-super-short-magnum/hero.webp",
+      "alt": "A brass rifle cartridge with a copper bullet lying on a grey surface at the left, beside its fired case lying on its side at the right",
+      "caption": "A .223 WSSM cartridge loaded with a 75-grain Hornady A-Max bullet, beside a fired case.",
+      "width": 456,
+      "height": 631,
+      "credit": {
+        "author": "Arthurrh",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:223_WSSM_Hdy_75.jpg",
+        "title": "File:223 WSSM Hdy 75.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "src": "images/cartridges/223-winchester-super-short-magnum/family.webp",
+      "alt": "Three rifle cartridges standing side by side against a pale background, each with a pointed bullet and a coloured tip",
+      "caption": "Three Winchester Super Short Magnum rounds, which the file names from left as .223, .243 and .25 WSSM.",
+      "width": 711,
+      "height": 1200,
+      "credit": {
+        "author": "Dt3ft",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:WSSM_family_only.png",
+        "title": "File:WSSM family only.png",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-10",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-223-wssm",
+      "type": "wikipedia",
+      "title": ".223 Winchester Super Short Magnum",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1388064946",
+      "lang": "en",
+      "revision": "1388064946",
+      "accessed": "2026-12-10",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "cip-223-wssm",
+      "type": "standards-body",
+      "title": "C.I.P. TDCC datasheet: 223 Win. SS Mag.",
+      "publisher": "Commission Internationale Permanente pour l'Épreuve des Armes à Feu Portatives",
+      "url": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page87.pdf",
+      "revision": "2008-09-23",
+      "accessed": "2026-12-10"
+    },
+    {
+      "key": "hornady-223-wssm-55-v-max",
+      "type": "manufacturer-spec",
+      "title": "223 WSSM 55 gr V-MAX Superformance Varmint",
+      "publisher": "Hornady",
+      "url": "https://www.hornady.com/ammunition/rifle/223-wssm-55-gr-v-max",
+      "accessed": "2026-12-10"
+    }
+  ]
+}

@@ -1,0 +1,270 @@
+{
+  "id": "beretta-arx160",
+  "name": "Beretta ARX160",
+  "kind": "model",
+  "wikidataId": "Q180783",
+  "makerRef": "beretta",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [],
+  "lineage": {},
+  "type": "rifle",
+  "action": "self-loading",
+  "operatingSystem": "gas-short-stroke",
+  "designedIn": "italy",
+  "producedIn": [
+    "italy"
+  ],
+  "introduced": 2008,
+  "fireModes": [
+    "semi",
+    "automatic"
+  ],
+  "feedSystem": [
+    "detachable-box",
+    "drum"
+  ],
+  "roles": [
+    "assault-rifle",
+    "service-rifle"
+  ],
+  "massEmpty": {
+    "value": 3.1,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-beretta-arx160",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388908111",
+    "sourceNote": "From the Wikipedia infobox, which gives 3.1 kg empty for the 406 mm barrel. The maker's sheet for the 14 inch model gives a different basis, so see that variant."
+  },
+  "length": {
+    "value": 914,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-beretta-arx160",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388908111",
+    "sourceNote": "From the Wikipedia infobox, for the 406 mm barrel with the stock extended. The infobox gives shorter figures for the stock collapsed and folded."
+  },
+  "barrelLength": {
+    "value": 406,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-beretta-arx160",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388908111",
+    "sourceNote": "From the Wikipedia infobox, which gives 406 mm as the part length of the standard 16 inch barrel."
+  },
+  "width": {
+    "value": 80,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-beretta-arx160",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388908111",
+    "sourceNote": "From the Wikipedia infobox, which gives 80 mm with the stock extended and no citation."
+  },
+  "cyclicRate": {
+    "value": 700,
+    "unit": "rpm",
+    "status": "estimated",
+    "source": "wp-beretta-arx160",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388908111",
+    "sourceNote": "From the Wikipedia infobox, which gives 700 rounds per minute without a citation."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "5-56x45mm-nato",
+      "capacity": {
+        "value": 30,
+        "unit": "",
+        "status": "verified",
+        "source": "bdt-arx160-14-sheet",
+        "sourceUrl": "https://www.berettadefense.com/wp-content/uploads/2022/03/387409831-arx160-14_bdt_en.pdf",
+        "sourceNote": "The maker's sheet for the 14 inch 5.56mm model gives a 30 round magazine. The article gives the same 30 round STANAG magazine for this configuration."
+      },
+      "primary": true
+    },
+    {
+      "cartridgeRef": "7-62x39mm",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "The article names AK and AKM magazines for this configuration and gives no capacity for it."
+      },
+      "primary": false
+    }
+  ],
+  "variants": [
+    {
+      "id": "arx160-14",
+      "name": "ARX160 14 in",
+      "summary": "The 14 inch configuration of the 5.56×45mm rifle, catalogued by the maker as model 39C18. It has a 350 mm barrel and a folding, telescopic stock with four positions.",
+      "overrides": {
+        "massEmpty": {
+          "value": 3.4,
+          "unit": "kg",
+          "status": "verified",
+          "source": "bdt-arx160-14-sheet",
+          "sourceUrl": "https://www.berettadefense.com/wp-content/uploads/2022/03/387409831-arx160-14_bdt_en.pdf",
+          "sourceNote": "The maker's sheet gives the weight unloaded with an empty magazine fitted, as 3400 g. It is the sheet's own basis, which differs from the infobox's."
+        },
+        "length": {
+          "value": 673,
+          "unit": "mm",
+          "status": "estimated",
+          "source": "bdt-arx160-14-sheet",
+          "sourceUrl": "https://www.berettadefense.com/wp-content/uploads/2022/03/387409831-arx160-14_bdt_en.pdf",
+          "sourceNote": "The maker's sheet gives a length range of 560 to 786 mm across the stock positions. The midpoint of that range is recorded here, and the range is not a single measured length."
+        },
+        "barrelLength": {
+          "value": 350,
+          "unit": "mm",
+          "status": "verified",
+          "source": "bdt-arx160-14-sheet",
+          "sourceUrl": "https://www.berettadefense.com/wp-content/uploads/2022/03/387409831-arx160-14_bdt_en.pdf",
+          "sourceNote": "The maker's sheet for the 14 inch model, which gives the barrel as 350 mm and 14 inches."
+        },
+        "width": {
+          "value": 80,
+          "unit": "mm",
+          "status": "verified",
+          "source": "bdt-arx160-14-sheet",
+          "sourceUrl": "https://www.berettadefense.com/wp-content/uploads/2022/03/387409831-arx160-14_bdt_en.pdf",
+          "sourceNote": "The maker's sheet for the 14 inch model, which gives 80 mm and 3.15 inches."
+        },
+        "height": {
+          "value": 255,
+          "unit": "mm",
+          "status": "verified",
+          "source": "bdt-arx160-14-sheet",
+          "sourceUrl": "https://www.berettadefense.com/wp-content/uploads/2022/03/387409831-arx160-14_bdt_en.pdf",
+          "sourceNote": "The maker's sheet for the 14 inch model, which gives 255 mm and 10.04 inches."
+        },
+        "sightRadius": {
+          "value": 365,
+          "unit": "mm",
+          "status": "verified",
+          "source": "bdt-arx160-14-sheet",
+          "sourceUrl": "https://www.berettadefense.com/wp-content/uploads/2022/03/387409831-arx160-14_bdt_en.pdf",
+          "sourceNote": "The maker's sheet for the 14 inch model, which gives 365 mm and 14.37 inches."
+        }
+      }
+    },
+    {
+      "id": "arx160-sf",
+      "name": "ARX160 SF (A2)",
+      "summary": "The special forces version, also called the A2, with a shorter buttstock, an extended Picatinny rail under the handguard and a 12 inch barrel. Italian special forces developed it and later adopted it.",
+      "overrides": {
+        "massEmpty": {
+          "value": 3,
+          "unit": "kg",
+          "status": "estimated",
+          "source": "wp-beretta-arx160",
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388908111",
+          "sourceNote": "From the Wikipedia infobox, which gives 3.0 kg empty for the 304 mm barrel. The infobox pairs this figure with the 12 inch barrel."
+        },
+        "length": {
+          "value": 813,
+          "unit": "mm",
+          "status": "estimated",
+          "source": "wp-beretta-arx160",
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388908111",
+          "sourceNote": "From the Wikipedia infobox, which gives 813 mm with the stock extended for the 304 mm barrel."
+        },
+        "barrelLength": {
+          "value": 305,
+          "unit": "mm",
+          "status": "estimated",
+          "source": "wp-beretta-arx160",
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388908111",
+          "sourceNote": "From the Wikipedia infobox, which gives 305 mm as the part length of the special forces model. The 12 inch barrel is 305 mm."
+        }
+      }
+    },
+    {
+      "id": "arx160-a3",
+      "name": "ARX160 A3",
+      "summary": "The later A3 version, with a redesigned handguard and pistol grip and a bayonet lug moved under the barrel. The article describes it as offered with 11, 14 and 16 inch barrels.",
+      "overrides": {}
+    },
+    {
+      "id": "arx100",
+      "name": "ARX100",
+      "summary": "A semi-automatic only version intended for the civilian market, with a 16 inch barrel and no bayonet lug.",
+      "overrides": {
+        "fireModes": [
+          "semi"
+        ]
+      }
+    }
+  ],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/beretta-arx160/hero.webp",
+      "alt": "A tan-coloured ARX160 with a folding telescopic stock and a black magazine, shown on a pale display wall beside an exhibition card.",
+      "caption": "An ARX160 A2 with a 12 inch barrel, in a tan finish, on display at Interpolitex 2012. The exhibition card gives it as the 5.56 model.",
+      "width": 1600,
+      "height": 1031,
+      "credit": {
+        "author": "Vitaly V. Kuzmin",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Beretta_ARX-160,_Interpolitex_2012.jpg",
+        "title": "File:Beretta ARX-160, Interpolitex 2012.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "src": "images/guns/beretta-arx160/in-service.webp",
+      "alt": "An Italian soldier in a camouflage helmet with a dark plume, aiming a rifle with a clip-on thermal or optical sight from behind a concrete wall.",
+      "caption": "An Italian infantry soldier aims an ARX160 from a window during urban combat training at Saber Strike 24.",
+      "width": 1200,
+      "height": 800,
+      "credit": {
+        "author": "Spc. Andrew Clark",
+        "sourceUrl": "https://www.dvidshub.net/image/8343637/saber-strike-24",
+        "title": "Saber Strike 24",
+        "licenseType": "public-domain",
+        "licenseNote": "Work of the United States Government, uncopyrighted under 17 U.S.C. §105: photographed for the Army (22nd Mobile Public Affairs Detachment), VIRIN 240415-A-TQ927-1084. DVIDS states no separate licence per asset."
+      }
+    },
+    {
+      "src": "images/guns/beretta-arx160/a3-handguard.webp",
+      "alt": "A black ARX160 A3 with a folding stock, a Picatinny rail along the handguard and a black magazine, lying on a grey cloth beside an exhibition card.",
+      "caption": "An ARX160 A3 in 5.56×45mm NATO, with an extended Picatinny rail accessory on the lower handguard rail, shown at Interpolitex 2013.",
+      "width": 1200,
+      "height": 449,
+      "credit": {
+        "author": "Vitaly V. Kuzmin",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Interpolitex_2013_(536-10).jpg",
+        "title": "File:Interpolitex 2013 (536-10).jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-10",
+  "reviewStatus": "compiled",
+  "references": [
+    {
+      "key": "wp-beretta-arx160",
+      "type": "wikipedia",
+      "title": "Beretta ARX160",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1388908111",
+      "lang": "en",
+      "revision": "1388908111",
+      "accessed": "2026-12-10",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "bdt-arx160-14-sheet",
+      "type": "manufacturer-spec",
+      "title": "ARX 160, 14 inch (39C18) product sheet",
+      "publisher": "Beretta Defense Technologies",
+      "url": "https://www.berettadefense.com/wp-content/uploads/2022/03/387409831-arx160-14_bdt_en.pdf",
+      "lang": "en",
+      "accessed": "2026-12-10"
+    }
+  ]
+}

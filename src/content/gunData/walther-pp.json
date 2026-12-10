@@ -1,0 +1,170 @@
+{
+  "id": "walther-pp",
+  "name": "Walther PP",
+  "kind": "model",
+  "wikidataId": "Q311237",
+  "makerRef": "carl-walther",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [],
+  "lineage": {},
+  "type": "pistol",
+  "action": "self-loading",
+  "operatingSystem": "blowback-simple",
+  "designedIn": "germany",
+  "producedIn": [
+    "germany"
+  ],
+  "introduced": 1929,
+  "fireModes": [
+    "semi"
+  ],
+  "feedSystem": [
+    "detachable-box"
+  ],
+  "roles": [
+    "duty-sidearm",
+    "law-enforcement"
+  ],
+  "length": {
+    "value": 170,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-walther-pp",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1383802759",
+    "sourceNote": "From the Wikipedia infobox, which gives no citation for it."
+  },
+  "width": {
+    "value": 30,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-walther-pp",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1383802759",
+    "sourceNote": "From the Wikipedia infobox, which gives no citation for it."
+  },
+  "height": {
+    "value": 109,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-walther-pp",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1383802759",
+    "sourceNote": "From the Wikipedia infobox, which gives no citation for it."
+  },
+  "barrelLength": {
+    "value": 98,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-walther-pp",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1383802759",
+    "sourceNote": "From the Wikipedia infobox, which gives it as the part length."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "32-acp",
+      "capacity": {
+        "value": 8,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-walther-pp",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1383802759",
+        "sourceNote": "From the Wikipedia infobox, which gives an 8 round magazine for .32 ACP, without a citation."
+      },
+      "primary": true
+    },
+    {
+      "cartridgeRef": "380-acp",
+      "capacity": {
+        "value": 7,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-walther-pp",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1383802759",
+        "sourceNote": "From the Wikipedia infobox, which gives a 7 round magazine for .380 ACP, without a citation."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "22-long-rifle",
+      "capacity": {
+        "value": 10,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-walther-pp",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1383802759",
+        "sourceNote": "From the Wikipedia infobox, which gives a 10 round magazine for .22 LR, without a citation."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "25-acp",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "The sources name the .25 ACP chambering without giving a magazine capacity for it."
+      },
+      "primary": false
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/walther-pp/hero.webp",
+      "alt": "A black Walther PP pistol with a checkered grip bearing the Walther logo, shown in right-side view on a white background, with a red-dot front sight.",
+      "caption": "A Walther PP in 7.65mm, marked Waffenfabrik Walther, Zella-Mehlis, on a white background.",
+      "width": 1600,
+      "height": 1048,
+      "credit": {
+        "author": "Askild Antonsen",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Walther_PP_(6971798197).jpg",
+        "title": "File:Walther PP (6971798197).jpg",
+        "licenseType": "cc-by",
+        "licenseVersion": "2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+      }
+    },
+    {
+      "src": "images/guns/walther-pp/tula-museum.webp",
+      "alt": "A black Walther PP lying on a red cloth beside a printed card, with its magazine extending from the grip.",
+      "caption": "A Walther PP on display at the Tula State Museum of Weapons, beside a Russian exhibition card.",
+      "width": 1200,
+      "height": 800,
+      "credit": {
+        "author": "Vitaly V. Kuzmin",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Walther_PP_at_Tula_State_Museum_of_Weapons.jpg",
+        "title": "File:Walther PP at Tula State Museum of Weapons.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "src": "images/guns/walther-pp/manual-drawing.webp",
+      "alt": "A printed exploded-view drawing of a pistol's parts, numbered in black and white, with three magazines and a set of grips shown beside the frame.",
+      "caption": "An exploded parts drawing from the PP operating manual, titled for the 7.65mm, 9mm and .22 LR versions.",
+      "width": 1200,
+      "height": 845,
+      "credit": {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Drawing_with_parts_of_Walther_PP_semi-automatic_pistol_from_user_manual.jpg",
+        "title": "File:Drawing with parts of Walther PP semi-automatic pistol from user manual.jpg",
+        "licenseType": "public-domain"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-10",
+  "reviewStatus": "compiled",
+  "references": [
+    {
+      "key": "wp-walther-pp",
+      "type": "wikipedia",
+      "title": "Walther PP",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1383802759",
+      "lang": "en",
+      "revision": "1383802759",
+      "accessed": "2026-12-10",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

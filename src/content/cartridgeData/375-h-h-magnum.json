@@ -1,0 +1,182 @@
+{
+  "id": "375-h-h-magnum",
+  "name": ".375 H&H Magnum",
+  "wikidataId": "Q158761",
+  "aliases": [
+    {
+      "name": "375 H&H Magnum",
+      "kind": "commercial",
+      "note": "The designation without the leading decimal point."
+    },
+    {
+      "name": "375 H&H Mag.",
+      "kind": "commercial",
+      "note": "The C.I.P. designation."
+    }
+  ],
+  "designedBy": "Holland & Holland",
+  "introduced": 1912,
+  "standard": "cip",
+  "caseType": "belted",
+  "caseShape": "bottleneck",
+  "bulletDiameter": {
+    "value": 9.55,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-375-h-h-mag",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-iii/tabiiical-en-page27.pdf",
+    "sourceNote": "Dimension G1."
+  },
+  "neckDiameter": {
+    "value": 10.21,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-375-h-h-mag",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-iii/tabiiical-en-page27.pdf",
+    "sourceNote": "Dimension H2."
+  },
+  "baseDiameter": {
+    "value": 13.03,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-375-h-h-mag",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-iii/tabiiical-en-page27.pdf",
+    "sourceNote": "Dimension P1."
+  },
+  "rimDiameter": {
+    "value": 13.51,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-375-h-h-mag",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-iii/tabiiical-en-page27.pdf",
+    "sourceNote": "Dimension R1."
+  },
+  "caseLength": {
+    "value": 72.39,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-375-h-h-mag",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-iii/tabiiical-en-page27.pdf",
+    "sourceNote": "Cartridge maximum, dimension L3."
+  },
+  "overallLength": {
+    "value": 91.44,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-375-h-h-mag",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-iii/tabiiical-en-page27.pdf",
+    "sourceNote": "Cartridge maximum, dimension L6."
+  },
+  "maxPressure": {
+    "value": 430,
+    "unit": "MPa",
+    "status": "verified",
+    "source": "cip-375-h-h-mag",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-iii/tabiiical-en-page27.pdf",
+    "sourceNote": "Pmax 4300 bar."
+  },
+  "pressureStandard": "cip",
+  "loads": [
+    {
+      "id": "norma-oryx-300gr",
+      "name": "Norma Oryx 300 gr",
+      "manufacturer": "Norma",
+      "bulletType": "Oryx",
+      "bulletMass": {
+        "value": 19.4,
+        "unit": "g",
+        "status": "verified",
+        "source": "norma-oryx-375-hh-300",
+        "sourceUrl": "https://www.norma-ammunition.com/products/hunting/norma-oryx/norma-oryx-375-holland-and-holland-magnum-300gr---20195202",
+        "sourceNote": "Published as 300 gr, converted."
+      },
+      "bcG1": {
+        "value": 0.32,
+        "unit": "",
+        "status": "verified",
+        "source": "norma-oryx-375-hh-300",
+        "sourceUrl": "https://www.norma-ammunition.com/products/hunting/norma-oryx/norma-oryx-375-holland-and-holland-magnum-300gr---20195202"
+      },
+      "velocityByBarrel": [
+        {
+          "barrelLength": {
+            "value": 660,
+            "unit": "mm",
+            "status": "verified",
+            "source": "norma-oryx-375-hh-300",
+            "sourceUrl": "https://www.norma-ammunition.com/products/hunting/norma-oryx/norma-oryx-375-holland-and-holland-magnum-300gr---20195202",
+            "sourceNote": "The 26-inch barrel the manufacturer's data is zeroed with, converted."
+          },
+          "velocity": {
+            "value": 780,
+            "unit": "m/s",
+            "status": "verified",
+            "source": "norma-oryx-375-hh-300",
+            "sourceUrl": "https://www.norma-ammunition.com/products/hunting/norma-oryx/norma-oryx-375-holland-and-holland-magnum-300gr---20195202",
+            "sourceNote": "2,559 ft/s as published by the manufacturer."
+          }
+        }
+      ]
+    }
+  ],
+  "images": [
+    {
+      "src": "images/cartridges/375-h-h-magnum/hero.webp",
+      "alt": "Two .375 H&H cartridges standing upright side by side on a dark surface, the left with a round-nosed bullet and the right with a pointed bullet, with a five-rouble coin at the right for scale",
+      "caption": "Two .375 H&H cartridges with different bullet profiles, beside a coin for scale.",
+      "width": 1200,
+      "height": 1600,
+      "credit": {
+        "author": "Lord Mountbatten",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:.375_H&H_with_FMG_and_ID_Bullets.jpg",
+        "title": "File:.375 H&H with FMG and ID Bullets.jpg",
+        "licenseType": "public-domain"
+      }
+    },
+    {
+      "src": "images/cartridges/375-h-h-magnum/rifle.webp",
+      "alt": "A rifle with a telescope sight lying on a checked blanket, beside a leather cartridge carrier holding a row of brass-cased rifle cartridges",
+      "caption": "A rifle the file identifies as a Blaser R93 in .375 H&H, shown with a cartridge carrier of the same calibre.",
+      "width": 1200,
+      "height": 900,
+      "credit": {
+        "author": "Lord Mountbatten",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blaser_R-93_rifle_and_.375_cartridges.jpg",
+        "title": "File:Blaser R-93 rifle and .375 cartridges.jpg",
+        "licenseType": "public-domain"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-10",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-375-h-h-magnum",
+      "type": "wikipedia",
+      "title": ".375 H&H Magnum",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1373359791",
+      "lang": "en",
+      "revision": "1373359791",
+      "accessed": "2026-12-10",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "cip-375-h-h-mag",
+      "type": "standards-body",
+      "title": "C.I.P. TDCC datasheet: 375 H&H Mag.",
+      "publisher": "Commission Internationale Permanente pour l'Épreuve des Armes à Feu Portatives",
+      "url": "https://bobp.cip-bobp.org/uploads/tdcc/tab-iii/tabiiical-en-page27.pdf",
+      "revision": "2002-05-15",
+      "accessed": "2026-12-10"
+    },
+    {
+      "key": "norma-oryx-375-hh-300",
+      "type": "manufacturer-spec",
+      "title": "Norma Oryx .375 Holland & Holland Magnum 300 gr",
+      "publisher": "Norma",
+      "url": "https://www.norma-ammunition.com/products/hunting/norma-oryx/norma-oryx-375-holland-and-holland-magnum-300gr---20195202",
+      "accessed": "2026-12-10"
+    }
+  ]
+}

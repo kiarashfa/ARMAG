@@ -1,0 +1,205 @@
+{
+  "id": "280-remington",
+  "name": ".280 Remington",
+  "wikidataId": "Q158714",
+  "aliases": [
+    {
+      "name": "280 Remington",
+      "kind": "commercial",
+      "note": "The designation without the leading decimal point."
+    },
+    {
+      "name": "7mm-06 Remington",
+      "kind": "commercial",
+      "note": "A name the maker used for a period in the late 1970s."
+    },
+    {
+      "name": "7 mm Express Remington",
+      "kind": "commercial",
+      "note": "A name the maker used for a period in the late 1970s."
+    }
+  ],
+  "designedBy": "Remington",
+  "introduced": 1957,
+  "standard": "cip",
+  "caseType": "rimless",
+  "caseShape": "bottleneck",
+  "bulletDiameter": {
+    "value": 7.23,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-280-rem",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page103.pdf",
+    "sourceNote": "Dimension G1."
+  },
+  "neckDiameter": {
+    "value": 8,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-280-rem",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page103.pdf",
+    "sourceNote": "Dimension H2."
+  },
+  "baseDiameter": {
+    "value": 11.97,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-280-rem",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page103.pdf",
+    "sourceNote": "Dimension P1."
+  },
+  "rimDiameter": {
+    "value": 12.01,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-280-rem",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page103.pdf",
+    "sourceNote": "Dimension R1."
+  },
+  "caseLength": {
+    "value": 64.52,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-280-rem",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page103.pdf",
+    "sourceNote": "Cartridge maximum, dimension L3."
+  },
+  "overallLength": {
+    "value": 84.58,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-280-rem",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page103.pdf",
+    "sourceNote": "Cartridge maximum, dimension L6."
+  },
+  "maxPressure": {
+    "value": 405,
+    "unit": "MPa",
+    "status": "verified",
+    "source": "cip-280-rem",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page103.pdf",
+    "sourceNote": "Pmax 4050 bar."
+  },
+  "pressureStandard": "cip",
+  "loads": [
+    {
+      "id": "nosler-140gr-expansion-tip",
+      "name": "Nosler 140 gr Expansion Tip",
+      "manufacturer": "Nosler",
+      "bulletType": "Expansion Tip",
+      "bulletMass": {
+        "value": 9.1,
+        "unit": "g",
+        "status": "verified",
+        "source": "nosler-280-rem-140-expansion-tip",
+        "sourceUrl": "https://www.nosler.com/280-remington-140gr-expansion-tip-ammunition.html",
+        "sourceNote": "140 grains as the manufacturer's listing gives it, converted."
+      },
+      "velocityByBarrel": [
+        {
+          "barrelLength": {
+            "value": 609.6,
+            "unit": "mm",
+            "status": "verified",
+            "source": "nosler-280-rem-140-expansion-tip",
+            "sourceUrl": "https://www.nosler.com/280-remington-140gr-expansion-tip-ammunition.html",
+            "sourceNote": "The 24-inch test barrel the manufacturer's specification table states, converted."
+          },
+          "velocity": {
+            "value": 891.5,
+            "unit": "m/s",
+            "status": "verified",
+            "source": "nosler-280-rem-140-expansion-tip",
+            "sourceUrl": "https://www.nosler.com/280-remington-140gr-expansion-tip-ammunition.html",
+            "sourceNote": "2,925 ft/s as published, converted."
+          }
+        }
+      ]
+    },
+    {
+      "id": "remington-140gr-core-lokt-psp",
+      "name": "Remington Core-Lokt 140 gr Pointed Soft Point",
+      "manufacturer": "Remington",
+      "bulletType": "Pointed Soft Point Core-Lokt",
+      "bulletMass": {
+        "value": 9.1,
+        "unit": "g",
+        "status": "verified",
+        "source": "remington-280-core-lokt-140",
+        "sourceUrl": "https://www.remington.com/rifle/core-lokt/29-28313.html",
+        "sourceNote": "140 grains as the manufacturer's listing gives it, converted."
+      },
+      "velocityByBarrel": []
+    }
+  ],
+  "images": [
+    {
+      "src": "images/cartridges/280-remington/hero.webp",
+      "alt": "A single brass rifle cartridge standing upright on a pale background with a pointed bullet, beside its fired case lying on its side at the right",
+      "caption": "A .280 Remington cartridge beside a fired case.",
+      "width": 506,
+      "height": 504,
+      "credit": {
+        "author": "Ryan D. Larson",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:280_Remington.JPG",
+        "title": "File:280 Remington.JPG",
+        "licenseType": "public-domain"
+      }
+    },
+    {
+      "src": "images/cartridges/280-remington/rifle-detail.webp",
+      "alt": "The receiver and wooden fore-end of a semi-automatic rifle lying on a wooden floor, with Remington and Model 742 marked on the receiver",
+      "caption": "The receiver of a Remington Model 742 rifle, which the file identifies as chambered for .280 Remington.",
+      "width": 1200,
+      "height": 476,
+      "credit": {
+        "author": "Cjp24",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Remington_Model_742,_caliber_.280_Remington_(detail).jpg",
+        "title": "File:Remington Model 742, caliber .280 Remington (detail).jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-10",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-280-remington",
+      "type": "wikipedia",
+      "title": ".280 Remington",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1384008216",
+      "lang": "en",
+      "revision": "1384008216",
+      "accessed": "2026-12-10",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "cip-280-rem",
+      "type": "standards-body",
+      "title": "C.I.P. TDCC datasheet: 280 Rem.",
+      "publisher": "Commission Internationale Permanente pour l'Épreuve des Armes à Feu Portatives",
+      "url": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page103.pdf",
+      "revision": "2002-05-15",
+      "accessed": "2026-12-10"
+    },
+    {
+      "key": "nosler-280-rem-140-expansion-tip",
+      "type": "manufacturer-spec",
+      "title": "280 Remington 140 gr Expansion Tip ammunition",
+      "publisher": "Nosler",
+      "url": "https://www.nosler.com/280-remington-140gr-expansion-tip-ammunition.html",
+      "accessed": "2026-12-10"
+    },
+    {
+      "key": "remington-280-core-lokt-140",
+      "type": "manufacturer-spec",
+      "title": "Core-Lokt .280 Rem 140 gr Pointed Soft Point",
+      "publisher": "Remington",
+      "url": "https://www.remington.com/rifle/core-lokt/29-28313.html",
+      "accessed": "2026-12-10"
+    }
+  ]
+}

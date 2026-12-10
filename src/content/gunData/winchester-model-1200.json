@@ -1,0 +1,152 @@
+{
+  "id": "winchester-model-1200",
+  "name": "Winchester Model 1200",
+  "kind": "model",
+  "wikidataId": "Q1124374",
+  "makerRef": "winchester-repeating-arms",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [],
+  "lineage": {},
+  "type": "shotgun",
+  "action": "pump",
+  "operatingSystem": "manual",
+  "designedIn": "united-states",
+  "producedIn": [
+    "united-states"
+  ],
+  "introduced": 1964,
+  "productionYears": {
+    "start": 1964,
+    "end": 2006
+  },
+  "fireModes": [
+    "single-shot"
+  ],
+  "feedSystem": [
+    "tube"
+  ],
+  "roles": [
+    "law-enforcement",
+    "personal-defence"
+  ],
+  "barrelLength": {
+    "value": null,
+    "unit": "mm",
+    "status": "placeholder",
+    "sourceNote": "The published barrel lengths run from 18 inches (460 mm) to 30 inches (760 mm) in 2-inch steps, with no single barrel recorded."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "12-gauge",
+      "capacity": {
+        "value": 4,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-winchester-model-1200",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1378916709",
+        "sourceNote": "The Wikipedia article gives a tube capacity of four rounds, which a wooden insert limits to two in the original configuration, with no citation for the figure."
+      },
+      "primary": true
+    },
+    {
+      "cartridgeRef": "16-gauge",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "No source read for this entry gives the magazine capacity for the 16-gauge version."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "20-gauge",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "No source read for this entry gives the magazine capacity for the 20-gauge version."
+      },
+      "primary": false
+    }
+  ],
+  "variants": [
+    {
+      "id": "defender",
+      "name": "Defender",
+      "summary": "A version with an extended tube magazine that holds seven 2¾-inch shells, on an 18-inch barrel.",
+      "overrides": {
+        "barrelLength": {
+          "value": 457.2,
+          "unit": "mm",
+          "status": "estimated",
+          "source": "wp-winchester-model-1200",
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1378916709",
+          "sourceNote": "The Wikipedia article gives an 18-inch barrel for the Defender, with no citation for the figure."
+        },
+        "chamberings": [
+          {
+            "cartridgeRef": "12-gauge",
+            "capacity": {
+              "value": 7,
+              "unit": "",
+              "status": "estimated",
+              "source": "wp-winchester-model-1200",
+              "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1378916709",
+              "sourceNote": "The Wikipedia article gives an extended magazine capable of holding seven 2¾-inch shells, with no citation for the figure."
+            },
+            "primary": true
+          }
+        ]
+      }
+    }
+  ],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/winchester-model-1200/hero.webp",
+      "alt": "A pump-action shotgun with a wooden stock and fore-end, shown in a plain view on a light ground.",
+      "caption": "A Winchester Model 1200 shotgun in a close view of its stock and receiver.",
+      "width": 800,
+      "height": 600,
+      "credit": {
+        "author": "Shotgun",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Winchester1200Def-1.jpg",
+        "title": "File:Winchester1200Def-1.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    },
+    {
+      "src": "images/guns/winchester-model-1200/defender-extended-tube.webp",
+      "alt": "A pump-action shotgun with a dark finish and a long tube magazine beneath the barrel, lying on a light cloth.",
+      "caption": "A Winchester Model 1200 Defender, with its extended tube magazine beneath the barrel.",
+      "width": 800,
+      "height": 600,
+      "credit": {
+        "author": "Shotgun",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Winchester1200Def-2.jpg",
+        "title": "File:Winchester1200Def-2.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-10",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-winchester-model-1200",
+      "type": "wikipedia",
+      "title": "Winchester Model 1200",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1378916709",
+      "lang": "en",
+      "revision": "1378916709",
+      "accessed": "2026-12-10",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

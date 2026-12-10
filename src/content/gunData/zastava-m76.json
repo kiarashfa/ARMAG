@@ -1,0 +1,149 @@
+{
+  "id": "zastava-m76",
+  "name": "Zastava M76",
+  "kind": "model",
+  "wikidataId": "Q148259",
+  "makerRef": "zastava-arms",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    {
+      "name": "M76",
+      "kind": "military",
+      "market": "RS"
+    }
+  ],
+  "lineage": {},
+  "type": "rifle",
+  "action": "self-loading",
+  "operatingSystem": "gas-long-stroke",
+  "designedIn": "yugoslavia",
+  "producedIn": [
+    "yugoslavia",
+    "serbia"
+  ],
+  "introduced": 1976,
+  "productionYears": {
+    "start": 1976,
+    "end": null
+  },
+  "fireModes": [
+    "semi"
+  ],
+  "feedSystem": [
+    "detachable-box"
+  ],
+  "roles": [
+    "dmr"
+  ],
+  "massEmpty": {
+    "value": 4.6,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-zastava-m76",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1384020781",
+    "sourceNote": "From Wikipedia's infobox, which does not say whether a magazine is included. No manufacturer figure was found."
+  },
+  "length": {
+    "value": 1135,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-zastava-m76",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1384020781",
+    "sourceNote": "From Wikipedia's infobox. No manufacturer figure was found."
+  },
+  "barrelLength": {
+    "value": 550,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-zastava-m76",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1384020781",
+    "sourceNote": "From Wikipedia's infobox. No manufacturer figure was found."
+  },
+  "effectiveRange": {
+    "value": 800,
+    "unit": "m",
+    "status": "estimated",
+    "source": "wp-zastava-m76",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1384020781",
+    "sourceNote": "From Wikipedia's text and infobox, which give a maximum effective range of 800 metres against man-sized targets for an average sniper, and more with optics. No manufacturer figure was found."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "7-92x57mm-mauser",
+      "capacity": {
+        "value": 10,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-zastava-m76",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1384020781",
+        "sourceNote": "From Wikipedia's text and infobox, which give a 10-round steel box magazine. No manufacturer figure was found."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/zastava-m76/hero.webp",
+      "alt": "A dark semi-automatic rifle with a wooden stock and handguard, a telescopic sight on a side rail, a bayonet lug and a box magazine, on a white background.",
+      "caption": "A Zastava M76 with a ZRAK M76 4× telescopic sight and bayonet.",
+      "width": 1600,
+      "height": 612,
+      "credit": {
+        "author": "uzz75. Original uploader was Uzz75 at it.wikipedia",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zastava_M76_Full_noBG.jpg",
+        "title": "File:Zastava M76 Full noBG.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "src": "images/guns/zastava-m76/scope-on-m76.webp",
+      "alt": "A close view of a black telescopic sight with a metal serial plate and a graduated elevation turret, mounted on a rail.",
+      "caption": "The ZRAK ON-M76B telescopic sight fitted to a Zastava M76.",
+      "width": 1200,
+      "height": 900,
+      "credit": {
+        "author": "Uzz75",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zastava-M76-OnM76.jpg",
+        "title": "File:Zastava-M76-OnM76.jpg",
+        "licenseType": "cc-by",
+        "licenseVersion": "3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+      }
+    },
+    {
+      "src": "images/guns/zastava-m76/range-firing-2010.webp",
+      "alt": "A rifle with a wooden stock and a telescopic sight rests on a sandbag on a shooting range, with grass and a target stand in the background.",
+      "caption": "A Zastava M76 with a telescopic sight, resting on a sandbag on a shooting range in July 2010.",
+      "width": 1200,
+      "height": 426,
+      "credit": {
+        "author": "Snipi",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:ZASTAVA_M76_na_stre%C4%BEnici_j%C3%BAl_2010.jpg",
+        "title": "File:ZASTAVA M76 na streľnici júl 2010.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-10",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-zastava-m76",
+      "type": "wikipedia",
+      "title": "Zastava M76",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1384020781",
+      "lang": "en",
+      "revision": "1384020781",
+      "accessed": "2026-12-10",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

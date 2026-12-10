@@ -1,0 +1,165 @@
+{
+  "id": "berthier-rifle",
+  "name": "Berthier rifle",
+  "kind": "model",
+  "wikidataId": "Q3091194",
+  "makerRef": "mas-saint-etienne",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [],
+  "lineage": {},
+  "type": "rifle",
+  "action": "bolt",
+  "operatingSystem": "manual",
+  "designedIn": "france",
+  "producedIn": [
+    "france"
+  ],
+  "introduced": 1890,
+  "fireModes": [
+    "single-shot"
+  ],
+  "feedSystem": [
+    "fixed-box"
+  ],
+  "roles": [
+    "service-rifle"
+  ],
+  "length": {
+    "value": 1306,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-berthier-rifle",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1382817388",
+    "sourceNote": "From the Wikipedia infobox, for the standard rifle. The infobox gives no citation for it."
+  },
+  "barrelLength": {
+    "value": 803,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-berthier-rifle",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1382817388",
+    "sourceNote": "From the Wikipedia infobox, which gives it as the part length of the standard rifle."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "8x50mmr-lebel",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "The sources give a 3 round or a 5 round en bloc magazine, depending on the pattern, with no single figure for this rifle."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [
+    {
+      "id": "carbine",
+      "name": "Carbine",
+      "summary": "The carbine pattern of the Berthier, with a shorter barrel and a shorter overall length, issued to cavalry and artillery and as a mousqueton in colonial service.",
+      "overrides": {
+        "length": {
+          "value": 945,
+          "unit": "mm",
+          "status": "estimated",
+          "source": "wp-berthier-rifle",
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1382817388",
+          "sourceNote": "From the Wikipedia infobox, which gives 945 mm for the carbines, without a citation."
+        },
+        "barrelLength": {
+          "value": 450,
+          "unit": "mm",
+          "status": "estimated",
+          "source": "wp-berthier-rifle",
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1382817388",
+          "sourceNote": "From the Wikipedia infobox, which gives 450 mm for the carbines, without a citation."
+        }
+      }
+    },
+    {
+      "id": "mle-1902",
+      "name": "Mle 1902",
+      "summary": "The 1902 pattern of the rifle, with a longer barrel than the carbine.",
+      "overrides": {
+        "length": {
+          "value": 1125,
+          "unit": "mm",
+          "status": "estimated",
+          "source": "wp-berthier-rifle",
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1382817388",
+          "sourceNote": "From the Wikipedia infobox, which gives 1125 mm for the Mle 1902, without a citation."
+        },
+        "barrelLength": {
+          "value": 635,
+          "unit": "mm",
+          "status": "estimated",
+          "source": "wp-berthier-rifle",
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1382817388",
+          "sourceNote": "From the Wikipedia infobox, which gives 635 mm for the Mle 1902, without a citation."
+        }
+      }
+    }
+  ],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/berthier-rifle/hero.webp",
+      "alt": "A wooden-stocked bolt-action carbine with a turned-down bolt handle, lying in a museum case beside a card of four medals and a printed document.",
+      "caption": "A Berthier M16 carbine in a museum case, beside medals and documents from the Rif War.",
+      "width": 1600,
+      "height": 1200,
+      "credit": {
+        "author": "Gonzolito",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Berthier_M16.JPG",
+        "title": "File:Berthier M16.JPG",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    },
+    {
+      "src": "images/guns/berthier-rifle/serbian-infantry.webp",
+      "alt": "Two Serbian infantrymen in peaked caps sit side by side with rifles upright beside them, in a black and white photograph of a group of soldiers.",
+      "caption": "Serbian infantrymen with Berthier Mle 1907/15 rifles, in a First World War photograph.",
+      "width": 1200,
+      "height": 1138,
+      "credit": {
+        "author": "Unknown",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Serbian_Infantry_with_Mle_1907-15.jpg",
+        "title": "File:Serbian Infantry with Mle 1907-15.jpg",
+        "licenseType": "public-domain"
+      }
+    },
+    {
+      "src": "images/guns/berthier-rifle/cutaway.webp",
+      "alt": "A cutaway of a bolt-action carbine showing five cartridges in its en bloc magazine, with the bolt handle on top and the trigger guard in front of the stock.",
+      "caption": "A cutaway of a Berthier Mle 1916 carbine, showing five cartridges in the magazine, at the MAS museum in Saint-Étienne.",
+      "width": 1200,
+      "height": 698,
+      "credit": {
+        "author": "Hélène Rival",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Berthier_Mle1916_carbine_cutaway.jpg",
+        "title": "File:Berthier Mle1916 carbine cutaway.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-10",
+  "reviewStatus": "compiled",
+  "references": [
+    {
+      "key": "wp-berthier-rifle",
+      "type": "wikipedia",
+      "title": "Berthier rifle",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1382817388",
+      "lang": "en",
+      "revision": "1382817388",
+      "accessed": "2026-12-10",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

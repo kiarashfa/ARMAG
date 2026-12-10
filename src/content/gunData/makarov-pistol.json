@@ -1,0 +1,158 @@
+{
+  "id": "makarov-pistol",
+  "name": "Makarov pistol",
+  "kind": "model",
+  "wikidataId": "Q513478",
+  "makerRef": "izhevsk-mechanical-plant",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    {
+      "name": "PM",
+      "kind": "military",
+      "market": "SU",
+      "note": "The Soviet designation of the pistol, short for Pistolet Makarova."
+    }
+  ],
+  "lineage": {},
+  "type": "pistol",
+  "action": "self-loading",
+  "operatingSystem": "blowback-simple",
+  "designedIn": "soviet-union",
+  "producedIn": ["soviet-union", "russia", "germany", "china", "bulgaria"],
+  "introduced": 1951,
+  "fireModes": [
+    "semi"
+  ],
+  "feedSystem": [
+    "detachable-box"
+  ],
+  "roles": [
+    "duty-sidearm",
+    "law-enforcement"
+  ],
+  "length": {
+    "value": 161.5,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-makarov-pistol",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388529435",
+    "sourceNote": "From the Wikipedia infobox, which gives no citation for it."
+  },
+  "barrelLength": {
+    "value": 93.5,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-makarov-pistol",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388529435",
+    "sourceNote": "From the Wikipedia infobox, which gives it as the part length."
+  },
+  "width": {
+    "value": 29.4,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-makarov-pistol",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388529435",
+    "sourceNote": "From the Wikipedia infobox, which gives no citation for it."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "9x18mm-makarov",
+      "capacity": {
+        "value": 8,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-makarov-pistol",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388529435",
+        "sourceNote": "From the Wikipedia infobox, which gives an 8 round detachable box magazine, without a citation."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [
+    {
+      "id": "pmm",
+      "name": "PMM",
+      "summary": "A later model in the same 9×18mm chambering that takes 10 and 12 round magazines. The infobox lists its ammunition as 7N16.",
+      "overrides": {
+        "chamberings": [
+          {
+            "cartridgeRef": "9x18mm-makarov",
+            "capacity": {
+              "value": 12,
+              "unit": "",
+              "status": "estimated",
+              "source": "wp-makarov-pistol",
+              "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388529435",
+              "sourceNote": "From the Wikipedia infobox, which gives 10 and 12 round magazines for the PMM, without a citation. The 12 round figure is the larger of the two."
+            },
+            "primary": true
+          }
+        ]
+      }
+    }
+  ],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/makarov-pistol/hero.webp",
+      "alt": "A Makarov pistol with a black finish and brown grips, lying on a blue cloth beside four brass cartridges.",
+      "caption": "A Makarov PM with four cartridges beside it.",
+      "width": 1360,
+      "height": 1020,
+      "credit": {
+        "author": "Konstantin",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Makarov_(28034065).jpeg",
+        "title": "File:Makarov (28034065).jpeg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    },
+    {
+      "src": "images/guns/makarov-pistol/police-range.webp",
+      "alt": "A woman in a black shirt fires a Makarov pistol outdoors, with an ejected cartridge case in the air above it and a blurred figure behind her.",
+      "caption": "A Kaliningrad police competitor fires a Makarov at a shooting competition in September 2017.",
+      "width": 1200,
+      "height": 800,
+      "credit": {
+        "author": "Alexandr Podgorchuk/Klops.ru",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kaliningrad_police_compete_in_shooting_(2017-09-15)_11.jpg",
+        "title": "File:Kaliningrad police compete in shooting (2017-09-15) 11.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "src": "images/guns/makarov-pistol/right-side.webp",
+      "alt": "A black Makarov pistol with a checkered brown grip bearing a star medallion, shown from the right side on a white surface, with a tag hanging from the frame.",
+      "caption": "A Makarov pistol from the WTS Koblenz collection, shown from the right side.",
+      "width": 1200,
+      "height": 950,
+      "credit": {
+        "author": "Archiv WTS-Koblenz",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pistole_Makarov_Waffe_rechts_in_der_WTS-Koblenz.jpg",
+        "title": "File:Pistole Makarov Waffe rechts in der WTS-Koblenz.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-10",
+  "reviewStatus": "compiled",
+  "references": [
+    {
+      "key": "wp-makarov-pistol",
+      "type": "wikipedia",
+      "title": "Makarov pistol",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1388529435",
+      "lang": "en",
+      "revision": "1388529435",
+      "accessed": "2026-12-10",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

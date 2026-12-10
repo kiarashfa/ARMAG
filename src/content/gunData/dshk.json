@@ -1,0 +1,145 @@
+{
+  "id": "dshk",
+  "name": "DShK",
+  "kind": "model",
+  "wikidataId": "Q477863",
+  "makerRef": null,
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [],
+  "lineage": {},
+  "type": "machine-gun",
+  "action": "self-loading",
+  "operatingSystem": "gas-operated",
+  "designedIn": "soviet-union",
+  "producedIn": [
+    "soviet-union",
+    "pakistan",
+    "iran",
+    "yugoslavia",
+    "romania",
+    "poland",
+    "czechoslovakia"
+  ],
+  "introduced": 1938,
+  "productionYears": {
+    "start": 1938,
+    "end": 1980
+  },
+  "fireModes": [
+    "automatic"
+  ],
+  "feedSystem": [
+    "belt"
+  ],
+  "roles": [],
+  "massEmpty": {
+    "value": 34,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-dshk",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1389515964",
+    "sourceNote": "The Wikipedia infobox gives 34 kg for the gun alone, with no citation for that figure. The total on a wheeled mounting is a separate figure and is not recorded here."
+  },
+  "length": {
+    "value": 1625,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-dshk",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1389515964",
+    "sourceNote": "The Wikipedia infobox gives an overall length of 1625 mm with no citation for that figure."
+  },
+  "barrelLength": {
+    "value": 1070,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-dshk",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1389515964",
+    "sourceNote": "The Wikipedia infobox gives a barrel length of 1070 mm with no citation for that figure."
+  },
+  "cyclicRate": {
+    "value": 600,
+    "unit": "rpm",
+    "status": "estimated",
+    "source": "wp-dshk",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1389515964",
+    "sourceNote": "The Wikipedia infobox and article text give 600 rounds per minute. The article text attributes the figure to the weapons database weaponsystems.net, so it is a single secondary figure and is recorded as an estimate."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "12-7-x-108-mm",
+      "capacity": {
+        "value": 50,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-dshk",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1389515964",
+        "sourceNote": "The Wikipedia infobox gives a 50-round belt with no citation for that figure. The belt count is a property of the ammunition box, not of the gun."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/dshk/hero.webp",
+      "alt": "A heavy machine gun with a long barrel, a tripod-style mount and a wheeled carriage with spoked wheels, shown in profile against a grey wall.",
+      "caption": "A DShK 1938 in a Russian museum, mounted on a wheeled carriage.",
+      "width": 1600,
+      "height": 995,
+      "credit": {
+        "author": "George Shuklin",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:12,7-мм_станковый_пулемёт_ДШК_образца_1938_года_(3-1).jpg",
+        "title": "File:12,7-мм станковый пулемёт ДШК образца 1938 года (3-1).jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "1.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/1.0"
+      }
+    },
+    {
+      "src": "images/guns/dshk/vietnam-in-use.webp",
+      "alt": "A black-and-white photograph of a heavy machine gun on an anti-aircraft mount, with a ring sight raised, worked by a crew member in a straw hat beside a man in a helmet.",
+      "caption": "A DShK 1938 on an anti-aircraft mount with its ring sight, in use in Vietnam, in a black-and-white photograph.",
+      "width": 800,
+      "height": 554,
+      "credit": {
+        "author": "Unknown author",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:DShK_1938_in_Vietnam.jpg",
+        "title": "File:DShK 1938 in Vietnam.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "src": "images/guns/dshk/finnish-in-service.webp",
+      "alt": "Two soldiers in camouflage and helmets man a heavy machine gun on a tripod in a green woodland clearing, one behind the gun and one at its side.",
+      "caption": "Two Finnish soldiers man a DShK heavy machine gun during the US-led Exercise Saber Strike 2026, in a US Army photograph.",
+      "width": 1200,
+      "height": 800,
+      "credit": {
+        "author": "1st Sgt. Austin Berner",
+        "sourceUrl": "https://www.dvidshub.net/image/9740445/exercise-saber-strike-2026",
+        "title": "EXERCISE SABER STRIKE 2026",
+        "licenseType": "public-domain",
+        "licenseNote": "Work of the United States Government, uncopyrighted under 17 U.S.C. §105: photographed for the Army (U.S. Army Europe and Africa), VIRIN 260528-A-BZ540-1019. DVIDS states no separate licence per asset."
+      }
+    }
+  ],
+  "lastVerified": "2026-12-10",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-dshk",
+      "type": "wikipedia",
+      "title": "DShK",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1389515964",
+      "lang": "en",
+      "revision": "1389515964",
+      "accessed": "2026-12-10",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "id": "lewis-gun",
+  "name": "Lewis gun",
+  "kind": "model",
+  "wikidataId": "Q373396",
+  "makerRef": "bsa",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [],
+  "lineage": {},
+  "type": "machine-gun",
+  "action": "self-loading",
+  "operatingSystem": "gas-long-stroke",
+  "designedIn": "united-states",
+  "producedIn": ["united-kingdom", "united-states"],
+  "introduced": 1914,
+  "fireModes": ["automatic"],
+  "feedSystem": ["drum"],
+  "roles": [],
+  "massEmpty": {
+    "value": 12.7,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-lewis-gun",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1386713927",
+    "sourceNote": "From the Wikipedia infobox, which gives 28 lb without a citation. It does not say whether a magazine is included. Converted here."
+  },
+  "length": {
+    "value": 1282.7,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-lewis-gun",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1386713927",
+    "sourceNote": "From the Wikipedia infobox, which gives 50.5 inches without a citation. Converted here."
+  },
+  "barrelLength": {
+    "value": 673.1,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-lewis-gun",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1386713927",
+    "sourceNote": "From the Wikipedia infobox, which gives 26.5 inches without a citation. Converted here."
+  },
+  "width": {
+    "value": 114.3,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-lewis-gun",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1386713927",
+    "sourceNote": "From the Wikipedia infobox, which gives 4.5 inches without a citation. Converted here."
+  },
+  "cyclicRate": {
+    "value": 550,
+    "unit": "rpm",
+    "status": "estimated",
+    "source": "wp-lewis-gun",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1386713927",
+    "sourceNote": "Midpoint of the 500 to 600 rounds per minute that the Wikipedia infobox gives, uncited there. The range is not a single rate."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "303-british",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "The sources describe pan magazines of 47 or 97 rounds without tying either size to this chambering."
+      },
+      "primary": true
+    },
+    {
+      "cartridgeRef": "30-06-springfield",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "The sources describe pan magazines of 47 or 97 rounds without tying either size to this chambering."
+      },
+      "primary": false
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/lewis-gun/hero.webp",
+      "alt": "A Lewis gun assembled, with its round pan magazine fitted on top of the receiver and a finned barrel shroud running forward from the action.",
+      "caption": "A Lewis gun assembled, with its pan magazine fitted on top, in a 1916 photograph.",
+      "width": 1232,
+      "height": 615,
+      "credit": {
+        "author": "Unknown author",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lewis_Gun_Assembled,_1916.jpg",
+        "title": "File:Lewis Gun Assembled, 1916.jpg",
+        "licenseType": "public-domain"
+      }
+    },
+    {
+      "src": "images/guns/lewis-gun/royal-scots-1918.webp",
+      "alt": "Soldiers in a trench man a light machine gun, one aiming it over the parapet while another stands behind with a steel helmet on.",
+      "caption": "Men of the 15th Battalion, The Royal Scots, man a Lewis gun in a trench near Croissilles, on 4 January 1918.",
+      "width": 1200,
+      "height": 898,
+      "credit": {
+        "author": "Aitken, Thomas Keith (Second Lieutenant) (Photographer)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:12th_Royal_Scots_Lewis_gun_04-01-1918.jpg",
+        "title": "File:12th Royal Scots Lewis gun 04-01-1918.jpg",
+        "licenseType": "public-domain"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-10",
+  "reviewStatus": "compiled",
+  "references": [
+    {
+      "key": "wp-lewis-gun",
+      "type": "wikipedia",
+      "title": "Lewis gun",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1386713927",
+      "lang": "en",
+      "revision": "1386713927",
+      "accessed": "2026-12-10",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

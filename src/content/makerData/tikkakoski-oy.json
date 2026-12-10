@@ -1,0 +1,21 @@
+{
+  "id": "tikkakoski-oy",
+  "name": "Tikkakoski Oy",
+  "country": "finland",
+  "dissolved": null,
+  "lastVerified": "2026-12-10",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-suomi-kp-31",
+      "type": "wikipedia",
+      "title": "Suomi KP/-31",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1388240897",
+      "lang": "en",
+      "revision": "1388240897",
+      "accessed": "2026-12-10",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

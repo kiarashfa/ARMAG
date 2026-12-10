@@ -1,0 +1,133 @@
+{
+  "id": "356-winchester",
+  "name": ".356 Winchester",
+  "wikidataId": "Q4545293",
+  "aliases": [
+    { "name": "9.1×65mmSR", "kind": "metric" }
+  ],
+  "designedBy": "Winchester Repeating Arms Company",
+  "introduced": 1982,
+  "standard": "cip",
+  "caseType": "semi-rimmed",
+  "caseShape": "bottleneck",
+  "bulletDiameter": {
+    "value": 9.11,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-356-win",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/356-win-en.pdf",
+    "sourceNote": "C.I.P. TDCC table 2 datasheet, field G1"
+  },
+  "caseLength": {
+    "value": 51.18,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-356-win",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/356-win-en.pdf",
+    "sourceNote": "C.I.P. TDCC table 2 datasheet, field L3"
+  },
+  "overallLength": {
+    "value": 65.02,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-356-win",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/356-win-en.pdf",
+    "sourceNote": "C.I.P. TDCC table 2 datasheet, field L6"
+  },
+  "rimDiameter": {
+    "value": 12.85,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-356-win",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/356-win-en.pdf",
+    "sourceNote": "C.I.P. TDCC table 2 datasheet, field R1"
+  },
+  "neckDiameter": {
+    "value": 9.86,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-356-win",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/356-win-en.pdf",
+    "sourceNote": "C.I.P. TDCC table 2 datasheet, field H2"
+  },
+  "baseDiameter": {
+    "value": 11.96,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-356-win",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/356-win-en.pdf",
+    "sourceNote": "C.I.P. TDCC table 2 datasheet, field P1"
+  },
+  "maxPressure": {
+    "value": 415.0,
+    "unit": "MPa",
+    "status": "verified",
+    "source": "cip-356-win",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/356-win-en.pdf",
+    "sourceNote": "C.I.P. TDCC table 2 datasheet, Pmax 4150 bar; 1 bar = 0.1 MPa exactly."
+  },
+  "pressureStandard": "cip",
+  "loads": [
+    {
+      "id": "winchester-200gr-power-point",
+      "name": "Winchester Super-X 200 gr Power-Point",
+      "manufacturer": "Winchester",
+      "bulletMass": {
+        "value": 12.96,
+        "unit": "g",
+        "status": "verified",
+        "source": "winchester-356-x3561",
+        "sourceUrl": "https://winchester.com/Products/Ammunition/Rifle/Super%20X/X3561",
+        "sourceNote": "200 grain as printed on Winchester's own product page"
+      },
+      "bulletType": "Power-Point, strategic notching, alloyed lead core"
+    }
+  ],
+  "images": [
+    {
+      "src": "images/cartridges/356-winchester/hero.webp",
+      "alt": "An illustration of a single brass .356 Winchester cartridge standing upright with a copper-jacketed bullet, beside a head-on view of its base showing the primer.",
+      "caption": "An illustration of the .356 Winchester, not a photograph: a semi-rimmed bottlenecked case with a copper-jacketed soft-point bullet, with the base shown head-on at right.",
+      "width": 420,
+      "height": 632,
+      "credit": {
+        "author": "Unattributed (Wikimedia Commons)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:356_Winchester_cartridge_metallic.jpg",
+        "title": "File:356 Winchester cartridge metallic.jpg",
+        "licenseType": "public-domain"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-10",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-356-winchester",
+      "type": "wikipedia",
+      "title": ".356 Winchester",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1250603264",
+      "lang": "en",
+      "revision": "1250603264",
+      "accessed": "2026-12-10",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "cip-356-win",
+      "type": "standards-body",
+      "title": "C.I.P. TDCC datasheet: 356 Win. (table 2)",
+      "publisher": "Commission Internationale Permanente pour l'Épreuve des Armes à Feu Portatives",
+      "url": "https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/356-win-en.pdf",
+      "revision": "2011-05-25",
+      "accessed": "2026-12-10"
+    },
+    {
+      "key": "winchester-356-x3561",
+      "type": "manufacturer-spec",
+      "title": "356 Winchester, 200 Grain (Super-X X3561)",
+      "publisher": "Winchester Ammunition",
+      "url": "https://winchester.com/Products/Ammunition/Rifle/Super%20X/X3561",
+      "accessed": "2026-12-10"
+    }
+  ]
+}

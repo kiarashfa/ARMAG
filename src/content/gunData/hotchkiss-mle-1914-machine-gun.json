@@ -1,0 +1,124 @@
+{
+  "id": "hotchkiss-mle-1914-machine-gun",
+  "name": "Hotchkiss Mle 1914 machine gun",
+  "kind": "model",
+  "wikidataId": "Q1055967",
+  "makerRef": "hotchkiss-et-cie",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [],
+  "lineage": {},
+  "type": "machine-gun",
+  "action": "self-loading",
+  "operatingSystem": "gas-operated",
+  "designedIn": "france",
+  "producedIn": [
+    "france"
+  ],
+  "introduced": 1914,
+  "productionYears": {
+    "start": 1914,
+    "end": 1920
+  },
+  "fireModes": [
+    "automatic"
+  ],
+  "feedSystem": [
+    "stripper",
+    "belt"
+  ],
+  "roles": [],
+  "massEmpty": {
+    "value": 23.6,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-hotchkiss-mle-1914",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1379961600",
+    "sourceNote": "The Wikipedia infobox gives 23.6 kg with no citation, and does not say whether the tripod is included. The article text gives 50 kg for the gun and tripod together, uncited."
+  },
+  "length": {
+    "value": 1270,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-hotchkiss-mle-1914",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1379961600",
+    "sourceNote": "The Wikipedia infobox gives an overall length of 1270 mm with no citation for that figure."
+  },
+  "barrelLength": {
+    "value": 770,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-hotchkiss-mle-1914",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1379961600",
+    "sourceNote": "The Wikipedia infobox gives a barrel length of 770 mm with no citation for that figure."
+  },
+  "cyclicRate": {
+    "value": 525,
+    "unit": "rpm",
+    "status": "estimated",
+    "source": "wp-hotchkiss-mle-1914",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1379961600",
+    "sourceNote": "The midpoint of the 450 to 600 rounds per minute range in the Wikipedia infobox, which cites the Encyclopédie des armes. The article text also gives about 450 rounds per minute without a citation."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "8x50mmr-lebel",
+      "capacity": {
+        "value": 24,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-hotchkiss-mle-1914",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1379961600",
+        "sourceNote": "The Wikipedia article gives 24 rounds for each feed strip, without a citation. The infobox also lists a 30-round strip and a 249-round articulated belt, so the figure is recorded for the 24-round strip only."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/hotchkiss-mle-1914-machine-gun/hero.webp",
+      "alt": "A machine gun on a folding green tripod, with a ringed barrel, a long barrel shroud at the muzzle and a box-shaped receiver, against a white background.",
+      "caption": "A Hotchkiss machine gun on its tripod, photographed as a museum object against a plain background.",
+      "width": 1598,
+      "height": 1600,
+      "credit": {
+        "author": "Rama .",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hotchkiss_M1914,_MdlA.jpg",
+        "title": "File:Hotchkiss M1914, MdlA.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+      }
+    },
+    {
+      "src": "images/guns/hotchkiss-mle-1914-machine-gun/cirenaica-in-use.webp",
+      "alt": "A man in a light uniform and cap stands beside a machine gun on a tripod, mounted on a low wooden platform, in a black-and-white photograph.",
+      "caption": "A Hotchkiss Mle 1914 on its tripod in Cyrenaica, from a photograph credited to the Royal Italian Army.",
+      "width": 800,
+      "height": 509,
+      "credit": {
+        "author": "Regio Esercito",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hotchkiss_mle_1914,_Cirenaica.jpg",
+        "title": "File:Hotchkiss mle 1914, Cirenaica.jpg",
+        "licenseType": "public-domain"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-10",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-hotchkiss-mle-1914",
+      "type": "wikipedia",
+      "title": "Hotchkiss Mle 1914 machine gun",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1379961600",
+      "lang": "en",
+      "revision": "1379961600",
+      "accessed": "2026-12-10",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

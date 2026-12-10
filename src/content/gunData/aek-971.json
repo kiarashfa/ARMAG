@@ -1,0 +1,163 @@
+{
+  "id": "aek-971",
+  "name": "AEK-971",
+  "kind": "model",
+  "wikidataId": "Q431634",
+  "makerRef": "degtyarev-plant",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    {
+      "name": "AEK-971",
+      "kind": "military",
+      "market": "RU"
+    }
+  ],
+  "lineage": {},
+  "type": "rifle",
+  "action": "self-loading",
+  "operatingSystem": "gas-long-stroke",
+  "designedIn": "russia",
+  "producedIn": [
+    "russia"
+  ],
+  "introduced": 1990,
+  "productionYears": {
+    "start": 1990,
+    "end": null
+  },
+  "fireModes": [
+    "semi",
+    "burst",
+    "automatic"
+  ],
+  "feedSystem": [
+    "detachable-box"
+  ],
+  "roles": [
+    "assault-rifle"
+  ],
+  "massEmpty": {
+    "value": 3.3,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-aek-971",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1389392082",
+    "sourceNote": "From Wikipedia's infobox, which gives 3.3 kg unloaded for the AEK-971. The infobox does not say whether a magazine is included. No manufacturer figure was found."
+  },
+  "length": {
+    "value": 960,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-aek-971",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1389392082",
+    "sourceNote": "From Wikipedia's infobox, for the AEK-971 with the stock unfolded. No manufacturer figure was found."
+  },
+  "lengthFolded": {
+    "value": 720,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-aek-971",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1389392082",
+    "sourceNote": "From Wikipedia's infobox, for the AEK-971 with the stock folded. No manufacturer figure was found."
+  },
+  "barrelLength": {
+    "value": 420,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-aek-971",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1389392082",
+    "sourceNote": "From Wikipedia's infobox, which gives 420 mm for the AEK-971. No manufacturer figure was found."
+  },
+  "cyclicRate": {
+    "value": 900,
+    "unit": "rpm",
+    "status": "estimated",
+    "source": "wp-aek-971",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1389392082",
+    "sourceNote": "From Wikipedia's text, which gives 900 rounds per minute for the production model, with no citation for it."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "5-45x39mm",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "source": "wp-aek-971",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1389392082",
+        "sourceNote": "The article gives 30-round or larger AK-74 pattern box magazines for this rifle, with no single capacity, so none is recorded."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [
+    {
+      "id": "6p67-kord",
+      "name": "6P67 KORD",
+      "summary": "A heavily improved version of the AEK-971, chambered for the same 5.45×39mm cartridge, with a rotary rear drum sight, a two-round burst, a retractable shoulder stock and a Picatinny rail in place of the side-rail bracket. It was adopted by Russian special operations forces in 2022.",
+      "overrides": {}
+    }
+  ],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/aek-971/hero.webp",
+      "alt": "A black assault rifle on a white cloth, with a side-folding wire stock extended to the left, a curved box magazine below the receiver and a muzzle device at the end of the barrel.",
+      "caption": "An AEK-971 assault rifle with its side-folding stock extended.",
+      "width": 1600,
+      "height": 1017,
+      "credit": {
+        "author": "Vitaly V. Kuzmin",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:AEK-971_15_copy.jpg",
+        "title": "File:AEK-971 15 copy.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "src": "images/guns/aek-971/receiver-cover-off.webp",
+      "alt": "A close view of the left side of a black rifle receiver, with its dust cover removed and the internal parts exposed.",
+      "caption": "The left side of an AEK-971 with the receiver cover removed.",
+      "width": 1200,
+      "height": 762,
+      "credit": {
+        "author": "Vitaly V. Kuzmin",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:AEK-971_51_copy.jpg",
+        "title": "File:AEK-971 51 copy.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "src": "images/guns/aek-971/6p67-kord.webp",
+      "alt": "A black assault rifle with a folding stock and a green sling lying on a light-coloured cloth beside a box magazine.",
+      "caption": "A 6P67 KORD, the improved version of the AEK-971, on display at the Army-2022 exhibition.",
+      "width": 1200,
+      "height": 800,
+      "credit": {
+        "author": "Nickel nitride",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:6P67_Kord_assault_rifle_-_Army-2022_26.jpg",
+        "title": "File:6P67 Kord assault rifle - Army-2022 26.jpg",
+        "licenseType": "cc0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-10",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-aek-971",
+      "type": "wikipedia",
+      "title": "AEK-971",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1389392082",
+      "lang": "en",
+      "revision": "1389392082",
+      "accessed": "2026-12-10",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

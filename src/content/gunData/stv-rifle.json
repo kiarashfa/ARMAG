@@ -1,0 +1,163 @@
+{
+  "id": "stv-rifle",
+  "name": "STV rifle",
+  "kind": "model",
+  "wikidataId": "Q105563361",
+  "makerRef": "z111-factory",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    {
+      "name": "STV-380",
+      "kind": "military",
+      "market": "VN"
+    },
+    {
+      "name": "STL",
+      "kind": "military",
+      "market": "VN"
+    }
+  ],
+  "lineage": {
+    "derivedFrom": "iwi-galil-ace"
+  },
+  "type": "rifle",
+  "action": "self-loading",
+  "operatingSystem": "gas-operated",
+  "designedIn": "vietnam",
+  "producedIn": [
+    "vietnam"
+  ],
+  "introduced": 2019,
+  "productionYears": {
+    "start": 2019,
+    "end": null
+  },
+  "fireModes": [
+    "semi",
+    "automatic"
+  ],
+  "feedSystem": [
+    "detachable-box"
+  ],
+  "roles": [
+    "service-rifle",
+    "assault-rifle"
+  ],
+  "barrelLength": {
+    "value": 380,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-stv-rifle",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1390348634",
+    "sourceNote": "The Wikipedia article says the number in the STV-380 name is the barrel length, and gives the standard rifle a 380 mm barrel. No manufacturer figure was found."
+  },
+  "cyclicRate": {
+    "value": null,
+    "unit": "rpm",
+    "status": "conflicting-sources",
+    "source": "wp-stv-rifle",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1390348634",
+    "sourceNote": "The Wikipedia infobox gives 700 rounds per minute, and the article text gives 700 to 950 for the same rifle. The two do not agree, so no figure is recorded."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "7-62x39mm",
+      "capacity": {
+        "value": 30,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-stv-rifle",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1390348634",
+        "sourceNote": "From the Wikipedia infobox, which gives a 30-round box magazine, with 15- and 20-round boxes also listed for the family."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [
+    {
+      "id": "stv-215",
+      "name": "STV-215",
+      "summary": "The carbine version of the STV-380, with the same action, cartridge and magazines, and a 215 mm barrel. It is issued to special forces, tank crews, rear echelon troops and border guard units.",
+      "overrides": {
+        "barrelLength": {
+          "value": 215,
+          "unit": "mm",
+          "status": "estimated",
+          "source": "wp-stv-rifle",
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1390348634",
+          "sourceNote": "The Wikipedia article gives the STV-215 a 215 mm barrel, from its name. No manufacturer figure was found."
+        }
+      }
+    },
+    {
+      "id": "stv-022",
+      "name": "STV-022",
+      "summary": "A compact member of the family, revealed in 2022 and first developed as the STV-215CG for a guard brigade. It has no stock, a sling loop in its place and a revised handguard. The number refers to its year of introduction rather than its barrel length, and it is classed as a submachine gun under Vietnamese practice.",
+      "overrides": {}
+    }
+  ],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/stv-rifle/hero.webp",
+      "alt": "A black rifle with a folding stock extended to the left, a curved magazine below the receiver, a Picatinny rail on top and a slotted muzzle device at the end of the barrel, on a white background.",
+      "caption": "An STV-380 rifle with its folding stock extended, shown on a white background.",
+      "width": 1600,
+      "height": 479,
+      "credit": {
+        "author": "Hieunguyen.e4",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:STV3801.png",
+        "title": "File:STV3801.png",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "src": "images/guns/stv-rifle/stv-215.webp",
+      "alt": "A black carbine with a folding stock extended to the left, a curved magazine and a short barrel with a muzzle brake, with a black sling hanging from its front and rear.",
+      "caption": "An STV-215 carbine with its folding stock extended and a sling attached, shown on a white background.",
+      "width": 1200,
+      "height": 544,
+      "credit": {
+        "author": "Arest128",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:STV-215.jpg",
+        "title": "File:STV-215.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "src": "images/guns/stv-rifle/stv-022-in-service.webp",
+      "alt": "A man in a green uniform holds a compact black weapon at chest height, with a vertical foregrip and a tactical light, and an expo lanyard hanging from his neck.",
+      "caption": "A guard holding an STV-022 with a foregrip and a light at the Vietnam Defence Expo 2022.",
+      "width": 1200,
+      "height": 540,
+      "credit": {
+        "author": "BbQqHh",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:STV-022.jpg",
+        "title": "File:STV-022.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-10",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-stv-rifle",
+      "type": "wikipedia",
+      "title": "STV rifle",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1390348634",
+      "lang": "en",
+      "revision": "1390348634",
+      "accessed": "2026-12-10",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

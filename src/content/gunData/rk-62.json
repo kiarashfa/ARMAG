@@ -1,0 +1,165 @@
+{
+  "id": "rk-62",
+  "name": "RK 62",
+  "kind": "model",
+  "wikidataId": "Q291078",
+  "makerRef": null,
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    {
+      "name": "7.62 RK 62",
+      "kind": "military"
+    },
+    {
+      "name": "M62",
+      "kind": "commercial"
+    }
+  ],
+  "lineage": {
+    "derivedFrom": "ak-47"
+  },
+  "type": "rifle",
+  "action": "self-loading",
+  "operatingSystem": "gas-long-stroke",
+  "designedIn": "finland",
+  "producedIn": ["finland"],
+  "introduced": 1965,
+  "productionYears": {
+    "start": 1965,
+    "end": 1994
+  },
+  "fireModes": ["semi", "automatic"],
+  "feedSystem": ["detachable-box"],
+  "roles": ["service-rifle", "assault-rifle"],
+  "massEmpty": {
+    "value": 3.5,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-rk-62",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1382379107",
+    "sourceNote": "Wikipedia gives 3.5 kg empty for the later plastic-furnished rifles, with no citation for the figure. The article's own text, not a primary source, is the basis."
+  },
+  "length": {
+    "value": 940,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-rk-62",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1382379107",
+    "sourceNote": "Wikipedia gives 940 mm with the stock fixed or extended, with no citation for the figure. The folded-stock figure it gives is not recorded, because it belongs to a folding-stock configuration."
+  },
+  "barrelLength": {
+    "value": 418,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-rk-62",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1382379107",
+    "sourceNote": "Wikipedia gives a 418 mm barrel, with no citation for the figure."
+  },
+  "sightRadius": {
+    "value": 470,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-rk-62",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1382379107",
+    "sourceNote": "Wikipedia gives a 470 mm sight radius, with no citation for the figure."
+  },
+  "cyclicRate": {
+    "value": 700,
+    "unit": "rpm",
+    "status": "estimated",
+    "source": "wp-rk-62",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1382379107",
+    "sourceNote": "Wikipedia gives 700 rounds per minute with no citation for the figure. No second source gives a rate, and no range is published for it."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "7-62x39mm",
+      "capacity": {
+        "value": 30,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-rk-62",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1382379107",
+        "sourceNote": "Wikipedia gives a 30-round detachable magazine, with no citation for the figure."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [
+    {
+      "id": "rk-62-76",
+      "name": "RK 62 76",
+      "summary": "A stamped steel receiver version of the RK 62, lighter than the milled-receiver rifle. Its internal parts are interchangeable with the RK 62 apart from the receiver, and it keeps the same 7.62×39mm chambering.",
+      "overrides": {
+        "massEmpty": {
+          "value": 3.27,
+          "unit": "kg",
+          "status": "estimated",
+          "source": "wp-rk-62",
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1382379107",
+          "sourceNote": "Wikipedia's text gives 3.27 kg empty for the RK 62 76, with no primary source named for the figure."
+        }
+      }
+    }
+  ],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/rk-62/hero.webp",
+      "alt": "A black Kalashnikov-pattern rifle with a bayonet fitted and a curved magazine, shown in profile beside a printed card on a green wall.",
+      "caption": "An RK 62 with its bayonet fitted, photographed in the Mikkeli infantry museum beside its label.",
+      "width": 1600,
+      "height": 447,
+      "credit": {
+        "author": "MKFI",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:7,62_RK_62.JPG",
+        "licenseType": "public-domain",
+        "title": "File:7,62 RK 62.JPG"
+      }
+    },
+    {
+      "src": "images/guns/rk-62/in-training.webp",
+      "alt": "The rear sight of a dark rifle in the foreground, with a laser training sensor fitted beside it, against a forest of pine and birch trees.",
+      "caption": "The rear sight of an RK 62 fitted with a MILES laser training sensor, photographed in woods near Helsinki in 2002.",
+      "width": 1200,
+      "height": 900,
+      "credit": {
+        "author": "Scoo",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:RK_62_MILES_2002.JPG",
+        "licenseType": "public-domain",
+        "title": "File:RK 62 MILES 2002.JPG"
+      }
+    },
+    {
+      "src": "images/guns/rk-62/rk-62-76.webp",
+      "alt": "A dark folding-stock rifle with a plastic handguard and a curved magazine, laid flat on a pale cloth.",
+      "caption": "A folding-stock rifle catalogued on Commons as the RK 62 76.",
+      "width": 1200,
+      "height": 404,
+      "credit": {
+        "author": "M62",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:RK_62_76.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "title": "File:RK 62 76.jpg"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-10",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-rk-62",
+      "type": "wikipedia",
+      "title": "RK 62",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1382379107",
+      "lang": "en",
+      "revision": "1382379107",
+      "accessed": "2026-12-10",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

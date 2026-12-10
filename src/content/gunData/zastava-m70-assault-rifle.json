@@ -1,0 +1,136 @@
+{
+  "id": "zastava-m70-assault-rifle",
+  "name": "Zastava M70 assault rifle",
+  "kind": "model",
+  "wikidataId": "Q148247",
+  "makerRef": "zastava-arms",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [],
+  "lineage": {},
+  "type": "rifle",
+  "action": "self-loading",
+  "operatingSystem": "gas-long-stroke",
+  "designedIn": "yugoslavia",
+  "producedIn": [
+    "yugoslavia"
+  ],
+  "introduced": 1970,
+  "fireModes": [
+    "semi",
+    "automatic"
+  ],
+  "feedSystem": [
+    "detachable-box"
+  ],
+  "roles": [
+    "service-rifle",
+    "assault-rifle"
+  ],
+  "length": {
+    "value": 890,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-zastava-m70",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1385974974",
+    "sourceNote": "From Edward Ezell's The AK47 Story (1986), a book, as the Wikipedia infobox cites it."
+  },
+  "barrelLength": {
+    "value": 415,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-zastava-m70",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1385974974",
+    "sourceNote": "From Edward Ezell's The AK47 Story (1986), a book, as the Wikipedia infobox cites it."
+  },
+  "cyclicRate": {
+    "value": 625,
+    "unit": "rpm",
+    "status": "estimated",
+    "source": "wp-zastava-m70",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1385974974",
+    "sourceNote": "The midpoint of the 600 to 650 rounds per minute range from Edward Ezell's The AK47 Story (1986), a book, as the Wikipedia infobox cites it."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "7-62x39mm",
+      "capacity": {
+        "value": 30,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-zastava-m70",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1385974974",
+        "sourceNote": "The 30 round AK-47 pattern magazine, from Edward Ezell's The AK47 Story (1986), a book, as the Wikipedia infobox cites it."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [
+    {
+      "id": "m70b1",
+      "name": "M70B1",
+      "summary": "The production version with a stamped receiver, introduced in the mid-1970s to cut production costs, with night sights that could use tritium or luminous paint.",
+      "overrides": {}
+    },
+    {
+      "id": "m70ab2",
+      "name": "M70AB2",
+      "summary": "The folding-stock version of the M70B1, with night sights and, in a small number of examples, mounting brackets for optics.",
+      "overrides": {}
+    }
+  ],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/zastava-m70-assault-rifle/hero.webp",
+      "alt": "A black AK-pattern rifle with a wooden handguard and stock, on display in front of a grey wall beside a blue card that reads M70 Assault Rifle 7.62x39 mm, Standard Version.",
+      "caption": "A Zastava M70 in the standard 7.62×39mm version, shown on a trade display stand with the Yugoimport name on its card.",
+      "width": 1600,
+      "height": 814,
+      "credit": {
+        "author": "Marko M",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zastava_M-70.jpg",
+        "title": "File:Zastava M-70.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+      }
+    },
+    {
+      "src": "images/guns/zastava-m70-assault-rifle/ramadi-police.webp",
+      "alt": "A man in a dark cap, light blue shirt and tan vest holds an AK-pattern rifle with a wooden stock while looking over a road lined with vehicles and crowds in a dusty town.",
+      "caption": "A police officer in Ramadi holds an AK-pattern rifle over a road in 2008. The Commons file names the rifle as a Zastava M70.",
+      "width": 800,
+      "height": 529,
+      "credit": {
+        "author": "هــشـام at Arabic Wikipedia",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ramadi_police_officer_with_Zastava_M70,_2008.jpg",
+        "title": "File:Ramadi police officer with Zastava M70, 2008.jpg",
+        "licenseType": "public-domain"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-10",
+  "reviewStatus": "compiled",
+  "references": [
+    {
+      "key": "wp-zastava-m70",
+      "type": "wikipedia",
+      "title": "Zastava M70 (assault rifle)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1385974974",
+      "lang": "en",
+      "revision": "1385974974",
+      "accessed": "2026-12-10",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "ezell-ak47-story",
+      "type": "book",
+      "title": "The AK47 Story: Evolution of the Kalashnikov Weapons",
+      "publisher": "Stackpole Books",
+      "lang": "en",
+      "accessed": "2026-12-10"
+    }
+  ]
+}

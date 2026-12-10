@@ -1,0 +1,177 @@
+{
+  "id": "204-ruger",
+  "name": ".204 Ruger",
+  "wikidataId": "Q2806370",
+  "aliases": [
+    {
+      "name": "204 Ruger",
+      "kind": "commercial",
+      "note": "The designation without the leading decimal point."
+    },
+    {
+      "name": "5.2×47mm",
+      "kind": "metric",
+      "note": "The metric designation the article gives beside the imperial one."
+    }
+  ],
+  "designedBy": "Hornady and Ruger",
+  "introduced": 2004,
+  "standard": "cip",
+  "caseType": "rimless",
+  "caseShape": "bottleneck",
+  "bulletDiameter": {
+    "value": 5.19,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-204-ruger",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page79.pdf",
+    "sourceNote": "Dimension G1."
+  },
+  "neckDiameter": {
+    "value": 5.87,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-204-ruger",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page79.pdf",
+    "sourceNote": "Dimension H2."
+  },
+  "baseDiameter": {
+    "value": 9.56,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-204-ruger",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page79.pdf",
+    "sourceNote": "Dimension P1."
+  },
+  "rimDiameter": {
+    "value": 9.6,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-204-ruger",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page79.pdf",
+    "sourceNote": "Dimension R1."
+  },
+  "caseLength": {
+    "value": 46.99,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-204-ruger",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page79.pdf",
+    "sourceNote": "Cartridge maximum, dimension L3."
+  },
+  "overallLength": {
+    "value": 57.4,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-204-ruger",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page79.pdf",
+    "sourceNote": "Cartridge maximum, dimension L6."
+  },
+  "maxPressure": {
+    "value": 405,
+    "unit": "MPa",
+    "status": "verified",
+    "source": "cip-204-ruger",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page79.pdf",
+    "sourceNote": "Pmax 4050 bar."
+  },
+  "pressureStandard": "cip",
+  "loads": [
+    {
+      "id": "hornady-40gr-v-max-superformance",
+      "name": "Hornady 40 gr V-MAX Superformance",
+      "manufacturer": "Hornady",
+      "bulletType": "V-MAX",
+      "bulletMass": {
+        "value": 2.6,
+        "unit": "g",
+        "status": "verified",
+        "source": "hornady-204-ruger-40-v-max",
+        "sourceUrl": "https://www.hornady.com/ammunition/rifle/204-ruger-40-gr-v-max-superformance",
+        "sourceNote": "40 grains as the product heading gives it, converted."
+      },
+      "velocityByBarrel": [
+        {
+          "barrelLength": {
+            "value": 660.4,
+            "unit": "mm",
+            "status": "verified",
+            "source": "hornady-204-ruger-40-v-max",
+            "sourceUrl": "https://www.hornady.com/ammunition/rifle/204-ruger-40-gr-v-max-superformance",
+            "sourceNote": "The 26-inch test barrel the page states, converted."
+          },
+          "velocity": {
+            "value": 1188.7,
+            "unit": "m/s",
+            "status": "verified",
+            "source": "hornady-204-ruger-40-v-max",
+            "sourceUrl": "https://www.hornady.com/ammunition/rifle/204-ruger-40-gr-v-max-superformance",
+            "sourceNote": "3,900 ft/s as published, converted."
+          }
+        }
+      ]
+    }
+  ],
+  "images": [
+    {
+      "src": "images/cartridges/204-ruger/hero.webp",
+      "alt": "A single brass rifle cartridge standing upright on a grey background, with a copper bullet that has a red polymer tip",
+      "caption": "A .204 Ruger cartridge with a red-tipped bullet.",
+      "width": 327,
+      "height": 1600,
+      "credit": {
+        "author": "Darkman IV",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:204ruger.png",
+        "title": "File:204ruger.png",
+        "licenseType": "cc0"
+      }
+    },
+    {
+      "src": "images/cartridges/204-ruger/rifle-action.webp",
+      "alt": "A stainless bolt action with a telescope sight and a black synthetic stock, lying on a yellow bench",
+      "caption": "The action of a stainless Ruger Model 77 Mark II, which the file identifies as chambered for .204 Ruger.",
+      "width": 1200,
+      "height": 900,
+      "credit": {
+        "author": "Arthurrh",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ruger_77MII_204_Action.jpg",
+        "title": "File:Ruger 77MII 204 Action.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-10",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-204-ruger",
+      "type": "wikipedia",
+      "title": ".204 Ruger",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1388111370",
+      "lang": "en",
+      "revision": "1388111370",
+      "accessed": "2026-12-10",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "cip-204-ruger",
+      "type": "standards-body",
+      "title": "C.I.P. TDCC datasheet: 204 Ruger",
+      "publisher": "Commission Internationale Permanente pour l'Épreuve des Armes à Feu Portatives",
+      "url": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page79.pdf",
+      "revision": "2006-05-16",
+      "accessed": "2026-12-10"
+    },
+    {
+      "key": "hornady-204-ruger-40-v-max",
+      "type": "manufacturer-spec",
+      "title": "204 Ruger 40 gr V-MAX Superformance",
+      "publisher": "Hornady",
+      "url": "https://www.hornady.com/ammunition/rifle/204-ruger-40-gr-v-max-superformance",
+      "accessed": "2026-12-10"
+    }
+  ]
+}

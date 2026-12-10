@@ -1,0 +1,178 @@
+{
+  "id": "m1919-browning-machine-gun",
+  "name": "M1919 Browning machine gun",
+  "kind": "model",
+  "wikidataId": "Q484019",
+  "makerRef": null,
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [],
+  "lineage": {},
+  "type": "machine-gun",
+  "action": "self-loading",
+  "operatingSystem": "short-recoil",
+  "designedIn": "united-states",
+  "producedIn": ["united-states", "united-kingdom"],
+  "introduced": 1919,
+  "fireModes": ["automatic"],
+  "feedSystem": ["belt"],
+  "roles": [],
+  "massEmpty": {
+    "value": 14.06,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-m1919-browning-machine-gun",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1389061983",
+    "sourceNote": "The M1919A4 at about 31 lb, from the Wikipedia article's text, uncited there. The article gives the tripod separately at about 14 lb. Converted here."
+  },
+  "length": {
+    "value": 1034.65,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-m1919-browning-machine-gun",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1389061983",
+    "sourceNote": "The M1919A4's overall length of 40.73 inches, from the Wikipedia infobox, which cites a set of ordnance blueprints on the Internet Archive that was not read for this entry. Converted here."
+  },
+  "barrelLength": {
+    "value": 609.6,
+    "unit": "mm",
+    "status": "verified",
+    "source": "am-rifleman-m1919a4",
+    "sourceUrl": "https://www.americanrifleman.org/content/the-u-s-model-1919a4-machine-gun/",
+    "sourceNote": "The American Rifleman article describes the M1919A4 as fitted with a 24-inch barrel. Converted here."
+  },
+  "sightRadius": {
+    "value": 354.08,
+    "unit": "mm",
+    "status": "verified",
+    "source": "fm-23-45",
+    "sourceUrl": "https://ibiblio.org/hyperwar/USA/ref/FM/PDFs/FM23-45.pdf",
+    "sourceNote": "The 1940 Basic Field Manual gives the sight radius as 13.94 inches. Converted here."
+  },
+  "cyclicRate": {
+    "value": 450,
+    "unit": "rpm",
+    "status": "verified",
+    "source": "am-rifleman-m1919a4",
+    "sourceUrl": "https://www.americanrifleman.org/content/the-u-s-model-1919a4-machine-gun/",
+    "sourceNote": "The American Rifleman article gives the M1919A4's cyclical rate as about 450 rounds per minute. The Wikipedia infobox gives a range of 400 to 600 for the same gun, which is not recorded as the rate."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "30-06-springfield",
+      "capacity": {
+        "value": 250,
+        "unit": "",
+        "status": "verified",
+        "source": "am-rifleman-m1919a4",
+        "sourceUrl": "https://www.americanrifleman.org/content/the-u-s-model-1919a4-machine-gun/",
+        "sourceNote": "The American Rifleman article says the gun could feed from a 250-round fabric belt. The gun has no magazine, so this is a belt count."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [
+    {
+      "id": "m1919a6",
+      "name": "M1919A6",
+      "summary": "A light-machine-gun adaptation of the M1919A4, with a bipod, a buttstock, a carrying handle and a lighter barrel. The article says it let the gun team dispense with the tripod bearer.",
+      "overrides": {
+        "massEmpty": {
+          "value": 14.52,
+          "unit": "kg",
+          "status": "estimated",
+          "source": "wp-m1919-browning-machine-gun",
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1389061983",
+          "sourceNote": "The M1919A6 at 32 lb, from the Wikipedia article's text, uncited there. Converted here."
+        },
+        "length": {
+          "value": 1346.2,
+          "unit": "mm",
+          "status": "estimated",
+          "source": "wp-m1919-browning-machine-gun",
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1389061983",
+          "sourceNote": "The M1919A6's overall length of 53 inches, from the Wikipedia infobox, which cites the same blueprint set as the M1919A4 figure. Converted here."
+        }
+      }
+    }
+  ],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/m1919-browning-machine-gun/hero.webp",
+      "alt": "A machine gun with a slotted barrel casing and a belt feed on the right, mounted on a tripod behind a row of sandbags in a museum display.",
+      "caption": "An M1919 Browning machine gun in the museum at Kibbutz Yad Mordechai, displayed behind sandbags.",
+      "width": 1600,
+      "height": 1028,
+      "credit": {
+        "author": "User:Bukvoed",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:YM-museum-Browning-M1919-1.jpg",
+        "title": "File:YM-museum-Browning-M1919-1.jpg",
+        "licenseType": "cc-by",
+        "licenseVersion": "2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.5"
+      }
+    },
+    {
+      "src": "images/guns/m1919-browning-machine-gun/fallschirmjager-1944.webp",
+      "alt": "Three soldiers in helmets sit in a trench, with a machine gun on the parapet in front of them, in a grassy field.",
+      "caption": "Three German paratroopers of the 5th Parachute Division in a trench in the Netherlands in 1944, with a captured Browning M1919A4 in front of them.",
+      "width": 1200,
+      "height": 872,
+      "credit": {
+        "author": "Arppe",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fallschirmj%C3%A4ger_soldiers_with_M1919_Browning_machine_gun,_1944.jpg",
+        "title": "File:Fallschirmjäger soldiers with M1919 Browning machine gun, 1944.jpg",
+        "licenseType": "public-domain"
+      }
+    },
+    {
+      "src": "images/guns/m1919-browning-machine-gun/m1919a6-athens.webp",
+      "alt": "A machine gun with a bipod and a buttstock, displayed in a glass case in a museum.",
+      "caption": "A Browning M1919A6 light-machine-gun adaptation at the Athens War Museum, shown with its bipod and buttstock.",
+      "width": 1200,
+      "height": 800,
+      "credit": {
+        "author": "George E. Koronaios",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Browning_machine_gun_(M1919_A6)_at_Athens_War_Museum_on_November.jpg",
+        "title": "File:Browning machine gun (M1919 A6) at Athens War Museum on November.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-10",
+  "reviewStatus": "compiled",
+  "references": [
+    {
+      "key": "wp-m1919-browning-machine-gun",
+      "type": "wikipedia",
+      "title": "M1919 Browning machine gun",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1389061983",
+      "lang": "en",
+      "revision": "1389061983",
+      "accessed": "2026-12-10",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "fm-23-45",
+      "type": "military-manual",
+      "title": "Basic Field Manual: Browning Machine Gun, Caliber .30, HB, M1919A4, Ground",
+      "publisher": "U.S. War Department (Government Printing Office)",
+      "url": "https://ibiblio.org/hyperwar/USA/ref/FM/PDFs/FM23-45.pdf",
+      "revision": "FM 23-45, 1940",
+      "accessed": "2026-12-10"
+    },
+    {
+      "key": "am-rifleman-m1919a4",
+      "type": "periodical",
+      "title": "The U.S. Model 1919A4 Machine Gun",
+      "publisher": "American Rifleman",
+      "url": "https://www.americanrifleman.org/content/the-u-s-model-1919a4-machine-gun/",
+      "lang": "en",
+      "accessed": "2026-12-10"
+    }
+  ]
+}

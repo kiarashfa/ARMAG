@@ -1,0 +1,141 @@
+{
+  "id": "6-5x68mm",
+  "name": "6.5×68mm",
+  "wikidataId": "Q4641592",
+  "aliases": [
+    { "name": "6.5×68mm RWS", "kind": "commercial" },
+    { "name": "6,5 x 68", "kind": "commercial", "note": "The C.I.P. designation." },
+    { "name": "6.5×68mm Schüler", "kind": "nickname" }
+  ],
+  "designedBy": "August Schüler",
+  "introduced": 1939,
+  "standard": "cip",
+  "caseType": "rebated-rim",
+  "caseShape": "bottleneck",
+  "bulletDiameter": {
+    "value": 6.7,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-6-5x68",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page30.pdf",
+    "sourceNote": "C.I.P. TDCC table 1 datasheet, field G1"
+  },
+  "caseLength": {
+    "value": 67.5,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-6-5x68",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page30.pdf",
+    "sourceNote": "C.I.P. TDCC table 1 datasheet, field L3"
+  },
+  "overallLength": {
+    "value": 86.5,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-6-5x68",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page30.pdf",
+    "sourceNote": "C.I.P. TDCC table 1 datasheet, field L6"
+  },
+  "rimDiameter": {
+    "value": 13.0,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-6-5x68",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page30.pdf",
+    "sourceNote": "C.I.P. TDCC table 1 datasheet, field R1"
+  },
+  "neckDiameter": {
+    "value": 7.6,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-6-5x68",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page30.pdf",
+    "sourceNote": "C.I.P. TDCC table 1 datasheet, field H2"
+  },
+  "baseDiameter": {
+    "value": 13.3,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-6-5x68",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page30.pdf",
+    "sourceNote": "C.I.P. TDCC table 1 datasheet, field P1"
+  },
+  "maxPressure": {
+    "value": 440.0,
+    "unit": "MPa",
+    "status": "verified",
+    "source": "cip-6-5x68",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page30.pdf",
+    "sourceNote": "C.I.P. TDCC table 1 datasheet, Pmax 4400 bar; 1 bar = 0.1 MPa exactly."
+  },
+  "pressureStandard": "cip",
+  "loads": [
+    {
+      "id": "rws-ks-8-2g",
+      "name": "RWS KS 8,2 g cone point",
+      "manufacturer": "RWS",
+      "bulletMass": {
+        "value": 8.2,
+        "unit": "g",
+        "status": "verified",
+        "source": "rws-6-5x68-ks",
+        "sourceUrl": "https://rws-ammunition.com/en/products/centerfire-rifle-cartridges/rws-6-5x68-ks-8-2g",
+        "sourceNote": "8.2 g as printed on RWS's own product page"
+      },
+      "bulletType": "Kegelspitz KS cone point",
+      "velocityByBarrel": [
+        {
+          "barrelLength": {
+            "value": 650,
+            "unit": "mm",
+            "status": "verified",
+            "source": "rws-6-5x68-ks",
+            "sourceUrl": "https://rws-ammunition.com/en/products/centerfire-rifle-cartridges/rws-6-5x68-ks-8-2g",
+            "sourceNote": "barrel length as listed on RWS's own product page"
+          },
+          "velocity": {
+            "value": 950,
+            "unit": "m/s",
+            "status": "verified",
+            "source": "rws-6-5x68-ks",
+            "sourceUrl": "https://rws-ammunition.com/en/products/centerfire-rifle-cartridges/rws-6-5x68-ks-8-2g",
+            "sourceNote": "V0 of 950 m/s as printed on RWS's own product page, measured from the 650 mm barrel listed there"
+          }
+        }
+      ]
+    }
+  ],
+  "images": [],
+  "lastVerified": "2026-12-10",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-6-5x68mm",
+      "type": "wikipedia",
+      "title": "6.5×68mm",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1292891119",
+      "lang": "en",
+      "revision": "1292891119",
+      "accessed": "2026-12-10",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "cip-6-5x68",
+      "type": "standards-body",
+      "title": "C.I.P. TDCC datasheet: 6,5 x 68 (table 1)",
+      "publisher": "Commission Internationale Permanente pour l'Épreuve des Armes à Feu Portatives",
+      "url": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page30.pdf",
+      "revision": "2002-05-15",
+      "accessed": "2026-12-10"
+    },
+    {
+      "key": "rws-6-5x68-ks",
+      "type": "manufacturer-spec",
+      "title": "RWS 6,5x68 KS 8,2 g",
+      "publisher": "RWS",
+      "url": "https://rws-ammunition.com/en/products/centerfire-rifle-cartridges/rws-6-5x68-ks-8-2g",
+      "accessed": "2026-12-10"
+    }
+  ]
+}

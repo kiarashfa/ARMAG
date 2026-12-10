@@ -1,0 +1,178 @@
+{
+  "id": "qbz-191",
+  "name": "QBZ-191",
+  "kind": "model",
+  "wikidataId": "Q58338914",
+  "makerRef": "chongqing-jianshe",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    {
+      "name": "Type 191 automatic rifle",
+      "kind": "military",
+      "market": "CN"
+    },
+    {
+      "name": "191式自动步枪",
+      "kind": "native"
+    }
+  ],
+  "lineage": {},
+  "type": "rifle",
+  "action": "self-loading",
+  "operatingSystem": "gas-short-stroke",
+  "designedIn": "china",
+  "producedIn": [
+    "china"
+  ],
+  "introduced": 2019,
+  "productionYears": {
+    "start": 2019,
+    "end": null
+  },
+  "fireModes": [
+    "semi",
+    "automatic"
+  ],
+  "feedSystem": [
+    "detachable-box",
+    "drum"
+  ],
+  "roles": [
+    "service-rifle",
+    "assault-rifle"
+  ],
+  "barrelLength": {
+    "value": 368,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-qbz-191",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1389455912",
+    "sourceNote": "From Wikipedia's infobox and text, which give a 14.5-inch barrel for the standard rifle. No manufacturer figure was found."
+  },
+  "cyclicRate": {
+    "value": 750,
+    "unit": "rpm",
+    "status": "estimated",
+    "source": "wp-qbz-191",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1389455912",
+    "sourceNote": "From Wikipedia's infobox and text, which give approximately 750 rounds per minute for full-automatic fire. No manufacturer figure was found."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "5-8x42mm",
+      "capacity": {
+        "value": 30,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-qbz-191",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1389455912",
+        "sourceNote": "From Wikipedia's infobox and text, which give a 30-round detachable box magazine as the standard. A 75-round drum is also listed for the family."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [
+    {
+      "id": "qbz-192",
+      "name": "QBZ-192",
+      "summary": "The carbine version of the QBZ-191, with a 10.5-inch barrel and a telescoping stock, using the same action, cartridge and magazines.",
+      "overrides": {
+        "barrelLength": {
+          "value": 265,
+          "unit": "mm",
+          "status": "estimated",
+          "source": "wp-qbz-191",
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1389455912",
+          "sourceNote": "From Wikipedia's infobox and text, which give a 10.5-inch barrel for the carbine. No manufacturer figure was found."
+        }
+      }
+    },
+    {
+      "id": "qbu-191",
+      "name": "QBU-191",
+      "summary": "The designated marksman rifle version, with a long free-floating barrel, an extended handguard and a 3 to 8.6 times variable telescopic sight. It keeps selective fire, which the article says allows it to serve as a light support weapon.",
+      "overrides": {
+        "barrelLength": {
+          "value": 550,
+          "unit": "mm",
+          "status": "estimated",
+          "source": "wp-qbz-191",
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1389455912",
+          "sourceNote": "From Wikipedia's infobox and text, which give 550 mm for the marksman rifle barrel. No manufacturer figure was found."
+        },
+        "effectiveRange": {
+          "value": 800,
+          "unit": "m",
+          "status": "estimated",
+          "source": "wp-qbz-191",
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1389455912",
+          "sourceNote": "From Wikipedia's text, which gives an effective range of 800 metres for the marksman rifle. It is a stated figure with no manufacturer specification behind it."
+        }
+      }
+    }
+  ],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/qbz-191/hero.webp",
+      "alt": "A black assault rifle with a prism sight on a rail above the receiver, a black box magazine and an adjustable buttstock, standing on a camouflage cloth in front of a grey concrete apron.",
+      "caption": "A QBZ-191 rifle with a prism sight on its rail and a 30-round box magazine, displayed on a camouflage cloth.",
+      "width": 1600,
+      "height": 1067,
+      "credit": {
+        "author": "颐园居",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:QBZ191_20250921.jpg",
+        "title": "File:QBZ191 20250921.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "src": "images/guns/qbz-191/laser-attachment.webp",
+      "alt": "A soldier in camouflage holds a black rifle with a small laser module on the rail near the muzzle, the rifle resting on a camouflage cloth at an outdoor display.",
+      "caption": "A QBZ-191 with a laser dry-fire module on the rail, held at an outdoor display.",
+      "width": 1200,
+      "height": 900,
+      "credit": {
+        "author": "u/Key-Needleworker-702 on reddit",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:QBZ-191_laser_dry_fire.jpg",
+        "title": "File:QBZ-191 laser dry fire.jpg",
+        "licenseType": "cc-by",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+      }
+    },
+    {
+      "src": "images/guns/qbz-191/qbz-192-sentry.webp",
+      "alt": "Two uniformed sailors stand guard beside a blue and white striped sun umbrella and a grey sentry box on a pier, one holding a short black carbine.",
+      "caption": "Two sailors on sentry duty on a pier, one with a QBZ-192 carbine.",
+      "width": 1200,
+      "height": 900,
+      "credit": {
+        "author": "u/Key-Needleworker-702 on reddit",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:PLAN_sentry_Nanjiao_87.jpg",
+        "title": "File:PLAN sentry Nanjiao 87.jpg",
+        "licenseType": "cc-by",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-10",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-qbz-191",
+      "type": "wikipedia",
+      "title": "QBZ-191",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1389455912",
+      "lang": "en",
+      "revision": "1389455912",
+      "accessed": "2026-12-10",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

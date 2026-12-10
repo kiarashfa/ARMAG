@@ -1,0 +1,153 @@
+{
+  "id": "32-winchester-special",
+  "name": ".32 Winchester Special",
+  "wikidataId": "Q4545271",
+  "aliases": [
+    { "name": "8.2×51mmR", "kind": "metric" },
+    { "name": ".32 WS", "kind": "nickname" }
+  ],
+  "designedBy": "Winchester Repeating Arms Company",
+  "introduced": 1899,
+  "standard": "cip",
+  "caseType": "rimmed",
+  "caseShape": "bottleneck",
+  "bulletDiameter": {
+    "value": 8.18,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-32-win-spec",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/32-win-spec-220214-en.pdf",
+    "sourceNote": "C.I.P. TDCC table 2 datasheet, field G1"
+  },
+  "caseLength": {
+    "value": 51.82,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-32-win-spec",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/32-win-spec-220214-en.pdf",
+    "sourceNote": "C.I.P. TDCC table 2 datasheet, field L3"
+  },
+  "overallLength": {
+    "value": 65.15,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-32-win-spec",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/32-win-spec-220214-en.pdf",
+    "sourceNote": "C.I.P. TDCC table 2 datasheet, field L6"
+  },
+  "rimDiameter": {
+    "value": 12.85,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-32-win-spec",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/32-win-spec-220214-en.pdf",
+    "sourceNote": "C.I.P. TDCC table 2 datasheet, field R1"
+  },
+  "neckDiameter": {
+    "value": 8.71,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-32-win-spec",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/32-win-spec-220214-en.pdf",
+    "sourceNote": "C.I.P. TDCC table 2 datasheet, field H2"
+  },
+  "baseDiameter": {
+    "value": 10.72,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-32-win-spec",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/32-win-spec-220214-en.pdf",
+    "sourceNote": "C.I.P. TDCC table 2 datasheet, field P1"
+  },
+  "maxPressure": {
+    "value": 305.0,
+    "unit": "MPa",
+    "status": "verified",
+    "source": "cip-32-win-spec",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/32-win-spec-220214-en.pdf",
+    "sourceNote": "C.I.P. TDCC table 2 datasheet, Pmax 3050 bar; 1 bar = 0.1 MPa exactly."
+  },
+  "pressureStandard": "cip",
+  "loads": [
+    {
+      "id": "load-170gr",
+      "name": "170 gr bullet",
+      "bulletMass": {
+        "value": 11.02,
+        "unit": "g",
+        "status": "estimated",
+        "source": "wp-32-winchester-special",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1315662297",
+        "sourceNote": "170 gr as given in the Wikipedia infobox, converted to grams; the figure is a bullet weight, not a velocity"
+      }
+    },
+    {
+      "id": "hornady-165gr-ftx",
+      "name": "Hornady 165 gr FTX",
+      "manufacturer": "Hornady",
+      "bulletMass": {
+        "value": 10.69,
+        "unit": "g",
+        "status": "estimated",
+        "source": "wp-32-winchester-special",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1315662297",
+        "sourceNote": "165 gr as given in the Wikipedia infobox and its photograph caption, converted to grams"
+      },
+      "bulletType": "FTX polymer-tip"
+    }
+  ],
+  "images": [
+    {
+      "src": "images/cartridges/32-winchester-special/hero.webp",
+      "alt": "Two rimmed rifle cartridges standing upright side by side on a tan background: the left has a red-tipped, polymer-tipped bullet and the right a flat-nosed soft-point bullet with a bare lead tip.",
+      "caption": "Two .32 Winchester Special rounds: a 165 grain polymer-tipped bullet at left and a 170 grain soft point at right. Both cartridges are shown in the same brass case, so the photograph is of the cartridge, not of a rifle.",
+      "width": 1112,
+      "height": 1513,
+      "credit": {
+        "author": "Yerpdog",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:32_Winchester_Special.JPG",
+        "title": "File:32 Winchester Special.JPG",
+        "licenseType": "public-domain"
+      }
+    },
+    {
+      "src": "images/cartridges/32-winchester-special/rifle.webp",
+      "alt": "A lever-action carbine with a wooden stock and a dark barrel, lying across a light wooden floor, seen from the side.",
+      "caption": "A Winchester Model 94 lever-action carbine, the rifle family the .32 Winchester Special was chambered in. The photograph does not show the chambering of this particular rifle.",
+      "width": 1150,
+      "height": 279,
+      "credit": {
+        "author": "Picanox",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Winchester-94-32spl.jpg",
+        "title": "File:Winchester-94-32spl.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-10",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-32-winchester-special",
+      "type": "wikipedia",
+      "title": ".32 Winchester Special",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1315662297",
+      "lang": "en",
+      "revision": "1315662297",
+      "accessed": "2026-12-10",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "cip-32-win-spec",
+      "type": "standards-body",
+      "title": "C.I.P. TDCC datasheet: 32 Win. Spec. (table 2)",
+      "publisher": "Commission Internationale Permanente pour l'Épreuve des Armes à Feu Portatives",
+      "url": "https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/32-win-spec-220214-en.pdf",
+      "revision": "2022-04-26",
+      "accessed": "2026-12-10"
+    }
+  ]
+}

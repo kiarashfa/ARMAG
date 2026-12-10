@@ -1,0 +1,592 @@
+{
+  "id": "blaser-r93",
+  "name": "Blaser R93",
+  "kind": "model",
+  "wikidataId": "Q881865",
+  "makerRef": "blaser",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    {
+      "name": "R93",
+      "kind": "commercial"
+    }
+  ],
+  "lineage": {},
+  "type": "rifle",
+  "action": "straight-pull",
+  "operatingSystem": "manual",
+  "designedIn": "germany",
+  "producedIn": [
+    "germany"
+  ],
+  "introduced": 1993,
+  "productionYears": {
+    "start": 1993,
+    "end": 2017
+  },
+  "fireModes": [
+    "single-shot"
+  ],
+  "feedSystem": [
+    "fixed-box"
+  ],
+  "roles": [
+    "hunting"
+  ],
+  "chamberings": [
+    {
+      "cartridgeRef": "22-hornet",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "source": "wp-blaser-r93",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1358776151",
+        "sourceNote": "The Wikipedia infobox gives a 3- or 4-round internal box magazine for the rifle as a whole, with no capacity for each chambering, so none is recorded."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "204-ruger",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "source": "wp-blaser-r93",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1358776151",
+        "sourceNote": "The Wikipedia infobox gives a 3- or 4-round internal box magazine for the rifle as a whole, with no capacity for each chambering, so none is recorded."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "222-remington",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "source": "wp-blaser-r93",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1358776151",
+        "sourceNote": "The Wikipedia infobox gives a 3- or 4-round internal box magazine for the rifle as a whole, with no capacity for each chambering, so none is recorded."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "223-remington",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "source": "wp-blaser-r93",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1358776151",
+        "sourceNote": "The Wikipedia infobox gives a 3- or 4-round internal box magazine for the rifle as a whole, with no capacity for each chambering, so none is recorded."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "22-250-remington",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "source": "wp-blaser-r93",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1358776151",
+        "sourceNote": "The Wikipedia infobox gives a 3- or 4-round internal box magazine for the rifle as a whole, with no capacity for each chambering, so none is recorded."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "243-winchester",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "source": "wp-blaser-r93",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1358776151",
+        "sourceNote": "The Wikipedia infobox gives a 3- or 4-round internal box magazine for the rifle as a whole, with no capacity for each chambering, so none is recorded."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "6mm-norma-br",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "source": "wp-blaser-r93",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1358776151",
+        "sourceNote": "The Wikipedia infobox gives a 3- or 4-round internal box magazine for the rifle as a whole, with no capacity for each chambering, so none is recorded."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "6mm-remington",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "source": "wp-blaser-r93",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1358776151",
+        "sourceNote": "The Wikipedia infobox gives a 3- or 4-round internal box magazine for the rifle as a whole, with no capacity for each chambering, so none is recorded."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "25-06-remington",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "source": "wp-blaser-r93",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1358776151",
+        "sourceNote": "The Wikipedia infobox gives a 3- or 4-round internal box magazine for the rifle as a whole, with no capacity for each chambering, so none is recorded."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "6-5x55mm-swedish",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "source": "wp-blaser-r93",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1358776151",
+        "sourceNote": "The Wikipedia infobox gives a 3- or 4-round internal box magazine for the rifle as a whole, with no capacity for each chambering, so none is recorded."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "270-winchester",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "source": "wp-blaser-r93",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1358776151",
+        "sourceNote": "The Wikipedia infobox gives a 3- or 4-round internal box magazine for the rifle as a whole, with no capacity for each chambering, so none is recorded."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "7x57mm-mauser",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "source": "wp-blaser-r93",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1358776151",
+        "sourceNote": "The Wikipedia infobox gives a 3- or 4-round internal box magazine for the rifle as a whole, with no capacity for each chambering, so none is recorded."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "7x64mm",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "source": "wp-blaser-r93",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1358776151",
+        "sourceNote": "The Wikipedia infobox gives a 3- or 4-round internal box magazine for the rifle as a whole, with no capacity for each chambering, so none is recorded."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "308-winchester",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "source": "wp-blaser-r93",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1358776151",
+        "sourceNote": "The Wikipedia infobox gives a 3- or 4-round internal box magazine for the rifle as a whole, with no capacity for each chambering, so none is recorded."
+      },
+      "primary": true
+    },
+    {
+      "cartridgeRef": "30-06-springfield",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "source": "wp-blaser-r93",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1358776151",
+        "sourceNote": "The Wikipedia infobox gives a 3- or 4-round internal box magazine for the rifle as a whole, with no capacity for each chambering, so none is recorded."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "9-3x62mm",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "source": "wp-blaser-r93",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1358776151",
+        "sourceNote": "The Wikipedia infobox gives a 3- or 4-round internal box magazine for the rifle as a whole, with no capacity for each chambering, so none is recorded."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "7-5x55mm-swiss",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "source": "wp-blaser-r93",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1358776151",
+        "sourceNote": "The Wikipedia infobox gives a 3- or 4-round internal box magazine for the rifle as a whole, with no capacity for each chambering, so none is recorded."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "264-winchester-magnum",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "source": "wp-blaser-r93",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1358776151",
+        "sourceNote": "The Wikipedia infobox gives a 3- or 4-round internal box magazine for the rifle as a whole, with no capacity for each chambering, so none is recorded."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "270-winchester-short-magnum",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "source": "wp-blaser-r93",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1358776151",
+        "sourceNote": "The Wikipedia infobox gives a 3- or 4-round internal box magazine for the rifle as a whole, with no capacity for each chambering, so none is recorded."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "7mm-remington-magnum",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "source": "wp-blaser-r93",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1358776151",
+        "sourceNote": "The Wikipedia infobox gives a 3- or 4-round internal box magazine for the rifle as a whole, with no capacity for each chambering, so none is recorded."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "300-winchester-magnum",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "source": "wp-blaser-r93",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1358776151",
+        "sourceNote": "The Wikipedia infobox gives a 3- or 4-round internal box magazine for the rifle as a whole, with no capacity for each chambering, so none is recorded."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "300-winchester-short-magnum",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "source": "wp-blaser-r93",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1358776151",
+        "sourceNote": "The Wikipedia infobox gives a 3- or 4-round internal box magazine for the rifle as a whole, with no capacity for each chambering, so none is recorded."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "338-winchester-magnum",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "source": "wp-blaser-r93",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1358776151",
+        "sourceNote": "The Wikipedia infobox gives a 3- or 4-round internal box magazine for the rifle as a whole, with no capacity for each chambering, so none is recorded."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "375-h-h-magnum",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "source": "wp-blaser-r93",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1358776151",
+        "sourceNote": "The Wikipedia infobox gives a 3- or 4-round internal box magazine for the rifle as a whole, with no capacity for each chambering, so none is recorded."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "416-remington-magnum",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "source": "wp-blaser-r93",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1358776151",
+        "sourceNote": "The Wikipedia infobox gives a 3- or 4-round internal box magazine for the rifle as a whole, with no capacity for each chambering, so none is recorded."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "5-6x57mm",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "source": "wp-blaser-r93",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1358776151",
+        "sourceNote": "The Wikipedia infobox gives a 3- or 4-round internal box magazine for the rifle as a whole, with no capacity for each chambering, so none is recorded."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "6x62mm-freres",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "source": "wp-blaser-r93",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1358776151",
+        "sourceNote": "The Wikipedia infobox gives a 3- or 4-round internal box magazine for the rifle as a whole, with no capacity for each chambering, so none is recorded."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "6-5x57mm-mauser",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "source": "wp-blaser-r93",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1358776151",
+        "sourceNote": "The Wikipedia infobox gives a 3- or 4-round internal box magazine for the rifle as a whole, with no capacity for each chambering, so none is recorded."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "6-5x65mm-rws",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "source": "wp-blaser-r93",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1358776151",
+        "sourceNote": "The Wikipedia infobox gives a 3- or 4-round internal box magazine for the rifle as a whole, with no capacity for each chambering, so none is recorded."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "7-92x57mm-mauser",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "source": "wp-blaser-r93",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1358776151",
+        "sourceNote": "The Wikipedia infobox gives a 3- or 4-round internal box magazine for the rifle as a whole, with no capacity for each chambering, so none is recorded."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "6-5x68mm",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "source": "wp-blaser-r93",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1358776151",
+        "sourceNote": "The Wikipedia infobox gives a 3- or 4-round internal box magazine for the rifle as a whole, with no capacity for each chambering, so none is recorded."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "8x68mm-s",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "source": "wp-blaser-r93",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1358776151",
+        "sourceNote": "The Wikipedia infobox gives a 3- or 4-round internal box magazine for the rifle as a whole, with no capacity for each chambering, so none is recorded."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "9-3x64mm-brenneke",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "source": "wp-blaser-r93",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1358776151",
+        "sourceNote": "The Wikipedia infobox gives a 3- or 4-round internal box magazine for the rifle as a whole, with no capacity for each chambering, so none is recorded."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "458-winchester-magnum",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "source": "wp-blaser-r93",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1358776151",
+        "sourceNote": "The Wikipedia infobox gives a 3- or 4-round internal box magazine for the rifle as a whole, with no capacity for each chambering, so none is recorded."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "458-lott",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "source": "wp-blaser-r93",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1358776151",
+        "sourceNote": "The Wikipedia infobox gives a 3- or 4-round internal box magazine for the rifle as a whole, with no capacity for each chambering, so none is recorded."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "257-weatherby-magnum",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "source": "wp-blaser-r93",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1358776151",
+        "sourceNote": "The Wikipedia infobox gives a 3- or 4-round internal box magazine for the rifle as a whole, with no capacity for each chambering, so none is recorded."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "300-weatherby-magnum",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "source": "wp-blaser-r93",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1358776151",
+        "sourceNote": "The Wikipedia infobox gives a 3- or 4-round internal box magazine for the rifle as a whole, with no capacity for each chambering, so none is recorded."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "7mm-stw",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "source": "wp-blaser-r93",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1358776151",
+        "sourceNote": "The Wikipedia infobox gives a 3- or 4-round internal box magazine for the rifle as a whole, with no capacity for each chambering, so none is recorded."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "300-remington-ultra-magnum",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "source": "wp-blaser-r93",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1358776151",
+        "sourceNote": "The Wikipedia infobox gives a 3- or 4-round internal box magazine for the rifle as a whole, with no capacity for each chambering, so none is recorded."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "500-jeffery",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "source": "wp-blaser-r93",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1358776151",
+        "sourceNote": "The Wikipedia infobox gives a 3- or 4-round internal box magazine for the rifle as a whole, with no capacity for each chambering, so none is recorded."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "10-3x60r-swiss",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "source": "wp-blaser-r93",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1358776151",
+        "sourceNote": "The Wikipedia infobox gives a 3- or 4-round internal box magazine for the rifle as a whole, with no capacity for each chambering, so none is recorded."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "45-blaser",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "source": "wp-blaser-r93",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1358776151",
+        "sourceNote": "The Wikipedia infobox gives a 3- or 4-round internal box magazine for the rifle as a whole, with no capacity for each chambering, so none is recorded."
+      },
+      "primary": false
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/blaser-r93/hero.webp",
+      "alt": "A straight-pull bolt-action rifle with an engraved silver receiver, a figured walnut stock and a long barrel with a front and rear sight, on a grey background.",
+      "caption": "A Blaser R93 in the Luxus grade, with an engraved receiver and a figured walnut stock.",
+      "width": 1200,
+      "height": 282,
+      "credit": {
+        "author": "Blaser Jagdwaffen GmbH",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blaser_R93_Luxus.jpg",
+        "title": "File:Blaser R93 Luxus.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    },
+    {
+      "src": "images/guns/blaser-r93/federal-police-tactical.webp",
+      "alt": "A dark bolt-action rifle with a telescopic sight and a bipod, held in the hands of an officer in a dark uniform on a grassy ground.",
+      "caption": "A Blaser R93 Tactical, a variant of the R93, in use with the tactical operations command of Brazil's federal police.",
+      "width": 1200,
+      "height": 688,
+      "credit": {
+        "author": "André Gustavo Stumpf from Brasil",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blaser_R93_Tactical_(7029734883).jpg",
+        "title": "File:Blaser R93 Tactical (7029734883).jpg",
+        "licenseType": "cc-by",
+        "licenseVersion": "2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-10",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-blaser-r93",
+      "type": "wikipedia",
+      "title": "Blaser R93",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1358776151",
+      "lang": "en",
+      "revision": "1358776151",
+      "accessed": "2026-12-10",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

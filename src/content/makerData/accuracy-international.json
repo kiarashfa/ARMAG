@@ -1,0 +1,45 @@
+{
+  "id": "accuracy-international",
+  "name": "Accuracy International",
+  "wikidataId": "Q339794",
+  "country": "united-kingdom",
+  "founded": 1978,
+  "lastVerified": "2026-12-10",
+  "reviewStatus": "compiled",
+  "references": [
+    {
+      "key": "wp-accuracy-international",
+      "type": "wikipedia",
+      "title": "Accuracy International",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1390466994",
+      "lang": "en",
+      "revision": "1390466994",
+      "accessed": "2026-12-10",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "wp-mg-accuracy-aw",
+      "type": "wikipedia",
+      "title": "Accuracy International Arctic Warfare",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1388378469",
+      "lang": "en",
+      "revision": "1388378469",
+      "accessed": "2026-12-10",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "logo": {
+    "src": "images/makers/accuracy-international/logo.webp",
+    "alt": "A red roundel with the words ACCURACY INTERNATIONAL LTD around the rim and ENGLAND at the foot, enclosing a large white AI monogram.",
+    "caption": "The Accuracy International roundel, taken from the company's Wikipedia article.",
+    "width": 960,
+    "height": 960,
+    "credit": {
+      "sourceUrl": "https://en.wikipedia.org/wiki/Accuracy_International",
+      "licenseType": "trademark-nominative-use",
+      "licenseNote": "The mark is its owner's trademark, reproduced here to identify the manufacturer whose entry it appears on, which is nominative use. Taken from the page recorded as the source."
+    }
+  }
+}

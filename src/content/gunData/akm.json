@@ -1,0 +1,174 @@
+{
+  "id": "akm",
+  "name": "AKM",
+  "kind": "model",
+  "wikidataId": "Q432662",
+  "makerRef": "izhmash",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    {
+      "name": "Avtomat Kalashnikova modernizirovannyy",
+      "kind": "native"
+    }
+  ],
+  "lineage": {
+    "successorOf": "ak-47"
+  },
+  "type": "rifle",
+  "action": "self-loading",
+  "operatingSystem": "gas-long-stroke",
+  "designedIn": "soviet-union",
+  "producedIn": ["soviet-union"],
+  "introduced": 1959,
+  "fireModes": ["semi", "automatic"],
+  "feedSystem": ["detachable-box"],
+  "roles": ["service-rifle", "assault-rifle"],
+  "massEmpty": {
+    "value": 3.06,
+    "unit": "kg",
+    "status": "verified",
+    "source": "sas-akm",
+    "sourceUrl": "https://www.smallarmssurvey.org/sites/default/files/SAS-weapons-assault-rifles-Kalashnikov-AKM.pdf",
+    "sourceNote": "AKM as the identification sheet gives it: unloaded weight. Wikipedia's infobox gives 3.3 kg without a citation."
+  },
+  "length": {
+    "value": null,
+    "unit": "mm",
+    "status": "conflicting-sources",
+    "source": "sas-akm",
+    "sourceUrl": "https://www.smallarmssurvey.org/sites/default/files/SAS-weapons-assault-rifles-Kalashnikov-AKM.pdf",
+    "sourceNote": "The identification sheet gives 896 mm with the fixed stock. Wikipedia's infobox gives 880 mm for the AKM, citing the manufacturer's own page, which no longer resolves. The two do not agree, so neither is recorded."
+  },
+  "barrelLength": {
+    "value": 415,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-akm",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1390186168",
+    "sourceNote": "From the Wikipedia infobox, which cites the manufacturer's own page for it; that page no longer resolves. The identification sheet's 436 mm is measured from muzzle to bolt face rather than as the barrel, so it is not used."
+  },
+  "cyclicRate": {
+    "value": 600,
+    "unit": "rpm",
+    "status": "verified",
+    "source": "sas-akm",
+    "sourceUrl": "https://www.smallarmssurvey.org/sites/default/files/SAS-weapons-assault-rifles-Kalashnikov-AKM.pdf",
+    "sourceNote": "The identification sheet's rate of fire, 600 rounds per minute."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "7-62x39mm",
+      "capacity": {
+        "value": 30,
+        "unit": "",
+        "status": "verified",
+        "source": "sas-akm",
+        "sourceUrl": "https://www.smallarmssurvey.org/sites/default/files/SAS-weapons-assault-rifles-Kalashnikov-AKM.pdf",
+        "sourceNote": "The identification sheet's feed device: a 30-round detachable box magazine."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [
+    {
+      "id": "akms",
+      "name": "AKMS",
+      "summary": "The folding-stock version of the AKM, with the same action, barrel and 7.62×39mm chambering and a stock that folds alongside the receiver.",
+      "overrides": {
+        "massEmpty": {
+          "value": 3.53,
+          "unit": "kg",
+          "status": "verified",
+          "source": "sas-akm",
+          "sourceUrl": "https://www.smallarmssurvey.org/sites/default/files/SAS-weapons-assault-rifles-Kalashnikov-AKM.pdf",
+          "sourceNote": "AKMS, as the identification sheet gives it: unloaded weight."
+        },
+        "length": {
+          "value": null,
+          "unit": "mm",
+          "status": "conflicting-sources",
+          "source": "sas-akm",
+          "sourceUrl": "https://www.smallarmssurvey.org/sites/default/files/SAS-weapons-assault-rifles-Kalashnikov-AKM.pdf",
+          "sourceNote": "The identification sheet gives 907 mm with the folding stock extended. Wikipedia's infobox gives 920 mm, citing the manufacturer's own page, which no longer resolves. The two do not agree, so neither is recorded."
+        },
+        "lengthFolded": {
+          "value": null,
+          "unit": "mm",
+          "status": "conflicting-sources",
+          "source": "sas-akm",
+          "sourceUrl": "https://www.smallarmssurvey.org/sites/default/files/SAS-weapons-assault-rifles-Kalashnikov-AKM.pdf",
+          "sourceNote": "The identification sheet gives 657 mm with the folding stock folded. Wikipedia's infobox gives 655 mm, citing the manufacturer's own page, which no longer resolves. The two do not agree, so neither is recorded."
+        }
+      }
+    }
+  ],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/akm/hero.webp",
+      "alt": "A black-receivered rifle with brown wooden furniture and a curved magazine, shown from both sides on a pale background in a museum photograph.",
+      "caption": "An AKM from 1971 in the collection of the Swedish Army Museum, shown from both sides.",
+      "width": 1600,
+      "height": 1015,
+      "credit": {
+        "author": "Armémuseum (The Swedish Army Museum)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:AKM_automatkarbin,_Ryssland_-_7,62x39mm_-_Armémuseum.jpg",
+        "title": "File:AKM automatkarbin, Ryssland - 7,62x39mm - Armémuseum.jpg",
+        "licenseType": "cc-by",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+      }
+    },
+    {
+      "src": "images/guns/akm/izhevsk-1960.webp",
+      "alt": "A rifle with wooden furniture, a sling and a curved black magazine lying on a white cloth, with the slanted muzzle compensator at the right.",
+      "caption": "An AKM manufactured at the Izhevsk arms plant in 1960, a year after the rifle entered service.",
+      "width": 1200,
+      "height": 525,
+      "credit": {
+        "author": "Levvuori",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:AKM_Izhevsk_1960.jpg",
+        "title": "File:AKM Izhevsk 1960.jpg",
+        "licenseType": "public-domain"
+      }
+    },
+    {
+      "src": "images/guns/akm/desert-storm-bmp.webp",
+      "alt": "A burnt-out armoured vehicle in desert sand, with its engine bay open and a charred rifle lying across the hull.",
+      "caption": "A charred AKM lies on the hull of a destroyed Iraqi BMP-1 during the ground phase of Operation Desert Storm, in a United States Marine Corps photograph.",
+      "width": 1200,
+      "height": 790,
+      "credit": {
+        "author": "Lance CPL. Alvarado, US Marines",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_charred_AKM_assault_rifle_and_a_flare_pistol_lie_on_the_hull_of_a_destroyed_Iraqi_BMP-1_mechanized_infantry_combat_vehicle_during_the_ground_phase_of_Operation_Desert_Storm.jpg",
+        "title": "File:A charred AKM assault rifle and a flare pistol lie on the hull of a destroyed Iraqi BMP-1 mechanized infantry combat vehicle during the ground phase of Operation Desert Storm.jpg",
+        "licenseType": "public-domain"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-10",
+  "reviewStatus": "compiled",
+  "references": [
+    {
+      "key": "wp-akm",
+      "type": "wikipedia",
+      "title": "AKM",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1390186168",
+      "lang": "en",
+      "revision": "1390186168",
+      "accessed": "2026-12-10",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "sas-akm",
+      "type": "web",
+      "title": "Weapon Identification Sheet: Kalashnikov AKM (& close derivatives)",
+      "publisher": "Small Arms Survey",
+      "url": "https://www.smallarmssurvey.org/sites/default/files/SAS-weapons-assault-rifles-Kalashnikov-AKM.pdf",
+      "lang": "en",
+      "accessed": "2026-12-10"
+    }
+  ]
+}

@@ -1,0 +1,160 @@
+{
+  "id": "m110-semi-automatic-sniper-system",
+  "name": "M110 Semi-Automatic Sniper System",
+  "wikidataId": "Q1718366",
+  "kind": "model",
+  "makerRef": "knights-armament-company",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    {
+      "name": "M110 SASS",
+      "kind": "military",
+      "market": "US"
+    }
+  ],
+  "lineage": {},
+  "type": "rifle",
+  "action": "self-loading",
+  "operatingSystem": "gas-operated",
+  "designedIn": "united-states",
+  "producedIn": [
+    "united-states"
+  ],
+  "introduced": 2008,
+  "productionYears": {
+    "start": 2008,
+    "end": null
+  },
+  "fireModes": [
+    "semi"
+  ],
+  "feedSystem": [
+    "detachable-box"
+  ],
+  "roles": [
+    "sniper",
+    "dmr"
+  ],
+  "massEmpty": {
+    "value": 6.27,
+    "unit": "kg",
+    "status": "verified",
+    "source": "kac-m110-export-sheet",
+    "sourceUrl": "https://www.knightarmco.com/wp-content/uploads/2018/02/m110_exportversion.pdf",
+    "sourceNote": "The manufacturer's export sheet for the M110 SASS gives 13.84 lb (6.27 kg) as shown, without magazine."
+  },
+  "length": {
+    "value": 1187.45,
+    "unit": "mm",
+    "status": "verified",
+    "source": "kac-m110-export-sheet",
+    "sourceUrl": "https://www.knightarmco.com/wp-content/uploads/2018/02/m110_exportversion.pdf",
+    "sourceNote": "The manufacturer's export sheet gives 46.75 inches (119 cm) with the stock retracted. Converted here from inches."
+  },
+  "barrelLength": {
+    "value": 508,
+    "unit": "mm",
+    "status": "verified",
+    "source": "kac-m110-export-sheet",
+    "sourceUrl": "https://www.knightarmco.com/wp-content/uploads/2018/02/m110_exportversion.pdf",
+    "sourceNote": "The manufacturer's export sheet gives a 20-inch (50.8 cm) 1:11 5R cut rifled barrel. Converted here from inches."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "7-62x51mm-nato",
+      "capacity": {
+        "value": 20,
+        "unit": "",
+        "status": "verified",
+        "source": "kac-m110-export-sheet",
+        "sourceUrl": "https://www.knightarmco.com/wp-content/uploads/2018/02/m110_exportversion.pdf",
+        "sourceNote": "The manufacturer's export sheet describes a 20-round detachable magazine. The Wikipedia infobox also gives a 10-round option, which is not recorded here."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [
+    {
+      "id": "m110a2",
+      "name": "M110A2",
+      "summary": "The improved M110 with M-LOK rails, with the same gas-operated action and 7.62×51mm NATO chambering.",
+      "overrides": {
+        "massEmpty": {
+          "value": 4.76,
+          "unit": "kg",
+          "status": "estimated",
+          "source": "wp-m110-sass",
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1390568145",
+          "sourceNote": "The Wikipedia infobox gives 4.76 kg unloaded for the M110A2, with no citation for that figure. The weight is lower than the manufacturer's figure for the original rifle, and no source read for this entry explains the difference."
+        }
+      }
+    }
+  ],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/m110-semi-automatic-sniper-system/hero.webp",
+      "alt": "A tan-finished sniper rifle with a free-floating rail, a scope and a bipod, shown in profile on a white background.",
+      "caption": "The M110 Semi-Automatic Sniper System in a US Army photograph, with its rail, scope and bipod fitted.",
+      "width": 1600,
+      "height": 1067,
+      "credit": {
+        "author": "Thomas Alvarez",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:191004-Z-XK920-1023_-_M110_Semi-Automatic_Sniper_System_(Image_1_of_12).jpg",
+        "title": "File:191004-Z-XK920-1023 - M110 Semi-Automatic Sniper System (Image 1 of 12).jpg",
+        "licenseType": "public-domain"
+      }
+    },
+    {
+      "src": "images/guns/m110-semi-automatic-sniper-system/receiver-detail.webp",
+      "alt": "A close view of a tan rifle's receiver, with a scope mount, a magazine in the well and a section of rail beside it.",
+      "caption": "A close view of the receiver and optic mount of the M110 Semi-Automatic Sniper System, from a US Army photograph.",
+      "width": 1200,
+      "height": 800,
+      "credit": {
+        "author": "Thomas Alvarez",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:191004-Z-XK920-1026_-_M110_Semi-Automatic_Sniper_System_(Image_4_of_12).jpg",
+        "title": "File:191004-Z-XK920-1026 - M110 Semi-Automatic Sniper System (Image 4 of 12).jpg",
+        "licenseType": "public-domain"
+      }
+    },
+    {
+      "src": "images/guns/m110-semi-automatic-sniper-system/in-service.webp",
+      "alt": "A soldier in a helmet and multicam uniform fires a tan rifle with a scope and suppressor from behind a barricade on a dry range.",
+      "caption": "A soldier fires a rifle of this type from a barricade on a range. The photograph's caption names the M110 and M110A1 together, and the photograph does not show which of the two this is.",
+      "width": 960,
+      "height": 1200,
+      "credit": {
+        "author": "Sgt. David Poleski",
+        "sourceUrl": "https://www.dvidshub.net/image/10106142/4-6-snipers-help-train-7th-asos-airmen-m110-m110a1",
+        "title": "4-6 IN Snipers help train 7th ASOS Airmen on the M110/M110A1",
+        "licenseType": "public-domain",
+        "licenseNote": "Work of the United States Government, uncopyrighted under 17 U.S.C. §105: photographed for the Air Force (93rd Air Ground Operations Wing), VIRIN 261023-A-VD088-3640. DVIDS states no separate licence per asset."
+      }
+    }
+  ],
+  "lastVerified": "2026-12-10",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-m110-sass",
+      "type": "wikipedia",
+      "title": "M110 Semi-Automatic Sniper System",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1390568145",
+      "lang": "en",
+      "revision": "1390568145",
+      "accessed": "2026-12-10",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "kac-m110-export-sheet",
+      "type": "manufacturer-spec",
+      "title": "M110 SASS (Export Version) specification sheet",
+      "publisher": "Knight's Armament Company",
+      "url": "https://www.knightarmco.com/wp-content/uploads/2018/02/m110_exportversion.pdf",
+      "accessed": "2026-12-10"
+    }
+  ]
+}

@@ -1,0 +1,196 @@
+{
+  "id": "heckler-koch-g3",
+  "name": "Heckler & Koch G3",
+  "kind": "model",
+  "wikidataId": "Q211791",
+  "makerRef": "heckler-koch",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    {
+      "name": "Gewehr 3",
+      "kind": "military",
+      "market": "DE"
+    }
+  ],
+  "lineage": {},
+  "type": "rifle",
+  "action": "self-loading",
+  "operatingSystem": "blowback-delayed-roller",
+  "designedIn": "germany",
+  "producedIn": [
+    "germany",
+    "france",
+    "greece",
+    "iran",
+    "mexico",
+    "norway",
+    "pakistan",
+    "portugal",
+    "sweden",
+    "turkey",
+    "united-kingdom"
+  ],
+  "introduced": 1959,
+  "fireModes": [
+    "semi",
+    "automatic"
+  ],
+  "feedSystem": [
+    "detachable-box"
+  ],
+  "roles": [
+    "battle-rifle",
+    "service-rifle"
+  ],
+  "massEmpty": {
+    "value": 4.58,
+    "unit": "kg",
+    "status": "verified",
+    "source": "sas-g3",
+    "sourceUrl": "https://www.smallarmssurvey.org/sites/default/files/SAS-weapons-rifles-Heckler-Koch-G3.pdf",
+    "sourceNote": "G3A3, as the identification sheet gives it: unloaded weight. The sheet does not say whether a magazine is included."
+  },
+  "length": {
+    "value": 1024,
+    "unit": "mm",
+    "status": "verified",
+    "source": "sas-g3",
+    "sourceUrl": "https://www.smallarmssurvey.org/sites/default/files/SAS-weapons-rifles-Heckler-Koch-G3.pdf",
+    "sourceNote": "G3A3 with its fixed stock, from the identification sheet. The sheet gives the retractable-stock figures separately."
+  },
+  "barrelLength": {
+    "value": null,
+    "unit": "mm",
+    "status": "conflicting-sources",
+    "source": "sas-g3",
+    "sourceUrl": "https://www.smallarmssurvey.org/sites/default/files/SAS-weapons-rifles-Heckler-Koch-G3.pdf",
+    "sourceNote": "The identification sheet gives 488 mm and Wikipedia's infobox gives 450 mm without a citation. The sheet does not define its barrel measurement, so neither figure is recorded as the barrel length."
+  },
+  "cyclicRate": {
+    "value": 550,
+    "unit": "rpm",
+    "status": "estimated",
+    "source": "sas-g3",
+    "sourceUrl": "https://www.smallarmssurvey.org/sites/default/files/SAS-weapons-rifles-Heckler-Koch-G3.pdf",
+    "sourceNote": "Midpoint of the published range of 500 to 600 rounds per minute, which the identification sheet and Wikipedia's infobox both give. The range is not a single rate, so the midpoint is an estimate."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "7-62x51mm-nato",
+      "capacity": {
+        "value": 30,
+        "unit": "",
+        "status": "estimated",
+        "source": "sas-g3",
+        "sourceUrl": "https://www.smallarmssurvey.org/sites/default/files/SAS-weapons-rifles-Heckler-Koch-G3.pdf",
+        "sourceNote": "The identification sheet lists 20- or 30-round detachable box magazines, and Wikipedia's infobox adds 5, 10 and 40-round boxes and drums. The 30-round box is recorded here as the larger of the two standard capacities the sheet gives."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [
+    {
+      "id": "g3a4",
+      "name": "G3A4",
+      "summary": "The later production model with a telescoping metal stock in place of the fixed polymer stock of the G3A3. It keeps the same roller-delayed blowback action, barrel and 7.62mm NATO chambering.",
+      "overrides": {
+        "massEmpty": {
+          "value": 4.6,
+          "unit": "kg",
+          "status": "verified",
+          "source": "sas-g3",
+          "sourceUrl": "https://www.smallarmssurvey.org/sites/default/files/SAS-weapons-rifles-Heckler-Koch-G3.pdf",
+          "sourceNote": "G3A4, as the identification sheet gives it: unloaded weight."
+        },
+        "length": {
+          "value": 1020,
+          "unit": "mm",
+          "status": "verified",
+          "source": "sas-g3",
+          "sourceUrl": "https://www.smallarmssurvey.org/sites/default/files/SAS-weapons-rifles-Heckler-Koch-G3.pdf",
+          "sourceNote": "Retractable stock extended, from the identification sheet."
+        },
+        "lengthFolded": {
+          "value": 840,
+          "unit": "mm",
+          "status": "verified",
+          "source": "sas-g3",
+          "sourceUrl": "https://www.smallarmssurvey.org/sites/default/files/SAS-weapons-rifles-Heckler-Koch-G3.pdf",
+          "sourceNote": "Retractable stock closed, from the identification sheet."
+        }
+      }
+    }
+  ],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/heckler-koch-g3/hero.webp",
+      "alt": "Two views of the same olive-green rifle on a white ground: the upper shows its side with a plastic pistol grip, plastic furniture and a fixed stock; the lower shows the other side with a webbing sling and the magazine in place.",
+      "caption": "A Norwegian-produced AG-3, the G3A5 variant of the G3. It shows the later plastic furniture, but it is not the G3A3 or G3A4 whose figures this entry records.",
+      "width": 1600,
+      "height": 800,
+      "credit": {
+        "author": "https://commons.wikimedia.org/wiki/User:Harald_Hansen",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Heckler_&_Koch_G3_Kunststoffschaft_Display_noBG.png",
+        "title": "File:Heckler & Koch G3 Kunststoffschaft Display noBG.png",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "src": "images/guns/heckler-koch-g3/wooden-stock-early.webp",
+      "alt": "A grey rifle with a wooden stock and a wooden handguard pierced with ventilation holes, lying on a pale background with its magazine in place.",
+      "caption": "An early G3 with wooden furniture, one of the Swedish Army Administration's evaluation specimens used between 1960 and 1964. Wooden furniture was the pre-1964 pattern, before the plastic furniture of the later models.",
+      "width": 1200,
+      "height": 318,
+      "credit": {
+        "author": "Armémuseum (Swedish Army Museum)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Heckler_&_Koch_G3_Swedish_trial_specimen_002.jpg",
+        "title": "File:Heckler & Koch G3 Swedish trial specimen 002.jpg",
+        "licenseType": "cc-by",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+      }
+    },
+    {
+      "src": "images/guns/heckler-koch-g3/peshmerga-range.webp",
+      "alt": "A man in a green jacket lies behind a grey rifle of the G3 pattern, aiming at a paper target on a range, with a spent cartridge case spinning in the air above him.",
+      "caption": "A Peshmerga soldier fires a rifle of the G3 pattern on a training range near Erbil, Iraq, in January 2016, during an infantry course run under Combined Joint Task Force Operation Inherent Resolve.",
+      "width": 1200,
+      "height": 800,
+      "credit": {
+        "author": "Staff Sgt. Sergio Rangel",
+        "sourceUrl": "https://www.dvidshub.net/image/2359863/operation-inherent-resolve",
+        "title": "Operation Inherent Resolve",
+        "licenseType": "public-domain",
+        "licenseNote": "Work of the United States Government, uncopyrighted under 17 U.S.C. §105: photographed for the Joint (Combined Joint Task Force, Operation Inherent Resolve), VIRIN 160112-A-VY227-017. DVIDS states no separate licence per asset."
+      }
+    }
+  ],
+  "lastVerified": "2026-12-10",
+  "reviewStatus": "compiled",
+  "references": [
+    {
+      "key": "wp-heckler-koch-g3",
+      "type": "wikipedia",
+      "title": "Heckler & Koch G3",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1390502663",
+      "lang": "en",
+      "revision": "1390502663",
+      "accessed": "2026-12-10",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "sas-g3",
+      "type": "web",
+      "title": "Weapons Identification Sheet: Heckler & Koch G3 (& close derivatives)",
+      "publisher": "Small Arms Survey",
+      "url": "https://www.smallarmssurvey.org/sites/default/files/SAS-weapons-rifles-Heckler-Koch-G3.pdf",
+      "lang": "en",
+      "accessed": "2026-12-10"
+    }
+  ]
+}

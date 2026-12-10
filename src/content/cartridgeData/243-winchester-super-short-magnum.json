@@ -1,0 +1,161 @@
+{
+  "id": "243-winchester-super-short-magnum",
+  "name": ".243 Winchester Super Short Magnum",
+  "wikidataId": "Q4545206",
+  "aliases": [
+    {
+      "name": "243 WSSM",
+      "kind": "commercial",
+      "note": "The name SAAMI lists, without a decimal point."
+    },
+    {
+      "name": "243 Win. SS Mag.",
+      "kind": "commercial",
+      "note": "The C.I.P. designation."
+    }
+  ],
+  "designedBy": "Winchester and Browning Arms Company",
+  "introduced": 2003,
+  "standard": "cip",
+  "caseType": "rebated-rim",
+  "caseShape": "bottleneck",
+  "bulletDiameter": {
+    "value": 6.17,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-243-wssm",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page89.pdf",
+    "sourceNote": "Dimension G1."
+  },
+  "neckDiameter": {
+    "value": 7.29,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-243-wssm",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page89.pdf",
+    "sourceNote": "Dimension H2."
+  },
+  "baseDiameter": {
+    "value": 14.12,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-243-wssm",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page89.pdf",
+    "sourceNote": "Dimension P1."
+  },
+  "rimDiameter": {
+    "value": 13.49,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-243-wssm",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page89.pdf",
+    "sourceNote": "Dimension R1."
+  },
+  "caseLength": {
+    "value": 42.42,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-243-wssm",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page89.pdf",
+    "sourceNote": "Cartridge maximum, dimension L3."
+  },
+  "overallLength": {
+    "value": 59.94,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-243-wssm",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page89.pdf",
+    "sourceNote": "Cartridge maximum, dimension L6."
+  },
+  "maxPressure": {
+    "value": 440,
+    "unit": "MPa",
+    "status": "verified",
+    "source": "cip-243-wssm",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page89.pdf",
+    "sourceNote": "Pmax 4400 bar."
+  },
+  "pressureStandard": "cip",
+  "loads": [
+    {
+      "id": "hornady-75gr-v-max-superformance-varmint",
+      "name": "Hornady 75 gr V-MAX Superformance Varmint",
+      "manufacturer": "Hornady",
+      "bulletType": "V-MAX",
+      "bulletMass": {
+        "value": 4.9,
+        "unit": "g",
+        "status": "verified",
+        "source": "hornady-243-wssm-75-v-max",
+        "sourceUrl": "https://www.hornady.com/ammunition/rifle/superformance-varmint-243-wssm-75-gr-v-max",
+        "sourceNote": "75 grains as the product heading gives it, converted."
+      },
+      "velocityByBarrel": [
+        {
+          "barrelLength": {
+            "value": 609.6,
+            "unit": "mm",
+            "status": "verified",
+            "source": "hornady-243-wssm-75-v-max",
+            "sourceUrl": "https://www.hornady.com/ammunition/rifle/superformance-varmint-243-wssm-75-gr-v-max",
+            "sourceNote": "The 24-inch test barrel the page states, converted."
+          },
+          "velocity": {
+            "value": 1079,
+            "unit": "m/s",
+            "status": "verified",
+            "source": "hornady-243-wssm-75-v-max",
+            "sourceUrl": "https://www.hornady.com/ammunition/rifle/superformance-varmint-243-wssm-75-gr-v-max",
+            "sourceNote": "3,540 ft/s as published, converted."
+          }
+        }
+      ]
+    }
+  ],
+  "images": [
+    {
+      "src": "images/cartridges/243-winchester-super-short-magnum/hero.webp",
+      "alt": "Four rifle cartridges standing side by side on a white background, the leftmost nickel-plated with a black-tipped bullet and the other three brass with copper bullets",
+      "caption": "Four rifle cartridges, which the file names from left as .243 WSSM, .243 Winchester, .22-250 and .223 Remington.",
+      "width": 340,
+      "height": 400,
+      "credit": {
+        "author": "Rogerstitt",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:243_WSSM_-_243_Winchester_-_22-250_-_223_Remington_comparision.jpg",
+        "licenseType": "cc-by"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-10",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-243-winchester-super-short-magnum",
+      "type": "wikipedia",
+      "title": ".243 Winchester Super Short Magnum",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1388210129",
+      "lang": "en",
+      "revision": "1388210129",
+      "accessed": "2026-12-10",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "cip-243-wssm",
+      "type": "standards-body",
+      "title": "C.I.P. TDCC datasheet: 243 Win. SS Mag.",
+      "publisher": "Commission Internationale Permanente pour l'Épreuve des Armes à Feu Portatives",
+      "url": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page89.pdf",
+      "revision": "2008-09-23",
+      "accessed": "2026-12-10"
+    },
+    {
+      "key": "hornady-243-wssm-75-v-max",
+      "type": "manufacturer-spec",
+      "title": "243 WSSM 75 gr V-MAX Superformance Varmint",
+      "publisher": "Hornady",
+      "url": "https://www.hornady.com/ammunition/rifle/superformance-varmint-243-wssm-75-gr-v-max",
+      "accessed": "2026-12-10"
+    }
+  ]
+}

@@ -1,0 +1,157 @@
+{
+  "id": "25-35-winchester",
+  "name": ".25-35 Winchester",
+  "wikidataId": "Q158708",
+  "aliases": [
+    { "name": ".25-35 Winchester Center Fire", "kind": "commercial" },
+    { "name": "6.6×51mmR", "kind": "metric" }
+  ],
+  "designedBy": "Winchester Repeating Arms Company",
+  "introduced": 1895,
+  "productionYears": { "start": 1895, "end": null },
+  "standard": "cip",
+  "caseType": "rimmed",
+  "caseShape": "bottleneck",
+  "bulletDiameter": {
+    "value": 6.55,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-25-35-win",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/25-35-win-220214-en.pdf",
+    "sourceNote": "C.I.P. TDCC table 2 datasheet, field G1"
+  },
+  "caseLength": {
+    "value": 51.89,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-25-35-win",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/25-35-win-220214-en.pdf",
+    "sourceNote": "C.I.P. TDCC table 2 datasheet, field L3"
+  },
+  "overallLength": {
+    "value": 64.77,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-25-35-win",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/25-35-win-220214-en.pdf",
+    "sourceNote": "C.I.P. TDCC table 2 datasheet, field L6"
+  },
+  "rimDiameter": {
+    "value": 12.85,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-25-35-win",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/25-35-win-220214-en.pdf",
+    "sourceNote": "C.I.P. TDCC table 2 datasheet, field R1"
+  },
+  "neckDiameter": {
+    "value": 7.15,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-25-35-win",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/25-35-win-220214-en.pdf",
+    "sourceNote": "C.I.P. TDCC table 2 datasheet, field H2"
+  },
+  "baseDiameter": {
+    "value": 10.73,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-25-35-win",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/25-35-win-220214-en.pdf",
+    "sourceNote": "C.I.P. TDCC table 2 datasheet, field P1"
+  },
+  "maxPressure": {
+    "value": 305.0,
+    "unit": "MPa",
+    "status": "verified",
+    "source": "cip-25-35-win",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/25-35-win-220214-en.pdf",
+    "sourceNote": "C.I.P. TDCC table 2 datasheet, Pmax 3050 bar; 1 bar = 0.1 MPa exactly."
+  },
+  "pressureStandard": "cip",
+  "loads": [
+    {
+      "id": "hornady-110gr-ftx",
+      "name": "Hornady LEVERevolution 110 gr FTX",
+      "manufacturer": "Hornady",
+      "bulletMass": {
+        "value": 7.13,
+        "unit": "g",
+        "status": "verified",
+        "source": "hornady-25-35-110gr-ftx",
+        "sourceUrl": "https://www.hornady.com/ammunition/rifle/25-35-win-110-gr-ftx-leverevolution",
+        "sourceNote": "110 gr as published on Hornady's own product page"
+      },
+      "bulletType": "FTX polymer-tip",
+      "velocityByBarrel": [
+        {
+          "barrelLength": {
+            "value": 609.6,
+            "unit": "mm",
+            "status": "verified",
+            "source": "hornady-25-35-110gr-ftx",
+            "sourceUrl": "https://www.hornady.com/ammunition/rifle/25-35-win-110-gr-ftx-leverevolution",
+            "sourceNote": "24-inch test barrel, as stated on Hornady's own product page"
+          },
+          "velocity": {
+            "value": 739.14,
+            "unit": "m/s",
+            "status": "verified",
+            "source": "hornady-25-35-110gr-ftx",
+            "sourceUrl": "https://www.hornady.com/ammunition/rifle/25-35-win-110-gr-ftx-leverevolution",
+            "sourceNote": "published as 2425 ft/s from a 24-inch test barrel; converted to metres per second"
+          }
+        }
+      ]
+    }
+  ],
+  "images": [
+    {
+      "src": "images/cartridges/25-35-winchester/hero.webp",
+      "alt": "A single brass .25-35 Winchester cartridge standing upright beside a steel ruler marked in inches and millimetres, with a copper-jacketed round-nosed bullet and a rimmed, bottlenecked case.",
+      "caption": "A .25-35 Winchester cartridge beside a steel rule, showing the bottlenecked case and the round-nosed bullet's small hole at the tip. The photograph shows the cartridge alone, not a rifle.",
+      "width": 1104,
+      "height": 1600,
+      "credit": {
+        "author": "Ultratone85",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:25-35_Winchester_with_ruler.jpg",
+        "title": "File:25-35 Winchester with ruler.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-10",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-25-35-winchester",
+      "type": "wikipedia",
+      "title": ".25-35 Winchester",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1388226815",
+      "lang": "en",
+      "revision": "1388226815",
+      "accessed": "2026-12-10",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "cip-25-35-win",
+      "type": "standards-body",
+      "title": "C.I.P. TDCC datasheet: 25-35 Win. (table 2)",
+      "publisher": "Commission Internationale Permanente pour l'Épreuve des Armes à Feu Portatives",
+      "url": "https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/25-35-win-220214-en.pdf",
+      "revision": "2022-04-26",
+      "accessed": "2026-12-10"
+    },
+    {
+      "key": "hornady-25-35-110gr-ftx",
+      "type": "manufacturer-spec",
+      "title": "25-35 Win 110 gr FTX LEVERevolution",
+      "publisher": "Hornady Manufacturing, Inc.",
+      "url": "https://www.hornady.com/ammunition/rifle/25-35-win-110-gr-ftx-leverevolution",
+      "accessed": "2026-12-10"
+    }
+  ]
+}

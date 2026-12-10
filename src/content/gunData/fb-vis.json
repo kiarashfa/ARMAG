@@ -1,0 +1,161 @@
+{
+  "id": "fb-vis",
+  "name": "FB Vis",
+  "kind": "model",
+  "wikidataId": "Q1066686",
+  "makerRef": "fb-lucznik-radom",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    {
+      "name": "Pistolet wz. 35 Vis",
+      "kind": "military",
+      "market": "PL"
+    },
+    {
+      "name": "Vis wz. 35",
+      "kind": "military",
+      "market": "PL"
+    },
+    {
+      "name": "Pistole P 35(p)",
+      "kind": "military",
+      "market": "DE",
+      "years": {
+        "start": 1939,
+        "end": 1945
+      }
+    }
+  ],
+  "lineage": {},
+  "type": "pistol",
+  "action": "self-loading",
+  "operatingSystem": "short-recoil",
+  "designedIn": "poland",
+  "producedIn": [
+    "poland",
+    "germany",
+    "austria"
+  ],
+  "introduced": 1936,
+  "productionYears": {
+    "start": 1935,
+    "end": 1945
+  },
+  "fireModes": [
+    "semi"
+  ],
+  "feedSystem": [
+    "detachable-box"
+  ],
+  "roles": [
+    "duty-sidearm"
+  ],
+  "massEmpty": {
+    "value": 0.95,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-fb-vis",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1377590098",
+    "sourceNote": "From Wikipedia's infobox, which gives 0.95 kg unloaded and 1.123 kg loaded. The infobox does not say whether the unloaded figure includes the magazine. No manufacturer figure was found."
+  },
+  "length": {
+    "value": 205,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-fb-vis",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1377590098",
+    "sourceNote": "From Wikipedia's infobox. No manufacturer figure was found."
+  },
+  "barrelLength": {
+    "value": 120,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-fb-vis",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1377590098",
+    "sourceNote": "From Wikipedia's infobox. No manufacturer figure was found."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "9x19mm-parabellum",
+      "capacity": {
+        "value": 8,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-fb-vis",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1377590098",
+        "sourceNote": "From Wikipedia's infobox, which gives an 8-round box magazine. No manufacturer figure was found."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [
+    {
+      "id": "p35-p",
+      "name": "Pistole P 35(p)",
+      "summary": "The German wartime production of the Vis at the Radom factory after the 1939 invasion, under the new name Pistole P 35(p). The German versions were made in four series, each simplified, and production later moved to Steyr in Austria, where it continued until April 1945.",
+      "overrides": {}
+    }
+  ],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/fb-vis/hero.webp",
+      "alt": "A black semi-automatic pistol in right-side profile on a white background, with a fixed barrel, a checkered grip with a triangular FB emblem and a marking on the slide.",
+      "caption": "A Vis pistol with the FB Radom marking on the slide and the FB emblem on the grip.",
+      "width": 1600,
+      "height": 1062,
+      "credit": {
+        "author": "Askild Antonsen",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Radom_(6825677274).jpg",
+        "title": "File:Radom (6825677274).jpg",
+        "licenseType": "cc-by",
+        "licenseVersion": "2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+      }
+    },
+    {
+      "src": "images/guns/fb-vis/complete-and-disassembled.webp",
+      "alt": "Two pistols on a pale display board: a complete black pistol and a disassembled pistol with its slide, barrel and magazine laid out beside it.",
+      "caption": "Two Vis wz. 35 pistols, one complete and one disassembled, on display at the Polish Army Museum in Warsaw.",
+      "width": 1200,
+      "height": 900,
+      "credit": {
+        "author": "Pavecon",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dwa_pistolety_Vis.wz_35.jpg",
+        "title": "File:Dwa pistolety Vis.wz 35.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "src": "images/guns/fb-vis/museum-display.webp",
+      "alt": "A dark pistol with a checkered grip lying on a pale surface in a museum display, with its slide and grip plainly visible.",
+      "caption": "A Polish Vis pistol on display at the Base Borden Military Museum in Canada.",
+      "width": 1000,
+      "height": 750,
+      "credit": {
+        "author": "JustSomePics",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vis_pistol_Base_Borden_Military_Museum.jpg",
+        "title": "File:Vis pistol Base Borden Military Museum.jpg",
+        "licenseType": "cc0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-10",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-fb-vis",
+      "type": "wikipedia",
+      "title": "FB Vis",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1377590098",
+      "lang": "en",
+      "revision": "1377590098",
+      "accessed": "2026-12-10",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

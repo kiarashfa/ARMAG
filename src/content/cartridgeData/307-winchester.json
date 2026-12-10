@@ -1,0 +1,119 @@
+{
+  "id": "307-winchester",
+  "name": ".307 Winchester",
+  "wikidataId": "Q2806378",
+  "aliases": [
+    { "name": ".307 Win.", "kind": "commercial", "note": "The C.I.P. name for the same cartridge." }
+  ],
+  "designedBy": "Winchester Repeating Arms Company",
+  "introduced": 1982,
+  "standard": "cip",
+  "caseType": "rimmed",
+  "caseShape": "bottleneck",
+  "bulletDiameter": {
+    "value": 7.85,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-307-win",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/307-win-en.pdf",
+    "sourceNote": "C.I.P. TDCC table 2 datasheet, field G1"
+  },
+  "caseLength": {
+    "value": 51.18,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-307-win",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/307-win-en.pdf",
+    "sourceNote": "C.I.P. TDCC table 2 datasheet, field L3"
+  },
+  "overallLength": {
+    "value": 65.02,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-307-win",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/307-win-en.pdf",
+    "sourceNote": "C.I.P. TDCC table 2 datasheet, field L6"
+  },
+  "rimDiameter": {
+    "value": 12.85,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-307-win",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/307-win-en.pdf",
+    "sourceNote": "C.I.P. TDCC table 2 datasheet, field R1"
+  },
+  "neckDiameter": {
+    "value": 8.72,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-307-win",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/307-win-en.pdf",
+    "sourceNote": "C.I.P. TDCC table 2 datasheet, field H2"
+  },
+  "baseDiameter": {
+    "value": 11.96,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-307-win",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/307-win-en.pdf",
+    "sourceNote": "C.I.P. TDCC table 2 datasheet, field P1"
+  },
+  "maxPressure": {
+    "value": 415.0,
+    "unit": "MPa",
+    "status": "verified",
+    "source": "cip-307-win",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/307-win-en.pdf",
+    "sourceNote": "C.I.P. TDCC table 2 datasheet, Pmax 4150 bar; 1 bar = 0.1 MPa exactly."
+  },
+  "pressureStandard": "cip",
+  "loads": [
+    {
+      "id": "winchester-180gr-power-point",
+      "name": "Winchester Super-X 180 gr Power-Point",
+      "manufacturer": "Winchester",
+      "bulletMass": {
+        "value": 11.66,
+        "unit": "g",
+        "status": "verified",
+        "source": "winchester-307-x3076",
+        "sourceUrl": "https://winchester.com/Products/Ammunition/Rifle/Super-X/X3076",
+        "sourceNote": "180 grain as printed on Winchester's own product page"
+      },
+      "bulletType": "Power-Point, strategic notching, alloyed lead core"
+    }
+  ],
+  "images": [],
+  "lastVerified": "2026-12-10",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-307-winchester",
+      "type": "wikipedia",
+      "title": ".307 Winchester",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1378699462",
+      "lang": "en",
+      "revision": "1378699462",
+      "accessed": "2026-12-10",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "cip-307-win",
+      "type": "standards-body",
+      "title": "C.I.P. TDCC datasheet: 307 Win. (table 2)",
+      "publisher": "Commission Internationale Permanente pour l'Épreuve des Armes à Feu Portatives",
+      "url": "https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/307-win-en.pdf",
+      "revision": "2013-05-22",
+      "accessed": "2026-12-10"
+    },
+    {
+      "key": "winchester-307-x3076",
+      "type": "manufacturer-spec",
+      "title": "307 Winchester, 180 Grain (Super-X X3076)",
+      "publisher": "Winchester Ammunition",
+      "url": "https://winchester.com/Products/Ammunition/Rifle/Super-X/X3076",
+      "accessed": "2026-12-10"
+    }
+  ]
+}

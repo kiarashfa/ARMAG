@@ -1,0 +1,124 @@
+{
+  "id": "9-3x64mm-brenneke",
+  "name": "9.3×64mm Brenneke",
+  "wikidataId": "Q274998",
+  "aliases": [
+    { "name": "9,3 x 64 Brenneke", "kind": "commercial", "note": "The C.I.P. designation." }
+  ],
+  "designedBy": "Wilhelm Brenneke",
+  "introduced": 1927,
+  "standard": "cip",
+  "caseType": "rimless",
+  "caseShape": "bottleneck",
+  "bulletDiameter": {
+    "value": 9.3,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-9-3x64-brenneke",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page70.pdf",
+    "sourceNote": "C.I.P. TDCC table 1 datasheet, field G1"
+  },
+  "caseLength": {
+    "value": 64.0,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-9-3x64-brenneke",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page70.pdf",
+    "sourceNote": "C.I.P. TDCC table 1 datasheet, field L3"
+  },
+  "overallLength": {
+    "value": 85.6,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-9-3x64-brenneke",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page70.pdf",
+    "sourceNote": "C.I.P. TDCC table 1 datasheet, field L6"
+  },
+  "rimDiameter": {
+    "value": 12.6,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-9-3x64-brenneke",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page70.pdf",
+    "sourceNote": "C.I.P. TDCC table 1 datasheet, field R1"
+  },
+  "neckDiameter": {
+    "value": 10.04,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-9-3x64-brenneke",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page70.pdf",
+    "sourceNote": "C.I.P. TDCC table 1 datasheet, field H2"
+  },
+  "baseDiameter": {
+    "value": 12.88,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-9-3x64-brenneke",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page70.pdf",
+    "sourceNote": "C.I.P. TDCC table 1 datasheet, field P1"
+  },
+  "maxPressure": {
+    "value": 440.0,
+    "unit": "MPa",
+    "status": "verified",
+    "source": "cip-9-3x64-brenneke",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page70.pdf",
+    "sourceNote": "C.I.P. TDCC table 1 datasheet, Pmax 4400 bar; 1 bar = 0.1 MPa exactly."
+  },
+  "pressureStandard": "cip",
+  "loads": [
+    {
+      "id": "brenneke-tug-19g",
+      "name": "Brenneke TUG, 19 g",
+      "manufacturer": "Brenneke",
+      "bulletMass": {
+        "value": 19.0,
+        "unit": "g",
+        "status": "estimated",
+        "source": "wp-9-3x64mm-brenneke",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1380511386",
+        "sourceNote": "19 g as given in Wikipedia's ballistic table, which the article attributes to RWS and RUAG Ammotec"
+      },
+      "bulletType": "Torpedo Universal (TUG), lead tip"
+    },
+    {
+      "id": "rws-dk-14-6g",
+      "name": "RWS DK, 14.6 g",
+      "manufacturer": "RWS",
+      "bulletMass": {
+        "value": 14.6,
+        "unit": "g",
+        "status": "estimated",
+        "source": "wp-9-3x64mm-brenneke",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1380511386",
+        "sourceNote": "14.6 g as given in Wikipedia's ballistic table, which the article attributes to RWS and RUAG Ammotec"
+      }
+    }
+  ],
+  "images": [],
+  "lastVerified": "2026-12-10",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-9-3x64mm-brenneke",
+      "type": "wikipedia",
+      "title": "9.3×64mm Brenneke",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1380511386",
+      "lang": "en",
+      "revision": "1380511386",
+      "accessed": "2026-12-10",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "cip-9-3x64-brenneke",
+      "type": "standards-body",
+      "title": "C.I.P. TDCC datasheet: 9,3 x 64 Brenneke (table 1)",
+      "publisher": "Commission Internationale Permanente pour l'Épreuve des Armes à Feu Portatives",
+      "url": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page70.pdf",
+      "revision": "2002-05-15",
+      "accessed": "2026-12-10"
+    }
+  ]
+}

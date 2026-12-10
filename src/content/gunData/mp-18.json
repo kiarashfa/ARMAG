@@ -1,0 +1,118 @@
+{
+  "id": "mp-18",
+  "name": "MP 18",
+  "kind": "model",
+  "wikidataId": "Q696172",
+  "makerRef": "theodor-bergmann",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    {
+      "name": "Maschinen-Pistole 18",
+      "kind": "native",
+      "market": "DE"
+    }
+  ],
+  "lineage": {},
+  "type": "submachine-gun",
+  "action": "self-loading",
+  "operatingSystem": "blowback-simple",
+  "designedIn": "german-empire",
+  "producedIn": ["german-empire"],
+  "introduced": 1918,
+  "fireModes": ["automatic"],
+  "feedSystem": ["drum"],
+  "roles": [],
+  "massEmpty": {
+    "value": 4.18,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-mp-18",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1378385173",
+    "sourceNote": "From the Wikipedia infobox, which gives no citation for it. It does not say whether a magazine is included."
+  },
+  "length": {
+    "value": 832,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-mp-18",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1378385173",
+    "sourceNote": "From the Wikipedia infobox, which gives no citation for it."
+  },
+  "barrelLength": {
+    "value": 200,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-mp-18",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1378385173",
+    "sourceNote": "From the Wikipedia infobox, which gives no citation for it."
+  },
+  "cyclicRate": {
+    "value": 425,
+    "unit": "rpm",
+    "status": "estimated",
+    "source": "wp-mp-18",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1378385173",
+    "sourceNote": "Midpoint of the approximate 350 to 500 rounds per minute that the Wikipedia infobox gives for the MP 18, uncited there. The range is not a single rate."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "9x19mm-parabellum",
+      "capacity": {
+        "value": 32,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-mp-18",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1378385173",
+        "sourceNote": "The 32-round TM 08 drum magazine that the Wikipedia article describes for the MP 18, with its source given there as a 1998 book on the weapon."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/mp-18/hero.webp",
+      "alt": "A wooden-stocked submachine gun with a drum magazine on top, lying on a grey tiled surface beside a clear plastic sheet.",
+      "caption": "A Bergmann MP 18.1 with its drum magazine fitted.",
+      "width": 1600,
+      "height": 616,
+      "credit": {
+        "author": "Quickload at English Wikipedia (original text: Edmond HUET)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bergmann_MP18.1.JPG",
+        "title": "File:Bergmann MP18.1.JPG",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    },
+    {
+      "src": "images/guns/mp-18/berlin-1919.webp",
+      "alt": "A man in a military greatcoat and cap holds a submachine gun with a drum magazine, photographed outdoors in black and white.",
+      "caption": "A German soldier with an MP 18 in Berlin in 1919.",
+      "width": 380,
+      "height": 507,
+      "credit": {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:MP_18_Berlin_1919.jpg",
+        "title": "File:MP 18 Berlin 1919.jpg",
+        "licenseType": "public-domain"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-10",
+  "reviewStatus": "compiled",
+  "references": [
+    {
+      "key": "wp-mp-18",
+      "type": "wikipedia",
+      "title": "MP 18",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1378385173",
+      "lang": "en",
+      "revision": "1378385173",
+      "accessed": "2026-12-10",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

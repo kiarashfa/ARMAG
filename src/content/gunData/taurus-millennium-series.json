@@ -1,0 +1,192 @@
+{
+  "id": "taurus-millennium-series",
+  "name": "Taurus Millennium series",
+  "kind": "model",
+  "wikidataId": "Q7688922",
+  "makerRef": "taurus-armas",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    {
+      "name": "Millennium",
+      "kind": "commercial"
+    }
+  ],
+  "lineage": {},
+  "type": "pistol",
+  "action": "self-loading",
+  "operatingSystem": "short-recoil",
+  "designedIn": "brazil",
+  "producedIn": [
+    "brazil"
+  ],
+  "introduced": 2005,
+  "productionYears": {
+    "start": 2005,
+    "end": null
+  },
+  "fireModes": [
+    "semi"
+  ],
+  "feedSystem": [
+    "detachable-box"
+  ],
+  "roles": [
+    "concealed-carry",
+    "personal-defence"
+  ],
+  "massEmpty": {
+    "value": 0.53,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-taurus-millennium-series",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1387123138",
+    "sourceNote": "From the 18.7-ounce weight in the Wikipedia table for the standard PT111 model, converted to kilograms. The table does not say whether a magazine is included, and no manufacturer figure was found."
+  },
+  "length": {
+    "value": 152.4,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-taurus-millennium-series",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1387123138",
+    "sourceNote": "From the 6-inch length in the Wikipedia table for the standard PT111 model, converted to millimetres. No manufacturer figure was found."
+  },
+  "barrelLength": {
+    "value": 82.55,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-taurus-millennium-series",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1387123138",
+    "sourceNote": "From the 3.25-inch barrel given in the Wikipedia infobox and table, converted to millimetres. No manufacturer figure was found."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "9x19mm-parabellum",
+      "capacity": {
+        "value": 10,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-taurus-millennium-series",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1387123138",
+        "sourceNote": "From the Wikipedia table, which gives 10 rounds plus one in the chamber for the standard PT111 model. The 10 is the magazine count."
+      },
+      "primary": true
+    },
+    {
+      "cartridgeRef": "32-acp",
+      "capacity": {
+        "value": 10,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-taurus-millennium-series",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1387123138",
+        "sourceNote": "From the Wikipedia table, which gives 10 rounds plus one in the chamber for the standard models in this calibre. The 10 is the magazine count."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "380-acp",
+      "capacity": {
+        "value": 10,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-taurus-millennium-series",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1387123138",
+        "sourceNote": "From the Wikipedia table, which gives 10 rounds plus one in the chamber for the standard models in this calibre. The 10 is the magazine count."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "40-sw",
+      "capacity": {
+        "value": 10,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-taurus-millennium-series",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1387123138",
+        "sourceNote": "From the Wikipedia table, which gives 10 rounds plus one in the chamber for the standard models in this calibre. The 10 is the magazine count."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "45-acp",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "source": "wp-taurus-millennium-series",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1387123138",
+        "sourceNote": "The Wikipedia tables do not give a magazine capacity for the .45 ACP models in a form that can be recorded, so none is recorded."
+      },
+      "primary": false
+    }
+  ],
+  "variants": [
+    {
+      "id": "millennium-pro",
+      "name": "Millennium Pro",
+      "summary": "The enhanced version of the original models, with optional increased magazine capacities, a single-action and double-action trigger on some models, a heavier-feeling trigger with reduced travel, memory-pad grip recesses and a Heinie Straight-8 sight system.",
+      "overrides": {}
+    },
+    {
+      "id": "millennium-g2",
+      "name": "Millennium G2",
+      "summary": "The 2013 redesign of the Pro, offered as the PT111 in 9mm and the PT140 in .40 S&W, with Glock-style takedown tabs in place of the slide retainer pin and adjustable three-dot sights in place of the Straight-8 system.",
+      "overrides": {}
+    },
+    {
+      "id": "millennium-g3",
+      "name": "Millennium G3",
+      "summary": "The generation introduced in mid-2019, with the G3C model, which is the same size as the G2, and a full-size G3.",
+      "overrides": {}
+    }
+  ],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/taurus-millennium-series/hero.webp",
+      "alt": "A black polymer pistol in right-side profile on a white background, with a blued slide marked MILLENNIUM and a grip with a textured front and rear.",
+      "caption": "A Taurus PT145 .45 ACP pistol with a blued slide, of the Millennium line.",
+      "width": 1600,
+      "height": 1330,
+      "credit": {
+        "author": "Hustvedt",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Taurus_PT145B.jpg",
+        "title": "File:Taurus PT145B.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    },
+    {
+      "src": "images/guns/taurus-millennium-series/disassembled.webp",
+      "alt": "A black pistol field-stripped into its frame, slide, barrel, recoil spring, guide rod and magazine, laid out on a white ground.",
+      "caption": "A Taurus PT145 field-stripped into its major components: frame, slide, magazine, barrel, slide spring and disassembly pin.",
+      "width": 1084,
+      "height": 1200,
+      "credit": {
+        "author": "Hustvedt",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Taurus_PT145_Disassembled.jpg",
+        "title": "File:Taurus PT145 Disassembled.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-10",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-taurus-millennium-series",
+      "type": "wikipedia",
+      "title": "Taurus Millennium series",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1387123138",
+      "lang": "en",
+      "revision": "1387123138",
+      "accessed": "2026-12-10",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "z111-factory",
+  "name": "Z111 Factory",
+  "nativeName": "Nhà máy Z111",
+  "wikidataId": "Q20984312",
+  "country": "vietnam",
+  "founded": 1957,
+  "dissolved": null,
+  "logo": {
+    "src": "images/makers/z111-factory/logo.webp",
+    "alt": "The Z111 Factory roundel: an oval badge with a red star on a white band and the letters Z and L in blue and red beneath it.",
+    "caption": "The Z111 Factory logo, as used on the company's Wikipedia article.",
+    "width": 110,
+    "height": 70,
+    "credit": {
+      "sourceUrl": "https://en.wikipedia.org/wiki/Z111_Factory",
+      "licenseType": "trademark-nominative-use",
+      "licenseNote": "The mark itself is its owner's trademark, reproduced here to identify the manufacturer whose entry it appears on, which is nominative use."
+    }
+  },
+  "lastVerified": "2026-12-10",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-z111-factory",
+      "type": "wikipedia",
+      "title": "Z111 Factory",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1390340381",
+      "lang": "en",
+      "revision": "1390340381",
+      "accessed": "2026-12-10",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

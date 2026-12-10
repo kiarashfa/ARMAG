@@ -1,0 +1,218 @@
+{
+  "id": "fn-minimi",
+  "name": "FN Minimi",
+  "kind": "model",
+  "wikidataId": "Q844707",
+  "makerRef": "fn-herstal",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [],
+  "lineage": {},
+  "type": "machine-gun",
+  "action": "self-loading",
+  "operatingSystem": "gas-long-stroke",
+  "designedIn": "belgium",
+  "producedIn": [
+    "belgium",
+    "united-states",
+    "australia",
+    "canada",
+    "japan",
+    "indonesia",
+    "sweden"
+  ],
+  "introduced": 1977,
+  "fireModes": [
+    "automatic"
+  ],
+  "feedSystem": [
+    "belt",
+    "detachable-box"
+  ],
+  "roles": [],
+  "massEmpty": {
+    "value": 7.1,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-fn-minimi",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388838573",
+    "sourceNote": "From the Wikipedia infobox, uncited there. It does not say whether a belt or magazine is fitted."
+  },
+  "length": {
+    "value": 1040,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-fn-minimi",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388838573",
+    "sourceNote": "The Standard model's overall length, from the Wikipedia infobox, uncited there."
+  },
+  "barrelLength": {
+    "value": 465,
+    "unit": "mm",
+    "status": "verified",
+    "source": "fn-minimi-product",
+    "sourceUrl": "https://fnherstal.com/?p=556",
+    "sourceNote": "FN's own product page gives 465 mm for the long barrel, which it fits to the Standard (fixed-stock) model."
+  },
+  "sightRadius": {
+    "value": 490,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-fn-minimi",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388838573",
+    "sourceNote": "The sight line radius given in the Wikipedia article's text, which carries no citation for it."
+  },
+  "cyclicRate": {
+    "value": 775,
+    "unit": "rpm",
+    "status": "estimated",
+    "source": "wp-fn-minimi",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388838573",
+    "sourceNote": "Midpoint of the 700 to 850 rounds per minute that the Wikipedia article gives for the normal gas setting. The adverse setting, at 950 to 1,150 rounds per minute, is not used."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "5-56x45mm-nato",
+      "capacity": {
+        "value": 200,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-fn-minimi",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388838573",
+        "sourceNote": "The 200-round ammunition box that the Wikipedia article describes for the belt. The gun has no magazine in its belt-fed form, so this is a belt count."
+      },
+      "primary": true
+    },
+    {
+      "cartridgeRef": "7-62x51mm-nato",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "No source in this entry gives a belt count for the 7.62mm version."
+      },
+      "primary": false
+    }
+  ],
+  "variants": [
+    {
+      "id": "para",
+      "name": "Para",
+      "summary": "The shortened Para version for paratroopers, with a 349mm barrel and an extendable stock. The UK Ministry of Defence designates the 5.56mm Para as the L110A2.",
+      "overrides": {
+        "massEmpty": {
+          "value": 7.2,
+          "unit": "kg",
+          "status": "verified",
+          "source": "uk-mod-minimi",
+          "sourceUrl": "https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/1025314/Minimi_LMG_FS.pdf",
+          "sourceNote": "The L110A2 fact sheet gives 7.2 kg. It does not say whether a belt or magazine is fitted."
+        },
+        "barrelLength": {
+          "value": 349,
+          "unit": "mm",
+          "status": "verified",
+          "source": "fn-minimi-product",
+          "sourceUrl": "https://fnherstal.com/?p=556",
+          "sourceNote": "FN's own product page gives 349 mm for the short barrel, which it fits to the Para."
+        },
+        "length": {
+          "value": 914,
+          "unit": "mm",
+          "status": "verified",
+          "source": "uk-mod-minimi",
+          "sourceUrl": "https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/1025314/Minimi_LMG_FS.pdf",
+          "sourceNote": "The L110A2 fact sheet's length with the extendable stock extended."
+        },
+        "lengthFolded": {
+          "value": 780,
+          "unit": "mm",
+          "status": "verified",
+          "source": "uk-mod-minimi",
+          "sourceUrl": "https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/1025314/Minimi_LMG_FS.pdf",
+          "sourceNote": "The L110A2 fact sheet's length with the extendable stock retracted."
+        }
+      }
+    }
+  ],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/fn-minimi/hero.webp",
+      "alt": "A grey light machine gun with a folding bipod under its handguard, a carrying handle on top and a pistol grip with a fixed black stock, shown from the right side on a white ground.",
+      "caption": "A FN Minimi Standard, the fixed-stock model whose figures this entry records.",
+      "width": 1600,
+      "height": 1099,
+      "credit": {
+        "author": "koalora",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:FN_MINIMI_Standard.jpg",
+        "title": "File:FN MINIMI Standard.jpg",
+        "licenseType": "cc-by",
+        "licenseVersion": "2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "licenseNote": "The file's own description asks that FN Herstal be credited as the author."
+      }
+    },
+    {
+      "src": "images/guns/fn-minimi/para-tripod.webp",
+      "alt": "A grey light machine gun with a short barrel and a sighting optic on its top rail, set up on a bipod on a green table.",
+      "caption": "A Minimi in 5.56mm with the French Army, on its bipod with an optic fitted.",
+      "width": 1078,
+      "height": 1014,
+      "credit": {
+        "author": "Pistoufinaire",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:FN_MINIMI_PARA.jpg",
+        "title": "File:FN MINIMI PARA.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    },
+    {
+      "src": "images/guns/fn-minimi/australian-7-62.webp",
+      "alt": "A soldier in camouflage and a helmet with goggles fires a belt-fed machine gun from a bipod, with the belt hanging from the feed tray, in dry scrub.",
+      "caption": "A Minimi-pattern light machine gun in use during Exercise Talisman Saber 17 in Australia, in June 2017. The image does not show the calibre.",
+      "width": 1200,
+      "height": 675,
+      "credit": {
+        "author": "U.S. Marine Corps video by Sgt. Emmanuel Ramos",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Australian_Soldier_armed_with_Minimi_7.62_machine_gun_in_TS17_(1).jpg",
+        "title": "File:Australian Soldier armed with Minimi 7.62 machine gun in TS17 (1).jpg",
+        "licenseType": "public-domain"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-10",
+  "reviewStatus": "compiled",
+  "references": [
+    {
+      "key": "wp-fn-minimi",
+      "type": "wikipedia",
+      "title": "FN Minimi",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1388838573",
+      "lang": "en",
+      "revision": "1388838573",
+      "accessed": "2026-12-10",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "fn-minimi-product",
+      "type": "manufacturer-spec",
+      "title": "Portable Weapons: Machine Guns (FN Minimi Mk3)",
+      "publisher": "FN Herstal",
+      "url": "https://fnherstal.com/?p=556",
+      "accessed": "2026-12-10"
+    },
+    {
+      "key": "uk-mod-minimi",
+      "type": "web",
+      "title": "Light Machine Gun: Minimi 5.56 L110A2 (fact sheet)",
+      "publisher": "UK Defence Equipment Sales Authority, Ministry of Defence",
+      "url": "https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/1025314/Minimi_LMG_FS.pdf",
+      "lang": "en",
+      "accessed": "2026-12-10",
+      "license": "Open Government Licence v3.0"
+    }
+  ]
+}

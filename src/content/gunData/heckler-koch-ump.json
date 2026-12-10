@@ -1,0 +1,208 @@
+{
+  "id": "heckler-koch-ump",
+  "name": "Heckler & Koch UMP",
+  "kind": "model",
+  "wikidataId": "Q461510",
+  "makerRef": "heckler-koch",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    {
+      "name": "Universale Maschinenpistole",
+      "kind": "military",
+      "market": "DE"
+    }
+  ],
+  "lineage": {},
+  "type": "submachine-gun",
+  "action": "self-loading",
+  "operatingSystem": "blowback-simple",
+  "designedIn": "germany",
+  "producedIn": [
+    "germany"
+  ],
+  "introduced": 2000,
+  "productionYears": {
+    "start": 2000,
+    "end": null
+  },
+  "fireModes": [
+    "automatic"
+  ],
+  "feedSystem": [
+    "detachable-box"
+  ],
+  "roles": [
+    "personal-defence"
+  ],
+  "massEmpty": {
+    "value": 2.5,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-heckler-koch-ump",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1375340266",
+    "sourceNote": "The Wikipedia specification figure for the UMP45 without magazine, 2.5 kg. The article gives no citation for the weight figures."
+  },
+  "length": {
+    "value": 690,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-heckler-koch-ump",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1375340266",
+    "sourceNote": "The Wikipedia specification figure with the stock extended. The article gives no citation for it."
+  },
+  "lengthFolded": {
+    "value": 450,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-heckler-koch-ump",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1375340266",
+    "sourceNote": "The Wikipedia specification figure with the stock folded. The article gives no citation for it."
+  },
+  "barrelLength": {
+    "value": 200,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-heckler-koch-ump",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1375340266",
+    "sourceNote": "The Wikipedia specification figure, 200 mm (7.9 in). The article gives no citation for it."
+  },
+  "cyclicRate": {
+    "value": 650,
+    "unit": "rpm",
+    "status": "estimated",
+    "source": "wp-heckler-koch-ump",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1375340266",
+    "sourceNote": "The midpoint of the 600 to 700 rounds per minute range that the Wikipedia specification table gives for the UMP45. The 9mm and .40 versions have a range of 600 to 750 rounds per minute."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "45-acp",
+      "capacity": {
+        "value": 25,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-heckler-koch-ump",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1375340266",
+        "sourceNote": "The Wikipedia specification table gives a 25-round detachable straight box magazine for the UMP45, with no citation for that figure."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [
+    {
+      "id": "ump9",
+      "name": "UMP9",
+      "summary": "The 9×19mm Parabellum version, which takes a curved 30-round magazine and is otherwise the same design as the UMP45.",
+      "overrides": {
+        "chamberings": [
+          {
+            "cartridgeRef": "9x19mm-parabellum",
+            "capacity": {
+              "value": 30,
+              "unit": "",
+              "status": "estimated",
+              "source": "wp-heckler-koch-ump",
+              "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1375340266",
+              "sourceNote": "The Wikipedia specification table gives a 30-round detachable curved box magazine for the UMP9, with no citation for that figure."
+            },
+            "primary": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "ump40",
+      "name": "UMP40",
+      "summary": "The .40 S&W version, which takes a 30-round straight magazine and is otherwise the same design as the UMP45.",
+      "overrides": {
+        "chamberings": [
+          {
+            "cartridgeRef": "40-sw",
+            "capacity": {
+              "value": 30,
+              "unit": "",
+              "status": "estimated",
+              "source": "wp-heckler-koch-ump",
+              "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1375340266",
+              "sourceNote": "The Wikipedia specification table gives a 30-round detachable straight box magazine for the UMP40, with no citation for that figure."
+            },
+            "primary": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "usc",
+      "name": "USC",
+      "summary": "A semi-automatic-only version of the UMP in .45 ACP, with a thumbhole-type stock in place of the pistol grip, a longer barrel without the flash suppressor, and a 10-round magazine.",
+      "overrides": {
+        "fireModes": [
+          "semi"
+        ],
+        "chamberings": [
+          {
+            "cartridgeRef": "45-acp",
+            "capacity": {
+              "value": 10,
+              "unit": "",
+              "status": "estimated",
+              "source": "wp-heckler-koch-ump",
+              "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1375340266",
+              "sourceNote": "The Wikipedia specification table gives a 10-round detachable straight box magazine for the USC, with no citation for that figure."
+            },
+            "primary": true
+          }
+        ]
+      }
+    }
+  ],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/heckler-koch-ump/hero.webp",
+      "alt": "A black submachine gun with a folding stock extended, a vertical foregrip under the barrel and a long curved-looking magazine, shown in profile on a white background.",
+      "caption": "An HK UMP45 with a vertical foregrip and its stock extended, photographed in profile on a white background.",
+      "width": 1551,
+      "height": 740,
+      "credit": {
+        "author": "Asams10 at English Wikipedia",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:HKUMP45.JPG",
+        "title": "File:HKUMP45.JPG",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    },
+    {
+      "src": "images/guns/heckler-koch-ump/paskal-parade.webp",
+      "alt": "A soldier in a dark uniform and a red-brown beret carries a submachine gun on a city street, with other armed personnel in the background.",
+      "caption": "A Malaysian Navy PASKAL submachinegunner with an HK UMP45 at a National Day parade in Kuala Lumpur.",
+      "width": 900,
+      "height": 1200,
+      "credit": {
+        "author": "Rizuan",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Navy_PASKAL_submachinegunner_with_HK_UMP45_during_57th_NDP.JPG",
+        "title": "File:Navy PASKAL submachinegunner with HK UMP45 during 57th NDP.JPG",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-10",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-heckler-koch-ump",
+      "type": "wikipedia",
+      "title": "Heckler & Koch UMP",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1375340266",
+      "lang": "en",
+      "revision": "1375340266",
+      "accessed": "2026-12-10",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

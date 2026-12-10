@@ -1,0 +1,135 @@
+{
+  "id": "degtyaryov-machine-gun",
+  "name": "Degtyaryov machine gun",
+  "kind": "model",
+  "wikidataId": "Q482453",
+  "makerRef": "degtyarev-plant",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    {
+      "name": "DP-27",
+      "kind": "military",
+      "market": "SU",
+      "note": "The designation of the 1927 pattern."
+    }
+  ],
+  "lineage": {},
+  "type": "machine-gun",
+  "action": "self-loading",
+  "operatingSystem": "gas-long-stroke",
+  "designedIn": "soviet-union",
+  "producedIn": [
+    "soviet-union",
+    "china"
+  ],
+  "introduced": 1928,
+  "fireModes": [
+    "automatic"
+  ],
+  "feedSystem": [
+    "drum"
+  ],
+  "roles": [],
+  "length": {
+    "value": 1270,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-degtyaryov-machine-gun",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1387414448",
+    "sourceNote": "From the Wikipedia infobox, which gives no citation for it."
+  },
+  "barrelLength": {
+    "value": 604,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-degtyaryov-machine-gun",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1387414448",
+    "sourceNote": "From the Wikipedia infobox, which gives it as the part length."
+  },
+  "cyclicRate": {
+    "value": 550,
+    "unit": "rpm",
+    "status": "estimated",
+    "source": "wp-degtyaryov-machine-gun",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1387414448",
+    "sourceNote": "From the Wikipedia infobox, which gives 550 rounds per minute without a citation."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "7-62x54mmr",
+      "capacity": {
+        "value": 47,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-degtyaryov-machine-gun",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1387414448",
+        "sourceNote": "From the Wikipedia article's description of the pan magazine, which says the early 49 round magazines were replaced by 47 round ones with improved reliability."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/degtyaryov-machine-gun/hero.webp",
+      "alt": "A machine gun with a wooden stock, a large round pan magazine on top of the receiver, a finned barrel and a bipod, resting on a brown sandbag against a pale cloth.",
+      "caption": "A Degtyarev DP-28 with its pan magazine fitted, resting on a sandbag.",
+      "width": 1600,
+      "height": 396,
+      "credit": {
+        "author": "Armurerie-roussel",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:DEGTYAREV_DP_28.jpg",
+        "title": "File:DEGTYAREV DP 28.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    },
+    {
+      "src": "images/guns/degtyaryov-machine-gun/hungarian-practice.webp",
+      "alt": "Three men in peaked helmets with white armbands lie prone on a flat, open field, one of them firing a machine gun on a bipod, in a black and white photograph.",
+      "caption": "Soldiers fire a captured Soviet-made DP machine gun on a practice range, according to the photograph's Hungarian caption.",
+      "width": 1200,
+      "height": 792,
+      "credit": {
+        "author": "FOTO:Fortepan — ID 74251 : Adományozó/Donor: Nagypál Géza. archive copy at the Wayback Machine",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gyakorló_lövészet_zsákmányolt_szovjet_gyártmányú_DP_golyószóróval._Fortepan_74251.jpg",
+        "title": "File:Gyakorló lövészet zsákmányolt szovjet gyártmányú DP golyószóróval. Fortepan 74251.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    },
+    {
+      "src": "images/guns/degtyaryov-machine-gun/magazine-underside.webp",
+      "alt": "The underside of a round pan magazine, a flat dark metal disc with a central hub and a ring of vents, shown on its own against a plain ground.",
+      "caption": "The underside of a DP pan magazine, the drum that gave the gun its nickname of record player.",
+      "width": 1200,
+      "height": 1127,
+      "credit": {
+        "author": "DL24",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:DP_disk_down.jpg",
+        "title": "File:DP disk down.jpg",
+        "licenseType": "cc0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-10",
+  "reviewStatus": "compiled",
+  "references": [
+    {
+      "key": "wp-degtyaryov-machine-gun",
+      "type": "wikipedia",
+      "title": "Degtyaryov machine gun",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1387414448",
+      "lang": "en",
+      "revision": "1387414448",
+      "accessed": "2026-12-10",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

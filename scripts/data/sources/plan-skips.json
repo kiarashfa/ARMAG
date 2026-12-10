@@ -2,6 +2,7 @@
   "_note": "Plan rows adjudicated out of scope or otherwise unauthorable, with the ruling that settled each. `plan.mjs next` and `status` drop them, so a row decided once is never rediscovered by the next author. This is the same shape as wikidata-exceptions.json: a judgement a person has made, recorded so the machine stops asking. Remove a row here to put it back in the queue.",
   "_rules": "slug -> reason. The reason is shown by `plan.mjs skips`, so write it for whoever reopens the question.",
   "skips": {
+    "beretta-m9": "The US military designation of the Beretta 92, already covered by the authored `beretta-92` entry.",
     "20-gauge-shotgun": "The article already backs `20-gauge`.",
     "5-56x30mm-minsas": "Blocked: `caseType` is mandatory and no free source publishes it. Reopen when a source appears; it unblocks amogh-carbine and the JVPC.",
     "701-rifle": "Recorded as prototype only; never series-produced.",
@@ -55,6 +56,7 @@
     "tkb-059": "A three-barrel experimental rifle; never series-produced.",
     "tkb-506": "The article gives no production or service record, so series production cannot be shown.",
     "tuma-mte-224-va": "The article says it never went into full production.",
+    "armalite-ar-15": "Already covered by the authored `ar-15` platform entry and the AR-10 and AR-18 entries.",
     "type-100-machine-gun": "Blocked: no introduction year is sourced, and the article covers the Type 1 as well. Requeue when a year is found.",
     "type-89-machine-gun": "Two unrelated Imperial Japanese Army aircraft machine guns under one article; aircraft-mounted, so outside the scope boundary.",
     "winchester-rifle": "The article is the whole series, already covered by the authored models.",

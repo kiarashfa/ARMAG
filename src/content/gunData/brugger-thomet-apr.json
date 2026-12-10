@@ -1,0 +1,299 @@
+{
+  "id": "brugger-thomet-apr",
+  "name": "Brügger & Thomet APR",
+  "kind": "model",
+  "wikidataId": "Q996883",
+  "makerRef": "brugger-thomet",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    {
+      "name": "APR308",
+      "kind": "commercial"
+    },
+    {
+      "name": "Advanced Precision Rifle",
+      "kind": "commercial"
+    }
+  ],
+  "lineage": {},
+  "type": "rifle",
+  "action": "bolt",
+  "operatingSystem": "manual",
+  "designedIn": "switzerland",
+  "producedIn": [
+    "switzerland"
+  ],
+  "introduced": 2005,
+  "productionYears": {
+    "start": 2005,
+    "end": null
+  },
+  "fireModes": [
+    "single-shot"
+  ],
+  "feedSystem": [
+    "detachable-box"
+  ],
+  "roles": [
+    "sniper"
+  ],
+  "massEmpty": {
+    "value": 7.01,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-brugger-thomet-apr",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1387071242",
+    "sourceNote": "From Wikipedia's infobox for the APR308, which does not say whether a magazine is included. The current catalogue lists a different weight for the APR308 PRO, which is recorded on its own variant."
+  },
+  "length": {
+    "value": 1139,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-brugger-thomet-apr",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1387071242",
+    "sourceNote": "From Wikipedia's infobox for the APR308 with the stock extended. The current catalogue gives different figures for the PRO model, which are recorded on its own variant."
+  },
+  "lengthFolded": {
+    "value": 906,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-brugger-thomet-apr",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1387071242",
+    "sourceNote": "From Wikipedia's infobox for the APR308 with the stock folded. The current catalogue gives different figures for the PRO model, which are recorded on its own variant."
+  },
+  "barrelLength": {
+    "value": 610,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-brugger-thomet-apr",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1387071242",
+    "sourceNote": "From Wikipedia's infobox for the APR308. The current catalogue gives the same 610 mm barrel for the PRO model."
+  },
+  "width": {
+    "value": 50,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-brugger-thomet-apr",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1387071242",
+    "sourceNote": "From Wikipedia's infobox for the APR308 with the stock extended. No manufacturer figure was found for this width."
+  },
+  "effectiveRange": {
+    "value": 1000,
+    "unit": "m",
+    "status": "estimated",
+    "source": "wp-brugger-thomet-apr",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1387071242",
+    "sourceNote": "The maximum effective range that Brügger & Thomet specifies, as reported in Wikipedia's infobox and text. It is the manufacturer's stated figure, not an independent test."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "7-62x51mm-nato",
+      "capacity": {
+        "value": 10,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-brugger-thomet-apr",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1387071242",
+        "sourceNote": "From Wikipedia's text and infobox, which give a 10-round stainless steel detachable box magazine."
+      },
+      "primary": true
+    },
+    {
+      "cartridgeRef": "308-winchester",
+      "capacity": {
+        "value": 10,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-brugger-thomet-apr",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1387071242",
+        "sourceNote": "From Wikipedia's text and infobox, which give a 10-round stainless steel detachable box magazine for the .308 Winchester chambering too."
+      },
+      "primary": false
+    }
+  ],
+  "variants": [
+    {
+      "id": "apr308-pro",
+      "name": "APR308 PRO",
+      "summary": "The current production version of the APR308, with a 610 mm barrel and a folding stock, offered in the maker's 2026 catalogue. It shares the action, cartridge and magazine of the original.",
+      "overrides": {
+        "length": {
+          "value": 1156,
+          "unit": "mm",
+          "status": "verified",
+          "source": "bt-catalogue-2026",
+          "sourceUrl": "https://bt-ag.ch/wp-content/uploads/catalog/B&T_Catalogue_Firearms_2026_EN.pdf",
+          "sourceNote": "The maker's 2026 catalogue gives an extended length of 1156 mm for the APR308 PRO."
+        },
+        "lengthFolded": {
+          "value": 938,
+          "unit": "mm",
+          "status": "verified",
+          "source": "bt-catalogue-2026",
+          "sourceUrl": "https://bt-ag.ch/wp-content/uploads/catalog/B&T_Catalogue_Firearms_2026_EN.pdf",
+          "sourceNote": "The maker's 2026 catalogue gives a collapsed length of 938 mm for the APR308 PRO."
+        },
+        "barrelLength": {
+          "value": 610,
+          "unit": "mm",
+          "status": "verified",
+          "source": "bt-catalogue-2026",
+          "sourceUrl": "https://bt-ag.ch/wp-content/uploads/catalog/B&T_Catalogue_Firearms_2026_EN.pdf",
+          "sourceNote": "The maker's 2026 catalogue gives a 610 mm barrel for the APR308 PRO."
+        },
+        "massEmpty": {
+          "value": 5.6,
+          "unit": "kg",
+          "status": "verified",
+          "source": "bt-catalogue-2026",
+          "sourceUrl": "https://bt-ag.ch/wp-content/uploads/catalog/B&T_Catalogue_Firearms_2026_EN.pdf",
+          "sourceNote": "The maker's 2026 catalogue gives a weight of 5.6 kg for the APR308 PRO. The catalogue does not say whether a magazine is included."
+        }
+      }
+    },
+    {
+      "id": "apr308p",
+      "name": "APR308P",
+      "summary": "A police version with a 500 mm barrel and a different muzzle device. It has no iron sights and no drop safety, and it is meant to be used with optical sights only.",
+      "overrides": {
+        "barrelLength": {
+          "value": 500,
+          "unit": "mm",
+          "status": "estimated",
+          "source": "wp-brugger-thomet-apr",
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1387071242",
+          "sourceNote": "From Wikipedia's infobox and text, for the APR308P. No manufacturer figure was found."
+        },
+        "length": {
+          "value": 1028,
+          "unit": "mm",
+          "status": "estimated",
+          "source": "wp-brugger-thomet-apr",
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1387071242",
+          "sourceNote": "From Wikipedia's infobox, for the APR308P with the stock extended. No manufacturer figure was found."
+        },
+        "lengthFolded": {
+          "value": 795,
+          "unit": "mm",
+          "status": "estimated",
+          "source": "wp-brugger-thomet-apr",
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1387071242",
+          "sourceNote": "From Wikipedia's infobox, for the APR308P with the stock folded. No manufacturer figure was found."
+        },
+        "effectiveRange": {
+          "value": 600,
+          "unit": "m",
+          "status": "estimated",
+          "source": "wp-brugger-thomet-apr",
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1387071242",
+          "sourceNote": "From Wikipedia's infobox for the APR308P, as the maker's stated figure. It is not an independent test."
+        }
+      }
+    },
+    {
+      "id": "apr308s",
+      "name": "APR308S",
+      "summary": "A sound-suppressed version with a 400 mm barrel and an integral suppressor. It has no back-up iron sights and no drop safety.",
+      "overrides": {
+        "barrelLength": {
+          "value": 400,
+          "unit": "mm",
+          "status": "estimated",
+          "source": "wp-brugger-thomet-apr",
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1387071242",
+          "sourceNote": "From Wikipedia's infobox and text, for the APR308S. No manufacturer figure was found."
+        },
+        "length": {
+          "value": 1211,
+          "unit": "mm",
+          "status": "estimated",
+          "source": "wp-brugger-thomet-apr",
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1387071242",
+          "sourceNote": "From Wikipedia's infobox, for the APR308S with the stock extended. No manufacturer figure was found."
+        },
+        "lengthFolded": {
+          "value": 978,
+          "unit": "mm",
+          "status": "estimated",
+          "source": "wp-brugger-thomet-apr",
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1387071242",
+          "sourceNote": "From Wikipedia's infobox, for the APR308S with the stock folded. No manufacturer figure was found."
+        },
+        "massEmpty": {
+          "value": 8.2,
+          "unit": "kg",
+          "status": "estimated",
+          "source": "wp-brugger-thomet-apr",
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1387071242",
+          "sourceNote": "From Wikipedia's infobox, for the APR308S. The infobox does not say whether a magazine is included."
+        },
+        "effectiveRange": {
+          "value": 150,
+          "unit": "m",
+          "status": "estimated",
+          "source": "wp-brugger-thomet-apr",
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1387071242",
+          "sourceNote": "From Wikipedia's infobox for the APR308S, as the maker's stated figure. It is not an independent test."
+        }
+      }
+    }
+  ],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/brugger-thomet-apr/hero.webp",
+      "alt": "Two black bolt-action rifles with folding stocks, bipods and long barrels hang on a wooden display stand at an arms show, with price tags beside them.",
+      "caption": "Two B&T APR rifles on display at an arms show, the upper labelled .338 Lapua Magnum and the lower .308 Winchester.",
+      "width": 1600,
+      "height": 1031,
+      "credit": {
+        "author": "Vitaly V. Kuzmin",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:ARMS_&_Hunting_2012_exhibition_(473-24).jpg",
+        "title": "File:ARMS & Hunting 2012 exhibition (473-24).jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "src": "images/guns/brugger-thomet-apr/sniper-competition-apr338.webp",
+      "alt": "A man lies prone at a firing point on a grey mat, aiming a long-barrelled rifle with a scope and a bipod at a target range.",
+      "caption": "A B&T APR338, the .338 Lapua Magnum version rather than the APR308 described here, in use at a sniper competition.",
+      "width": 1200,
+      "height": 775,
+      "credit": {
+        "author": "Vitaly V. Kuzmin",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brugger_&_Thomet_APR_338_4thNovSniperCompetition20.jpg",
+        "title": "File:Brugger & Thomet APR 338 4thNovSniperCompetition20.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-10",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-brugger-thomet-apr",
+      "type": "wikipedia",
+      "title": "Brügger & Thomet APR",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1387071242",
+      "lang": "en",
+      "revision": "1387071242",
+      "accessed": "2026-12-10",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "bt-catalogue-2026",
+      "type": "manufacturer-spec",
+      "title": "B&T Catalogue Firearms 2026 (English)",
+      "publisher": "Brügger & Thomet AG",
+      "url": "https://bt-ag.ch/wp-content/uploads/catalog/B&T_Catalogue_Firearms_2026_EN.pdf",
+      "lang": "en",
+      "accessed": "2026-12-10"
+    }
+  ]
+}

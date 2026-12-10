@@ -1,0 +1,23 @@
+{
+  "id": "myanmar-directorate-of-defence-industries",
+  "name": "Myanmar Directorate of Defence Industries",
+  "nativeName": "ကာကွယ်ရေးပစ္စည်းစက်ရုံများညွှန်ကြားရေးမှူးရုံး",
+  "wikidataId": "Q65340192",
+  "country": "myanmar",
+  "dissolved": null,
+  "lastVerified": "2026-12-10",
+  "reviewStatus": "compiled",
+  "references": [
+    {
+      "key": "wp-myanmar-directorate-of-defence-industries",
+      "type": "wikipedia",
+      "title": "Myanmar Directorate of Defence Industries",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1387929572",
+      "lang": "en",
+      "revision": "1387929572",
+      "accessed": "2026-12-10",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

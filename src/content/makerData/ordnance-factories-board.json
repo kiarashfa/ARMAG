@@ -1,0 +1,21 @@
+{
+  "id": "ordnance-factories-board",
+  "name": "Ordnance Factories Board",
+  "wikidataId": "Q3150095",
+  "country": "india",
+  "lastVerified": "2026-12-10",
+  "reviewStatus": "compiled",
+  "references": [
+    {
+      "key": "wp-directorate-of-ordnance",
+      "type": "wikipedia",
+      "title": "Directorate of Ordnance (Coordination & Services)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1390646363",
+      "lang": "en",
+      "revision": "1390646363",
+      "license": "CC BY-SA 4.0",
+      "accessed": "2026-12-10"
+    }
+  ]
+}

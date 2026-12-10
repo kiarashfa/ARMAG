@@ -1,0 +1,139 @@
+{
+  "id": "mg-42",
+  "name": "MG 42",
+  "kind": "model",
+  "wikidataId": "Q153596",
+  "makerRef": "grossfuss",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [],
+  "lineage": {},
+  "type": "machine-gun",
+  "action": "self-loading",
+  "operatingSystem": "recoil-operated",
+  "designedIn": "germany",
+  "producedIn": ["germany", "austria"],
+  "introduced": 1942,
+  "fireModes": ["automatic"],
+  "feedSystem": ["belt"],
+  "roles": ["general-purpose"],
+  "massEmpty": {
+    "value": 11.57,
+    "unit": "kg",
+    "status": "verified",
+    "source": "us-manual-mg42",
+    "sourceUrl": "http://www.lonesentry.com/manuals/german-infantry-weapons/mg42-machine-gun.html",
+    "sourceNote": "The 1943 US intelligence manual gives 25 1/2 pounds for the light machine gun on its bipod, converted here. The page does not say whether a belt is fitted."
+  },
+  "length": {
+    "value": 1220,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-mg-42",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388108921",
+    "sourceNote": "From the Wikipedia infobox, which gives no citation for the overall length."
+  },
+  "barrelLength": {
+    "value": 530,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-mg-42",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388108921",
+    "sourceNote": "From the Wikipedia infobox, which takes the figure from a German army weapons handbook (H.Dv. 181/7) that could not be read for this entry."
+  },
+  "cyclicRate": {
+    "value": 1200,
+    "unit": "rpm",
+    "status": "estimated",
+    "source": "us-manual-mg42",
+    "sourceUrl": "http://www.lonesentry.com/manuals/german-infantry-weapons/mg42-machine-gun.html",
+    "sourceNote": "Midpoint of the 1,050 to 1,350 rounds per minute range that the 1943 US intelligence manual gives. The range is not a single rate, so the midpoint is an estimate."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "7-92x57mm-mauser",
+      "capacity": {
+        "value": 50,
+        "unit": "",
+        "status": "verified",
+        "source": "us-manual-mg42",
+        "sourceUrl": "http://www.lonesentry.com/manuals/german-infantry-weapons/mg42-machine-gun.html",
+        "sourceNote": "The metallic-link belt holds 50 rounds, per the 1943 US intelligence manual. The gun has no magazine, so this is the belt count."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/mg-42/hero.webp",
+      "alt": "A grey machine gun with a long barrel shroud pierced with slots, a bipod under the barrel and a leather sling hanging from its side, shown on a white ground.",
+      "caption": "An MG 42 with its bipod deployed and a leather sling attached.",
+      "width": 1600,
+      "height": 709,
+      "credit": {
+        "author": "Urheber: Phanatic",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:MG42_1_noBG.jpg",
+        "title": "File:MG42 1 noBG.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "src": "images/guns/mg-42/winter-position.webp",
+      "alt": "A soldier in a snow-camouflaged smock stands beside a tree while a second, kneeling soldier in a hooded smock works a machine gun set up in a snow-filled position.",
+      "caption": "An MG 42 in a snow-covered position, photographed in Russia during the winter of the Second World War.",
+      "width": 498,
+      "height": 794,
+      "credit": {
+        "author": "Leher",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_101I-691-0244-11,_Russland,_Winter,_MG_42_in_Stellung.jpg",
+        "title": "File:Bundesarchiv Bild 101I-691-0244-11, Russland, Winter, MG 42 in Stellung.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
+      }
+    },
+    {
+      "src": "images/guns/mg-42/snow-yugoslavia.webp",
+      "alt": "Three soldiers in long greatcoats in deep snow: one feeds the ammunition belt into a machine gun, another aims it over a rifle-length barrel, and a third to the right watches through binoculars.",
+      "caption": "Soldiers with an MG 42 in the snow, photographed in Yugoslavia during the Second World War. The gunner feeds the belt while a third soldier uses binoculars.",
+      "width": 797,
+      "height": 504,
+      "credit": {
+        "author": "Grah",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_101I-204-1727-18,_Jugoslawien,_Soldaten_mit_MG_42_im_Schnee.jpg",
+        "title": "File:Bundesarchiv Bild 101I-204-1727-18, Jugoslawien, Soldaten mit MG 42 im Schnee.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-10",
+  "reviewStatus": "compiled",
+  "references": [
+    {
+      "key": "wp-mg-42",
+      "type": "wikipedia",
+      "title": "MG 42",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1388108921",
+      "lang": "en",
+      "revision": "1388108921",
+      "accessed": "2026-12-10",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "us-manual-mg42",
+      "type": "military-manual",
+      "title": "M.G. 42: German Infantry Weapons",
+      "publisher": "U.S. War Department, Military Intelligence Service (copy on LoneSentry.com)",
+      "url": "http://www.lonesentry.com/manuals/german-infantry-weapons/mg42-machine-gun.html",
+      "revision": "Special Series No. 14, 25 May 1943",
+      "accessed": "2026-12-10"
+    }
+  ]
+}

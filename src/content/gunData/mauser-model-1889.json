@@ -1,0 +1,125 @@
+{
+  "id": "mauser-model-1889",
+  "name": "Mauser Model 1889",
+  "kind": "model",
+  "wikidataId": "Q6794034",
+  "makerRef": "mauser",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [],
+  "lineage": {},
+  "type": "rifle",
+  "action": "bolt",
+  "operatingSystem": "manual",
+  "designedIn": "germany",
+  "producedIn": [
+    "belgium",
+    "germany",
+    "united-kingdom",
+    "united-states"
+  ],
+  "introduced": 1889,
+  "fireModes": [
+    "single-shot"
+  ],
+  "feedSystem": [
+    "detachable-box",
+    "stripper"
+  ],
+  "roles": [
+    "service-rifle"
+  ],
+  "massEmpty": {
+    "value": 4,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-mauser-model-1889",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1390520840",
+    "sourceNote": "The Wikipedia infobox gives 4 kg for the rifle, with no citation for that figure. The infobox gives 3.3 kg for the carbines, which are a separate type and are not recorded here."
+  },
+  "length": {
+    "value": 1295,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-mauser-model-1889",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1390520840",
+    "sourceNote": "The Wikipedia infobox gives 1,295 mm for the rifle, with no citation for that figure. The article text gives just over 50 inches."
+  },
+  "barrelLength": {
+    "value": 780,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-mauser-model-1889",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1390520840",
+    "sourceNote": "The Wikipedia infobox gives a 780 mm barrel for the rifle, with no citation for that figure."
+  },
+  "sightGraduation": {
+    "value": 1900,
+    "unit": "m",
+    "status": "estimated",
+    "source": "wp-mauser-model-1889",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1390520840",
+    "sourceNote": "The Wikipedia infobox gives iron sights adjustable to 1,900 m, with no citation for that figure."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "7-65x53mm-argentine",
+      "capacity": {
+        "value": 5,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-mauser-model-1889",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1390520840",
+        "sourceNote": "The Wikipedia infobox gives a 5-round detachable box magazine, loaded from stripper clips, with no citation for that figure."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/mauser-model-1889/hero.webp",
+      "alt": "A bolt-action rifle with a wooden stock and a long barrel, shown in two views, one above the other, on a white background.",
+      "caption": "A Belgian Mauser Model 1889 rifle, shown in two views in the collection of the Swedish Army Museum.",
+      "width": 1300,
+      "height": 520,
+      "credit": {
+        "author": "Armémuseum (The Swedish Army Museum) / digital museum.se",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gewehr_m1889_Mauser_Belgien_noBG.png",
+        "title": "File:Gewehr m1889 Mauser Belgien noBG.png",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    },
+    {
+      "src": "images/guns/mauser-model-1889/lug-action-drawing.webp",
+      "alt": "A line drawing of a bolt-action rifle's breech and locking lugs, with the bolt drawn in section and the magazine and trigger labelled by letters.",
+      "caption": "A drawing of the rear-locking lug action of Paul Mauser's 1889 design.",
+      "width": 1200,
+      "height": 799,
+      "credit": {
+        "author": "Paul Mauser",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Paul_Mauser's_1889_rear-locking_lug_action.png",
+        "title": "File:Paul Mauser's 1889 rear-locking lug action.png",
+        "licenseType": "public-domain"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-10",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-mauser-model-1889",
+      "type": "wikipedia",
+      "title": "Mauser Model 1889",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1390520840",
+      "lang": "en",
+      "revision": "1390520840",
+      "accessed": "2026-12-10",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

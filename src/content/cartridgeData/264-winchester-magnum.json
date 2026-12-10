@@ -1,0 +1,185 @@
+{
+  "id": "264-winchester-magnum",
+  "name": ".264 Winchester Magnum",
+  "wikidataId": "Q158712",
+  "aliases": [
+    {
+      "name": "264 Winchester Magnum",
+      "kind": "commercial",
+      "note": "The designation without the leading decimal point."
+    },
+    {
+      "name": "264 Win. Mag.",
+      "kind": "commercial",
+      "note": "The C.I.P. designation."
+    }
+  ],
+  "designedBy": "Winchester",
+  "introduced": 1959,
+  "standard": "cip",
+  "caseType": "belted",
+  "caseShape": "bottleneck",
+  "bulletDiameter": {
+    "value": 6.73,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-264-win-mag",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-iii/264-win-mag-220214-en.pdf",
+    "sourceNote": "Dimension G1."
+  },
+  "neckDiameter": {
+    "value": 7.57,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-264-win-mag",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-iii/264-win-mag-220214-en.pdf",
+    "sourceNote": "Dimension H2."
+  },
+  "baseDiameter": {
+    "value": 13.03,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-264-win-mag",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-iii/264-win-mag-220214-en.pdf",
+    "sourceNote": "Dimension P1."
+  },
+  "rimDiameter": {
+    "value": 13.51,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-264-win-mag",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-iii/264-win-mag-220214-en.pdf",
+    "sourceNote": "Dimension R1."
+  },
+  "caseLength": {
+    "value": 63.5,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-264-win-mag",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-iii/264-win-mag-220214-en.pdf",
+    "sourceNote": "Cartridge maximum, dimension L3."
+  },
+  "overallLength": {
+    "value": 84.84,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-264-win-mag",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-iii/264-win-mag-220214-en.pdf",
+    "sourceNote": "Cartridge maximum, dimension L6."
+  },
+  "maxPressure": {
+    "value": 430,
+    "unit": "MPa",
+    "status": "verified",
+    "source": "cip-264-win-mag",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-iii/264-win-mag-220214-en.pdf",
+    "sourceNote": "Pmax 4300 bar."
+  },
+  "pressureStandard": "cip",
+  "loads": [
+    {
+      "id": "140gr-nosler-partition",
+      "name": "140 gr Nosler Partition",
+      "bulletType": "Partition",
+      "bulletMass": {
+        "value": 9.1,
+        "unit": "g",
+        "status": "estimated",
+        "sourceNote": "140 grains as the Wikipedia article text gives it, converted."
+      },
+      "velocityByBarrel": [
+        {
+          "barrelLength": {
+            "value": 609.6,
+            "unit": "mm",
+            "status": "estimated",
+            "sourceNote": "The 24-inch barrel the Wikipedia article text names for this premium loading, converted. The sentence carries no citation."
+          },
+          "velocity": {
+            "value": 944.9,
+            "unit": "m/s",
+            "status": "estimated",
+            "sourceNote": "3,100 ft/s from the Wikipedia article text, converted. The sentence carries no citation and names no manufacturer."
+          }
+        }
+      ]
+    },
+    {
+      "id": "remington-140gr-core-lokt-psp",
+      "name": "Remington Core-Lokt 140 gr Pointed Soft Point",
+      "manufacturer": "Remington",
+      "bulletType": "Pointed Soft Point Core-Lokt",
+      "bulletMass": {
+        "value": 9.1,
+        "unit": "g",
+        "status": "verified",
+        "source": "remington-264-core-lokt-140",
+        "sourceUrl": "https://www.remington.com/rifle/shop-by-caliber/shop-all-calibers/29-29493.html",
+        "sourceNote": "140 grains as the manufacturer's listing gives it, converted."
+      },
+      "velocityByBarrel": []
+    }
+  ],
+  "images": [
+    {
+      "src": "images/cartridges/264-winchester-magnum/hero.webp",
+      "alt": "A single brass belted rifle cartridge standing upright against a wooden board, with a copper bullet that has a white polymer tip",
+      "caption": "A .264 Winchester Magnum cartridge with a polymer-tipped bullet.",
+      "width": 682,
+      "height": 1600,
+      "credit": {
+        "author": "Hellbus",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:264_Winchester_Magnum_cartridge.jpg",
+        "title": "File:264 Winchester Magnum cartridge.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "src": "images/cartridges/264-winchester-magnum/drawing.webp",
+      "alt": "A line drawing of the cartridge in profile on a pale ground, with the case diameters, shoulder, neck and overall length marked in millimetres and inches",
+      "caption": "A dimensional drawing of the cartridge case and bullet, with the dimensions marked in millimetres and inches.",
+      "width": 750,
+      "height": 436,
+      "credit": {
+        "author": "Undefined",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:264_Winchester_Magnum_rev.jpg",
+        "title": "File:264 Winchester Magnum rev.jpg",
+        "licenseType": "public-domain"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-10",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-264-winchester-magnum",
+      "type": "wikipedia",
+      "title": ".264 Winchester Magnum",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1360902740",
+      "lang": "en",
+      "revision": "1360902740",
+      "accessed": "2026-12-10",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "cip-264-win-mag",
+      "type": "standards-body",
+      "title": "C.I.P. TDCC datasheet: 264 Win. Mag.",
+      "publisher": "Commission Internationale Permanente pour l'Épreuve des Armes à Feu Portatives",
+      "url": "https://bobp.cip-bobp.org/uploads/tdcc/tab-iii/264-win-mag-220214-en.pdf",
+      "revision": "2022-04-26",
+      "accessed": "2026-12-10"
+    },
+    {
+      "key": "remington-264-core-lokt-140",
+      "type": "manufacturer-spec",
+      "title": "Core-Lokt 264 Win Mag 140 gr Pointed Soft Point",
+      "publisher": "Remington",
+      "url": "https://www.remington.com/rifle/shop-by-caliber/shop-all-calibers/29-29493.html",
+      "accessed": "2026-12-10"
+    }
+  ]
+}

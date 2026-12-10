@@ -1,0 +1,126 @@
+{
+  "id": "tt-pistol",
+  "name": "TT pistol",
+  "kind": "model",
+  "wikidataId": "Q494249",
+  "makerRef": "tula-arms-plant",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    {
+      "name": "TT-33",
+      "kind": "military",
+      "market": "SU",
+      "note": "The Soviet designation of the production model, which the article gives as the TT-33."
+    }
+  ],
+  "lineage": {},
+  "type": "pistol",
+  "action": "self-loading",
+  "operatingSystem": "short-recoil",
+  "designedIn": "soviet-union",
+  "producedIn": [
+    "soviet-union",
+    "china",
+    "hungary",
+    "poland",
+    "romania",
+    "yugoslavia"
+  ],
+  "introduced": 1931,
+  "fireModes": [
+    "semi"
+  ],
+  "feedSystem": [
+    "detachable-box"
+  ],
+  "roles": [
+    "duty-sidearm"
+  ],
+  "length": {
+    "value": 195,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-tt-pistol",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1389562486",
+    "sourceNote": "From the Wikipedia infobox, which cites Jones and Ness (2010), a book, on page 59."
+  },
+  "barrelLength": {
+    "value": 116,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-tt-pistol",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1389562486",
+    "sourceNote": "From the Wikipedia infobox, which cites Jones and Ness (2010), a book, on page 59, as the part length."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "7-62x25mm-tokarev",
+      "capacity": {
+        "value": 8,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-tt-pistol",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1389562486",
+        "sourceNote": "From the Wikipedia infobox, which gives an 8 round detachable box magazine and cites Jones and Ness (2010), a book, on page 59."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [
+    {
+      "id": "tt-30",
+      "name": "TT-30",
+      "summary": "The original 1930 model, adopted by the Soviet Union as its standard military pistol in 1931. The TT-33 was a modified and simplified version of it, chiefly to cut machining time.",
+      "overrides": {}
+    }
+  ],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/tt-pistol/hero.webp",
+      "alt": "A dark blued Soviet pistol with ribbed grips bearing a star medallion, with a serial number and a 1937 date on the slide, lying on a blue cutting mat.",
+      "caption": "A Soviet TT-33 made at the Tula Arsenal in 1937.",
+      "width": 1600,
+      "height": 899,
+      "credit": {
+        "author": "Michael Tsay",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:TT-33_2.JPG",
+        "title": "File:TT-33 2.JPG",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "src": "images/guns/tt-pistol/tt30-museum.webp",
+      "alt": "A dark steel Tokarev pistol with ribbed grips and a star medallion, shown in right-side view against a black background.",
+      "caption": "A Tokarev pistol with a star on its grips, on display at the Parachute Regiment and Airborne Forces Museum. The file names it as a TT-30.",
+      "width": 1200,
+      "height": 833,
+      "credit": {
+        "author": "Rama",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tokarev_TT-33-IMG_6553-black.jpg",
+        "title": "File:Tokarev TT-33-IMG 6553-black.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/fr/deed.en"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-10",
+  "reviewStatus": "compiled",
+  "references": [
+    {
+      "key": "wp-tt-pistol",
+      "type": "wikipedia",
+      "title": "TT pistol",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1389562486",
+      "lang": "en",
+      "revision": "1389562486",
+      "accessed": "2026-12-10",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

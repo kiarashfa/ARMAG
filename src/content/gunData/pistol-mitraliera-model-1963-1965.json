@@ -1,0 +1,171 @@
+{
+  "id": "pistol-mitraliera-model-1963-1965",
+  "name": "Pistol Mitralieră model 1963/1965",
+  "wikidataId": "Q1092520",
+  "kind": "model",
+  "makerRef": "cugir-arms-factory",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [],
+  "lineage": {
+    "derivedFrom": "akm"
+  },
+  "type": "rifle",
+  "action": "self-loading",
+  "operatingSystem": "gas-long-stroke",
+  "designedIn": "romania",
+  "producedIn": [
+    "romania"
+  ],
+  "introduced": 1963,
+  "productionYears": {
+    "start": 1963,
+    "end": null
+  },
+  "fireModes": [],
+  "feedSystem": [
+    "detachable-box"
+  ],
+  "roles": [
+    "service-rifle",
+    "assault-rifle"
+  ],
+  "massEmpty": {
+    "value": null,
+    "unit": "kg",
+    "status": "conflicting-sources",
+    "source": "wp-pm-md-63",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1390202104",
+    "sourceNote": "Wikipedia's infobox gives 3.1 kg, from a specification table citing Jane's Infantry Weapons (1997 to 1998). The weapons database weaponsystems.net gives 3.45 kg empty for the md. 63. The two do not agree, so neither is recorded."
+  },
+  "length": {
+    "value": null,
+    "unit": "mm",
+    "status": "conflicting-sources",
+    "source": "wp-pm-md-63",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1390202104",
+    "sourceNote": "Wikipedia's infobox gives 750 mm with the stock fixed, citing Jane's Infantry Weapons (1997 to 1998). The weapons database weaponsystems.net gives 870 mm for the md. 63. The two do not agree, so neither is recorded."
+  },
+  "barrelLength": {
+    "value": null,
+    "unit": "mm",
+    "status": "conflicting-sources",
+    "source": "wp-pm-md-63",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1390202104",
+    "sourceNote": "Wikipedia's infobox gives 414 mm, citing Jane's Infantry Weapons (1997 to 1998). The weapons database weaponsystems.net gives 415 mm. The two differ by a millimetre, so neither is recorded."
+  },
+  "cyclicRate": {
+    "value": 600,
+    "unit": "rpm",
+    "status": "estimated",
+    "source": "wp-pm-md-63",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1390202104",
+    "sourceNote": "A single figure from a specification table citing Jane's Infantry Weapons (1997 to 1998). The weapons database weaponsystems.net also gives about 600 rpm."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "7-62x39mm",
+      "capacity": {
+        "value": 30,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-pm-md-63",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1390202104",
+        "sourceNote": "Wikipedia's infobox and the weapons database weaponsystems.net both give a 30-round detachable box magazine. Neither is a primary source, so this is recorded as estimated."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [
+    {
+      "id": "pm-md-65",
+      "name": "PM md. 65",
+      "summary": "The 1965 model, with a folding stock, made to replace the AKS in Romanian service, and the same 7.62×39mm chambering and 30-round magazine.",
+      "overrides": {
+        "massEmpty": {
+          "value": 3.2,
+          "unit": "kg",
+          "status": "estimated",
+          "source": "weaponsystems-pm-md-63",
+          "sourceUrl": "https://old.weaponsystems.net/weaponsystem/AA04%20-%20PM%20md%2063.html",
+          "sourceNote": "A single weapons-database figure for the md. 65 empty, from weaponsystems.net, which does not name its own source for the figure."
+        },
+        "lengthFolded": {
+          "value": 640,
+          "unit": "mm",
+          "status": "estimated",
+          "source": "weaponsystems-pm-md-63",
+          "sourceUrl": "https://old.weaponsystems.net/weaponsystem/AA04%20-%20PM%20md%2063.html",
+          "sourceNote": "A single weapons-database figure for the md. 65 with the stock folded, from weaponsystems.net, which does not name its own source for the figure."
+        }
+      }
+    }
+  ],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/pistol-mitraliera-model-1963-1965/hero.webp",
+      "alt": "A Romanian AK-pattern rifle with wooden furniture and a curved 30-round magazine, lying on a dark brown ground.",
+      "caption": "A PM md. 63 rifle on a dark ground. The photograph is small, and the file does not state which stock pattern the rifle carries.",
+      "width": 584,
+      "height": 192,
+      "credit": {
+        "author": "Mircea87",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:PMmd.1963.jpg",
+        "title": "File:PMmd.1963.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    },
+    {
+      "src": "images/guns/pistol-mitraliera-model-1963-1965/firing-range.webp",
+      "alt": "A man in a blue uniform shoots from a firing position on a dusty range, with a concrete wall and an earth bank behind him.",
+      "caption": "An Iraqi police officer fires a rifle of this pattern on a range, in a US military photograph.",
+      "width": 1200,
+      "height": 707,
+      "credit": {
+        "author": "Staff Sgt. Angelita Lawrence",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Iraqi_Police_officer_firing_a_PM_md._63.jpg",
+        "title": "File:Iraqi Police officer firing a PM md. 63.jpg",
+        "licenseType": "public-domain"
+      }
+    },
+    {
+      "src": "images/guns/pistol-mitraliera-model-1963-1965/revolution-1989.webp",
+      "alt": "A man in a fur hat and padded coat holds a rifle at the ready on a street, with a crowd and a truck behind him, in a black-and-white photograph.",
+      "caption": "A civilian with a rifle of this pattern on a street during the Romanian Revolution of 1989, in a black-and-white photograph.",
+      "width": 600,
+      "height": 600,
+      "credit": {
+        "author": "Not credited",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Civilian_with_PM_Md._1963_during_the_Romanian_Revolution_of_1989.jpg",
+        "title": "File:Civilian with PM Md. 1963 during the Romanian Revolution of 1989.jpg",
+        "licenseType": "public-domain"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-10",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-pm-md-63",
+      "type": "wikipedia",
+      "title": "Pistol Mitralieră model 1963/1965",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1390202104",
+      "lang": "en",
+      "revision": "1390202104",
+      "accessed": "2026-12-10",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "weaponsystems-pm-md-63",
+      "type": "web",
+      "title": "Firearms / Assault rifles / PM md. 63",
+      "publisher": "Weaponsystems.net",
+      "url": "https://old.weaponsystems.net/weaponsystem/AA04%20-%20PM%20md%2063.html",
+      "accessed": "2026-12-10"
+    }
+  ]
+}

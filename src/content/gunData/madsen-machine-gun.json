@@ -1,0 +1,226 @@
+{
+  "id": "madsen-machine-gun",
+  "name": "Madsen machine gun",
+  "kind": "model",
+  "wikidataId": "Q1050536",
+  "makerRef": "disa",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [],
+  "lineage": {},
+  "type": "machine-gun",
+  "action": "self-loading",
+  "operatingSystem": "recoil-operated",
+  "designedIn": "denmark",
+  "producedIn": [
+    "denmark",
+    "united-kingdom",
+    "china"
+  ],
+  "introduced": 1902,
+  "fireModes": [
+    "automatic"
+  ],
+  "feedSystem": [
+    "detachable-box",
+    "drum",
+    "belt"
+  ],
+  "roles": [],
+  "length": {
+    "value": 1143,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-madsen-machine-gun",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1390523253",
+    "sourceNote": "From the Wikipedia infobox, which gives no citation for it."
+  },
+  "barrelLength": {
+    "value": 584,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-madsen-machine-gun",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1390523253",
+    "sourceNote": "From the Wikipedia infobox, which gives it as the part length. No citation is given for it."
+  },
+  "cyclicRate": {
+    "value": 450,
+    "unit": "rpm",
+    "status": "estimated",
+    "source": "wp-madsen-machine-gun",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1390523253",
+    "sourceNote": "From the Wikipedia infobox, which gives 450 rounds per minute without a citation. The article describes the rate as low, because of the long recoil stroke."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "8x58mmr-danish-krag",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "The article gives magazine types of 25, 30 and 40 rounds, and an 80 round drum, with no capacity for each chambering."
+      },
+      "primary": true
+    },
+    {
+      "cartridgeRef": "6-5x55mm-swedish",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "The article gives magazine types of 25, 30 and 40 rounds, and an 80 round drum, with no capacity for each chambering."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "6-5x52mm-carcano",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "The article gives magazine types of 25, 30 and 40 rounds, and an 80 round drum, with no capacity for each chambering."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "7x57mm-mauser",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "The article gives magazine types of 25, 30 and 40 rounds, and an 80 round drum, with no capacity for each chambering."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "7-92x57mm-mauser",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "The article gives magazine types of 25, 30 and 40 rounds, and an 80 round drum, with no capacity for each chambering."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "7-65x53mm-argentine",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "The article gives magazine types of 25, 30 and 40 rounds, and an 80 round drum, with no capacity for each chambering."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "7-62x54mmr",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "The article gives magazine types of 25, 30 and 40 rounds, and an 80 round drum, with no capacity for each chambering."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "8x50mmr-lebel",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "The article gives magazine types of 25, 30 and 40 rounds, and an 80 round drum, with no capacity for each chambering."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "303-british",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "The article gives magazine types of 25, 30 and 40 rounds, and an 80 round drum, with no capacity for each chambering."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "30-06-springfield",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "The article gives magazine types of 25, 30 and 40 rounds, and an 80 round drum, with no capacity for each chambering."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "6-5x53mmr",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "The article gives magazine types of 25, 30 and 40 rounds, and an 80 round drum, with no capacity for each chambering."
+      },
+      "primary": false
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/madsen-machine-gun/hero.webp",
+      "alt": "A black and white photograph of a Madsen light machine gun lying on a pale ground: a curved box magazine stands up from the receiver, the barrel has a perforated casing, a bayonet is fixed to the muzzle end, and the folding bipod is down.",
+      "caption": "A Madsen light machine gun with its curved magazine fitted and a bayonet on the muzzle, photographed by the US Army Signal Corps.",
+      "width": 1600,
+      "height": 774,
+      "credit": {
+        "author": "US Army Signal Corps",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:111-SC-33930_-_NARA_-_55227044_(cropped).jpg",
+        "title": "File:111-SC-33930 - NARA - 55227044 (cropped).jpg",
+        "licenseType": "public-domain"
+      }
+    },
+    {
+      "src": "images/guns/madsen-machine-gun/7-62x54r-specimen.webp",
+      "alt": "A Madsen light machine gun with a wooden stock and a curved magazine, mounted on a green board in a museum, with its barrel extending to the right.",
+      "caption": "A Madsen m/20 in 7.62×54mmR, at the Mikkeli Infantry Museum in Finland.",
+      "width": 1200,
+      "height": 548,
+      "credit": {
+        "author": "MKFI",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Madsen_light_machine_gun_1.JPG",
+        "title": "File:Madsen light machine gun 1.JPG",
+        "licenseType": "public-domain"
+      }
+    },
+    {
+      "src": "images/guns/madsen-machine-gun/magazine.webp",
+      "alt": "A Madsen light machine gun on a museum display, with a curved magazine fitted, a leather-covered magazine case and an ammunition box on the table beside it.",
+      "caption": "A Madsen M/1922 in a Norwegian museum display, with a curved magazine fitted and a leather magazine case and ammunition box beside it. The display label gives the model as M/1922.",
+      "width": 1200,
+      "height": 900,
+      "credit": {
+        "author": "Manxruler",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Madsen_machine_gun_with_magazine.jpg",
+        "title": "File:Madsen machine gun with magazine.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-10",
+  "reviewStatus": "compiled",
+  "references": [
+    {
+      "key": "wp-madsen-machine-gun",
+      "type": "wikipedia",
+      "title": "Madsen machine gun",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1390523253",
+      "lang": "en",
+      "revision": "1390523253",
+      "accessed": "2026-12-10",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

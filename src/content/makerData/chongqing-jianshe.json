@@ -1,0 +1,21 @@
+{
+  "id": "chongqing-jianshe",
+  "name": "Chongqing Jianshe",
+  "country": "china",
+  "dissolved": null,
+  "lastVerified": "2026-12-10",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-qbz-191",
+      "type": "wikipedia",
+      "title": "QBZ-191",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1389455912",
+      "lang": "en",
+      "revision": "1389455912",
+      "accessed": "2026-12-10",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

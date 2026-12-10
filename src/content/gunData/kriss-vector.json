@@ -1,0 +1,270 @@
+{
+  "id": "kriss-vector",
+  "name": "KRISS Vector",
+  "kind": "model",
+  "wikidataId": "Q969971",
+  "makerRef": "kriss-usa",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    {
+      "name": "Vector SMG",
+      "kind": "commercial"
+    }
+  ],
+  "lineage": {},
+  "type": "submachine-gun",
+  "action": "self-loading",
+  "operatingSystem": "blowback-delayed",
+  "designedIn": "united-states",
+  "producedIn": [
+    "united-states"
+  ],
+  "introduced": 2010,
+  "productionYears": {
+    "start": 2009,
+    "end": null
+  },
+  "fireModes": [
+    "semi",
+    "automatic"
+  ],
+  "feedSystem": [
+    "detachable-box"
+  ],
+  "roles": [
+    "personal-defence"
+  ],
+  "massEmpty": {
+    "value": 2.722,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-kriss-vector",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388729918",
+    "sourceNote": "From Wikipedia's infobox, which gives 6 pounds for the submachine gun and the short-barrelled rifle. It does not say whether a magazine is included, and no manufacturer figure was found."
+  },
+  "length": {
+    "value": 617,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-kriss-vector",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388729918",
+    "sourceNote": "From Wikipedia's infobox, which gives 24.3 inches with the stock extended for the submachine gun. No manufacturer figure was found."
+  },
+  "lengthFolded": {
+    "value": 406.4,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-kriss-vector",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388729918",
+    "sourceNote": "From Wikipedia's infobox, which gives 16 inches with the stock folded. No manufacturer figure was found."
+  },
+  "barrelLength": {
+    "value": 139.7,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-kriss-vector",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388729918",
+    "sourceNote": "From Wikipedia's infobox, which gives 5.5 inches for the submachine gun and the short-barrelled rifle. No manufacturer figure was found."
+  },
+  "cyclicRate": {
+    "value": 1200,
+    "unit": "rpm",
+    "status": "estimated",
+    "source": "wp-kriss-vector",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388729918",
+    "sourceNote": "From Wikipedia's text and infobox, which give around 1,200 rounds per minute for the production models. No manufacturer figure was found."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "9x19mm-parabellum",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "source": "wp-kriss-vector",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388729918",
+        "sourceNote": "The infobox lists Glock magazines of 10, 17, 19 and 33 rounds, and a 40-round extension, with no single capacity for the rifle, so none is recorded."
+      },
+      "primary": true
+    },
+    {
+      "cartridgeRef": "45-acp",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "source": "wp-kriss-vector",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388729918",
+        "sourceNote": "The infobox lists Glock magazines of 10 and 13 rounds, and a 25-round or 30-round extension, with no single capacity recorded."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "10mm-auto",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "source": "wp-kriss-vector",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388729918",
+        "sourceNote": "The infobox lists the same magazines as for .45 ACP, with no single capacity recorded for this chambering."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "40-sw",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "source": "wp-kriss-vector",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388729918",
+        "sourceNote": "The article names Glock 22 magazines for this chambering, with no capacity given, so none is recorded."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "357-sig",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "source": "wp-kriss-vector",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388729918",
+        "sourceNote": "The article names Glock 31 magazines for this chambering, with no capacity given, so none is recorded."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "9x21mm",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "source": "wp-kriss-vector",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388729918",
+        "sourceNote": "The article says this chambering feeds from standard 9×19mm Glock 17 magazines, with no capacity given for it, so none is recorded."
+      },
+      "primary": false
+    }
+  ],
+  "variants": [
+    {
+      "id": "vector-gen-ii",
+      "name": "Vector Gen II",
+      "summary": "The second generation of the original Vector, announced in 2015, with a redesigned pistol grip and trigger, a safety lever with a reduced swing angle, and a new 9×19mm lower receiver. It has the same Super V action as the first generation.",
+      "overrides": {}
+    },
+    {
+      "id": "vector-crb",
+      "name": "Vector CRB",
+      "summary": "The semi-automatic carbine, with a permanently affixed barrel shroud that extends the 5.5-inch barrel and a folding stock.",
+      "overrides": {
+        "fireModes": [
+          "semi"
+        ],
+        "length": {
+          "value": 883.92,
+          "unit": "mm",
+          "status": "estimated",
+          "source": "wp-kriss-vector",
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388729918",
+          "sourceNote": "From Wikipedia's infobox, which gives 34.8 inches for the carbine with the stock extended. No manufacturer figure was found."
+        },
+        "lengthFolded": {
+          "value": 673.1,
+          "unit": "mm",
+          "status": "estimated",
+          "source": "wp-kriss-vector",
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388729918",
+          "sourceNote": "From Wikipedia's infobox, which gives 26.5 inches for the carbine with the stock folded. No manufacturer figure was found."
+        },
+        "barrelLength": {
+          "value": 406.4,
+          "unit": "mm",
+          "status": "estimated",
+          "source": "wp-kriss-vector",
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388729918",
+          "sourceNote": "From Wikipedia's infobox, which gives 16 inches for the carbine with its shroud fitted. No manufacturer figure was found."
+        },
+        "massEmpty": {
+          "value": 3.175,
+          "unit": "kg",
+          "status": "estimated",
+          "source": "wp-kriss-vector",
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388729918",
+          "sourceNote": "From Wikipedia's infobox, which gives 7 pounds for the carbine. It does not say whether a magazine is included."
+        }
+      }
+    },
+    {
+      "id": "vector-sbr",
+      "name": "Vector SBR",
+      "summary": "The semi-automatic short-barrelled rifle, with the same 5.5-inch barrel as the submachine gun and semi-automatic fire only.",
+      "overrides": {
+        "fireModes": [
+          "semi"
+        ]
+      }
+    },
+    {
+      "id": "vector-sdp",
+      "name": "Vector SDP",
+      "summary": "The semi-automatic pistol configuration, with a permanently affixed cap and a sling mount in place of a folding stock, on the same 5.5-inch barrel.",
+      "overrides": {
+        "fireModes": [
+          "semi"
+        ]
+      }
+    }
+  ],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/kriss-vector/hero.webp",
+      "alt": "A black carbine lying on a stump outdoors, with a long cylindrical barrel shroud and a stock folded against the receiver.",
+      "caption": "A KRISS Vector carbine with its stock folded and a permanently fitted barrel shroud.",
+      "width": 1360,
+      "height": 907,
+      "credit": {
+        "author": "Michael E. Cumpston",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kriss_Vector_Right.JPG",
+        "title": "File:Kriss Vector Right.JPG",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "src": "images/guns/kriss-vector/sights.webp",
+      "alt": "A close view of a black flip-up rear sight with a diamond-shaped aperture, with an inset showing a front post sight on a rail, marked with the KRISS wordmark.",
+      "caption": "The flip-up rear sight of a KRISS Vector carbine, with an inset of the front sight marked with the company's wordmark.",
+      "width": 1200,
+      "height": 800,
+      "credit": {
+        "author": "Michael E. Cumpston",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kriss_Vector_sights.jpg",
+        "title": "File:Kriss Vector sights.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-10",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-kriss-vector",
+      "type": "wikipedia",
+      "title": "KRISS Vector",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1388729918",
+      "lang": "en",
+      "revision": "1388729918",
+      "accessed": "2026-12-10",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

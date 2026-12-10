@@ -1,0 +1,112 @@
+{
+  "id": "7mm-stw",
+  "name": "7mm STW",
+  "wikidataId": "Q4643934",
+  "aliases": [
+    { "name": "7mm Shooting Times Westerner", "kind": "commercial", "note": "The full name, after the magazine that carried the wildcat's development." }
+  ],
+  "designedBy": "Layne Simpson",
+  "introduced": 1994,
+  "standard": "cip",
+  "caseType": "belted",
+  "caseShape": "bottleneck",
+  "bulletDiameter": {
+    "value": 7.23,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-7-mm-stw",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-iii/tabiiical-en-page4.pdf",
+    "sourceNote": "C.I.P. TDCC table 3 datasheet, field G1"
+  },
+  "caseLength": {
+    "value": 72.39,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-7-mm-stw",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-iii/tabiiical-en-page4.pdf",
+    "sourceNote": "C.I.P. TDCC table 3 datasheet, field L3"
+  },
+  "overallLength": {
+    "value": 92.71,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-7-mm-stw",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-iii/tabiiical-en-page4.pdf",
+    "sourceNote": "C.I.P. TDCC table 3 datasheet, field L6"
+  },
+  "rimDiameter": {
+    "value": 13.51,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-7-mm-stw",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-iii/tabiiical-en-page4.pdf",
+    "sourceNote": "C.I.P. TDCC table 3 datasheet, field R1"
+  },
+  "neckDiameter": {
+    "value": 8.05,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-7-mm-stw",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-iii/tabiiical-en-page4.pdf",
+    "sourceNote": "C.I.P. TDCC table 3 datasheet, field H2"
+  },
+  "baseDiameter": {
+    "value": 13.03,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-7-mm-stw",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-iii/tabiiical-en-page4.pdf",
+    "sourceNote": "C.I.P. TDCC table 3 datasheet, field P1"
+  },
+  "maxPressure": {
+    "value": 440.0,
+    "unit": "MPa",
+    "status": "verified",
+    "source": "cip-7-mm-stw",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-iii/tabiiical-en-page4.pdf",
+    "sourceNote": "C.I.P. TDCC table 3 datasheet, Pmax 4400 bar; 1 bar = 0.1 MPa exactly."
+  },
+  "pressureStandard": "cip",
+  "loads": [],
+  "images": [
+    {
+      "src": "images/cartridges/7mm-stw/hero.webp",
+      "alt": "Three rifle cartridges standing upright side by side: a .308 Winchester at left, a 7mm Remington Magnum in the centre, and the longer 7mm STW at right, with a pale-tipped bullet.",
+      "caption": "The 7mm STW (right), beside a .308 Winchester (left) and a 7mm Remington Magnum (centre) for size. Its case is longer than the Remington Magnum's, and the photograph shows the cartridges alone, not a rifle.",
+      "width": 536,
+      "height": 1000,
+      "credit": {
+        "author": "Hellbus",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:7mm_STW.jpg",
+        "title": "File:7mm STW.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-10",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-7mm-stw",
+      "type": "wikipedia",
+      "title": "7mm Shooting Times Westerner",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1318983248",
+      "lang": "en",
+      "revision": "1318983248",
+      "accessed": "2026-12-10",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "cip-7-mm-stw",
+      "type": "standards-body",
+      "title": "C.I.P. TDCC datasheet: 7 mm STW (table 3)",
+      "publisher": "Commission Internationale Permanente pour l'Épreuve des Armes à Feu Portatives",
+      "url": "https://bobp.cip-bobp.org/uploads/tdcc/tab-iii/tabiiical-en-page4.pdf",
+      "revision": "2008-09-23",
+      "accessed": "2026-12-10"
+    }
+  ]
+}

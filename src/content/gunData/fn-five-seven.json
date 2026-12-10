@@ -1,0 +1,142 @@
+{
+  "id": "fn-five-seven",
+  "name": "FN Five-seven",
+  "kind": "model",
+  "wikidataId": "Q861158",
+  "makerRef": "fn-herstal",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    {
+      "name": "Five-seveN",
+      "kind": "commercial"
+    }
+  ],
+  "lineage": {},
+  "type": "pistol",
+  "action": "self-loading",
+  "operatingSystem": "blowback-delayed",
+  "designedIn": "belgium",
+  "producedIn": ["belgium"],
+  "introduced": 1998,
+  "fireModes": ["semi"],
+  "feedSystem": ["detachable-box"],
+  "roles": ["duty-sidearm"],
+  "massEmpty": {
+    "value": 0.67,
+    "unit": "kg",
+    "status": "verified",
+    "source": "fn-catalogue-fiveseven",
+    "sourceUrl": "https://fnherstal.com/app/uploads/FN-CATALOGUE-DEF-PORTABLE-WEAPONS-062026.pdf",
+    "sourceNote": "FN's catalogue gives about 670 g for the current Mk3 MRD with an empty magazine fitted. Converted here."
+  },
+  "length": {
+    "value": 208,
+    "unit": "mm",
+    "status": "verified",
+    "source": "fn-catalogue-fiveseven",
+    "sourceUrl": "https://fnherstal.com/app/uploads/FN-CATALOGUE-DEF-PORTABLE-WEAPONS-062026.pdf",
+    "sourceNote": "FN's catalogue gives an overall length of about 208 mm for the current Mk3 MRD."
+  },
+  "barrelLength": {
+    "value": 122,
+    "unit": "mm",
+    "status": "verified",
+    "source": "fn-catalogue-fiveseven",
+    "sourceUrl": "https://fnherstal.com/app/uploads/FN-CATALOGUE-DEF-PORTABLE-WEAPONS-062026.pdf",
+    "sourceNote": "FN's catalogue gives a barrel length of about 122 mm for the current Mk3 MRD."
+  },
+  "width": {
+    "value": 36,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-fn-five-seven",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1387101858",
+    "sourceNote": "From the Wikipedia infobox, which gives no citation for it."
+  },
+  "height": {
+    "value": 137,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-fn-five-seven",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1387101858",
+    "sourceNote": "From the Wikipedia infobox, which gives no citation for it."
+  },
+  "sightRadius": {
+    "value": 177.8,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-fn-five-seven",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1387101858",
+    "sourceNote": "From the Wikipedia infobox, which gives no citation for it."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "5-7x28mm",
+      "capacity": {
+        "value": 20,
+        "unit": "",
+        "status": "verified",
+        "source": "fn-catalogue-fiveseven",
+        "sourceUrl": "https://fnherstal.com/app/uploads/FN-CATALOGUE-DEF-PORTABLE-WEAPONS-062026.pdf",
+        "sourceNote": "FN's catalogue gives a magazine capacity of 20 rounds for the current Mk3 MRD. The Wikipedia infobox also lists 10 and 30-round boxes and a 55-round drum."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/fn-five-seven/hero.webp",
+      "alt": "A black polymer-framed pistol with a flat top and a textured grip, shown in right-side profile on a white ground.",
+      "caption": "A FN Five-seveN in 5.7x28mm, shown from the right side.",
+      "width": 1600,
+      "height": 800,
+      "credit": {
+        "author": "U.S. Bureau of Alcohol, Tobacco, Firearms and Explosives",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:FN_Five_Seven.jpg",
+        "title": "File:FN Five Seven.jpg",
+        "licenseType": "public-domain"
+      }
+    },
+    {
+      "src": "images/guns/fn-five-seven/case-and-magazines.webp",
+      "alt": "A pistol and several magazines lie in a foam-lined case with a label on its inner lid.",
+      "caption": "A FN Five-seveN, with magazines, in its packing case.",
+      "width": 1200,
+      "height": 991,
+      "credit": {
+        "author": "Verein der Freunde und Förderer der Wehrtechnischen Studiensammlung Koblenz e. V.",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:34018_FN_Five-Seven_IOM_(3).jpg",
+        "title": "File:34018 FN Five-Seven IOM (3).jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-10",
+  "reviewStatus": "compiled",
+  "references": [
+    {
+      "key": "wp-fn-five-seven",
+      "type": "wikipedia",
+      "title": "FN Five-seven",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1387101858",
+      "lang": "en",
+      "revision": "1387101858",
+      "accessed": "2026-12-10",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "fn-catalogue-fiveseven",
+      "type": "manufacturer-spec",
+      "title": "FN Portable Weapons catalogue (FN Five-seveN Mk3 MRD technical data)",
+      "publisher": "FN Herstal",
+      "url": "https://fnherstal.com/app/uploads/FN-CATALOGUE-DEF-PORTABLE-WEAPONS-062026.pdf",
+      "accessed": "2026-12-10"
+    }
+  ]
+}

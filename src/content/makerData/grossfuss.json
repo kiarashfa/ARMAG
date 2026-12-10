@@ -1,0 +1,20 @@
+{
+  "id": "grossfuss",
+  "name": "Metall- und Lackwarenfabrik Johannes Großfuß",
+  "country": "germany",
+  "lastVerified": "2026-12-10",
+  "reviewStatus": "compiled",
+  "references": [
+    {
+      "key": "wp-mg-42",
+      "type": "wikipedia",
+      "title": "MG 42",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1388108921",
+      "lang": "en",
+      "revision": "1388108921",
+      "accessed": "2026-12-10",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

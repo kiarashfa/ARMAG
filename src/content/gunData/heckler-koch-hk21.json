@@ -1,0 +1,198 @@
+{
+  "id": "heckler-koch-hk21",
+  "name": "Heckler & Koch HK21",
+  "kind": "model",
+  "wikidataId": "Q1149944",
+  "makerRef": "heckler-koch",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [],
+  "lineage": {
+    "derivedFrom": "heckler-koch-g3"
+  },
+  "type": "machine-gun",
+  "action": "self-loading",
+  "operatingSystem": "blowback-delayed-roller",
+  "designedIn": "germany",
+  "producedIn": [
+    "germany",
+    "portugal",
+    "mexico"
+  ],
+  "introduced": 1961,
+  "productionYears": {
+    "start": 1961,
+    "end": 1990
+  },
+  "fireModes": [
+    "semi",
+    "automatic"
+  ],
+  "feedSystem": [
+    "belt"
+  ],
+  "roles": [
+    "general-purpose"
+  ],
+  "length": {
+    "value": 1021,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-heckler-koch-hk21",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1386500374",
+    "sourceNote": "A first-pass figure from Wikipedia's infobox for the HK21, with no manufacturer figure behind it."
+  },
+  "massEmpty": {
+    "value": 7.92,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-heckler-koch-hk21",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1386500374",
+    "sourceNote": "A first-pass figure from Wikipedia's infobox for the HK21. The infobox does not say whether a belt or other ammunition is included."
+  },
+  "cyclicRate": {
+    "value": 900,
+    "unit": "rpm",
+    "status": "estimated",
+    "source": "wp-heckler-koch-hk21",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1386500374",
+    "sourceNote": "A first-pass figure from Wikipedia's infobox for the HK21 and HK21A1, with no citation for it."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "7-62x51mm-nato",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "source": "wp-heckler-koch-hk21",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1386500374",
+        "sourceNote": "The HK21 is belt-fed, and the belt and drum sizes the sources give differ by model, with no single capacity for this one. None is recorded."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [
+    {
+      "id": "hk21a1",
+      "name": "HK21A1",
+      "summary": "The revised 1970s general-purpose machine gun, with a heavier receiver, a carrying handle, a hooked buttstock with an improved buffer and polygonal rifling in the barrel. It keeps the belt feed of the original.",
+      "overrides": {}
+    },
+    {
+      "id": "hk11a1",
+      "name": "HK11A1",
+      "summary": "The light machine gun version of the HK21A1, optimised for magazine feed only. The HK11A1 was the more successful export model.",
+      "overrides": {
+        "feedSystem": [
+          "detachable-box"
+        ]
+      }
+    },
+    {
+      "id": "hk21e",
+      "name": "HK21E",
+      "summary": "The 1980s export general-purpose machine gun, a revised model with a longer receiver, a redesigned feed for continuous belt feeding and a three-round burst added to the selector.",
+      "overrides": {
+        "length": {
+          "value": 1140,
+          "unit": "mm",
+          "status": "estimated",
+          "source": "wp-heckler-koch-hk21",
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1386500374",
+          "sourceNote": "A first-pass figure from Wikipedia's infobox for the HK21E, with no manufacturer figure behind it."
+        },
+        "massEmpty": {
+          "value": 9.3,
+          "unit": "kg",
+          "status": "estimated",
+          "source": "wp-heckler-koch-hk21",
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1386500374",
+          "sourceNote": "A first-pass figure from Wikipedia's infobox for the HK21E. The infobox does not say whether a belt is included."
+        },
+        "fireModes": [
+          "semi",
+          "burst",
+          "automatic"
+        ],
+        "cyclicRate": {
+          "value": 800,
+          "unit": "rpm",
+          "status": "estimated",
+          "source": "wp-heckler-koch-hk21",
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1386500374",
+          "sourceNote": "A first-pass figure from Wikipedia's infobox for the HK21E, with no citation for it."
+        }
+      }
+    },
+    {
+      "id": "hk11e",
+      "name": "HK11E",
+      "summary": "The export light machine gun of the 1980s modernised family, magazine-fed and chambered for the same 7.62×51mm NATO cartridge as the HK21E, on the same receiver and trigger group.",
+      "overrides": {
+        "feedSystem": [
+          "detachable-box"
+        ]
+      }
+    }
+  ],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/heckler-koch-hk21/hero.webp",
+      "alt": "A dark machine gun on a folding bipod, with a long barrel, a plastic-looking stock and a belt of brass cartridges hanging from the feed on the left.",
+      "caption": "An HK21 general-purpose machine gun on its bipod, with a belt of 7.62×51mm cartridges.",
+      "width": 615,
+      "height": 379,
+      "credit": {
+        "author": "Hatcher Gun Company",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:HK21.JPG",
+        "title": "File:HK21.JPG",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5"
+      }
+    },
+    {
+      "src": "images/guns/heckler-koch-hk21/receiver-detail.webp",
+      "alt": "The right side of a dark Heckler & Koch machine gun, showing the receiver, a box-shaped feed unit above the trigger group, and a bipod folded under the barrel.",
+      "caption": "The right side of an HK 21 light machine gun in the collection of the Swedish Army Museum, with its bipod folded under the barrel.",
+      "width": 1200,
+      "height": 324,
+      "credit": {
+        "author": "Armémuseum (The Swedish Army Museum)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:HK_21_LMG_RIGHT_SIDE.jpg",
+        "title": "File:HK 21 LMG RIGHT SIDE.jpg",
+        "licenseType": "public-domain"
+      }
+    },
+    {
+      "src": "images/guns/heckler-koch-hk21/mexican-navy-gunners.webp",
+      "alt": "Two sailors in blue shirts and helmets with body armour stand at a ship's rail at sea, one aiming a belt-fed machine gun on a tripod, with a grey warship on the horizon.",
+      "caption": "Mexican navy gunners with a belt-fed HK21 on a ship's rail, during a joint gunnery exercise with a US amphibious assault ship.",
+      "width": 1200,
+      "height": 857,
+      "credit": {
+        "author": "U.S. Navy photo by Chief Mass Communication Specialist Gabe Puello",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:US_Navy_070326-N-4716P-040_Mexican_navy_gunners_prepare_to_fire_their_weapon_as_amphibious_assault_ship_USS_Tarawa_(LHA_1)_pulls_ahead_to_a_safe_position_prior_to_a_joint_gunnery_exercise.jpg",
+        "title": "File:US Navy 070326-N-4716P-040 Mexican navy gunners prepare to fire their weapon as amphibious assault ship USS Tarawa (LHA 1) pulls ahead to a safe position prior to a joint gunnery exercise.jpg",
+        "licenseType": "public-domain"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-10",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-heckler-koch-hk21",
+      "type": "wikipedia",
+      "title": "Heckler & Koch HK21",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1386500374",
+      "lang": "en",
+      "revision": "1386500374",
+      "accessed": "2026-12-10",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

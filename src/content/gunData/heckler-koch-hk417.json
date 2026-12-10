@@ -1,0 +1,236 @@
+{
+  "id": "heckler-koch-hk417",
+  "name": "Heckler & Koch HK417",
+  "kind": "model",
+  "wikidataId": "Q1064917",
+  "makerRef": "heckler-koch",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [],
+  "lineage": {
+    "derivedFrom": "heckler-koch-hk416"
+  },
+  "type": "rifle",
+  "action": "self-loading",
+  "operatingSystem": "gas-short-stroke",
+  "designedIn": "germany",
+  "producedIn": [
+    "germany"
+  ],
+  "introduced": 2006,
+  "fireModes": [
+    "semi",
+    "automatic"
+  ],
+  "feedSystem": [
+    "detachable-box"
+  ],
+  "roles": [
+    "battle-rifle",
+    "dmr"
+  ],
+  "massEmpty": {
+    "value": 4.4,
+    "unit": "kg",
+    "status": "verified",
+    "source": "hk-hk417-brochure",
+    "sourceUrl": "https://hk-usa.com/wp-content/uploads/2025/08/HK417-LE-Brochure-8_6_24.pdf",
+    "sourceNote": "The 16.5 inch model's weapon-only weight in the maker's law enforcement brochure, 9.7 lb, converted here."
+  },
+  "length": {
+    "value": 993.1,
+    "unit": "mm",
+    "status": "verified",
+    "source": "hk-hk417-brochure",
+    "sourceUrl": "https://hk-usa.com/wp-content/uploads/2025/08/HK417-LE-Brochure-8_6_24.pdf",
+    "sourceNote": "The 16.5 inch model with the stock fully extended. The brochure gives 36 to 39.1 inches across stock positions, and this is the maximum, converted here."
+  },
+  "barrelLength": {
+    "value": 419.1,
+    "unit": "mm",
+    "status": "verified",
+    "source": "hk-hk417-brochure",
+    "sourceUrl": "https://hk-usa.com/wp-content/uploads/2025/08/HK417-LE-Brochure-8_6_24.pdf",
+    "sourceNote": "The 16.5 inch barrel, from the maker's brochure, converted here."
+  },
+  "width": {
+    "value": 78.7,
+    "unit": "mm",
+    "status": "verified",
+    "source": "hk-hk417-brochure",
+    "sourceUrl": "https://hk-usa.com/wp-content/uploads/2025/08/HK417-LE-Brochure-8_6_24.pdf",
+    "sourceNote": "The maker's brochure gives one width for all three barrel lengths, 3.1 inches, converted here."
+  },
+  "height": {
+    "value": 213.4,
+    "unit": "mm",
+    "status": "verified",
+    "source": "hk-hk417-brochure",
+    "sourceUrl": "https://hk-usa.com/wp-content/uploads/2025/08/HK417-LE-Brochure-8_6_24.pdf",
+    "sourceNote": "The maker's brochure gives one height for all three barrel lengths, 8.4 inches, converted here."
+  },
+  "sightRadius": {
+    "value": 533.4,
+    "unit": "mm",
+    "status": "verified",
+    "source": "hk-hk417-brochure",
+    "sourceUrl": "https://hk-usa.com/wp-content/uploads/2025/08/HK417-LE-Brochure-8_6_24.pdf",
+    "sourceNote": "The 16.5 inch model, from the maker's brochure, 21 inches, converted here."
+  },
+  "cyclicRate": {
+    "value": 600,
+    "unit": "rpm",
+    "status": "verified",
+    "source": "hk-hk417-brochure",
+    "sourceUrl": "https://hk-usa.com/wp-content/uploads/2025/08/HK417-LE-Brochure-8_6_24.pdf",
+    "sourceNote": "The maker's brochure gives one rate of fire, 600 rounds per minute, for all three barrel lengths."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "7-62x51mm-nato",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "The maker's brochure offers 10 and 20 round magazines, so no single capacity is recorded."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [
+    {
+      "id": "hk417-a2-13",
+      "name": "HK417 A2 13 in (G27)",
+      "summary": "The 13 inch carbine, which the Bundeswehr uses as the G27. Against the 16.5 inch rifle, the maker's brochure gives it a shorter barrel, sight radius and overall length.",
+      "overrides": {
+        "massEmpty": {
+          "value": 4.22,
+          "unit": "kg",
+          "status": "verified",
+          "source": "hk-hk417-brochure",
+          "sourceUrl": "https://hk-usa.com/wp-content/uploads/2025/08/HK417-LE-Brochure-8_6_24.pdf",
+          "sourceNote": "The 13 inch model's weapon-only weight in the maker's brochure, 9.3 lb, converted here."
+        },
+        "length": {
+          "value": 904.2,
+          "unit": "mm",
+          "status": "verified",
+          "source": "hk-hk417-brochure",
+          "sourceUrl": "https://hk-usa.com/wp-content/uploads/2025/08/HK417-LE-Brochure-8_6_24.pdf",
+          "sourceNote": "The 13 inch model with the stock fully extended, the maximum in the maker's brochure, 35.6 inches, converted here."
+        },
+        "barrelLength": {
+          "value": 330.2,
+          "unit": "mm",
+          "status": "verified",
+          "source": "hk-hk417-brochure",
+          "sourceUrl": "https://hk-usa.com/wp-content/uploads/2025/08/HK417-LE-Brochure-8_6_24.pdf",
+          "sourceNote": "The 13 inch barrel, from the maker's brochure, converted here."
+        },
+        "sightRadius": {
+          "value": 360.7,
+          "unit": "mm",
+          "status": "verified",
+          "source": "hk-hk417-brochure",
+          "sourceUrl": "https://hk-usa.com/wp-content/uploads/2025/08/HK417-LE-Brochure-8_6_24.pdf",
+          "sourceNote": "The 13 inch model, from the maker's brochure, 14.2 inches, converted here."
+        }
+      }
+    },
+    {
+      "id": "hk417-a2-20",
+      "name": "HK417 A2 20 in",
+      "summary": "The full-size rifle, with a 20 inch barrel and the longest sight radius of the three barrel lengths the maker lists.",
+      "overrides": {
+        "massEmpty": {
+          "value": 4.72,
+          "unit": "kg",
+          "status": "verified",
+          "source": "hk-hk417-brochure",
+          "sourceUrl": "https://hk-usa.com/wp-content/uploads/2025/08/HK417-LE-Brochure-8_6_24.pdf",
+          "sourceNote": "The 20 inch model's weapon-only weight in the maker's brochure, 10.4 lb, converted here."
+        },
+        "length": {
+          "value": 1082,
+          "unit": "mm",
+          "status": "verified",
+          "source": "hk-hk417-brochure",
+          "sourceUrl": "https://hk-usa.com/wp-content/uploads/2025/08/HK417-LE-Brochure-8_6_24.pdf",
+          "sourceNote": "The 20 inch model with the stock fully extended, the maximum in the maker's brochure, 42.6 inches, converted here."
+        },
+        "barrelLength": {
+          "value": 508,
+          "unit": "mm",
+          "status": "verified",
+          "source": "hk-hk417-brochure",
+          "sourceUrl": "https://hk-usa.com/wp-content/uploads/2025/08/HK417-LE-Brochure-8_6_24.pdf",
+          "sourceNote": "The 20 inch barrel, from the maker's brochure, converted here."
+        },
+        "sightRadius": {
+          "value": 622.3,
+          "unit": "mm",
+          "status": "verified",
+          "source": "hk-hk417-brochure",
+          "sourceUrl": "https://hk-usa.com/wp-content/uploads/2025/08/HK417-LE-Brochure-8_6_24.pdf",
+          "sourceNote": "The 20 inch model, from the maker's brochure, 24.5 inches, converted here."
+        }
+      }
+    }
+  ],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/heckler-koch-hk417/hero.webp",
+      "alt": "An HK417 with a telescopic sight, a bipod and a black collapsible stock, lying on a camouflage-netted display table with people standing behind it.",
+      "caption": "An HK417 with a telescopic sight and bipod on a display table at a Royal Malaysian Navy anniversary exhibition in Lumut in 2016. The exhibition card names the PASKAL unit.",
+      "width": 1600,
+      "height": 938,
+      "credit": {
+        "author": "Rizuan",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Heckler_&_Koch_HK417_Sniper_Rifle_of_PASKAL.JPG",
+        "title": "File:Heckler & Koch HK417 Sniper Rifle of PASKAL.JPG",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "src": "images/guns/heckler-koch-hk417/in-service.webp",
+      "alt": "A soldier in camouflage and a leafy ghillie-type garment, seen from behind with ear defenders on, fires a rifle with a telescopic sight from a wooden firing bench.",
+      "caption": "A French soldier fires an HK417 at a target during the European Best Sniper Team Competition at Hohenfels, Germany, in August 2024.",
+      "width": 1200,
+      "height": 857,
+      "credit": {
+        "author": "Sgt. Omar Joseph",
+        "sourceUrl": "https://www.dvidshub.net/image/8579041/european-best-sniper-team-competition-2024",
+        "title": "European Best Sniper Team Competition 2024",
+        "licenseType": "public-domain",
+        "licenseNote": "Work of the United States Government, uncopyrighted under 17 U.S.C. §105: photographed for the Army (22nd Mobile Public Affairs Detachment), VIRIN 240808-A-DQ743-1087. DVIDS states no separate licence per asset."
+      }
+    }
+  ],
+  "lastVerified": "2026-12-10",
+  "reviewStatus": "compiled",
+  "references": [
+    {
+      "key": "wp-heckler-koch-hk417",
+      "type": "wikipedia",
+      "title": "Heckler & Koch HK417",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1384016275",
+      "lang": "en",
+      "revision": "1384016275",
+      "accessed": "2026-12-10",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "hk-hk417-brochure",
+      "type": "manufacturer-spec",
+      "title": "HK417 A2 rifle, law enforcement brochure",
+      "publisher": "Heckler & Koch (US law enforcement sales)",
+      "url": "https://hk-usa.com/wp-content/uploads/2025/08/HK417-LE-Brochure-8_6_24.pdf",
+      "lang": "en",
+      "accessed": "2026-12-10"
+    }
+  ]
+}

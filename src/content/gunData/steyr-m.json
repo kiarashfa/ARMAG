@@ -1,0 +1,144 @@
+{
+  "id": "steyr-m",
+  "name": "Steyr M",
+  "kind": "model",
+  "wikidataId": "Q701787",
+  "makerRef": "steyr-arms",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [],
+  "lineage": {},
+  "type": "pistol",
+  "action": "self-loading",
+  "operatingSystem": "short-recoil",
+  "designedIn": "austria",
+  "producedIn": [
+    "austria"
+  ],
+  "introduced": 1999,
+  "productionYears": {
+    "start": 1999,
+    "end": 2026
+  },
+  "fireModes": [
+    "semi"
+  ],
+  "feedSystem": [
+    "detachable-box"
+  ],
+  "roles": [
+    "duty-sidearm",
+    "law-enforcement"
+  ],
+  "massEmpty": {
+    "value": 0.747,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-steyr-m",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388109690",
+    "sourceNote": "The M9 figure in the Wikipedia specification table, unloaded. The table gives no citation for it, so the figure is recorded as an estimate."
+  },
+  "length": {
+    "value": 176,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-steyr-m",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388109690",
+    "sourceNote": "The M9 figure in the Wikipedia specification table, which gives no citation for it."
+  },
+  "barrelLength": {
+    "value": 101,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-steyr-m",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388109690",
+    "sourceNote": "The M9 figure in the Wikipedia specification table, which gives no citation for it."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "9x19mm-parabellum",
+      "capacity": {
+        "value": 15,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-steyr-m",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388109690",
+        "sourceNote": "The Wikipedia article gives a 15-round magazine for 9mm with a two-round plus baseplate, with the 17-round figure from the infobox's M9-A1 magazine. The standard magazine capacity is recorded here."
+      },
+      "primary": true
+    },
+    {
+      "cartridgeRef": "40-sw",
+      "capacity": {
+        "value": 12,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-steyr-m",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388109690",
+        "sourceNote": "The Wikipedia article gives a 12-round magazine for .40 S&W with a two-round plus baseplate. The standard magazine capacity is recorded here."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "357-sig",
+      "capacity": {
+        "value": 12,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-steyr-m",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388109690",
+        "sourceNote": "The Wikipedia infobox gives a 12-round box magazine for the M357 model, with no citation for that figure."
+      },
+      "primary": false
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/steyr-m/hero.webp",
+      "alt": "A black polymer pistol with a fixed rear sight and a textured grip, shown in profile on a pale ground, with the Austria and Steyr Mannlicher markings on the slide.",
+      "caption": "A Steyr M pistol in a manufacturer's photograph, with the Austria and Steyr Mannlicher markings on the slide.",
+      "width": 824,
+      "height": 600,
+      "credit": {
+        "author": "Steyr Mannlicher",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Steyr_M-A1_1.jpg",
+        "title": "File:Steyr M-A1 1.jpg",
+        "licenseType": "cc-by",
+        "licenseVersion": "2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+      }
+    },
+    {
+      "src": "images/guns/steyr-m/markings.webp",
+      "alt": "A black pistol lies on wooden boards in daylight, showing its slide marking, its trigger guard and a textured grip.",
+      "caption": "A Steyr M9 pistol on a wooden surface, with the model and calibre marking on the slide visible.",
+      "width": 1200,
+      "height": 900,
+      "credit": {
+        "author": "Rude",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Steyr_M9_Rude.jpg",
+        "title": "File:Steyr M9 Rude.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-10",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-steyr-m",
+      "type": "wikipedia",
+      "title": "Steyr M",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1388109690",
+      "lang": "en",
+      "revision": "1388109690",
+      "accessed": "2026-12-10",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

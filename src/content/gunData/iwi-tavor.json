@@ -1,0 +1,162 @@
+{
+  "id": "iwi-tavor",
+  "name": "IWI Tavor",
+  "kind": "model",
+  "wikidataId": "Q458763",
+  "makerRef": "israel-weapon-industries",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    {
+      "name": "Tavor TAR-21",
+      "kind": "military",
+      "market": "IL"
+    }
+  ],
+  "lineage": {},
+  "type": "rifle",
+  "action": "self-loading",
+  "operatingSystem": "gas-long-stroke",
+  "designedIn": "israel",
+  "producedIn": ["israel", "india", "ukraine"],
+  "introduced": 2001,
+  "fireModes": ["semi", "automatic"],
+  "feedSystem": ["detachable-box"],
+  "roles": ["assault-rifle", "service-rifle"],
+  "massEmpty": {
+    "value": 3.27,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-iwi-tavor",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1390060188",
+    "sourceNote": "From the Wikipedia infobox, which cites an archived weapons database page for it that could not be read for this entry. The figure is not stated to include or exclude a magazine."
+  },
+  "length": {
+    "value": 720,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-iwi-tavor",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1390060188",
+    "sourceNote": "From the Wikipedia infobox, which gives no citation for it."
+  },
+  "barrelLength": {
+    "value": 457,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-iwi-tavor",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1390060188",
+    "sourceNote": "The 18-inch barrel of the TAR-21, from the Wikipedia article's text, which gives no citation for it. Converted here."
+  },
+  "riflingTwist": {
+    "value": 177.8,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-iwi-tavor",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1390060188",
+    "sourceNote": "One turn in 7 inches, from the Wikipedia article's text, which gives no citation for it. Converted here."
+  },
+  "riflingGrooves": 6,
+  "twistDirection": "right",
+  "cyclicRate": {
+    "value": 850,
+    "unit": "rpm",
+    "status": "estimated",
+    "source": "wp-iwi-tavor",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1390060188",
+    "sourceNote": "Midpoint of the 750 to 950 rounds per minute that the Wikipedia infobox gives, uncited there. The range is not a single rate."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "5-56x45mm-nato",
+      "capacity": {
+        "value": 30,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-iwi-tavor",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1390060188",
+        "sourceNote": "The 30-round STANAG magazine the Wikipedia infobox gives, uncited there."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [
+    {
+      "id": "ctar-21",
+      "name": "CTAR-21",
+      "summary": "The compact variant, with a shorter barrel and the same action and 5.56×45mm NATO chambering as the TAR-21.",
+      "overrides": {
+        "barrelLength": {
+          "value": 380,
+          "unit": "mm",
+          "status": "estimated",
+          "source": "wp-iwi-tavor",
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1390060188",
+          "sourceNote": "The 380 mm barrel of the compact variant, from the Wikipedia article's text, which gives no citation for it."
+        }
+      }
+    }
+  ],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/iwi-tavor/hero.webp",
+      "alt": "A dark olive bullpup rifle with a red-dotted optical sight on its top rail and a pistol grip set forward of the magazine, shown in side view on a white ground.",
+      "caption": "An IWI Tavor TAR-21 bullpup assault rifle, with a sight fitted on its top rail.",
+      "width": 1600,
+      "height": 647,
+      "credit": {
+        "author": "MathKnight",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:IWI-Tavor-TAR-21w1.jpg",
+        "title": "File:IWI-Tavor-TAR-21w1.jpg",
+        "licenseType": "cc-by",
+        "licenseVersion": "3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+      }
+    },
+    {
+      "src": "images/guns/iwi-tavor/idf-paratroopers.webp",
+      "alt": "Two soldiers in helmets and combat gear kneel in a field of tall grass with palm trees behind them, one aiming a bullpup rifle.",
+      "caption": "IDF soldiers of the 646th Brigade use the TAR-21 with a magnifier.",
+      "width": 1200,
+      "height": 800,
+      "credit": {
+        "author": "IDF Spokesperson's Unit photographer",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:IDF_paratroopers_using_TAR-21_with_a_magnifier.webp",
+        "title": "File:IDF paratroopers using TAR-21 with a magnifier.webp",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    },
+    {
+      "src": "images/guns/iwi-tavor/ctar-21.webp",
+      "alt": "A compact bullpup rifle with a short barrel and a long top rail, shown from the side against a pale background.",
+      "caption": "A CTAR-21, the compact commando variant of the Tavor with a shorter barrel.",
+      "width": 1200,
+      "height": 1013,
+      "credit": {
+        "author": "MathKnight",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tavor-21-CTAR-pic001.jpg",
+        "title": "File:Tavor-21-CTAR-pic001.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-10",
+  "reviewStatus": "compiled",
+  "references": [
+    {
+      "key": "wp-iwi-tavor",
+      "type": "wikipedia",
+      "title": "IWI Tavor",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1390060188",
+      "lang": "en",
+      "revision": "1390060188",
+      "accessed": "2026-12-10",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

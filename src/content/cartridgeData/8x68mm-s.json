@@ -1,0 +1,155 @@
+{
+  "id": "8x68mm-s",
+  "name": "8×68mm S",
+  "wikidataId": "Q274932",
+  "aliases": [
+    { "name": "8 x 68 S", "kind": "commercial", "note": "The C.I.P. designation." }
+  ],
+  "designedBy": "August Schüler",
+  "introduced": 1939,
+  "standard": "cip",
+  "caseType": "rebated-rim",
+  "caseShape": "bottleneck",
+  "bulletDiameter": {
+    "value": 8.22,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-8-x-68-s",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page63.pdf",
+    "sourceNote": "C.I.P. TDCC table 1 datasheet, field G1"
+  },
+  "caseLength": {
+    "value": 67.5,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-8-x-68-s",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page63.pdf",
+    "sourceNote": "C.I.P. TDCC table 1 datasheet, field L3"
+  },
+  "overallLength": {
+    "value": 87.0,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-8-x-68-s",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page63.pdf",
+    "sourceNote": "C.I.P. TDCC table 1 datasheet, field L6"
+  },
+  "rimDiameter": {
+    "value": 13.0,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-8-x-68-s",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page63.pdf",
+    "sourceNote": "C.I.P. TDCC table 1 datasheet, field R1"
+  },
+  "neckDiameter": {
+    "value": 9.14,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-8-x-68-s",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page63.pdf",
+    "sourceNote": "C.I.P. TDCC table 1 datasheet, field H2"
+  },
+  "baseDiameter": {
+    "value": 13.3,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-8-x-68-s",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page63.pdf",
+    "sourceNote": "C.I.P. TDCC table 1 datasheet, field P1"
+  },
+  "maxPressure": {
+    "value": 440.0,
+    "unit": "MPa",
+    "status": "verified",
+    "source": "cip-8-x-68-s",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page63.pdf",
+    "sourceNote": "C.I.P. TDCC table 1 datasheet, Pmax 4400 bar; 1 bar = 0.1 MPa exactly."
+  },
+  "pressureStandard": "cip",
+  "loads": [
+    {
+      "id": "rws-ks-11-7g",
+      "name": "RWS KS 11,7 g cone point",
+      "manufacturer": "RWS",
+      "bulletMass": {
+        "value": 11.7,
+        "unit": "g",
+        "status": "verified",
+        "source": "rws-8x68-s-ks",
+        "sourceUrl": "https://rws-ammunition.com/en/products/centerfire-rifle-cartridges/rws-8x68-s-ks-11-7g",
+        "sourceNote": "11.7 g as printed on RWS's own product page"
+      },
+      "bulletType": "Kegelspitz KS cone point",
+      "velocityByBarrel": [
+        {
+          "barrelLength": {
+            "value": 650,
+            "unit": "mm",
+            "status": "verified",
+            "source": "rws-8x68-s-ks",
+            "sourceUrl": "https://rws-ammunition.com/en/products/centerfire-rifle-cartridges/rws-8x68-s-ks-11-7g",
+            "sourceNote": "barrel length as listed on RWS's own product page"
+          },
+          "velocity": {
+            "value": 950,
+            "unit": "m/s",
+            "status": "verified",
+            "source": "rws-8x68-s-ks",
+            "sourceUrl": "https://rws-ammunition.com/en/products/centerfire-rifle-cartridges/rws-8x68-s-ks-11-7g",
+            "sourceNote": "V0 of 950 m/s as printed on RWS's own product page, measured from the 650 mm barrel listed there"
+          }
+        }
+      ]
+    }
+  ],
+  "images": [
+    {
+      "src": "images/cartridges/8x68mm-s/hero.webp",
+      "alt": "Close view of the base of a brass rifle cartridge case, with the letters RWS stamped above a smaller 8 x 68 S marking and a central primer pocket.",
+      "caption": "The base of an RWS 8 × 68 S case, showing the maker's headstamp and the primer pocket. The photograph is of the case head only; it shows no bullet and no rifle.",
+      "width": 944,
+      "height": 945,
+      "credit": {
+        "author": "BreTho",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:8_x_68_S_RWS_Magnum_button.JPG",
+        "title": "File:8 x 68 S RWS Magnum button.JPG",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-10",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-8x68mm-s",
+      "type": "wikipedia",
+      "title": "8×68mm S",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1390048531",
+      "lang": "en",
+      "revision": "1390048531",
+      "accessed": "2026-12-10",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "cip-8-x-68-s",
+      "type": "standards-body",
+      "title": "C.I.P. TDCC datasheet: 8 x 68 S (table 1)",
+      "publisher": "Commission Internationale Permanente pour l'Épreuve des Armes à Feu Portatives",
+      "url": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page63.pdf",
+      "revision": "2006-09-19",
+      "accessed": "2026-12-10"
+    },
+    {
+      "key": "rws-8x68-s-ks",
+      "type": "manufacturer-spec",
+      "title": "RWS 8x68 S KS 11,7 g",
+      "publisher": "RWS",
+      "url": "https://rws-ammunition.com/en/products/centerfire-rifle-cartridges/rws-8x68-s-ks-11-7g",
+      "accessed": "2026-12-10"
+    }
+  ]
+}

@@ -1,0 +1,197 @@
+{
+  "id": "suomi-kp-31",
+  "wikidataId": "Q753845",
+  "name": "Suomi KP/-31",
+  "kind": "model",
+  "makerRef": "tikkakoski-oy",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    {
+      "name": "Suomi M/31",
+      "kind": "military",
+      "market": "FI"
+    },
+    {
+      "name": "Suomi",
+      "kind": "nickname"
+    },
+    {
+      "name": "KP/-31",
+      "kind": "military",
+      "market": "FI"
+    }
+  ],
+  "lineage": {},
+  "type": "submachine-gun",
+  "action": "self-loading",
+  "operatingSystem": "blowback-simple",
+  "designedIn": "finland",
+  "producedIn": [
+    "finland"
+  ],
+  "introduced": 1931,
+  "productionYears": {
+    "start": 1931,
+    "end": 1953
+  },
+  "fireModes": [
+    "automatic"
+  ],
+  "feedSystem": [
+    "detachable-box",
+    "drum"
+  ],
+  "roles": [
+    "personal-defence"
+  ],
+  "massEmpty": {
+    "value": 4.6,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-suomi-kp-31",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388240897",
+    "sourceNote": "From Wikipedia's infobox, which does not say whether a magazine is included."
+  },
+  "length": {
+    "value": 870,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-suomi-kp-31",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388240897",
+    "sourceNote": "From Wikipedia's infobox, for the standard rifle with the stock extended. No manufacturer figure was found."
+  },
+  "barrelLength": {
+    "value": 314,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-suomi-kp-31",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388240897",
+    "sourceNote": "From Wikipedia's infobox, which gives 314 mm for the barrel. No manufacturer figure was found."
+  },
+  "cyclicRate": {
+    "value": 825,
+    "unit": "rpm",
+    "status": "estimated",
+    "source": "wp-suomi-kp-31",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388240897",
+    "sourceNote": "The midpoint of the 750 to 900 rounds per minute range that Wikipedia's infobox gives. A published range has no single figure, so the midpoint is recorded as an estimate."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "9x19mm-parabellum",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "source": "wp-suomi-kp-31",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388240897",
+        "sourceNote": "The sources give a 20-round box, 36- and 50-round boxes, and 40- and 71-round drums, with no single capacity for the rifle, so none is recorded."
+      },
+      "primary": true
+    },
+    {
+      "cartridgeRef": "7-65x21mm-parabellum",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "source": "wp-suomi-kp-31",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388240897",
+        "sourceNote": "The magazine capacity for the 7.65 mm chambering is not given separately from the 9 mm sources, so none is recorded."
+      },
+      "primary": false
+    }
+  ],
+  "variants": [
+    {
+      "id": "kp-31-sjr",
+      "name": "KP/-31 SJR",
+      "summary": "The revised version, with a muzzle brake added from February 1942, that the Finnish forces called the SJR. The brake lengthened the gun, and roughly half of the KP/-31s in Finnish service were of this version.",
+      "overrides": {
+        "length": {
+          "value": 925,
+          "unit": "mm",
+          "status": "estimated",
+          "source": "wp-suomi-kp-31",
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388240897",
+          "sourceNote": "From Wikipedia's infobox, for the SJR version with its muzzle brake. No manufacturer figure was found."
+        }
+      }
+    },
+    {
+      "id": "kp-31-bunker",
+      "name": "Bunker version",
+      "summary": "A version built in very small numbers in 1941 for the firing ports of defensive bunkers. It has no shoulder stock and a pistol grip, and a flattened barrel shroud end.",
+      "overrides": {
+        "length": {
+          "value": 740,
+          "unit": "mm",
+          "status": "estimated",
+          "source": "wp-suomi-kp-31",
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388240897",
+          "sourceNote": "From Wikipedia's infobox, for the bunker version. No manufacturer figure was found."
+        }
+      }
+    }
+  ],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/suomi-kp-31/hero.webp",
+      "alt": "A wooden-stocked submachine gun with a long perforated barrel shroud and a large round drum magazine hanging below the receiver, on a white background.",
+      "caption": "A Suomi KP/-31 submachine gun with its drum magazine, shown on a white background.",
+      "width": 1600,
+      "height": 511,
+      "credit": {
+        "author": "Mbeesb",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Suomi_submachine_gun_M31_1_(1).jpg",
+        "title": "File:Suomi submachine gun M31 1 (1).jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    },
+    {
+      "src": "images/guns/suomi-kp-31/receiver-label.webp",
+      "alt": "A wooden-stocked submachine gun with a round drum magazine, displayed in a glass case above a printed label that reads Suomalainen konepistooli M/31 Suomi 1, kal 9.00.",
+      "caption": "A Suomi KP/-31 with its drum magazine in a museum case, with a label reading M/31 Suomi 1, 9 mm.",
+      "width": 1200,
+      "height": 317,
+      "credit": {
+        "author": "MKFI",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Suomi_M31_Rajamuseo.JPG",
+        "title": "File:Suomi M31 Rajamuseo.JPG",
+        "licenseType": "public-domain"
+      }
+    },
+    {
+      "src": "images/guns/suomi-kp-31/sectioned-drum.webp",
+      "alt": "Two submachine guns with round drum magazines in a museum case. The lower gun has red outlines on its cutaway sections, and a sectioned drum sits beside it.",
+      "caption": "A cutaway Suomi KP/-31, lower, beside a whole example, upper, with sectioned and whole drum magazines in a museum case.",
+      "width": 1200,
+      "height": 666,
+      "credit": {
+        "author": "MKFI",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Suomi_m31_normal_and_sectioned.jpg",
+        "title": "File:Suomi m31 normal and sectioned.jpg",
+        "licenseType": "public-domain"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-10",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-suomi-kp-31",
+      "type": "wikipedia",
+      "title": "Suomi KP/-31",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1388240897",
+      "lang": "en",
+      "revision": "1388240897",
+      "accessed": "2026-12-10",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

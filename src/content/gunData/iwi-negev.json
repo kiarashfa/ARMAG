@@ -1,0 +1,213 @@
+{
+  "id": "iwi-negev",
+  "name": "IWI Negev",
+  "kind": "model",
+  "wikidataId": "Q1078239",
+  "makerRef": "israel-weapon-industries",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    {
+      "name": "Negev NG-5",
+      "kind": "commercial",
+      "market": "IL",
+      "note": "The name the 5.56mm model carried before IWI renamed it the Negev in 2012."
+    }
+  ],
+  "lineage": {},
+  "type": "machine-gun",
+  "action": "self-loading",
+  "operatingSystem": "gas-long-stroke",
+  "designedIn": "israel",
+  "producedIn": [
+    "israel",
+    "india"
+  ],
+  "introduced": 1997,
+  "fireModes": [
+    "semi",
+    "automatic"
+  ],
+  "feedSystem": [
+    "belt",
+    "detachable-box"
+  ],
+  "roles": [],
+  "length": {
+    "value": 1020,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-iwi-negev",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388130565",
+    "sourceNote": "From the Wikipedia infobox, for the 5.56mm model with the stock extended. The infobox gives the same figure for the Negev NG-5 and gives 1100 mm for the NG-7."
+  },
+  "barrelLength": {
+    "value": 460,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-iwi-negev",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388130565",
+    "sourceNote": "From the Wikipedia infobox, for the 5.56mm model, which gives 460 mm (18.11 inches) in the article's variant list."
+  },
+  "sightRadius": {
+    "value": 440,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-iwi-negev",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388130565",
+    "sourceNote": "From the Wikipedia article's section on the sights, which gives the sight line radius as 440 mm and cites a 1997 Small Arms Review article."
+  },
+  "cyclicRate": {
+    "value": 950,
+    "unit": "rpm",
+    "status": "estimated",
+    "source": "wp-iwi-negev",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388130565",
+    "sourceNote": "The midpoint of the 850 to 1050 rounds per minute range the infobox gives for the 5.56mm model, without a citation. The range is not a single published figure."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "5-56x45mm-nato",
+      "capacity": {
+        "value": 150,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-iwi-negev",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388130565",
+        "sourceNote": "The 150 round belt container the article gives for the 5.56mm model. The gun also takes a 35 round box magazine. Belt-fed, so this is a belt-box count."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [
+    {
+      "id": "negev-sf",
+      "name": "Negev SF",
+      "summary": "The compact version, also called the Commando version, with a 330 mm barrel and a side grip. The current Negev SF has a folding adjustable stock.",
+      "overrides": {
+        "barrelLength": {
+          "value": 330,
+          "unit": "mm",
+          "status": "estimated",
+          "source": "wp-iwi-negev",
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388130565",
+          "sourceNote": "From the Wikipedia article's variant list, which gives a 330 mm barrel for the Negev SF."
+        }
+      }
+    },
+    {
+      "id": "negev-ng-7",
+      "name": "Negev NG-7",
+      "summary": "The 2012 version, chambered for 7.62×51mm NATO and fed from disintegrating M13 belts, with two gas regulator settings. Its box magazine feed was omitted.",
+      "overrides": {
+        "chamberings": [
+          {
+            "cartridgeRef": "7-62x51mm-nato",
+            "capacity": {
+              "value": 100,
+              "unit": "",
+              "status": "estimated",
+              "source": "wp-iwi-negev",
+              "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388130565",
+              "sourceNote": "The 100 round belt the article and infobox give for the NG-7. A 125 round belt is also listed. Belt-fed, so this is a belt-box count."
+            },
+            "primary": true
+          }
+        ],
+        "barrelLength": {
+          "value": 508,
+          "unit": "mm",
+          "status": "estimated",
+          "source": "wp-iwi-negev",
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388130565",
+          "sourceNote": "From the Wikipedia article's variant list, which gives a 508 mm barrel for the NG-7."
+        },
+        "length": {
+          "value": 1100,
+          "unit": "mm",
+          "status": "estimated",
+          "source": "wp-iwi-negev",
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388130565",
+          "sourceNote": "From the Wikipedia infobox, which gives 1100 mm with the stock extended for the NG-7."
+        },
+        "cyclicRate": {
+          "value": 675,
+          "unit": "rpm",
+          "status": "estimated",
+          "source": "wp-iwi-negev",
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388130565",
+          "sourceNote": "The midpoint of the 600 to 750 rounds per minute range the infobox gives for the NG-7, without a citation. The range is not a single published figure."
+        }
+      }
+    },
+    {
+      "id": "negev-7-ulmg",
+      "name": "Negev 7 ULMG",
+      "summary": "The 2023 ultra-light version, about 1.4 kg lighter than the NG-7, with a 420 mm barrel. It can be converted to 6.5mm Creedmoor by changing barrels.",
+      "overrides": {}
+    }
+  ],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/iwi-negev/hero.webp",
+      "alt": "A black light machine gun with a folding bipod, a box-type magazine well, a folding tubular stock and a long barrel with a slotted flash hider, shown in three-quarter view against a white background.",
+      "caption": "An IDF Negev light machine gun in 5.56×45mm NATO, shown at the Israeli Ground Forces exhibition at Yad LaShiryon.",
+      "width": 1600,
+      "height": 665,
+      "credit": {
+        "author": "Zachi Evenor",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:IWI-Negev-Zachi-Evenor-01-white.jpg",
+        "title": "File:IWI-Negev-Zachi-Evenor-01-white.jpg",
+        "licenseType": "cc-by",
+        "licenseVersion": "2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+      }
+    },
+    {
+      "src": "images/guns/iwi-negev/in-service.webp",
+      "alt": "A black machine gun with a feed belt running into its left side lies on rocky, dry ground beside an open green ammunition box full of linked cartridges.",
+      "caption": "A Negev light machine gun on a rocky range with an open 5.56mm ammunition box and linked belts, in an Israel Defense Forces photograph.",
+      "width": 1020,
+      "height": 765,
+      "credit": {
+        "author": "Ido403 from Military and Security Forum in Fresh",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:IMI-Negev006a.jpg",
+        "title": "File:IMI-Negev006a.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    },
+    {
+      "src": "images/guns/iwi-negev/batey-haosef.webp",
+      "alt": "A black machine gun with a belt box beneath its receiver, a pistol grip, a bipod and a red-dot optic, on a cream display board with brass placards in a museum.",
+      "caption": "A 5.56mm Negev on display at the Batey Haosef museum in Tel Aviv, with a red-dot optic fitted.",
+      "width": 1200,
+      "height": 751,
+      "credit": {
+        "author": "Bukvoed",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:IMI-Negev-machine-gun-batey-haosef-2.jpg",
+        "title": "File:IMI-Negev-machine-gun-batey-haosef-2.jpg",
+        "licenseType": "cc-by",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-10",
+  "reviewStatus": "compiled",
+  "references": [
+    {
+      "key": "wp-iwi-negev",
+      "type": "wikipedia",
+      "title": "IWI Negev",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1388130565",
+      "lang": "en",
+      "revision": "1388130565",
+      "accessed": "2026-12-10",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

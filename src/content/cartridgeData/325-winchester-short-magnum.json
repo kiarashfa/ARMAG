@@ -1,0 +1,159 @@
+{
+  "id": "325-winchester-short-magnum",
+  "name": ".325 Winchester Short Magnum",
+  "wikidataId": "Q4545264",
+  "aliases": [
+    {
+      "name": "325 WSM",
+      "kind": "commercial",
+      "note": "The name the article uses, and the C.I.P. designation."
+    }
+  ],
+  "designedBy": "Winchester",
+  "introduced": 2005,
+  "standard": "cip",
+  "caseType": "rebated-rim",
+  "caseShape": "bottleneck",
+  "bulletDiameter": {
+    "value": 8.22,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-325-wsm",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page128.pdf",
+    "sourceNote": "Dimension G1."
+  },
+  "neckDiameter": {
+    "value": 9.09,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-325-wsm",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page128.pdf",
+    "sourceNote": "Dimension H2."
+  },
+  "baseDiameter": {
+    "value": 14.12,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-325-wsm",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page128.pdf",
+    "sourceNote": "Dimension P1."
+  },
+  "rimDiameter": {
+    "value": 13.59,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-325-wsm",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page128.pdf",
+    "sourceNote": "Dimension R1."
+  },
+  "caseLength": {
+    "value": 53.34,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-325-wsm",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page128.pdf",
+    "sourceNote": "Cartridge maximum, dimension L3."
+  },
+  "overallLength": {
+    "value": 72.64,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-325-wsm",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page128.pdf",
+    "sourceNote": "Cartridge maximum, dimension L6."
+  },
+  "maxPressure": {
+    "value": 435,
+    "unit": "MPa",
+    "status": "verified",
+    "source": "cip-325-wsm",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page128.pdf",
+    "sourceNote": "Pmax 4350 bar."
+  },
+  "pressureStandard": "cip",
+  "loads": [
+    {
+      "id": "nosler-180gr-expansion-tip",
+      "name": "Nosler 180 gr Expansion Tip",
+      "manufacturer": "Nosler",
+      "bulletType": "Expansion Tip",
+      "bulletMass": {
+        "value": 11.7,
+        "unit": "g",
+        "status": "verified",
+        "source": "nosler-325-wsm-180-expansion-tip",
+        "sourceUrl": "https://www.nosler.com/325-wsm-180gr-expansion-tip-ammunition.html",
+        "sourceNote": "180 grains as the manufacturer's specification gives it, converted."
+      },
+      "velocityByBarrel": [
+        {
+          "barrelLength": {
+            "value": 609.6,
+            "unit": "mm",
+            "status": "verified",
+            "source": "nosler-325-wsm-180-expansion-tip",
+            "sourceUrl": "https://www.nosler.com/325-wsm-180gr-expansion-tip-ammunition.html",
+            "sourceNote": "The 24-inch test barrel the manufacturer's specification table states, converted."
+          },
+          "velocity": {
+            "value": 929.6,
+            "unit": "m/s",
+            "status": "verified",
+            "source": "nosler-325-wsm-180-expansion-tip",
+            "sourceUrl": "https://www.nosler.com/325-wsm-180gr-expansion-tip-ammunition.html",
+            "sourceNote": "3,050 ft/s as published, converted."
+          }
+        }
+      ]
+    }
+  ],
+  "images": [
+    {
+      "src": "images/cartridges/325-winchester-short-magnum/hero.webp",
+      "alt": "Four brass rifle cartridges standing side by side on a grey background, each with a pointed bullet with a coloured tip, the rightmost with a blue tip",
+      "caption": "Four WSM rounds, which the file names from left as the .270 WSM, 7 mm WSM, .300 WSM and .325 WSM.",
+      "width": 1273,
+      "height": 1600,
+      "credit": {
+        "author": "Dt3ft",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:WSM_family_only.png",
+        "title": "File:WSM family only.png",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-10",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-325-winchester-short-magnum",
+      "type": "wikipedia",
+      "title": ".325 Winchester Short Magnum",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1380219985",
+      "lang": "en",
+      "revision": "1380219985",
+      "accessed": "2026-12-10",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "cip-325-wsm",
+      "type": "standards-body",
+      "title": "C.I.P. TDCC datasheet: 325 WSM",
+      "publisher": "Commission Internationale Permanente pour l'Épreuve des Armes à Feu Portatives",
+      "url": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page128.pdf",
+      "revision": "2007-05-14",
+      "accessed": "2026-12-10"
+    },
+    {
+      "key": "nosler-325-wsm-180-expansion-tip",
+      "type": "manufacturer-spec",
+      "title": "325 WSM 180 gr Expansion Tip ammunition",
+      "publisher": "Nosler",
+      "url": "https://www.nosler.com/325-wsm-180gr-expansion-tip-ammunition.html",
+      "accessed": "2026-12-10"
+    }
+  ]
+}

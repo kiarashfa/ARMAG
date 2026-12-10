@@ -1,0 +1,173 @@
+{
+  "id": "338-winchester-magnum",
+  "name": ".338 Winchester Magnum",
+  "wikidataId": "Q158743",
+  "aliases": [
+    {
+      "name": "338 Winchester Magnum",
+      "kind": "commercial",
+      "note": "The designation without the leading decimal point."
+    },
+    {
+      "name": "338 Win. Mag.",
+      "kind": "commercial",
+      "note": "The C.I.P. designation."
+    }
+  ],
+  "designedBy": "Winchester",
+  "introduced": 1958,
+  "standard": "cip",
+  "caseType": "belted",
+  "caseShape": "bottleneck",
+  "bulletDiameter": {
+    "value": 8.61,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-338-win-mag",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-iii/tabiiical-en-page22.pdf",
+    "sourceNote": "Dimension G1."
+  },
+  "neckDiameter": {
+    "value": 9.37,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-338-win-mag",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-iii/tabiiical-en-page22.pdf",
+    "sourceNote": "Dimension H2."
+  },
+  "baseDiameter": {
+    "value": 13.03,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-338-win-mag",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-iii/tabiiical-en-page22.pdf",
+    "sourceNote": "Dimension P1."
+  },
+  "rimDiameter": {
+    "value": 13.51,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-338-win-mag",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-iii/tabiiical-en-page22.pdf",
+    "sourceNote": "Dimension R1."
+  },
+  "caseLength": {
+    "value": 63.5,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-338-win-mag",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-iii/tabiiical-en-page22.pdf",
+    "sourceNote": "Cartridge maximum, dimension L3."
+  },
+  "overallLength": {
+    "value": 84.84,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-338-win-mag",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-iii/tabiiical-en-page22.pdf",
+    "sourceNote": "Cartridge maximum, dimension L6."
+  },
+  "maxPressure": {
+    "value": 430,
+    "unit": "MPa",
+    "status": "verified",
+    "source": "cip-338-win-mag",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-iii/tabiiical-en-page22.pdf",
+    "sourceNote": "Pmax 4300 bar."
+  },
+  "pressureStandard": "cip",
+  "loads": [
+    {
+      "id": "winchester-200gr-power-point",
+      "name": "Winchester Super-X 200 gr Power-Point",
+      "manufacturer": "Winchester",
+      "bulletType": "Power-Point",
+      "bulletMass": {
+        "value": 13,
+        "unit": "g",
+        "status": "verified",
+        "source": "winchester-338-win-mag-power-point",
+        "sourceUrl": "https://winchester.com/Products/Ammunition/Rifle/Power-Point",
+        "sourceNote": "200 grains as the manufacturer's listing gives it, converted."
+      },
+      "velocityByBarrel": [
+        {
+          "barrelLength": {
+            "value": 609.6,
+            "unit": "mm",
+            "status": "estimated",
+            "sourceNote": "The 24-inch test barrel a retailer's listing prints beside the figure, converted. The manufacturer's own product page gives no ballistics."
+          },
+          "velocity": {
+            "value": 902.2,
+            "unit": "m/s",
+            "status": "estimated",
+            "sourceNote": "2,960 ft/s as a retailer's listing prints it, converted. The manufacturer's own product page gives no ballistics."
+          }
+        }
+      ]
+    }
+  ],
+  "images": [
+    {
+      "src": "images/cartridges/338-winchester-magnum/hero.webp",
+      "alt": "Three brass rifle cartridges standing side by side on a white background, the two on the left with pointed bullets and the one on the right with a round-nosed bullet",
+      "caption": "Three belted magnum cartridges, which the file names from left as the .338 Winchester Magnum, the .300 Winchester Magnum and the .375 H&H Magnum.",
+      "width": 1226,
+      "height": 1600,
+      "credit": {
+        "author": "Peter Gnanapragasam",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:338WinMag300WinMag375HHMag.png",
+        "title": "File:338WinMag300WinMag375HHMag.png",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "src": "images/cartridges/338-winchester-magnum/drawing.webp",
+      "alt": "A black line drawing of the cartridge in profile on a white ground, with the bullet, neck, shoulder, rim and case length marked in inches and millimetres",
+      "caption": "A dimensional schematic of the cartridge, which the file describes as SAAMI compliant.",
+      "width": 933,
+      "height": 513,
+      "credit": {
+        "author": "Peter Gnanapragasam",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:338WinMag.png",
+        "title": "File:338WinMag.png",
+        "licenseType": "public-domain"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-10",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-338-winchester-magnum",
+      "type": "wikipedia",
+      "title": ".338 Winchester Magnum",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1358944042",
+      "lang": "en",
+      "revision": "1358944042",
+      "accessed": "2026-12-10",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "cip-338-win-mag",
+      "type": "standards-body",
+      "title": "C.I.P. TDCC datasheet: 338 Win. Mag.",
+      "publisher": "Commission Internationale Permanente pour l'Épreuve des Armes à Feu Portatives",
+      "url": "https://bobp.cip-bobp.org/uploads/tdcc/tab-iii/tabiiical-en-page22.pdf",
+      "revision": "2002-05-15",
+      "accessed": "2026-12-10"
+    },
+    {
+      "key": "winchester-338-win-mag-power-point",
+      "type": "manufacturer-spec",
+      "title": "Winchester Power-Point rifle listing",
+      "publisher": "Winchester",
+      "url": "https://winchester.com/Products/Ammunition/Rifle/Power-Point",
+      "accessed": "2026-12-10"
+    }
+  ]
+}

@@ -1,0 +1,324 @@
+{
+  "id": "winchester-model-1894",
+  "name": "Winchester Model 1894",
+  "kind": "model",
+  "wikidataId": "Q2667271",
+  "makerRef": "winchester-repeating-arms",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    {
+      "name": "Winchester 94",
+      "kind": "commercial"
+    },
+    {
+      "name": "Model 94",
+      "kind": "commercial"
+    }
+  ],
+  "lineage": {},
+  "type": "rifle",
+  "action": "lever",
+  "operatingSystem": "manual",
+  "designedIn": "united-states",
+  "producedIn": [
+    "united-states"
+  ],
+  "introduced": 1894,
+  "productionYears": {
+    "start": 1894,
+    "end": 2006
+  },
+  "fireModes": [
+    "single-shot"
+  ],
+  "feedSystem": [
+    "tube"
+  ],
+  "roles": [
+    "hunting"
+  ],
+  "massEmpty": {
+    "value": 3.084,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-winchester-model-1894",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1387468416",
+    "sourceNote": "From Wikipedia's infobox, which gives 6.8 pounds. It does not say whether a magazine is included, and no manufacturer figure was found."
+  },
+  "length": {
+    "value": 960,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-winchester-model-1894",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1387468416",
+    "sourceNote": "From Wikipedia's infobox, which gives 37.8 inches without naming the barrel length it goes with. No manufacturer figure was found."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "30-30-winchester",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "source": "wp-winchester-model-1894",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1387468416",
+        "sourceNote": "The tube holds a different number of rounds for each barrel length, from 9 in a 26-inch barrel to 7 in a 20-inch barrel, and no single capacity is given, so none is recorded."
+      },
+      "primary": true
+    },
+    {
+      "cartridgeRef": "38-55-winchester",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "source": "wp-winchester-model-1894",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1387468416",
+        "sourceNote": "The tube capacity depends on barrel length and no single figure is given for this chambering, so none is recorded."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "38-40-winchester",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "source": "wp-winchester-model-1894",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1387468416",
+        "sourceNote": "The article gives a tube capacity of 9 to 13 rounds for the handgun calibres together, depending on barrel length, so no figure for this chambering alone is recorded."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "44-40-winchester",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "source": "wp-winchester-model-1894",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1387468416",
+        "sourceNote": "The article gives a tube capacity of 9 to 13 rounds for the handgun calibres together, depending on barrel length, so no figure for this chambering alone is recorded."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "357-magnum",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "source": "wp-winchester-model-1894",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1387468416",
+        "sourceNote": "The article gives a tube capacity of 9 to 13 rounds for the handgun calibres together, depending on barrel length, so no figure for this chambering alone is recorded."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "44-magnum",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "source": "wp-winchester-model-1894",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1387468416",
+        "sourceNote": "The article gives a tube capacity of 9 to 13 rounds for the handgun calibres together, depending on barrel length, so no figure for this chambering alone is recorded."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "45-colt",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "source": "wp-winchester-model-1894",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1387468416",
+        "sourceNote": "The article gives a tube capacity of 9 to 13 rounds for the handgun calibres together, depending on barrel length, so no figure for this chambering alone is recorded."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "375-winchester",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "source": "wp-winchester-model-1894",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1387468416",
+        "sourceNote": "The infobox lists the .375 Winchester among the chamberings, with no capacity given for it, so none is recorded."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "32-40-winchester",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "source": "wp-winchester-model-1894",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1387468416",
+        "sourceNote": "The tube capacity depends on barrel length and no single figure is given for this chambering, so none is recorded."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "25-35-winchester",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "source": "wp-winchester-model-1894",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1387468416",
+        "sourceNote": "The tube capacity depends on barrel length and no single figure is given for this chambering, so none is recorded."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "32-winchester-special",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "source": "wp-winchester-model-1894",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1387468416",
+        "sourceNote": "The tube capacity depends on barrel length and no single figure is given for this chambering, so none is recorded."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "7-30-waters",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "source": "wp-winchester-model-1894",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1387468416",
+        "sourceNote": "The tube capacity depends on barrel length and no single figure is given for this chambering, so none is recorded."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "307-winchester",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "source": "wp-winchester-model-1894",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1387468416",
+        "sourceNote": "The tube capacity depends on barrel length and no single figure is given for this chambering, so none is recorded."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "356-winchester",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "source": "wp-winchester-model-1894",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1387468416",
+        "sourceNote": "The tube capacity depends on barrel length and no single figure is given for this chambering, so none is recorded."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "444-marlin",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "source": "wp-winchester-model-1894",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1387468416",
+        "sourceNote": "The tube capacity depends on barrel length and no single figure is given for this chambering, so none is recorded."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "450-marlin",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "source": "wp-winchester-model-1894",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1387468416",
+        "sourceNote": "The tube capacity depends on barrel length and no single figure is given for this chambering, so none is recorded."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "38-special",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "source": "wp-winchester-model-1894",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1387468416",
+        "sourceNote": "The tube capacity depends on barrel length and no single figure is given for this chambering, so none is recorded."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "44-special",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "source": "wp-winchester-model-1894",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1387468416",
+        "sourceNote": "The tube capacity depends on barrel length and no single figure is given for this chambering, so none is recorded."
+      },
+      "primary": false
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/winchester-model-1894/hero.webp",
+      "alt": "A lever-action carbine with a dark receiver, a walnut-coloured stock and a tubular magazine under the barrel, lying on a light wooden surface.",
+      "caption": "A Winchester Model 94 carbine chambered for .30-30 Winchester, of late 1960s production.",
+      "width": 1280,
+      "height": 960,
+      "credit": {
+        "author": "Janval",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Winchester_Carbine_Lever_Action_Model_94._Caliber_30-30_Winchester.jpg",
+        "title": "File:Winchester Carbine Lever Action Model 94. Caliber 30-30 Winchester.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    },
+    {
+      "src": "images/guns/winchester-model-1894/mexican-revolution-display.webp",
+      "alt": "Two lever-action rifles with wooden stocks lie side by side in a wooden crate lined with wood shavings, in a glass museum case.",
+      "caption": "Two Winchester Model 1894 rifles in a museum case at the Museo Nacional de la Revolución, described in the file as rifles used in the Mexican Revolution.",
+      "width": 1200,
+      "height": 806,
+      "credit": {
+        "author": "ProtoplasmaKid",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Museo_Nacional_de_la_Revoluci%C3%B3n_-_Winchester_modelo_1894.jpg",
+        "title": "File:Museo Nacional de la Revolución - Winchester modelo 1894.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-10",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-winchester-model-1894",
+      "type": "wikipedia",
+      "title": "Winchester Model 1894",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1387468416",
+      "lang": "en",
+      "revision": "1387468416",
+      "accessed": "2026-12-10",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

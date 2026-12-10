@@ -1,0 +1,81 @@
+{
+  "id": "45-blaser",
+  "name": ".45 Blaser",
+  "aliases": [
+    { "name": "45 Blaser", "kind": "commercial", "note": "The C.I.P. designation, which lists the cartridge under Germany." }
+  ],
+  "standard": "cip",
+  "caseType": "rimless",
+  "bulletDiameter": {
+    "value": 11.64,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-45-blaser",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/45-blaser-220214-en.pdf",
+    "sourceNote": "C.I.P. TDCC table 1 datasheet, field G1"
+  },
+  "caseLength": {
+    "value": 55.0,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-45-blaser",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/45-blaser-220214-en.pdf",
+    "sourceNote": "C.I.P. TDCC table 1 datasheet, field L3"
+  },
+  "overallLength": {
+    "value": 68.5,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-45-blaser",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/45-blaser-220214-en.pdf",
+    "sourceNote": "C.I.P. TDCC table 1 datasheet, field L6"
+  },
+  "rimDiameter": {
+    "value": 12.01,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-45-blaser",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/45-blaser-220214-en.pdf",
+    "sourceNote": "C.I.P. TDCC table 1 datasheet, field R1"
+  },
+  "neckDiameter": {
+    "value": 12.36,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-45-blaser",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/45-blaser-220214-en.pdf",
+    "sourceNote": "C.I.P. TDCC table 1 datasheet, field H2"
+  },
+  "baseDiameter": {
+    "value": 13.03,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-45-blaser",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/45-blaser-220214-en.pdf",
+    "sourceNote": "C.I.P. TDCC table 1 datasheet, field P1"
+  },
+  "maxPressure": {
+    "value": 370.0,
+    "unit": "MPa",
+    "status": "verified",
+    "source": "cip-45-blaser",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/45-blaser-220214-en.pdf",
+    "sourceNote": "C.I.P. TDCC table 1 datasheet, Pmax 3700 bar; 1 bar = 0.1 MPa exactly."
+  },
+  "pressureStandard": "cip",
+  "loads": [],
+  "images": [],
+  "lastVerified": "2026-12-10",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "cip-45-blaser",
+      "type": "standards-body",
+      "title": "C.I.P. TDCC datasheet: 45 Blaser (table 1)",
+      "publisher": "Commission Internationale Permanente pour l'Épreuve des Armes à Feu Portatives",
+      "url": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/45-blaser-220214-en.pdf",
+      "revision": "2022-04-26",
+      "accessed": "2026-12-10"
+    }
+  ]
+}

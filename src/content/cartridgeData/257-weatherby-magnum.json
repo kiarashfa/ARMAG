@@ -1,0 +1,244 @@
+{
+  "id": "257-weatherby-magnum",
+  "name": ".257 Weatherby Magnum",
+  "wikidataId": "Q13422996",
+  "aliases": [
+    { "name": ".257 Wby. Mag.", "kind": "commercial", "note": "Weatherby's own abbreviation for the cartridge." }
+  ],
+  "designedBy": "Roy Weatherby",
+  "introduced": 1945,
+  "standard": "none",
+  "caseType": "belted",
+  "caseShape": "bottleneck",
+  "bulletDiameter": {
+    "value": 6.53,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-257-weatherby-magnum",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1368911244",
+    "sourceNote": "Wikipedia's infobox gives .257 inch; converted to millimetres. No C.I.P. or SAAMI sheet covers this cartridge."
+  },
+  "caseLength": {
+    "value": 64.64,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-257-weatherby-magnum",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1368911244",
+    "sourceNote": "Wikipedia's infobox gives 2.545 inches; converted to millimetres"
+  },
+  "overallLength": {
+    "value": 81.51,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-257-weatherby-magnum",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1368911244",
+    "sourceNote": "Wikipedia's infobox gives 3.209 inches; converted to millimetres"
+  },
+  "rimDiameter": {
+    "value": 13.5,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-257-weatherby-magnum",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1368911244",
+    "sourceNote": "Wikipedia's infobox gives .5315 inch; converted to millimetres"
+  },
+  "neckDiameter": {
+    "value": 7.19,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-257-weatherby-magnum",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1368911244",
+    "sourceNote": "Wikipedia's infobox gives .283 inch; converted to millimetres"
+  },
+  "baseDiameter": {
+    "value": 13.0,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-257-weatherby-magnum",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1368911244",
+    "sourceNote": "Wikipedia's infobox gives .512 inch; converted to millimetres"
+  },
+  "loads": [
+    {
+      "id": "weatherby-115gr-nbt",
+      "name": "Weatherby 115 gr Nosler Ballistic Tip",
+      "manufacturer": "Weatherby",
+      "bulletMass": {
+        "value": 7.45,
+        "unit": "g",
+        "status": "estimated",
+        "source": "wp-257-weatherby-magnum",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1368911244",
+        "sourceNote": "115 gr Nosler Ballistic Tip as given in Wikipedia's account of the factory load, converted to grams"
+      },
+      "bulletType": "Nosler Ballistic Tip"
+    },
+    {
+      "id": "weatherby-87gr-sp",
+      "name": "Weatherby 87 gr soft point",
+      "manufacturer": "Weatherby",
+      "bulletMass": {
+        "value": 5.64,
+        "unit": "g",
+        "status": "estimated",
+        "source": "wp-257-weatherby-magnum",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1368911244",
+        "sourceNote": "87 gr as given in Wikipedia's ballistic table, which the article attributes to Weatherby"
+      },
+      "bulletType": "soft point (SP)",
+      "velocityByBarrel": [
+        {
+          "barrelLength": {
+            "value": 660.4,
+            "unit": "mm",
+            "status": "estimated",
+            "source": "wp-257-weatherby-magnum",
+            "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1368911244",
+            "sourceNote": "26 inch test barrel as given in Wikipedia's infobox, which the article attributes to Weatherby"
+          },
+          "velocity": {
+            "value": 1165.9,
+            "unit": "m/s",
+            "status": "estimated",
+            "source": "wp-257-weatherby-magnum",
+            "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1368911244",
+            "sourceNote": "3825 ft/s as given in Wikipedia's ballistic table, from the 26 inch test barrel the article attributes to Weatherby; converted to metres per second"
+          }
+        }
+      ]
+    },
+    {
+      "id": "weatherby-100gr-sp",
+      "name": "Weatherby 100 gr soft point",
+      "manufacturer": "Weatherby",
+      "bulletMass": {
+        "value": 6.48,
+        "unit": "g",
+        "status": "estimated",
+        "source": "wp-257-weatherby-magnum",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1368911244",
+        "sourceNote": "100 gr as given in Wikipedia's ballistic table, which the article attributes to Weatherby"
+      },
+      "bulletType": "soft point (SP)",
+      "velocityByBarrel": [
+        {
+          "barrelLength": {
+            "value": 660.4,
+            "unit": "mm",
+            "status": "estimated",
+            "source": "wp-257-weatherby-magnum",
+            "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1368911244",
+            "sourceNote": "26 inch test barrel as given in Wikipedia's infobox, which the article attributes to Weatherby"
+          },
+          "velocity": {
+            "value": 1097.9,
+            "unit": "m/s",
+            "status": "estimated",
+            "source": "wp-257-weatherby-magnum",
+            "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1368911244",
+            "sourceNote": "3602 ft/s as given in Wikipedia's ballistic table, from the 26 inch test barrel the article attributes to Weatherby; converted to metres per second"
+          }
+        }
+      ]
+    },
+    {
+      "id": "weatherby-117gr-bst",
+      "name": "Weatherby 117 gr BST",
+      "manufacturer": "Weatherby",
+      "bulletMass": {
+        "value": 7.58,
+        "unit": "g",
+        "status": "estimated",
+        "source": "wp-257-weatherby-magnum",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1368911244",
+        "sourceNote": "117 gr as given in Wikipedia's ballistic table, which the article attributes to Weatherby"
+      },
+      "velocityByBarrel": [
+        {
+          "barrelLength": {
+            "value": 660.4,
+            "unit": "mm",
+            "status": "estimated",
+            "source": "wp-257-weatherby-magnum",
+            "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1368911244",
+            "sourceNote": "26 inch test barrel as given in Wikipedia's infobox, which the article attributes to Weatherby"
+          },
+          "velocity": {
+            "value": 1036.3,
+            "unit": "m/s",
+            "status": "estimated",
+            "source": "wp-257-weatherby-magnum",
+            "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1368911244",
+            "sourceNote": "3400 ft/s as given in Wikipedia's ballistic table, from the 26 inch test barrel the article attributes to Weatherby; converted to metres per second"
+          }
+        }
+      ]
+    },
+    {
+      "id": "weatherby-120gr-partition",
+      "name": "Weatherby 120 gr Partition",
+      "manufacturer": "Weatherby",
+      "bulletMass": {
+        "value": 7.78,
+        "unit": "g",
+        "status": "estimated",
+        "source": "wp-257-weatherby-magnum",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1368911244",
+        "sourceNote": "120 gr as given in Wikipedia's ballistic table, which the article attributes to Weatherby"
+      },
+      "bulletType": "Partition",
+      "velocityByBarrel": [
+        {
+          "barrelLength": {
+            "value": 660.4,
+            "unit": "mm",
+            "status": "estimated",
+            "source": "wp-257-weatherby-magnum",
+            "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1368911244",
+            "sourceNote": "26 inch test barrel as given in Wikipedia's infobox, which the article attributes to Weatherby"
+          },
+          "velocity": {
+            "value": 1007.4,
+            "unit": "m/s",
+            "status": "estimated",
+            "source": "wp-257-weatherby-magnum",
+            "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1368911244",
+            "sourceNote": "3305 ft/s as given in Wikipedia's ballistic table, from the 26 inch test barrel the article attributes to Weatherby; converted to metres per second"
+          }
+        }
+      ]
+    }
+  ],
+  "images": [
+    {
+      "src": "images/cartridges/257-weatherby-magnum/hero.webp",
+      "alt": "A single .257 Weatherby Magnum cartridge standing upright beside a steel rule marked in inches and millimetres, with a copper-jacketed bullet that has a pale blue tip and a belted, bottlenecked brass case.",
+      "caption": "A .257 Weatherby Magnum cartridge beside a steel rule, showing the bottleneck and the belted case head. The photograph shows the cartridge alone, not a rifle.",
+      "width": 744,
+      "height": 1600,
+      "credit": {
+        "author": "Ultratone85",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:257_Weatherby_Magnum_Cartridge_with_ruler.jpg",
+        "title": "File:257 Weatherby Magnum Cartridge with ruler.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-10",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-257-weatherby-magnum",
+      "type": "wikipedia",
+      "title": ".257 Weatherby Magnum",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1368911244",
+      "lang": "en",
+      "revision": "1368911244",
+      "accessed": "2026-12-10",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

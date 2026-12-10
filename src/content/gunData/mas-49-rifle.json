@@ -1,0 +1,158 @@
+{
+  "id": "mas-49-rifle",
+  "name": "MAS-49 rifle",
+  "kind": "model",
+  "wikidataId": "Q1646158",
+  "makerRef": "mas-saint-etienne",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    {
+      "name": "Fusil semi-automatique 7 mm 5 M. 49",
+      "kind": "military",
+      "market": "FR"
+    }
+  ],
+  "lineage": {},
+  "type": "rifle",
+  "action": "self-loading",
+  "operatingSystem": "gas-direct-impingement",
+  "designedIn": "france",
+  "producedIn": [
+    "france"
+  ],
+  "introduced": 1949,
+  "productionYears": {
+    "start": 1949,
+    "end": 1965
+  },
+  "fireModes": [
+    "semi"
+  ],
+  "feedSystem": [
+    "detachable-box"
+  ],
+  "roles": [
+    "service-rifle",
+    "battle-rifle"
+  ],
+  "massEmpty": {
+    "value": 4.7,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-mas-49-rifle",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1377604811",
+    "sourceNote": "From Wikipedia's infobox, which gives 10 pounds 6 ounces for the MAS-49. It does not say whether a magazine is included, and no manufacturer figure was found."
+  },
+  "length": {
+    "value": 1100,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-mas-49-rifle",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1377604811",
+    "sourceNote": "From Wikipedia's infobox, for the MAS-49. No manufacturer figure was found."
+  },
+  "barrelLength": {
+    "value": 580,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-mas-49-rifle",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1377604811",
+    "sourceNote": "From Wikipedia's infobox, for the MAS-49. No manufacturer figure was found."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "7-5x54mm-french",
+      "capacity": {
+        "value": 10,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-mas-49-rifle",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1377604811",
+        "sourceNote": "From Wikipedia's infobox and text, which give a 10-round detachable box magazine. The text gives no citation for it."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [
+    {
+      "id": "mas-49-56",
+      "name": "MAS-49/56",
+      "summary": "The improved version, introduced in 1957, with a shorter and lighter rifle, a knife bayonet, and a combined compensator and grenade launcher in place of the earlier built-in launcher. It fires the same cartridge from the same 10-round magazine.",
+      "overrides": {
+        "massEmpty": {
+          "value": 4.1,
+          "unit": "kg",
+          "status": "estimated",
+          "source": "wp-mas-49-rifle",
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1377604811",
+          "sourceNote": "From Wikipedia's infobox, for the MAS-49/56. It does not say whether a magazine is included."
+        },
+        "length": {
+          "value": 1020,
+          "unit": "mm",
+          "status": "estimated",
+          "source": "wp-mas-49-rifle",
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1377604811",
+          "sourceNote": "From Wikipedia's infobox, for the MAS-49/56. No manufacturer figure was found."
+        },
+        "barrelLength": {
+          "value": 525,
+          "unit": "mm",
+          "status": "estimated",
+          "source": "wp-mas-49-rifle",
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1377604811",
+          "sourceNote": "From Wikipedia's infobox, for the MAS-49/56. No manufacturer figure was found."
+        }
+      }
+    }
+  ],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/mas-49-rifle/hero.webp",
+      "alt": "A semi-automatic rifle with a wooden stock and handguard, a telescopic sight on a mount above the receiver, a grenade-launching sight raised at the muzzle and a box magazine, on a white background.",
+      "caption": "A MAS 49/56 with a telescopic sight fitted, shown from the side.",
+      "width": 1600,
+      "height": 582,
+      "credit": {
+        "author": "Atirador",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:MAS_49_56.JPG",
+        "title": "File:MAS 49 56.JPG",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    },
+    {
+      "src": "images/guns/mas-49-rifle/range-firing.webp",
+      "alt": "A soldier in a green uniform and steel helmet lies prone on a grassy firing point, aiming a rifle at a row of paper targets in front of an earth berm.",
+      "caption": "A soldier firing a MAS 49 from the prone position on the Kastenwald range.",
+      "width": 1200,
+      "height": 787,
+      "credit": {
+        "author": "Michel Huhardeaux from Brussels, Belgium",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:012_Tir_au_FSA_(Mas_49)._Stand_de_tir_du_Kastenwald._(4043734946).jpg",
+        "title": "File:012 Tir au FSA (Mas 49). Stand de tir du Kastenwald. (4043734946).jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-10",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-mas-49-rifle",
+      "type": "wikipedia",
+      "title": "MAS-49 rifle",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1377604811",
+      "lang": "en",
+      "revision": "1377604811",
+      "accessed": "2026-12-10",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

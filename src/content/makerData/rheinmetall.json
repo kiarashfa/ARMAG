@@ -1,0 +1,45 @@
+{
+  "id": "rheinmetall",
+  "name": "Rheinmetall",
+  "wikidataId": "Q161544",
+  "country": "germany",
+  "founded": 1889,
+  "lastVerified": "2026-12-10",
+  "reviewStatus": "compiled",
+  "references": [
+    {
+      "key": "wp-rheinmetall",
+      "type": "wikipedia",
+      "title": "Rheinmetall",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1390436165",
+      "lang": "en",
+      "revision": "1390436165",
+      "accessed": "2026-12-10",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "wp-mg3-machine-gun",
+      "type": "wikipedia",
+      "title": "Rheinmetall MG3",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1389993703",
+      "lang": "en",
+      "revision": "1389993703",
+      "accessed": "2026-12-10",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "logo": {
+    "src": "images/makers/rheinmetall/logo.webp",
+    "alt": "The word RHEINMETALL in dark grey capitals beside a blue and navy angular mark.",
+    "caption": "The Rheinmetall wordmark, taken from the company's Wikipedia article.",
+    "width": 960,
+    "height": 262,
+    "credit": {
+      "sourceUrl": "https://en.wikipedia.org/wiki/Rheinmetall",
+      "licenseType": "trademark-nominative-use",
+      "licenseNote": "The mark is its owner's trademark, reproduced here to identify the manufacturer whose entry it appears on, which is nominative use. Taken from the page recorded as the source."
+    }
+  }
+}

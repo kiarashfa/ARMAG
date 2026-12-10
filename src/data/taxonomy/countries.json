@@ -34,6 +34,10 @@
       "label": "Brazil"
     },
     {
+      "id": "bulgaria",
+      "label": "Bulgaria"
+    },
+    {
       "id": "canada",
       "label": "Canada"
     },
@@ -47,6 +51,10 @@
       "aka": [
         "PRC"
       ]
+    },
+    {
+      "id": "colombia",
+      "label": "Colombia"
     },
     {
       "id": "croatia",
@@ -71,6 +79,10 @@
     {
       "id": "denmark",
       "label": "Denmark"
+    },
+    {
+      "id": "finland",
+      "label": "Finland"
     },
     {
       "id": "france",
@@ -128,6 +140,10 @@
     {
       "id": "mexico",
       "label": "Mexico"
+    },
+    {
+      "id": "myanmar",
+      "label": "Myanmar"
     },
     {
       "id": "norway",
@@ -208,6 +224,10 @@
       "label": "Spain"
     },
     {
+      "id": "sudan",
+      "label": "Sudan"
+    },
+    {
       "id": "sweden",
       "label": "Sweden"
     },
@@ -220,12 +240,20 @@
       "label": "Turkey"
     },
     {
+      "id": "ukraine",
+      "label": "Ukraine"
+    },
+    {
       "id": "united-kingdom",
       "label": "United Kingdom"
     },
     {
       "id": "united-states",
       "label": "United States"
+    },
+    {
+      "id": "vietnam",
+      "label": "Vietnam"
     },
     {
       "id": "yugoslavia",

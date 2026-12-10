@@ -1,0 +1,131 @@
+{
+  "id": "franchi-spas-12",
+  "name": "Franchi SPAS-12",
+  "kind": "model",
+  "wikidataId": "Q634756",
+  "makerRef": "franchi",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [],
+  "lineage": {},
+  "type": "shotgun",
+  "action": "pump",
+  "operatingSystem": "gas-short-stroke",
+  "designedIn": "italy",
+  "producedIn": [
+    "italy"
+  ],
+  "introduced": 1979,
+  "productionYears": {
+    "start": 1979,
+    "end": 2000
+  },
+  "fireModes": [
+    "single-shot",
+    "semi"
+  ],
+  "feedSystem": [
+    "tube"
+  ],
+  "roles": [
+    "personal-defence",
+    "law-enforcement"
+  ],
+  "massEmpty": {
+    "value": 4.4,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-franchi-spas-12",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1390065763",
+    "sourceNote": "The Wikipedia infobox gives 4.4 kg (9.68 lb) with no citation, and does not say whether a magazine is included."
+  },
+  "length": {
+    "value": 1041,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-franchi-spas-12",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1390065763",
+    "sourceNote": "The Wikipedia infobox gives 41 inches with the stock extended, with no citation for that figure."
+  },
+  "lengthFolded": {
+    "value": 820,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-franchi-spas-12",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1390065763",
+    "sourceNote": "The Wikipedia infobox gives 32.5 inches with the stock folded, with no citation for that figure."
+  },
+  "barrelLength": {
+    "value": null,
+    "unit": "mm",
+    "status": "placeholder",
+    "sourceNote": "The Wikipedia infobox lists barrels of 18, 19 7/8, 21 1/2 and 24 inches, and no one barrel is named as the standard, so no single barrel length is recorded."
+  },
+  "cyclicRate": {
+    "value": 275,
+    "unit": "rpm",
+    "status": "estimated",
+    "source": "wp-franchi-spas-12",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1390065763",
+    "sourceNote": "The midpoint of the 200 to 350 rounds per minute range that the Wikipedia infobox gives for the semi-automatic mode, with no citation. The infobox gives no rate for the pump-action mode."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "12-gauge",
+      "capacity": {
+        "value": 5,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-franchi-spas-12",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1390065763",
+        "sourceNote": "The Wikipedia infobox gives a tube magazine with extensions of 5, 6, 7 or 8 rounds plus one in the chamber, with no citation. The figure recorded is the shortest extension, excluding the round in the chamber."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/franchi-spas-12/hero.webp",
+      "alt": "A black pump shotgun with a ribbed fore-end and a top rail, shown in a close view on a grey surface.",
+      "caption": "A Franchi SPAS-12 shotgun, photographed in a close view of its fore-end and rail.",
+      "width": 1600,
+      "height": 1044,
+      "credit": {
+        "author": "Joguwa86",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Franchi_SPAS-12_Shotgun.JPG",
+        "title": "File:Franchi SPAS-12 Shotgun.JPG",
+        "licenseType": "cc0"
+      }
+    },
+    {
+      "src": "images/guns/franchi-spas-12/stock-positions.webp",
+      "alt": "Two black shotguns lie side by side on a grey surface, the upper with its folding stock folded beneath the receiver and the lower with a fixed stock.",
+      "caption": "A SPAS-12 with its folding stock folded (above) and with a fixed stock (below).",
+      "width": 1200,
+      "height": 735,
+      "credit": {
+        "author": "Joguwa86",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:SPAS_12_Fixed_Stock_and_Folding_Stock.JPG",
+        "title": "File:SPAS 12 Fixed Stock and Folding Stock.JPG",
+        "licenseType": "public-domain"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-10",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-franchi-spas-12",
+      "type": "wikipedia",
+      "title": "Franchi SPAS-12",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1390065763",
+      "lang": "en",
+      "revision": "1390065763",
+      "accessed": "2026-12-10",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

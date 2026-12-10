@@ -1,0 +1,215 @@
+{
+  "id": "fn-fnc",
+  "name": "FN FNC",
+  "kind": "model",
+  "wikidataId": "Q908320",
+  "makerRef": "fn-herstal",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    {
+      "name": "Fabrique Nationale Carabine",
+      "kind": "commercial"
+    }
+  ],
+  "lineage": {
+    "derivedFrom": "fn-cal"
+  },
+  "type": "rifle",
+  "action": "self-loading",
+  "operatingSystem": "gas-long-stroke",
+  "designedIn": "belgium",
+  "producedIn": [
+    "belgium",
+    "sweden",
+    "indonesia"
+  ],
+  "introduced": 1979,
+  "productionYears": {
+    "start": 1979,
+    "end": 2004
+  },
+  "fireModes": [
+    "semi",
+    "burst",
+    "automatic"
+  ],
+  "feedSystem": [
+    "detachable-box"
+  ],
+  "roles": [
+    "service-rifle",
+    "assault-rifle"
+  ],
+  "massEmpty": {
+    "value": 3.84,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-fn-fnc",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388108672",
+    "sourceNote": "From Wikipedia's infobox, for the standard rifle. The infobox does not say whether a magazine is included, and no manufacturer figure was found."
+  },
+  "length": {
+    "value": 997,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-fn-fnc",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388108672",
+    "sourceNote": "From Wikipedia's infobox, for the standard rifle with the stock extended. No manufacturer figure was found."
+  },
+  "lengthFolded": {
+    "value": 766,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-fn-fnc",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388108672",
+    "sourceNote": "From Wikipedia's infobox, for the standard rifle with the stock folded. No manufacturer figure was found."
+  },
+  "barrelLength": {
+    "value": 450,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-fn-fnc",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388108672",
+    "sourceNote": "From Wikipedia's infobox, for the standard rifle. No manufacturer figure was found."
+  },
+  "sightRadius": {
+    "value": 513,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-fn-fnc",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388108672",
+    "sourceNote": "From Wikipedia's infobox, for the standard rifle. No manufacturer figure was found."
+  },
+  "cyclicRate": {
+    "value": 700,
+    "unit": "rpm",
+    "status": "estimated",
+    "source": "wp-fn-fnc",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388108672",
+    "sourceNote": "From Wikipedia's infobox, which gives approximately 700 rounds per minute with no citation for it."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "5-56x45mm-nato",
+      "capacity": {
+        "value": 30,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-fn-fnc",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388108672",
+        "sourceNote": "From Wikipedia's infobox and text, which describe a 30-round steel STANAG-pattern magazine as the standard issue."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [
+    {
+      "id": "fnc-carbine",
+      "name": "FNC carbine",
+      "summary": "The short-barrelled carbine version, with the same action, cartridge, magazine and fire selector as the standard rifle. Its stock and barrel are shorter, and it is not fitted to launch rifle grenades.",
+      "overrides": {
+        "length": {
+          "value": 911,
+          "unit": "mm",
+          "status": "estimated",
+          "source": "wp-fn-fnc",
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388108672",
+          "sourceNote": "From Wikipedia's infobox, for the carbine with the stock extended. No manufacturer figure was found."
+        },
+        "lengthFolded": {
+          "value": 667,
+          "unit": "mm",
+          "status": "estimated",
+          "source": "wp-fn-fnc",
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388108672",
+          "sourceNote": "From Wikipedia's infobox, for the carbine with the stock folded. No manufacturer figure was found."
+        },
+        "barrelLength": {
+          "value": 363,
+          "unit": "mm",
+          "status": "estimated",
+          "source": "wp-fn-fnc",
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388108672",
+          "sourceNote": "From Wikipedia's infobox, for the carbine. No manufacturer figure was found."
+        },
+        "massEmpty": {
+          "value": 3.7,
+          "unit": "kg",
+          "status": "estimated",
+          "source": "wp-fn-fnc",
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388108672",
+          "sourceNote": "From Wikipedia's infobox, for the carbine. The infobox does not say whether a magazine is included."
+        }
+      }
+    }
+  ],
+  "fits": [
+    {
+      "standard": "magazine-pattern",
+      "value": "STANAG 4179"
+    }
+  ],
+  "images": [
+    {
+      "src": "images/guns/fn-fnc/hero.webp",
+      "alt": "A black assault rifle in right-side profile on a white background, with a skeleton stock extended to the rear, a ventilated handguard and a slotted flash hider at the muzzle.",
+      "caption": "The FN FNC 5.56mm assault rifle, right side, with its stock extended.",
+      "width": 1600,
+      "height": 505,
+      "credit": {
+        "author": "Unknown author",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:FN_Herstal_FNC_5.56_mm_Assault_Rifle_Right_Side.jpg",
+        "title": "File:FN Herstal FNC 5.56 mm Assault Rifle Right Side.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+      }
+    },
+    {
+      "src": "images/guns/fn-fnc/in-service-47th-brigade.webp",
+      "alt": "A bearded soldier in camouflage, a helmet with ear defenders and orange glasses, holds a black rifle with a skeleton stock across his chest in a snowy field.",
+      "caption": "A soldier of the Ukrainian 47th Mechanized Brigade with an FN FNC, photographed in a snowy field.",
+      "width": 1200,
+      "height": 1200,
+      "credit": {
+        "author": "47th \"Magura\" Mechanized Brigade",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:UA_47th_Bde_FN_FNC_02.jpg",
+        "title": "File:UA 47th Bde FN FNC 02.jpg",
+        "licenseType": "cc-by",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+      }
+    },
+    {
+      "src": "images/guns/fn-fnc/muzzle-detail.webp",
+      "alt": "A black FNC rifle on a white background with a spike bayonet fixed to the muzzle, a flash hider at the end of the barrel and a black magazine below the receiver.",
+      "caption": "An FNC rifle with a spike bayonet fixed, shown on a white background.",
+      "width": 1200,
+      "height": 305,
+      "credit": {
+        "author": "Rama",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:FNC_IMG_1527.jpg",
+        "title": "File:FNC IMG 1527.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-10",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-fn-fnc",
+      "type": "wikipedia",
+      "title": "FN FNC",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1388108672",
+      "lang": "en",
+      "revision": "1388108672",
+      "accessed": "2026-12-10",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

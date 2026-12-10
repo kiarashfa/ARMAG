@@ -1,0 +1,35 @@
+{
+  "id": "franchi",
+  "name": "Luigi Franchi S.p.A.",
+  "wikidataId": "Q1441318",
+  "country": "italy",
+  "dissolved": null,
+  "lastVerified": "2026-12-10",
+  "reviewStatus": "compiled",
+  "references": [
+    {
+      "key": "wp-franchi-firearms",
+      "type": "wikipedia",
+      "title": "Franchi (firearms)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1390450416",
+      "lang": "en",
+      "revision": "1390450416",
+      "license": "CC BY-SA 4.0",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "logo": {
+    "src": "images/makers/franchi/logo.webp",
+    "alt": "The Franchi wordmark: the name in large orange capitals, with the tagline FEELS RIGHT in smaller black capitals beneath it on the right.",
+    "caption": "The Franchi wordmark with its FEELS RIGHT tagline, as published on Wikimedia Commons under the Beretta group.",
+    "width": 995,
+    "height": 235,
+    "credit": {
+      "author": "Franchi / Beretta Gruppe",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Logo_Franchi.jpg",
+      "licenseType": "trademark-nominative-use",
+      "licenseNote": "The mark is its owner's trademark, reproduced here to identify the manufacturer whose entry it appears on, which is nominative use. Taken from the Wikimedia Commons file recorded as its source."
+    }
+  }
+}

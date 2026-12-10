@@ -1,0 +1,173 @@
+{
+  "id": "colt-m1902",
+  "name": "Colt M1902",
+  "kind": "model",
+  "wikidataId": "Q3367811",
+  "makerRef": "colt",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    {
+      "name": "Colt Model 1902",
+      "kind": "commercial"
+    }
+  ],
+  "lineage": {},
+  "type": "pistol",
+  "action": "self-loading",
+  "operatingSystem": "short-recoil",
+  "designedIn": "united-states",
+  "producedIn": [
+    "united-states"
+  ],
+  "introduced": 1902,
+  "productionYears": {
+    "start": 1902,
+    "end": 1928
+  },
+  "fireModes": [
+    "semi"
+  ],
+  "feedSystem": [
+    "detachable-box"
+  ],
+  "roles": [
+    "duty-sidearm"
+  ],
+  "massEmpty": {
+    "value": 1.049,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-colt-m1902",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1365520481",
+    "sourceNote": "The Wikipedia infobox gives 37 ounces for the Military Model, converted here to kilograms. It does not say whether a magazine is included."
+  },
+  "length": {
+    "value": 228.6,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-colt-m1902",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1365520481",
+    "sourceNote": "The Wikipedia infobox gives 9 inches for the Military Model, converted here to millimetres. No manufacturer or catalogue figure was found."
+  },
+  "barrelLength": {
+    "value": 152.4,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-colt-m1902",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1365520481",
+    "sourceNote": "The Wikipedia infobox gives a 6-inch barrel, converted here to millimetres. No manufacturer or catalogue figure was found."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "38-acp",
+      "capacity": {
+        "value": 8,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-colt-m1902",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1365520481",
+        "sourceNote": "The Wikipedia infobox gives an 8-round detachable box magazine for the Military Model."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [
+    {
+      "id": "sporting-model",
+      "name": "Sporting Model 1902",
+      "summary": "The civilian version, made from 1902 to 1907, with a more rounded grip frame and a 7-round magazine. It was slightly lighter and smaller than the Military Model, with the same action and cartridge.",
+      "overrides": {
+        "massEmpty": {
+          "value": 1.006,
+          "unit": "kg",
+          "status": "estimated",
+          "source": "wp-colt-m1902",
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1365520481",
+          "sourceNote": "The Wikipedia infobox gives 35.5 ounces for the Sporting Model, converted here to kilograms. It does not say whether a magazine is included."
+        },
+        "length": {
+          "value": 226.06,
+          "unit": "mm",
+          "status": "estimated",
+          "source": "wp-colt-m1902",
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1365520481",
+          "sourceNote": "The Wikipedia infobox gives 8.9 inches for the Sporting Model, converted here to millimetres. No manufacturer or catalogue figure was found."
+        },
+        "chamberings": [
+          {
+            "cartridgeRef": "38-acp",
+            "capacity": {
+              "value": 7,
+              "unit": "",
+              "status": "estimated",
+              "source": "wp-colt-m1902",
+              "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1365520481",
+              "sourceNote": "The Wikipedia infobox gives a 7-round magazine for the Sporting Model."
+            },
+            "primary": true
+          }
+        ]
+      }
+    }
+  ],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/colt-m1902/hero.webp",
+      "alt": "A blued semi-automatic pistol in profile on a black background, with a grooved slide serration, a checkered grip panel bearing the Colt rearing-horse medallion, and a paper tag tied to the trigger guard.",
+      "caption": "A Colt M1902 Military Model pistol of standard production, with a museum accession tag.",
+      "width": 1600,
+      "height": 1200,
+      "credit": {
+        "author": "NMAH",
+        "sourceUrl": "https://n2t.net/ark:/65665/ng49ca746b1-de6b-704b-e053-15f76fa0b4fa",
+        "title": "Colt M1902 Military Automatic Pistol, Standard Production",
+        "licenseType": "cc0"
+      }
+    },
+    {
+      "src": "images/guns/colt-m1902/barrel-markings.webp",
+      "alt": "A close view of a pistol slide with the stamped words Browning's Patent, Colt's Patent Fire Arms Mfg. Co., Pat'd April 20 1897 and Hartford, Conn. U.S.A., above a trigger guard.",
+      "caption": "The slide of a Colt M1902 Military Model pistol, with the Browning's patent marking, the maker's name and Hartford, Connecticut.",
+      "width": 1200,
+      "height": 900,
+      "credit": {
+        "author": "The Smithsonian Institution",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Colt_M1902_Military-NMAH-AHB2015q029247.jpg",
+        "title": "File:Colt M1902 Military-NMAH-AHB2015q029247.jpg",
+        "licenseType": "public-domain"
+      }
+    },
+    {
+      "src": "images/guns/colt-m1902/sporting-model.webp",
+      "alt": "A grey, polished semi-automatic pistol in profile on a grey background, with a grooved slide serration near the muzzle and a checkered grip panel.",
+      "caption": "A Colt 1902 Sporting Model chambered for .38 ACP, seen from the right on a grey background.",
+      "width": 1200,
+      "height": 795,
+      "credit": {
+        "author": "Self Loader",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Colt_1902_Sportsman_.38_ACP_Sn_8637_R_DSC_8183.jpg",
+        "title": "File:Colt 1902 Sportsman .38 ACP Sn 8637 R DSC 8183.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-10",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-colt-m1902",
+      "type": "wikipedia",
+      "title": "Colt M1902",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1365520481",
+      "lang": "en",
+      "revision": "1365520481",
+      "accessed": "2026-12-10",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

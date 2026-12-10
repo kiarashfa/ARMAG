@@ -1,0 +1,111 @@
+{
+  "id": "500-jeffery",
+  "name": ".500 Jeffery",
+  "wikidataId": "Q4545386",
+  "aliases": [
+    { "name": "12.7×70mmRB", "kind": "metric" },
+    { "name": "12.7×70mm Schuler", "kind": "commercial", "note": "The European designation under which the German firm first offered it." },
+    { "name": ".500 Schuler", "kind": "commercial", "note": "The name used by the German firm before the British outfitter renamed the cartridge." }
+  ],
+  "designedBy": "August Schuler",
+  "standard": "cip",
+  "caseType": "rebated-rim",
+  "caseShape": "bottleneck",
+  "bulletDiameter": {
+    "value": 12.95,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-500-jeffery",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page153.pdf",
+    "sourceNote": "C.I.P. TDCC table 1 datasheet, field G1"
+  },
+  "caseLength": {
+    "value": 69.85,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-500-jeffery",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page153.pdf",
+    "sourceNote": "C.I.P. TDCC table 1 datasheet, field L3"
+  },
+  "overallLength": {
+    "value": 88.09,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-500-jeffery",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page153.pdf",
+    "sourceNote": "C.I.P. TDCC table 1 datasheet, field L6"
+  },
+  "rimDiameter": {
+    "value": 14.61,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-500-jeffery",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page153.pdf",
+    "sourceNote": "C.I.P. TDCC table 1 datasheet, field R1"
+  },
+  "neckDiameter": {
+    "value": 13.61,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-500-jeffery",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page153.pdf",
+    "sourceNote": "C.I.P. TDCC table 1 datasheet, field H2"
+  },
+  "baseDiameter": {
+    "value": 15.72,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-500-jeffery",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page153.pdf",
+    "sourceNote": "C.I.P. TDCC table 1 datasheet, field P1"
+  },
+  "maxPressure": {
+    "value": 330.0,
+    "unit": "MPa",
+    "status": "verified",
+    "source": "cip-500-jeffery",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page153.pdf",
+    "sourceNote": "C.I.P. TDCC table 1 datasheet, Pmax 3300 bar; 1 bar = 0.1 MPa exactly."
+  },
+  "pressureStandard": "cip",
+  "loads": [],
+  "images": [
+    {
+      "src": "images/cartridges/500-jeffery/hero.webp",
+      "alt": "A 1906 printed advertisement page for a heavy magazine rifle, with an engraving of a bolt-action rifle and a drawing of a large rimmed cartridge, above a block of descriptive text.",
+      "caption": "A 1906 W. J. Jeffery & Co. catalogue page for its .500 Magazine Rifle, with an engraving of the cartridge beside the rifle. It is a printed page, not a photograph of the cartridge.",
+      "width": 1193,
+      "height": 1549,
+      "credit": {
+        "author": "Unknown author",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:500_Magazine_W._J._Jeffery_%26_Co._Safari_Rifle_1906.jpg",
+        "title": "File:500 Magazine W. J. Jeffery & Co. Safari Rifle 1906.jpg",
+        "licenseType": "public-domain"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-10",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-500-jeffery",
+      "type": "wikipedia",
+      "title": ".500 Jeffery",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1388559326",
+      "lang": "en",
+      "revision": "1388559326",
+      "accessed": "2026-12-10",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "cip-500-jeffery",
+      "type": "standards-body",
+      "title": "C.I.P. TDCC datasheet: 500 Jeffery (table 1)",
+      "publisher": "Commission Internationale Permanente pour l'Épreuve des Armes à Feu Portatives",
+      "url": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page153.pdf",
+      "revision": "2002-05-15",
+      "accessed": "2026-12-10"
+    }
+  ]
+}

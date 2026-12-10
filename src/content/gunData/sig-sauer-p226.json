@@ -1,0 +1,164 @@
+{
+  "id": "sig-sauer-p226",
+  "name": "SIG Sauer P226",
+  "kind": "model",
+  "wikidataId": "Q866367",
+  "makerRef": "sig-sauer-ag",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [],
+  "lineage": {},
+  "type": "pistol",
+  "action": "self-loading",
+  "operatingSystem": "recoil-operated",
+  "designedIn": "switzerland",
+  "producedIn": [
+    "germany",
+    "united-states"
+  ],
+  "introduced": 1984,
+  "fireModes": [
+    "semi"
+  ],
+  "feedSystem": [
+    "detachable-box"
+  ],
+  "roles": [
+    "duty-sidearm",
+    "law-enforcement"
+  ],
+  "length": {
+    "value": 196,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-sig-sauer-p226",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1389506567",
+    "sourceNote": "From the Wikipedia infobox, which gives no citation for it."
+  },
+  "barrelLength": {
+    "value": 112,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-sig-sauer-p226",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1389506567",
+    "sourceNote": "From the Wikipedia infobox, which gives no citation for it."
+  },
+  "width": {
+    "value": 38.1,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-sig-sauer-p226",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1389506567",
+    "sourceNote": "From the Wikipedia infobox, which gives 1.5 inches without a citation. Converted here."
+  },
+  "height": {
+    "value": 140,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-sig-sauer-p226",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1389506567",
+    "sourceNote": "From the Wikipedia infobox, which gives no citation for it."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "9x19mm-parabellum",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "The sources list magazine sizes from 10 to 20 rounds for this cartridge, with no single standard capacity given."
+      },
+      "primary": true
+    },
+    {
+      "cartridgeRef": "40-sw",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "The sources list magazine sizes from 10 to 15 rounds for this cartridge, with no single standard capacity given."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "357-sig",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "The sources list magazine sizes from 10 to 15 rounds for this cartridge, with no single standard capacity given."
+      },
+      "primary": false
+    }
+  ],
+  "variants": [
+    {
+      "id": "mk25",
+      "name": "P226 MK25",
+      "summary": "The version the US Navy SEALs adopted as the P226 MK25, with special corrosion protection.",
+      "overrides": {}
+    }
+  ],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/sig-sauer-p226/hero.webp",
+      "alt": "A black semi-automatic pistol with a checkered grip and a flat-topped slide, shown in side view on a white ground.",
+      "caption": "A SIG Sauer P226 in the standard black finish.",
+      "width": 1600,
+      "height": 1200,
+      "credit": {
+        "author": "Hardenacke",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:SIG_Sauer_P226_neu.jpg",
+        "title": "File:SIG Sauer P226 neu.jpg",
+        "licenseType": "gfdl",
+        "licenseNote": "Licensed under the GNU Free Documentation License, as the Commons file records it."
+      }
+    },
+    {
+      "src": "images/guns/sig-sauer-p226/mk25.webp",
+      "alt": "A black pistol with a weapon light clamped under its frame and a checkered grip, shown in side view against a pale background.",
+      "caption": "A P226 Mk25 in 9mm with a weapon light fitted under the frame. This is the Navy version, not the standard model.",
+      "width": 1200,
+      "height": 900,
+      "credit": {
+        "author": "Torbs",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sig_Sauer_P226_Mk_25.jpeg",
+        "title": "File:Sig Sauer P226 Mk 25.jpeg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    },
+    {
+      "src": "images/guns/sig-sauer-p226/marinir.webp",
+      "alt": "A black pistol with a checkered grip lies on a wooden surface beside a printed sheet, photographed close up.",
+      "caption": "A SIG Sauer P226 of the Indonesian Marine Corps, shown on a wooden surface.",
+      "width": 640,
+      "height": 479,
+      "credit": {
+        "author": "User:Dragunova",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:SIG_P226_Marinir.jpg",
+        "title": "File:SIG P226 Marinir.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-10",
+  "reviewStatus": "compiled",
+  "references": [
+    {
+      "key": "wp-sig-sauer-p226",
+      "type": "wikipedia",
+      "title": "SIG Sauer P226",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1389506567",
+      "lang": "en",
+      "revision": "1389506567",
+      "accessed": "2026-12-10",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

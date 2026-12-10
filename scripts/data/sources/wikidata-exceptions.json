@@ -5,10 +5,12 @@
     "glock-17": "Q172172 is 'Glock 17 — semi-automatic pistol'. The cited article 'Glock' resolves to Q739882, the pistol brand, which covers the whole series.",
     "glock": "Q702135 is 'Glock Ges.m.b.H. — Austrian weapons manufacturing company'. The cited article resolves to Q739882, the brand rather than the company.",
     "5-56x45mm-nato": "Q238456 is '5.56×45mm NATO — intermediate firearms cartridge'. This entry cites the M16 rifle article because that is where its sourced figures come from, not because the article is about the cartridge.",
+    "25-winchester-super-short-magnum": "No id, deliberately. The cited article 'Winchester Super Short Magnum' resolves to Q8023861, which is the whole WSSM cartridge family; no free article covers the .25 WSSM alone, and a family id on a single-cartridge entry is a wrong join, the same case as winchester-model-1873.",
     "winchester-model-1873": "No id, deliberately. The cited article 'Winchester rifle' resolves to Q1570235, which is the whole lever-action series; no free article covers the 1873 alone, and a series id on a model entry is a wrong join.",
     "izhmash": "No id, deliberately. Izhmash and Kalashnikov Concern share Q7427495, so recording it here would duplicate the successor company's key.",
     "guide-lamp": "No id, deliberately. Guide Lamp was a General Motors division dissolved in 1984 and has no Wikidata item of its own; the cited article 'Inteva Products' resolves to Q6057490, the modern successor company, which is a different legal entity from the one that built the M3.",
     "kongsberg-vapenfabrikk": "Q1603219 is 'Kongsberg Vapenfabrikk — Norwegian arms factory founded 1814'. The cited article 'Kongsberg Gruppen' resolves to Q1770909, the modern successor group; the factory that made the Krag-Jorgensen is the predecessor, not the group.",
+    "grossfuss": "No id, deliberately. Q153596 is the MG 42, not Grossfuss, the Döbeln firm whose design bureau and works produced it; the firm has no Wikidata item of its own and its only free source is the article about the gun. The same case as saco-defense.",
     "as-val": "No id, deliberately. Q118737325 covers 'AS Val and VSS Vintorez' jointly, and the cited article is about both arms; a joint id on a single-model entry is a wrong join, the same case as the PK family.",
     "ar57-llc": "No id, deliberately. Q4653537 is the AR-57 rifle, not AR57 LLC the company that makes it; the maker's only free source is the article about its product. Recording the rifle's id on the manufacturer would be a wrong join.",
     "industrias-trejo": "No id, deliberately. Q7837935 is the Trejo pistol, not Industrias Trejo the company; no Wikidata item covers the firm itself, and its only free source is the article about the pistol series.",
@@ -27,6 +29,10 @@
     "12-3x22mmr": "No id, deliberately. The cartridge has no Wikidata item of its own; its only free source is the article about the Udar revolver that fires it (Q4386272, the gun).",
     "7-62x41mm-sp-4": "No id, deliberately. The cartridge has no Wikidata item of its own; its only free source is the article about the PSS silent pistol that fires it (Q2101367, the gun).",
     "12-3x50mmr": "No id, deliberately. The cartridge has no Wikidata item of its own; its only free source is the article about the Udar revolver that fires it (Q4386272, the gun).",
-    "a-a-arms": "No id, deliberately. A.A. Arms has no Wikidata item of its own; its only free source is the article about the Kimel AP-9 (Q4653173, the pistol). The same case as ar57-llc."
+    "a-a-arms": "No id, deliberately. A.A. Arms has no Wikidata item of its own; its only free source is the article about the Kimel AP-9 (Q4653173, the pistol). The same case as ar57-llc.",
+    "16-gauge": "No id, deliberately. The cited article 'Gauge (firearms)' resolves to Q2330873, the gauge system as a whole; no Wikidata item is specific to the 16-gauge shotshell.",
+    "chongqing-jianshe": "No id, deliberately. Q58338914 is the QBZ-191 rifle, not Chongqing Jianshe the factory that makes it; the firm has no Wikidata item of its own and its only free source is the article about the rifle. The same case as saco-defense and industrias-trejo.",
+    "kriss-usa": "No id, deliberately. Q969971 is the KRISS Vector, not KRISS USA the company that makes it; the firm has no Wikidata item of its own and its only free source is the article about its product. The same case as ar57-llc and la-france-specialties.",
+    "tikkakoski-oy": "No id, deliberately. Q753845 is the Suomi KP/-31 submachine gun, not Tikkakoski Oy the Finnish firm that built it; the firm has no Wikidata item of its own and its only free source is the article about the gun. The same case as saco-defense and grossfuss."
   }
 }

@@ -1,0 +1,146 @@
+{
+  "id": "owen-gun",
+  "name": "Owen gun",
+  "kind": "model",
+  "wikidataId": "Q482503",
+  "makerRef": "lysaght",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    {
+      "name": "Owen machine carbine",
+      "kind": "military",
+      "market": "AU"
+    },
+    {
+      "name": "Digger's Darling",
+      "kind": "nickname"
+    }
+  ],
+  "lineage": {},
+  "type": "submachine-gun",
+  "action": "self-loading",
+  "operatingSystem": "blowback-simple",
+  "designedIn": "australia",
+  "producedIn": [
+    "australia"
+  ],
+  "introduced": 1942,
+  "productionYears": {
+    "start": 1942,
+    "end": 1944
+  },
+  "fireModes": [
+    "automatic"
+  ],
+  "feedSystem": [
+    "detachable-box"
+  ],
+  "roles": [
+    "personal-defence"
+  ],
+  "massEmpty": {
+    "value": 4.23,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-owen-gun",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1387936032",
+    "sourceNote": "From Wikipedia's infobox, which gives 4.23 kg without a magazine. No manufacturer figure was found."
+  },
+  "length": {
+    "value": 813,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-owen-gun",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1387936032",
+    "sourceNote": "From Wikipedia's infobox for the Owen gun. No manufacturer figure was found."
+  },
+  "barrelLength": {
+    "value": 250,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-owen-gun",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1387936032",
+    "sourceNote": "From Wikipedia's infobox for the Owen gun. No manufacturer figure was found."
+  },
+  "cyclicRate": {
+    "value": 700,
+    "unit": "rpm",
+    "status": "estimated",
+    "source": "wp-owen-gun",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1387936032",
+    "sourceNote": "From Wikipedia's infobox, with no citation for it. No manufacturer figure was found."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "9x19mm-parabellum",
+      "capacity": {
+        "value": 33,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-owen-gun",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1387936032",
+        "sourceNote": "From Wikipedia's infobox, which gives a 33-round detachable magazine. No manufacturer figure was found."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/owen-gun/hero.webp",
+      "alt": "A black submachine gun in a black-and-white photograph, with a top-mounted magazine, a wire buttstock and a pistol grip, shown on a pale background.",
+      "caption": "A completed Owen gun, photographed in 1942.",
+      "width": 439,
+      "height": 247,
+      "credit": {
+        "author": "C. Bottomley (original negative), retouched by Aeonx",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:CompletedOwenGun1942.png",
+        "title": "File:CompletedOwenGun1942.png",
+        "licenseType": "public-domain"
+      }
+    },
+    {
+      "src": "images/guns/owen-gun/field-stripped.webp",
+      "alt": "A submachine gun with its barrel, bolt, return spring and stock laid out in a row beside the receiver, on a pale background.",
+      "caption": "An Owen gun field-stripped into its barrel, bolt, return spring and receiver, in a War Memorial photograph.",
+      "width": 627,
+      "height": 436,
+      "credit": {
+        "author": "Australian War Memorial",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Field_stripped_Owen.jpg",
+        "title": "File:Field stripped Owen.jpg",
+        "licenseType": "public-domain"
+      }
+    },
+    {
+      "src": "images/guns/owen-gun/in-service-1965.webp",
+      "alt": "A soldier in a jungle hat and uniform fires a submachine gun on a grassy range, with bush beyond.",
+      "caption": "A soldier of 1st Battalion, Royal Australian Regiment, firing an Owen gun in Vietnam in August 1965.",
+      "width": 427,
+      "height": 653,
+      "credit": {
+        "author": "Dunne, Bryan Rupert",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:1RAR_soldier_fires_Owen_gun_during_operation_in_War_Zone_D,_August_1965.jpg",
+        "title": "File:1RAR soldier fires Owen gun during operation in War Zone D, August 1965.jpg",
+        "licenseType": "cc0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-10",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-owen-gun",
+      "type": "wikipedia",
+      "title": "Owen gun",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1387936032",
+      "lang": "en",
+      "revision": "1387936032",
+      "accessed": "2026-12-10",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

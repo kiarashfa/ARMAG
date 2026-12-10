@@ -1,0 +1,176 @@
+{
+  "id": "mannlicher-m1895",
+  "name": "Mannlicher M1895",
+  "kind": "model",
+  "wikidataId": "Q983967",
+  "makerRef": "steyr-arms",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [],
+  "lineage": {},
+  "type": "rifle",
+  "action": "straight-pull",
+  "operatingSystem": "manual",
+  "designedIn": "austria-hungary",
+  "producedIn": [
+    "austria-hungary",
+    "austria",
+    "hungary",
+    "czechoslovakia"
+  ],
+  "introduced": 1895,
+  "fireModes": [
+    "single-shot"
+  ],
+  "feedSystem": [
+    "fixed-box"
+  ],
+  "roles": [
+    "service-rifle"
+  ],
+  "length": {
+    "value": 1272,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-mannlicher-m1895",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1386722647",
+    "sourceNote": "From the Wikipedia infobox, for the long rifle. The infobox gives 1003 mm for the carbine."
+  },
+  "barrelLength": {
+    "value": 765,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-mannlicher-m1895",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1386722647",
+    "sourceNote": "From the Wikipedia infobox, for the long rifle. The infobox gives 500 mm for the carbine."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "8x50mmr-mannlicher",
+      "capacity": {
+        "value": 5,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-mannlicher-m1895",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1386722647",
+        "sourceNote": "From the Wikipedia infobox, which gives a 5 round internal box magazine loaded from a 5 round en bloc clip, without a citation."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [
+    {
+      "id": "m95-stutzen",
+      "name": "M95 Stutzen",
+      "summary": "A short rifle issued mainly to special troops, including the storm troops of the First World War. It chambers the same 8×50mmR cartridge as the long rifle.",
+      "overrides": {
+        "length": {
+          "value": 1003,
+          "unit": "mm",
+          "status": "estimated",
+          "source": "wp-mannlicher-m1895",
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1386722647",
+          "sourceNote": "From the Wikipedia article's section on the Stutzen, which gives 1003 mm."
+        },
+        "barrelLength": {
+          "value": 500,
+          "unit": "mm",
+          "status": "estimated",
+          "source": "wp-mannlicher-m1895",
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1386722647",
+          "sourceNote": "From the Wikipedia article's section on the Stutzen, which gives a 500 mm barrel."
+        }
+      }
+    },
+    {
+      "id": "m95-carbine",
+      "name": "M95 carbine",
+      "summary": "The cavalry carbine, which replaced the Mannlicher M1890 carbine in the Austro-Hungarian cavalry. It chambers the 8×50mmR cartridge and was given bayonet lugs during the First World War.",
+      "overrides": {
+        "length": {
+          "value": 990,
+          "unit": "mm",
+          "status": "estimated",
+          "source": "wp-mannlicher-m1895",
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1386722647",
+          "sourceNote": "From the Wikipedia article's section on the carbine, which gives 990 mm. The infobox gives 1003 mm for the carbine."
+        },
+        "barrelLength": {
+          "value": 480,
+          "unit": "mm",
+          "status": "estimated",
+          "source": "wp-mannlicher-m1895",
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1386722647",
+          "sourceNote": "From the Wikipedia article's section on the carbine, which gives a 480 mm barrel. The infobox gives 500 mm for the carbine."
+        }
+      }
+    },
+    {
+      "id": "m95-sniper",
+      "name": "M95 sniper rifle",
+      "summary": "A sniper version with a telescopic sight mounted to the left of the receiver, so that the rifle could still be loaded from an en bloc clip. The article says about 6,000 long and short-barrelled sniper rifles were made from 1915 to 1918.",
+      "overrides": {}
+    }
+  ],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/mannlicher-m1895/hero.webp",
+      "alt": "Two views of a wooden-stocked bolt-action rifle with a steel barrel band, one above the other on a pale ground, showing the rifle's full length and its stock.",
+      "caption": "A Mannlicher M1895 rifle from the collection of the Swedish Army Museum, shown in two views.",
+      "width": 1200,
+      "height": 414,
+      "credit": {
+        "author": "Armémuseum (The Swedish Army Museum)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mannlicher_M1895_from_the_Swedish_Army_Museum.jpg",
+        "title": "File:Mannlicher M1895 from the Swedish Army Museum.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    },
+    {
+      "src": "images/guns/mannlicher-m1895/in-use.webp",
+      "alt": "A sepia studio portrait of three soldiers in peaked caps and field uniform; the seated man in the centre holds a long rifle across his knees, and the two standing men carry rifles over their shoulders.",
+      "caption": "Three soldiers in a studio portrait, one seated with a rifle across his knees. The Commons file names the rifle as an M95. The photograph is undated in the file.",
+      "width": 931,
+      "height": 1200,
+      "credit": {
+        "author": "Unknown author Unknown author",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cossacks_with_M95.jpg",
+        "title": "File:Cossacks with M95.jpg",
+        "licenseType": "public-domain"
+      }
+    },
+    {
+      "src": "images/guns/mannlicher-m1895/night-sights.webp",
+      "alt": "Two small brass and steel sight assemblies on a pale ground: a low block with a slotted top on the left, and a rusted, more complex rear sight with a round luminous element on the right.",
+      "caption": "Model 1916 luminous night sights for the M1895, with the rear and front sight assemblies shown.",
+      "width": 1200,
+      "height": 490,
+      "credit": {
+        "author": "M11rtinb",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mannlicher_M1895_night_sights.JPG",
+        "title": "File:Mannlicher M1895 night sights.JPG",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-10",
+  "reviewStatus": "compiled",
+  "references": [
+    {
+      "key": "wp-mannlicher-m1895",
+      "type": "wikipedia",
+      "title": "Mannlicher M1895",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1386722647",
+      "lang": "en",
+      "revision": "1386722647",
+      "accessed": "2026-12-10",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

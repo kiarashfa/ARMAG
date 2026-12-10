@@ -1,0 +1,305 @@
+{
+  "id": "iwi-galil-ace",
+  "name": "IWI Galil ACE",
+  "kind": "model",
+  "wikidataId": "Q2669957",
+  "makerRef": "israel-weapon-industries",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    {
+      "name": "ACE",
+      "kind": "commercial",
+      "market": "US",
+      "note": "The short form the maker uses for the series."
+    }
+  ],
+  "lineage": {
+    "derivedFrom": "iwi-galil"
+  },
+  "type": "rifle",
+  "action": "self-loading",
+  "operatingSystem": "gas-long-stroke",
+  "designedIn": "israel",
+  "producedIn": ["israel", "chile", "ukraine", "colombia", "vietnam"],
+  "introduced": 2008,
+  "fireModes": [
+    "semi",
+    "automatic"
+  ],
+  "feedSystem": [
+    "detachable-box"
+  ],
+  "roles": [
+    "assault-rifle",
+    "battle-rifle"
+  ],
+  "length": {
+    "value": 847,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-iwi-galil-ace",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1390520161",
+    "sourceNote": "The extended length of the ACE 22 from the variant table in the Wikipedia article."
+  },
+  "barrelLength": {
+    "value": 335,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-iwi-galil-ace",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1390520161",
+    "sourceNote": "The barrel of the ACE 22 from the variant table in the Wikipedia article."
+  },
+  "cyclicRate": {
+    "value": 780,
+    "unit": "rpm",
+    "status": "estimated",
+    "source": "wp-iwi-galil-ace",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1390520161",
+    "sourceNote": "The midpoint of the 680 to 880 rounds per minute range the variant table gives for the ACE 22, which is a range and not a single published figure."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "5-56x45mm-nato",
+      "capacity": {
+        "value": 35,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-iwi-galil-ace",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1390520161",
+        "sourceNote": "The 35 round Galil magazine that the variant table gives for the ACE 22."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [
+    {
+      "id": "ace-21",
+      "name": "ACE 21",
+      "summary": "The short 5.56mm carbine version, with a 216 mm barrel and a 35 round Galil magazine.",
+      "overrides": {
+        "barrelLength": {
+          "value": 216,
+          "unit": "mm",
+          "status": "estimated",
+          "source": "wp-iwi-galil-ace",
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1390520161",
+          "sourceNote": "From the variant table in the Wikipedia article, which gives it for this model without a citation of its own."
+        },
+        "length": {
+          "value": 730,
+          "unit": "mm",
+          "status": "estimated",
+          "source": "wp-iwi-galil-ace",
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1390520161",
+          "sourceNote": "The extended length of the ACE 21 from the variant table in the Wikipedia article."
+        }
+      }
+    },
+    {
+      "id": "ace-23",
+      "name": "ACE 23",
+      "summary": "The 5.56mm rifle version with the longest barrel in the 5.56mm group, 463 mm, and a published range of 500 metres.",
+      "overrides": {
+        "barrelLength": {
+          "value": 463,
+          "unit": "mm",
+          "status": "estimated",
+          "source": "wp-iwi-galil-ace",
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1390520161",
+          "sourceNote": "From the variant table in the Wikipedia article, which gives it for this model without a citation of its own."
+        },
+        "length": {
+          "value": 976,
+          "unit": "mm",
+          "status": "estimated",
+          "source": "wp-iwi-galil-ace",
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1390520161",
+          "sourceNote": "The extended length of the ACE 23 from the variant table in the Wikipedia article."
+        }
+      }
+    },
+    {
+      "id": "ace-31",
+      "name": "ACE 31",
+      "summary": "The short 7.62×39mm carbine version, which takes AK-47 pattern magazines.",
+      "overrides": {
+        "chamberings": [
+          {
+            "cartridgeRef": "7-62x39mm",
+            "capacity": {
+              "value": 30,
+              "unit": "",
+              "status": "estimated",
+              "source": "wp-iwi-galil-ace",
+              "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1390520161",
+              "sourceNote": "The 30 round AK-47 magazine that the variant table gives for the ACE 31."
+            },
+            "primary": true
+          }
+        ],
+        "barrelLength": {
+          "value": 216,
+          "unit": "mm",
+          "status": "estimated",
+          "source": "wp-iwi-galil-ace",
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1390520161",
+          "sourceNote": "From the variant table in the Wikipedia article, which gives it for this model without a citation of its own."
+        },
+        "length": {
+          "value": 730,
+          "unit": "mm",
+          "status": "estimated",
+          "source": "wp-iwi-galil-ace",
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1390520161",
+          "sourceNote": "The extended length of the ACE 31 from the variant table in the Wikipedia article."
+        }
+      }
+    },
+    {
+      "id": "ace-32",
+      "name": "ACE 32",
+      "summary": "The 7.62×39mm rifle version with a 409 mm barrel, which takes AK-47 pattern magazines.",
+      "overrides": {
+        "chamberings": [
+          {
+            "cartridgeRef": "7-62x39mm",
+            "capacity": {
+              "value": 30,
+              "unit": "",
+              "status": "estimated",
+              "source": "wp-iwi-galil-ace",
+              "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1390520161",
+              "sourceNote": "The 30 round AK-47 magazine that the variant table gives for the ACE 32."
+            },
+            "primary": true
+          }
+        ],
+        "barrelLength": {
+          "value": 409,
+          "unit": "mm",
+          "status": "estimated",
+          "source": "wp-iwi-galil-ace",
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1390520161",
+          "sourceNote": "From the variant table in the Wikipedia article, which gives it for this model without a citation of its own."
+        },
+        "length": {
+          "value": 927,
+          "unit": "mm",
+          "status": "estimated",
+          "source": "wp-iwi-galil-ace",
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1390520161",
+          "sourceNote": "The extended length of the ACE 32 from the variant table in the Wikipedia article."
+        }
+      }
+    },
+    {
+      "id": "ace-52",
+      "name": "ACE 52",
+      "summary": "The 7.62×51mm NATO battle rifle version, with a 409 mm barrel and a 25 round Galil magazine.",
+      "overrides": {
+        "chamberings": [
+          {
+            "cartridgeRef": "7-62x51mm-nato",
+            "capacity": {
+              "value": 25,
+              "unit": "",
+              "status": "estimated",
+              "source": "wp-iwi-galil-ace",
+              "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1390520161",
+              "sourceNote": "The 25 round 7.62mm Galil magazine that the variant table gives for the ACE 52."
+            },
+            "primary": true
+          }
+        ],
+        "barrelLength": {
+          "value": 409,
+          "unit": "mm",
+          "status": "estimated",
+          "source": "wp-iwi-galil-ace",
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1390520161",
+          "sourceNote": "From the variant table in the Wikipedia article, which gives it for this model without a citation of its own."
+        },
+        "length": {
+          "value": 954,
+          "unit": "mm",
+          "status": "estimated",
+          "source": "wp-iwi-galil-ace",
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1390520161",
+          "sourceNote": "The extended length of the ACE 52 from the variant table in the Wikipedia article."
+        },
+        "cyclicRate": {
+          "value": 650,
+          "unit": "rpm",
+          "status": "estimated",
+          "source": "wp-iwi-galil-ace",
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1390520161",
+          "sourceNote": "The midpoint of the 620 to 680 rounds per minute range the variant table gives for the ACE 52, which is a range and not a single published figure."
+        }
+      }
+    }
+  ],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/iwi-galil-ace/hero.webp",
+      "alt": "A black Galil ACE 32 with an AK-pattern magazine, a folding telescopic stock and a rail on the forend, lying in three-quarter view on a white background.",
+      "caption": "A Galil ACE 32 in 7.62×39mm, with its folding stock.",
+      "width": 1600,
+      "height": 1067,
+      "credit": {
+        "author": "IWI - Israel Weapon Industries",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ace_32_close_stock.jpg",
+        "title": "File:Ace 32 close stock.jpg",
+        "licenseType": "cc-by",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+      }
+    },
+    {
+      "src": "images/guns/iwi-galil-ace/vietnam-bmp.webp",
+      "alt": "A soldier in camouflage fires a rifle with a folding stock from the top of an armoured vehicle, with a green background of trees.",
+      "caption": "A Vietnamese infantryman fires a Galil ACE 32 from a BMP-1 armoured vehicle.",
+      "width": 960,
+      "height": 638,
+      "credit": {
+        "author": "Hoangprs5",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Galil_ACE_32.jpg",
+        "title": "File:Galil ACE 32.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "src": "images/guns/iwi-galil-ace/ace-52.webp",
+      "alt": "A black battle rifle with a long box magazine, a rail on top of the receiver and a folding buttstock, shown in side view on a white background.",
+      "caption": "A Galil ACE 52 in 7.62×51mm NATO, with its box magazine fitted.",
+      "width": 1200,
+      "height": 416,
+      "credit": {
+        "author": "IWI - Israel Weapon Industries",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:IWI_ACE_52.jpg",
+        "title": "File:IWI ACE 52.jpg",
+        "licenseType": "cc-by",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-10",
+  "reviewStatus": "compiled",
+  "references": [
+    {
+      "key": "wp-iwi-galil-ace",
+      "type": "wikipedia",
+      "title": "IWI Galil ACE",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1390520161",
+      "lang": "en",
+      "revision": "1390520161",
+      "accessed": "2026-12-10",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

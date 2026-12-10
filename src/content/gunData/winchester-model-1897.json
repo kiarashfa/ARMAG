@@ -1,0 +1,125 @@
+{
+  "id": "winchester-model-1897",
+  "name": "Winchester Model 1897",
+  "kind": "model",
+  "wikidataId": "Q1085180",
+  "makerRef": "winchester-repeating-arms",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [],
+  "lineage": {},
+  "type": "shotgun",
+  "action": "pump",
+  "operatingSystem": "manual",
+  "designedIn": "united-states",
+  "producedIn": [
+    "united-states"
+  ],
+  "introduced": 1897,
+  "productionYears": {
+    "start": 1897,
+    "end": 1957
+  },
+  "fireModes": [
+    "single-shot"
+  ],
+  "feedSystem": [
+    "tube"
+  ],
+  "roles": [
+    "personal-defence"
+  ],
+  "massEmpty": {
+    "value": 3.63,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-winchester-model-1897",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1390526866",
+    "sourceNote": "The Wikipedia infobox gives 8 lb (3.6 kg) with no citation for that figure, and does not say whether a magazine is included."
+  },
+  "length": {
+    "value": 997,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-winchester-model-1897",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1390526866",
+    "sourceNote": "The Wikipedia infobox gives an overall length of 39.25 inches with no citation for that figure. It pairs with the 20-inch barrel recorded below."
+  },
+  "barrelLength": {
+    "value": 508,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-winchester-model-1897",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1390526866",
+    "sourceNote": "The Wikipedia infobox gives a 20-inch barrel, which the article names as the shortest special-order length. The article gives 30 inches, or 762 mm, as the standard 12-gauge barrel."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "12-gauge",
+      "capacity": {
+        "value": 5,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-winchester-model-1897",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1390526866",
+        "sourceNote": "The Wikipedia infobox gives a five-round tubular magazine, with one more round in the chamber for six in total. The count recorded here is the tube only."
+      },
+      "primary": true
+    },
+    {
+      "cartridgeRef": "16-gauge",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "No source read for this entry gives the magazine capacity for the 16-gauge version."
+      },
+      "primary": false
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/winchester-model-1897/hero.webp",
+      "alt": "A pump-action shotgun with a wooden fore-end and a blued barrel, its exposed hammer and pump handle visible, shown on a plain ground.",
+      "caption": "A 12-gauge Winchester Model 1897 pump shotgun with an exposed hammer, in a National Park Service photograph of a museum object.",
+      "width": 1000,
+      "height": 565,
+      "credit": {
+        "author": "National Park Service Picture, courtesy of Hot Springs National Park Archives",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:12_gauge_shotgun,_pump_type,_model_1897_Winchester;_Exposed_hammer;_reddish_hardwood_(possibly_cherry)_butt_stock;_pump_handle_(e5a4ca9b-5577-4977-9e81-821214b9c52d).jpg",
+        "title": "File:12 gauge shotgun, pump type, model 1897 Winchester; Exposed hammer; reddish hardwood (possibly cherry) butt stock; pump handle (e5a4ca9b-5577-4977-9e81-821214b9c52d).jpg",
+        "licenseType": "public-domain"
+      }
+    },
+    {
+      "src": "images/guns/winchester-model-1897/bayonet-mount.webp",
+      "alt": "A blued barrel with a perforated heat shield and a bayonet lug at the muzzle end, held in a hand above a wooden fore-end on a brown carpet.",
+      "caption": "The perforated heat shield and bayonet mount of a trench-type Model 1897, with the pump and magazine tube below it.",
+      "width": 1200,
+      "height": 900,
+      "credit": {
+        "author": "Rubyt38",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bayonet_Mount.JPG",
+        "title": "File:Bayonet Mount.JPG",
+        "licenseType": "public-domain"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-10",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-winchester-model-1897",
+      "type": "wikipedia",
+      "title": "Winchester Model 1897",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1390526866",
+      "lang": "en",
+      "revision": "1390526866",
+      "accessed": "2026-12-10",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

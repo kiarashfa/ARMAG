@@ -1,0 +1,150 @@
+{
+  "id": "rpd-machine-gun",
+  "name": "RPD machine gun",
+  "kind": "model",
+  "wikidataId": "Q482522",
+  "makerRef": "degtyarev-plant",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [],
+  "lineage": {},
+  "type": "machine-gun",
+  "action": "self-loading",
+  "operatingSystem": "gas-long-stroke",
+  "designedIn": "soviet-union",
+  "producedIn": [
+    "soviet-union",
+    "china",
+    "poland"
+  ],
+  "introduced": 1944,
+  "fireModes": [
+    "automatic"
+  ],
+  "feedSystem": [
+    "belt",
+    "drum"
+  ],
+  "roles": [],
+  "massEmpty": {
+    "value": 7.4,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-rpd-machine-gun",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1386581844",
+    "sourceNote": "From the Wikipedia infobox, which gives 7.4 kg when empty, without a citation."
+  },
+  "length": {
+    "value": 1037,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-rpd-machine-gun",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1386581844",
+    "sourceNote": "From the Wikipedia infobox, which gives no citation for it."
+  },
+  "barrelLength": {
+    "value": 520,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-rpd-machine-gun",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1386581844",
+    "sourceNote": "From the Wikipedia infobox, which gives it as the part length."
+  },
+  "sightRadius": {
+    "value": 596.6,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-rpd-machine-gun",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1386581844",
+    "sourceNote": "From the Wikipedia infobox, which gives no citation for it."
+  },
+  "cyclicRate": {
+    "value": 700,
+    "unit": "rpm",
+    "status": "estimated",
+    "source": "wp-rpd-machine-gun",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1386581844",
+    "sourceNote": "The midpoint of the 650 to 750 rounds per minute range the infobox gives without a citation. The range is not a single published figure."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "7-62x39mm",
+      "capacity": {
+        "value": 100,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-rpd-machine-gun",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1386581844",
+        "sourceNote": "The belt-box count from the Wikipedia infobox, which gives a non-disintegrating 100 round belt in a drum container, without a citation. The gun has no magazine."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [
+    {
+      "id": "rpdm",
+      "name": "RPDM",
+      "summary": "A modified version with an extended gas cylinder and a recoil buffer in the stock. Later production dropped the fixed drum attachment and folded the cleaning rod into the buttstock in the Chinese Type 56-1.",
+      "overrides": {}
+    }
+  ],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/rpd-machine-gun/hero.webp",
+      "alt": "A light machine gun with a dark wooden stock, a wooden hand guard and a folding bipod, with a round 100-round belt drum standing in front of it on a green display board beside a white card.",
+      "caption": "An RPD light machine gun, designated m/54 on the Finnish display card, with its 100 round belt drum, at the Mikkeli Infantry Museum in Finland.",
+      "width": 1600,
+      "height": 725,
+      "credit": {
+        "author": "MKFI",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:7,62_mm_RPD_light_machine_gun.JPG",
+        "title": "File:7,62 mm RPD light machine gun.JPG",
+        "licenseType": "public-domain"
+      }
+    },
+    {
+      "src": "images/guns/rpd-machine-gun/marine-range.webp",
+      "alt": "A camouflaged US Marine lies prone and sights along a machine gun with a wooden stock and a bipod in the foreground, against trees and open grass.",
+      "caption": "A US Marine sights in an RPD during weapons familiarisation training at Camp Butler in November 2005.",
+      "width": 1200,
+      "height": 886,
+      "credit": {
+        "author": "Lance Corporal Warren Peace",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Marine_RPD_machine_gun.jpg",
+        "title": "File:Marine RPD machine gun.jpg",
+        "licenseType": "public-domain"
+      }
+    },
+    {
+      "src": "images/guns/rpd-machine-gun/belt-drum.webp",
+      "alt": "A round black metal belt drum with a carrying handle and a hooked lid, shown on a white background with a loop of belt at the edge.",
+      "caption": "A 100 round belt drum for the RPD, shown on its own.",
+      "width": 900,
+      "height": 1050,
+      "credit": {
+        "author": "7,62_mm_RPD_light_machine_gun.JPG: MKFI derivative work: Markscheider",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:RPD_belt_drum_noBG.jpg",
+        "title": "File:RPD belt drum noBG.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-10",
+  "reviewStatus": "compiled",
+  "references": [
+    {
+      "key": "wp-rpd-machine-gun",
+      "type": "wikipedia",
+      "title": "RPD machine gun",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1386581844",
+      "lang": "en",
+      "revision": "1386581844",
+      "accessed": "2026-12-10",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

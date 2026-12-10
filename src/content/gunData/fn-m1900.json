@@ -1,0 +1,110 @@
+{
+  "id": "fn-m1900",
+  "name": "FN M1900",
+  "kind": "model",
+  "wikidataId": "Q658491",
+  "makerRef": "fn-herstal",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    {
+      "name": "Pistolet Browning",
+      "kind": "commercial",
+      "market": "BE"
+    }
+  ],
+  "lineage": {},
+  "type": "pistol",
+  "action": "self-loading",
+  "operatingSystem": "blowback-simple",
+  "designedIn": "belgium",
+  "producedIn": [
+    "belgium"
+  ],
+  "introduced": 1900,
+  "productionYears": {
+    "start": 1900,
+    "end": 1911
+  },
+  "fireModes": [
+    "semi"
+  ],
+  "feedSystem": [
+    "detachable-box"
+  ],
+  "roles": [
+    "personal-defence"
+  ],
+  "massEmpty": {
+    "value": 0.62,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-fn-m1900",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1380494620",
+    "sourceNote": "The Wikipedia infobox gives a mass of 620 g with no citation, and does not say whether a magazine is included."
+  },
+  "length": {
+    "value": 170,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-fn-m1900",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1380494620",
+    "sourceNote": "The Wikipedia infobox gives an overall length of 170 mm with no citation for that figure."
+  },
+  "barrelLength": {
+    "value": 101,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-fn-m1900",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1380494620",
+    "sourceNote": "The Wikipedia infobox gives a barrel length of 101 mm with no citation for that figure."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "32-acp",
+      "capacity": {
+        "value": 7,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-fn-m1900",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1380494620",
+        "sourceNote": "The Wikipedia infobox gives a 7-round box magazine with no citation for that figure."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/fn-m1900/hero.webp",
+      "alt": "A blued semi-automatic pocket pistol with chequered grip plates and a slide marked with the FN and Browning name, shown from the left side against a pale ground.",
+      "caption": "An FN Browning Model 1900 in .32 calibre, shown from the left side.",
+      "width": 1600,
+      "height": 1060,
+      "credit": {
+        "author": "Self Loader",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Browning_1900_.32_330049_L_DSC_3314.JPG",
+        "title": "File:Browning 1900 .32 330049 L DSC 3314.JPG",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-10",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-fn-m1900",
+      "type": "wikipedia",
+      "title": "FN M1900",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1380494620",
+      "lang": "en",
+      "revision": "1380494620",
+      "accessed": "2026-12-10",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

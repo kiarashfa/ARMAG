@@ -1,0 +1,35 @@
+{
+  "id": "disa",
+  "name": "DISA",
+  "wikidataId": "Q3276252",
+  "country": "denmark",
+  "founded": 1900,
+  "dissolved": null,
+  "lastVerified": "2026-12-10",
+  "reviewStatus": "compiled",
+  "logo": {
+    "src": "images/makers/disa/logo.webp",
+    "alt": "The DISA wordmark: the letters DiSA in dark navy with a grey slash across the i, and the words A Norican Technology in grey beneath.",
+    "caption": "DISA's current wordmark, with the line A Norican Technology. The company's arms-making name was Dansk Rekyl Riffel Syndikat.",
+    "width": 960,
+    "height": 437,
+    "credit": {
+      "sourceUrl": "https://en.wikipedia.org/wiki/DISA_(company)",
+      "licenseType": "trademark-nominative-use",
+      "licenseNote": "The mark itself is its owner's trademark, reproduced here to identify the manufacturer whose entry it appears on, which is nominative use. Taken from the Wikipedia article on the company, where it is uploaded."
+    }
+  },
+  "references": [
+    {
+      "key": "wp-disa-company",
+      "type": "wikipedia",
+      "title": "DISA (company)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1389518444",
+      "lang": "en",
+      "revision": "1389518444",
+      "license": "CC BY-SA 4.0",
+      "accessed": "2026-12-10"
+    }
+  ]
+}

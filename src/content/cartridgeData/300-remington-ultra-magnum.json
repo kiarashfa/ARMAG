@@ -1,0 +1,145 @@
+{
+  "id": "300-remington-ultra-magnum",
+  "name": ".300 Remington Ultra Magnum",
+  "wikidataId": "Q4027897",
+  "aliases": [
+    { "name": ".300 RUM", "kind": "commercial" },
+    { "name": ".300 Ultra Mag", "kind": "commercial" },
+    { "name": "7.62×72mm", "kind": "metric" }
+  ],
+  "designedBy": "Remington Arms",
+  "introduced": 1999,
+  "standard": "cip",
+  "caseType": "rebated-rim",
+  "caseShape": "bottleneck",
+  "bulletDiameter": {
+    "value": 7.85,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-300-rem-ultra-mag",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page119.pdf",
+    "sourceNote": "C.I.P. TDCC table 1 datasheet, field G1"
+  },
+  "caseLength": {
+    "value": 72.39,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-300-rem-ultra-mag",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page119.pdf",
+    "sourceNote": "C.I.P. TDCC table 1 datasheet, field L3"
+  },
+  "overallLength": {
+    "value": 91.44,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-300-rem-ultra-mag",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page119.pdf",
+    "sourceNote": "C.I.P. TDCC table 1 datasheet, field L6"
+  },
+  "rimDiameter": {
+    "value": 13.56,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-300-rem-ultra-mag",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page119.pdf",
+    "sourceNote": "C.I.P. TDCC table 1 datasheet, field R1"
+  },
+  "neckDiameter": {
+    "value": 8.74,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-300-rem-ultra-mag",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page119.pdf",
+    "sourceNote": "C.I.P. TDCC table 1 datasheet, field H2"
+  },
+  "baseDiameter": {
+    "value": 13.97,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-300-rem-ultra-mag",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page119.pdf",
+    "sourceNote": "C.I.P. TDCC table 1 datasheet, field P1"
+  },
+  "maxPressure": {
+    "value": 440.0,
+    "unit": "MPa",
+    "status": "verified",
+    "source": "cip-300-rem-ultra-mag",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page119.pdf",
+    "sourceNote": "C.I.P. TDCC table 1 datasheet, Pmax 4400 bar; 1 bar = 0.1 MPa exactly."
+  },
+  "pressureStandard": "cip",
+  "loads": [
+    {
+      "id": "remington-180gr-psp-core-lokt",
+      "name": "Remington Core-Lokt 180 gr pointed soft point",
+      "manufacturer": "Remington",
+      "bulletMass": {
+        "value": 11.66,
+        "unit": "g",
+        "status": "verified",
+        "source": "remington-300-rum-180gr",
+        "sourceUrl": "https://www.remington.com/rifle/core-lokt/29-27641.html",
+        "sourceNote": "180 grain as printed on Remington's own product page"
+      },
+      "bulletType": "Pointed soft point Core-Lokt",
+      "bcG1": {
+        "value": 0.383,
+        "unit": "",
+        "status": "verified",
+        "source": "remington-300-rum-180gr",
+        "sourceUrl": "https://www.remington.com/rifle/core-lokt/29-27641.html",
+        "sourceNote": "G1 ballistic coefficient as printed on Remington's own product page"
+      }
+    }
+  ],
+  "images": [
+    {
+      "src": "images/cartridges/300-remington-ultra-magnum/hero.webp",
+      "alt": "Four rifle cartridges standing upright side by side on a plain background; the fourth, at right, is the longest, with a brass case and a copper-jacketed bullet.",
+      "caption": "The .300 Remington Ultra Magnum (right), beside a .308 Winchester, a .30-06 Springfield and a nickel-plated .300 Weatherby Magnum, in the order the file is named. The photograph shows cartridges only, not a rifle.",
+      "width": 337,
+      "height": 435,
+      "credit": {
+        "author": "AliveFreeHappy",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:308_30-06_300WBY_300RUM.jpg",
+        "title": "File:308 30-06 300WBY 300RUM.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-10",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-300-remington-ultra-magnum",
+      "type": "wikipedia",
+      "title": ".300 Remington Ultra Magnum",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1381575772",
+      "lang": "en",
+      "revision": "1381575772",
+      "accessed": "2026-12-10",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "cip-300-rem-ultra-mag",
+      "type": "standards-body",
+      "title": "C.I.P. TDCC datasheet: 300 Rem. Ultra Mag. (table 1)",
+      "publisher": "Commission Internationale Permanente pour l'Épreuve des Armes à Feu Portatives",
+      "url": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page119.pdf",
+      "revision": "2008-09-23",
+      "accessed": "2026-12-10"
+    },
+    {
+      "key": "remington-300-rum-180gr",
+      "type": "manufacturer-spec",
+      "title": "300 Rem Ultra Mag 180 gr Pointed Soft Point Core-Lokt",
+      "publisher": "Remington Arms Company",
+      "url": "https://www.remington.com/rifle/core-lokt/29-27641.html",
+      "accessed": "2026-12-10"
+    }
+  ]
+}

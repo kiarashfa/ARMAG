@@ -1,0 +1,233 @@
+{
+  "id": "hs-produkt-vhs",
+  "name": "HS Produkt VHS",
+  "kind": "model",
+  "wikidataId": "Q1032148",
+  "makerRef": "hs-produkt",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    {
+      "name": "VHS-D",
+      "kind": "military",
+      "market": "HR"
+    }
+  ],
+  "lineage": {},
+  "type": "rifle",
+  "action": "self-loading",
+  "operatingSystem": "gas-short-stroke",
+  "designedIn": "croatia",
+  "producedIn": [
+    "croatia"
+  ],
+  "introduced": 2009,
+  "productionYears": {
+    "start": 2005,
+    "end": null
+  },
+  "fireModes": [
+    "semi",
+    "automatic"
+  ],
+  "feedSystem": [
+    "detachable-box"
+  ],
+  "roles": [
+    "service-rifle",
+    "assault-rifle"
+  ],
+  "massEmpty": {
+    "value": 3.4,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-hs-produkt-vhs",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1372143399",
+    "sourceNote": "From the Wikipedia infobox, which cites a Croatian military magazine for it. The infobox does not say whether a magazine is included."
+  },
+  "length": {
+    "value": 765,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-hs-produkt-vhs",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1372143399",
+    "sourceNote": "From the Wikipedia infobox and article text, for the VHS-D with its stock fully extended. No manufacturer figure for this model was found."
+  },
+  "barrelLength": {
+    "value": 500,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-hs-produkt-vhs",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1372143399",
+    "sourceNote": "From the Wikipedia infobox and article text, for the VHS-D. No manufacturer figure for this model was found."
+  },
+  "cyclicRate": {
+    "value": 755,
+    "unit": "rpm",
+    "status": "estimated",
+    "source": "wp-hs-produkt-vhs",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1372143399",
+    "sourceNote": "The midpoint of the 750 to 760 rounds per minute range that the Wikipedia infobox gives for the VHS. A published range has no single figure, so the midpoint is recorded as an estimate."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "5-56x45mm-nato",
+      "capacity": {
+        "value": 30,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-hs-produkt-vhs",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1372143399",
+        "sourceNote": "From the Wikipedia infobox, which gives a 30-round detachable magazine, the HK G36 pattern, or a STANAG magazine."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [
+    {
+      "id": "vhs-k",
+      "name": "VHS-K",
+      "summary": "A carbine version of the VHS-D, with the same action, cartridge and magazine, and a shorter barrel and overall length.",
+      "overrides": {
+        "length": {
+          "value": 665,
+          "unit": "mm",
+          "status": "estimated",
+          "source": "wp-hs-produkt-vhs",
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1372143399",
+          "sourceNote": "From the Wikipedia infobox and article text, for the VHS-K carbine. No manufacturer figure for this model was found."
+        },
+        "barrelLength": {
+          "value": 410,
+          "unit": "mm",
+          "status": "estimated",
+          "source": "wp-hs-produkt-vhs",
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1372143399",
+          "sourceNote": "From the Wikipedia infobox and article text, for the VHS-K carbine. No manufacturer figure for this model was found."
+        },
+        "massEmpty": {
+          "value": 3.3,
+          "unit": "kg",
+          "status": "estimated",
+          "source": "wp-hs-produkt-vhs",
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1372143399",
+          "sourceNote": "From the Wikipedia infobox, for the VHS-K. The infobox does not say whether a magazine is included."
+        }
+      }
+    },
+    {
+      "id": "vhs-d2",
+      "name": "VHS-D2",
+      "summary": "The second-generation long-barrel rifle of the VHS-2 line, with a 500 mm barrel, a five-position buttstock, ambidextrous controls and a non-reciprocating cocking handle. It is the designated marksman member of that line; the VHS-K2 carbine with a 410 mm barrel is the other.",
+      "overrides": {
+        "length": {
+          "value": 800,
+          "unit": "mm",
+          "status": "verified",
+          "source": "hs-catalogue-2025",
+          "sourceUrl": "https://downloads.hs-produkt.com/catalogue/HS_CATALOGUE_2025.pdf",
+          "sourceNote": "The maker's 2025 catalogue gives an overall length of 800 mm, with 850 mm for the stock drawn out."
+        },
+        "barrelLength": {
+          "value": 500,
+          "unit": "mm",
+          "status": "verified",
+          "source": "hs-catalogue-2025",
+          "sourceUrl": "https://downloads.hs-produkt.com/catalogue/HS_CATALOGUE_2025.pdf",
+          "sourceNote": "The maker's 2025 catalogue gives a 500 mm barrel for the VHS-D2."
+        },
+        "effectiveRange": {
+          "value": 800,
+          "unit": "m",
+          "status": "verified",
+          "source": "hs-catalogue-2025",
+          "sourceUrl": "https://downloads.hs-produkt.com/catalogue/HS_CATALOGUE_2025.pdf",
+          "sourceNote": "The maker's 2025 catalogue states an effective range of up to 800 m for the VHS-D2 designated marksman version."
+        },
+        "cyclicRate": {
+          "value": 850,
+          "unit": "rpm",
+          "status": "estimated",
+          "source": "wp-hs-produkt-vhs",
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1372143399",
+          "sourceNote": "The midpoint of the 850 rounds per minute, plus or minus 100, that the Wikipedia infobox gives for the VHS-2. The range is recorded as a midpoint estimate."
+        }
+      }
+    }
+  ],
+  "fits": [
+    {
+      "standard": "magazine-pattern",
+      "value": "HK G36"
+    }
+  ],
+  "images": [
+    {
+      "src": "images/guns/hs-produkt-vhs/hero.webp",
+      "alt": "A black bullpup rifle lying on a blue cloth, with a carrying handle over the top of the receiver, the magazine behind the pistol grip and a rail along the handguard.",
+      "caption": "An HS Produkt VHS-D rifle, the first-generation long-barrel model, lying on a blue cloth.",
+      "width": 1200,
+      "height": 528,
+      "credit": {
+        "author": "Remigiusz Wilk (REMOV)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:VHS-D_assault_rifle_REMOV.jpg",
+        "title": "File:VHS-D assault rifle REMOV.jpg",
+        "licenseType": "cc-by",
+        "licenseVersion": "3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+      }
+    },
+    {
+      "src": "images/guns/hs-produkt-vhs/vhs-d-and-vhs-k.webp",
+      "alt": "Two black bullpup rifles side by side on a camouflage cloth. The upper rifle is longer, with a longer barrel. The lower one is a shorter carbine with a narrower handguard.",
+      "caption": "A VHS-D rifle, upper, beside a shorter VHS-K carbine, lower, on a camouflage cloth.",
+      "width": 1200,
+      "height": 756,
+      "credit": {
+        "author": "Ex13",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:VHS-D%26VHS-K.JPG",
+        "title": "File:VHS-D&VHS-K.JPG",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    },
+    {
+      "src": "images/guns/hs-produkt-vhs/police-vhs-2.webp",
+      "alt": "Two uniformed police officers in dark blue aim black rifles on a grass field at an outdoor public display, with spectators and a blue banner behind them.",
+      "caption": "Croatian police officers firing VHS-2 rifles at a public demonstration.",
+      "width": 1200,
+      "height": 900,
+      "credit": {
+        "author": "Franjo Tahy",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:VHS2_policija.jpg",
+        "title": "File:VHS2 policija.jpg",
+        "licenseType": "cc0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-10",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-hs-produkt-vhs",
+      "type": "wikipedia",
+      "title": "HS Produkt VHS",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1372143399",
+      "lang": "en",
+      "revision": "1372143399",
+      "accessed": "2026-12-10",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "hs-catalogue-2025",
+      "type": "manufacturer-spec",
+      "title": "HS Produkt catalogue 2025",
+      "publisher": "HS Produkt",
+      "url": "https://downloads.hs-produkt.com/catalogue/HS_CATALOGUE_2025.pdf",
+      "lang": "en",
+      "accessed": "2026-12-10"
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "id": "6-8-western",
+  "name": "6.8 Western",
+  "wikidataId": "Q109317261",
+  "aliases": [
+    {
+      "name": "6,8 Western",
+      "kind": "metric",
+      "note": "The C.I.P. designation."
+    }
+  ],
+  "designedBy": "Winchester Repeating Arms Company and Browning Arms Company",
+  "introduced": 2021,
+  "standard": "cip",
+  "caseType": "rebated-rim",
+  "caseShape": "bottleneck",
+  "bulletDiameter": {
+    "value": 7.06,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-6-8-western",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/6-8-western-221020-en.pdf",
+    "sourceNote": "Dimension G1."
+  },
+  "neckDiameter": {
+    "value": 7.98,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-6-8-western",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/6-8-western-221020-en.pdf",
+    "sourceNote": "Dimension H2."
+  },
+  "baseDiameter": {
+    "value": 14.12,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-6-8-western",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/6-8-western-221020-en.pdf",
+    "sourceNote": "Dimension P1."
+  },
+  "rimDiameter": {
+    "value": 13.59,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-6-8-western",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/6-8-western-221020-en.pdf",
+    "sourceNote": "Dimension R1."
+  },
+  "caseLength": {
+    "value": 51.31,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-6-8-western",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/6-8-western-221020-en.pdf",
+    "sourceNote": "Cartridge maximum, dimension L3."
+  },
+  "overallLength": {
+    "value": 75.06,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-6-8-western",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/6-8-western-221020-en.pdf",
+    "sourceNote": "Cartridge maximum, dimension L6."
+  },
+  "maxPressure": {
+    "value": 440,
+    "unit": "MPa",
+    "status": "verified",
+    "source": "cip-6-8-western",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/6-8-western-221020-en.pdf",
+    "sourceNote": "Pmax 4400 bar."
+  },
+  "pressureStandard": "cip",
+  "loads": [
+    {
+      "id": "winchester-170gr-ballistic-silvertip",
+      "name": "Winchester Ballistic Silvertip 170 gr",
+      "manufacturer": "Winchester",
+      "bulletType": "Ballistic Silvertip",
+      "bulletMass": {
+        "value": 11,
+        "unit": "g",
+        "status": "verified",
+        "source": "winchester-6-8-western-ballistic-silvertip",
+        "sourceUrl": "https://winchester.com/Products/Ammunition/Rifle/Ballistic-Silvertip",
+        "sourceNote": "170 grains as the manufacturer's listing gives it, converted."
+      },
+      "velocityByBarrel": []
+    }
+  ],
+  "images": [],
+  "lastVerified": "2026-12-10",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-6-8-western",
+      "type": "wikipedia",
+      "title": "6.8 Western",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1383760718",
+      "lang": "en",
+      "revision": "1383760718",
+      "accessed": "2026-12-10",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "cip-6-8-western",
+      "type": "standards-body",
+      "title": "C.I.P. TDCC datasheet: 6,8 Western",
+      "publisher": "Commission Internationale Permanente pour l'Épreuve des Armes à Feu Portatives",
+      "url": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/6-8-western-221020-en.pdf",
+      "revision": "2022-11-22",
+      "accessed": "2026-12-10"
+    },
+    {
+      "key": "winchester-6-8-western-ballistic-silvertip",
+      "type": "manufacturer-spec",
+      "title": "Winchester Ballistic Silvertip rifle listing",
+      "publisher": "Winchester",
+      "url": "https://winchester.com/Products/Ammunition/Rifle/Ballistic-Silvertip",
+      "accessed": "2026-12-10"
+    }
+  ]
+}

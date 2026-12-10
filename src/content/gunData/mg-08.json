@@ -1,0 +1,111 @@
+{
+  "id": "mg-08",
+  "name": "MG 08",
+  "kind": "model",
+  "wikidataId": "Q573994",
+  "makerRef": "dwm",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    {
+      "name": "Maschinengewehr 08",
+      "kind": "native",
+      "market": "DE"
+    }
+  ],
+  "lineage": {},
+  "type": "machine-gun",
+  "action": "self-loading",
+  "operatingSystem": "short-recoil",
+  "designedIn": "german-empire",
+  "producedIn": ["german-empire"],
+  "introduced": 1908,
+  "fireModes": ["automatic"],
+  "feedSystem": ["belt"],
+  "roles": [],
+  "length": {
+    "value": 1175,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-mg-08",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1384752550",
+    "sourceNote": "From the Wikipedia infobox, which gives no citation for it. The infobox does not say which configuration it measures."
+  },
+  "barrelLength": {
+    "value": 721,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-mg-08",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1384752550",
+    "sourceNote": "From the Wikipedia infobox, which gives no citation for it."
+  },
+  "cyclicRate": {
+    "value": 500,
+    "unit": "rpm",
+    "status": "estimated",
+    "source": "wp-mg-08",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1384752550",
+    "sourceNote": "The average the Wikipedia article gives for the Schloss 08 lock assembly, from a 2016 book it cites. The article gives 600 rounds per minute for the Schloss 16 assembly, which is not used here."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "7-92x57mm-mauser",
+      "capacity": {
+        "value": 250,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-mg-08",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1384752550",
+        "sourceNote": "The 250-round fabric belt the Wikipedia article describes for the gun, from a 2016 book it cites. The gun has no magazine, so this is a belt count."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/mg-08/hero.webp",
+      "alt": "A water-cooled machine gun on a tripod with a jacketed barrel and a long belt-feed side, standing outdoors on a paved area beside trees.",
+      "caption": "A German Maxim Spandau MG 08 on its tripod, shown outdoors in Haliburton, Ontario.",
+      "width": 1360,
+      "height": 1020,
+      "credit": {
+        "author": "Gogerr",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:German_Maxim_Spandau_MG_08_in_Haliburton,_Ontario.jpg",
+        "title": "File:German Maxim Spandau MG 08 in Haliburton, Ontario.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "src": "images/guns/mg-08/wwi-trench.webp",
+      "alt": "Two machine gunners in helmets and gas masks work a gun from a trench, with earth piled up around them.",
+      "caption": "German machine gunners in a trench during the First World War, wearing gas masks. The photograph does not identify the gun.",
+      "width": 504,
+      "height": 511,
+      "credit": {
+        "author": "Unknown author",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Germanmachinegun1918.jpg",
+        "title": "File:Germanmachinegun1918.jpg",
+        "licenseType": "public-domain"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-10",
+  "reviewStatus": "compiled",
+  "references": [
+    {
+      "key": "wp-mg-08",
+      "type": "wikipedia",
+      "title": "MG 08",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1384752550",
+      "lang": "en",
+      "revision": "1384752550",
+      "accessed": "2026-12-10",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

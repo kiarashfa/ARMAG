@@ -1,0 +1,36 @@
+{
+  "id": "blaser",
+  "name": "Blaser",
+  "wikidataId": "Q881863",
+  "country": "germany",
+  "founded": 1957,
+  "dissolved": null,
+  "website": "https://www.blaser.de",
+  "logo": {
+    "src": "images/makers/blaser/logo.webp",
+    "alt": "The Blaser wordmark in bold black italic serif capitals on a white ground.",
+    "caption": "The Blaser wordmark, as used on the company's Wikipedia article.",
+    "width": 960,
+    "height": 280,
+    "credit": {
+      "sourceUrl": "https://en.wikipedia.org/wiki/Blaser",
+      "licenseType": "trademark-nominative-use",
+      "licenseNote": "The mark itself is its owner's trademark, reproduced here to identify the manufacturer whose entry it appears on, which is nominative use."
+    }
+  },
+  "lastVerified": "2026-12-10",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-blaser",
+      "type": "wikipedia",
+      "title": "Blaser",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1359344869",
+      "lang": "en",
+      "revision": "1359344869",
+      "accessed": "2026-12-10",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

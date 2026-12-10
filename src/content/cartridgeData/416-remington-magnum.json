@@ -1,0 +1,177 @@
+{
+  "id": "416-remington-magnum",
+  "name": ".416 Remington Magnum",
+  "wikidataId": "Q4545339",
+  "aliases": [
+    {
+      "name": "416 Remington Magnum",
+      "kind": "commercial",
+      "note": "The designation without the leading decimal point."
+    },
+    {
+      "name": "416 Rem. Mag.",
+      "kind": "commercial",
+      "note": "The C.I.P. designation."
+    }
+  ],
+  "designedBy": "Remington",
+  "introduced": 1989,
+  "standard": "cip",
+  "caseType": "belted",
+  "caseShape": "bottleneck",
+  "bulletDiameter": {
+    "value": 10.57,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-416-rem-mag",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-iii/tabiiical-en-page31.pdf",
+    "sourceNote": "Dimension G1."
+  },
+  "neckDiameter": {
+    "value": 11.35,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-416-rem-mag",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-iii/tabiiical-en-page31.pdf",
+    "sourceNote": "Dimension H2."
+  },
+  "baseDiameter": {
+    "value": 13.02,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-416-rem-mag",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-iii/tabiiical-en-page31.pdf",
+    "sourceNote": "Dimension P1."
+  },
+  "rimDiameter": {
+    "value": 13.51,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-416-rem-mag",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-iii/tabiiical-en-page31.pdf",
+    "sourceNote": "Dimension R1."
+  },
+  "caseLength": {
+    "value": 72.39,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-416-rem-mag",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-iii/tabiiical-en-page31.pdf",
+    "sourceNote": "Cartridge maximum, dimension L3."
+  },
+  "overallLength": {
+    "value": 91.44,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-416-rem-mag",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-iii/tabiiical-en-page31.pdf",
+    "sourceNote": "Cartridge maximum, dimension L6."
+  },
+  "maxPressure": {
+    "value": 430,
+    "unit": "MPa",
+    "status": "verified",
+    "source": "cip-416-rem-mag",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-iii/tabiiical-en-page31.pdf",
+    "sourceNote": "Pmax 4300 bar."
+  },
+  "pressureStandard": "cip",
+  "loads": [
+    {
+      "id": "hornady-400gr-dgx",
+      "name": "Hornady 400 gr DGX Bonded",
+      "manufacturer": "Hornady",
+      "bulletType": "DGX Bonded",
+      "bulletMass": {
+        "value": 25.9,
+        "unit": "g",
+        "status": "verified",
+        "source": "hornady-416-rem-mag-400-dgx",
+        "sourceUrl": "https://www.hornady.com/ammunition/rifle/416-remington-300-gr-dgx-bonded",
+        "sourceNote": "400 grains as the product heading gives it, converted."
+      },
+      "velocityByBarrel": [
+        {
+          "barrelLength": {
+            "value": 609.6,
+            "unit": "mm",
+            "status": "verified",
+            "source": "hornady-416-rem-mag-400-dgx",
+            "sourceUrl": "https://www.hornady.com/ammunition/rifle/416-remington-300-gr-dgx-bonded",
+            "sourceNote": "The 24-inch test barrel the page states, converted."
+          },
+          "velocity": {
+            "value": 731.5,
+            "unit": "m/s",
+            "status": "verified",
+            "source": "hornady-416-rem-mag-400-dgx",
+            "sourceUrl": "https://www.hornady.com/ammunition/rifle/416-remington-300-gr-dgx-bonded",
+            "sourceNote": "2,400 ft/s as published, converted."
+          }
+        }
+      ]
+    }
+  ],
+  "images": [
+    {
+      "src": "images/cartridges/416-remington-magnum/hero.webp",
+      "alt": "Two rifle cartridges standing upright side by side on a woven pale background: the taller, larger one on the left has a round-nosed bullet and a belt, and the smaller one on the right has a pointed bullet with a green tip",
+      "caption": "A .416 Remington Magnum (left) beside a .30-06 Springfield.",
+      "width": 974,
+      "height": 1600,
+      "credit": {
+        "author": "MauserM98",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:416_Remington_Magnum_and_30-06_Springfield.JPG",
+        "title": "File:416 Remington Magnum and 30-06 Springfield.JPG",
+        "licenseType": "public-domain"
+      }
+    },
+    {
+      "src": "images/cartridges/416-remington-magnum/drawing.webp",
+      "alt": "A red line drawing of the cartridge in profile on a black ground, with the bullet, neck, shoulder, rim and case length marked in inches and millimetres",
+      "caption": "A dimensional schematic of the cartridge, which the file describes as SAAMI compliant.",
+      "width": 856,
+      "height": 532,
+      "credit": {
+        "author": "DeusImperator",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:416Remington-SAAMI.png",
+        "title": "File:416Remington-SAAMI.png",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-10",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-416-remington-magnum",
+      "type": "wikipedia",
+      "title": ".416 Remington Magnum",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1366064696",
+      "lang": "en",
+      "revision": "1366064696",
+      "accessed": "2026-12-10",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "cip-416-rem-mag",
+      "type": "standards-body",
+      "title": "C.I.P. TDCC datasheet: 416 Rem. Mag.",
+      "publisher": "Commission Internationale Permanente pour l'Épreuve des Armes à Feu Portatives",
+      "url": "https://bobp.cip-bobp.org/uploads/tdcc/tab-iii/tabiiical-en-page31.pdf",
+      "revision": "2004-05-18",
+      "accessed": "2026-12-10"
+    },
+    {
+      "key": "hornady-416-rem-mag-400-dgx",
+      "type": "manufacturer-spec",
+      "title": "416 Remington 400 gr DGX Bonded",
+      "publisher": "Hornady",
+      "url": "https://www.hornady.com/ammunition/rifle/416-remington-300-gr-dgx-bonded",
+      "accessed": "2026-12-10"
+    }
+  ]
+}

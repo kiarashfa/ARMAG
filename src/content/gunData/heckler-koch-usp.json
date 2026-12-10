@@ -1,0 +1,171 @@
+{
+  "id": "heckler-koch-usp",
+  "name": "Heckler & Koch USP",
+  "kind": "model",
+  "wikidataId": "Q209709",
+  "makerRef": "heckler-koch",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    {
+      "name": "P8",
+      "kind": "military",
+      "market": "DE"
+    }
+  ],
+  "lineage": {},
+  "type": "pistol",
+  "action": "self-loading",
+  "operatingSystem": "short-recoil",
+  "designedIn": "germany",
+  "producedIn": [
+    "germany",
+    "greece"
+  ],
+  "introduced": 1993,
+  "fireModes": [
+    "semi"
+  ],
+  "feedSystem": [
+    "detachable-box"
+  ],
+  "roles": [
+    "duty-sidearm"
+  ],
+  "massEmpty": {
+    "value": 0.748,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-heckler-koch-usp",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1385968266",
+    "sourceNote": "From the Wikipedia infobox, which gives 748 g without a magazine and cites Heckler & Koch's own technical data page, which could not be read for this entry."
+  },
+  "length": {
+    "value": 194,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-heckler-koch-usp",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1385968266",
+    "sourceNote": "From the Wikipedia infobox, which gives no citation for it."
+  },
+  "barrelLength": {
+    "value": 108,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-heckler-koch-usp",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1385968266",
+    "sourceNote": "From the Wikipedia infobox, which gives no citation for it."
+  },
+  "width": {
+    "value": 32,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-heckler-koch-usp",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1385968266",
+    "sourceNote": "From the Wikipedia infobox, which gives no citation for it."
+  },
+  "height": {
+    "value": 135,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-heckler-koch-usp",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1385968266",
+    "sourceNote": "From the Wikipedia infobox, which gives no citation for it."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "40-sw",
+      "capacity": {
+        "value": 13,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-heckler-koch-usp",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1385968266",
+        "sourceNote": "The 13-round magazine the Wikipedia infobox gives for .40 S&W, uncited there."
+      },
+      "primary": true
+    },
+    {
+      "cartridgeRef": "9x19mm-parabellum",
+      "capacity": {
+        "value": 15,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-heckler-koch-usp",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1385968266",
+        "sourceNote": "The 15-round magazine the Wikipedia infobox gives for 9mm Parabellum, uncited there."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "45-acp",
+      "capacity": {
+        "value": 12,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-heckler-koch-usp",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1385968266",
+        "sourceNote": "The 12-round magazine the Wikipedia infobox gives for .45 ACP, uncited there."
+      },
+      "primary": false
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/heckler-koch-usp/hero.webp",
+      "alt": "A black semi-automatic pistol with a slide-mounted rear sight and a textured grip, lying on a wooden table beside a loose magazine and several cartridges.",
+      "caption": "A Heckler & Koch USP in .40 S&W.",
+      "width": 1600,
+      "height": 1067,
+      "credit": {
+        "author": "lifesizepotato from San Antonio, TX",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:H%26K_USP,_.40_S%26W_(25651476705).jpg",
+        "title": "File:H&K USP, .40 S&W (25651476705).jpg",
+        "licenseType": "cc0"
+      }
+    },
+    {
+      "src": "images/guns/heckler-koch-usp/firing-range.webp",
+      "alt": "A soldier in camouflage and a helmet stands at a covered firing point and aims a pistol down a range.",
+      "caption": "A US Army Reserve soldier fires a USP on a range near Tallinn, Estonia, in July 2024, during a reserve military competition.",
+      "width": 1200,
+      "height": 943,
+      "credit": {
+        "author": "U.S. Army photo by Spc. Christian Paredes",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Staff_Sgt_Conner_Williams_fires_a_Heckler_%26_Koch_USP_pistol_(8558654).jpg",
+        "title": "File:Staff Sgt Conner Williams fires a Heckler & Koch USP pistol (8558654).jpg",
+        "licenseType": "public-domain"
+      }
+    },
+    {
+      "src": "images/guns/heckler-koch-usp/usp45.webp",
+      "alt": "A grey-black pistol with a flat-topped slide and a textured grip, lying on a light surface among several brass cartridges.",
+      "caption": "A Heckler & Koch USP chambered in .45 ACP, a calibre variant introduced in 1995.",
+      "width": 1200,
+      "height": 750,
+      "credit": {
+        "author": "Bobbfwed",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:USP_Full_Size_45_caliber.jpg",
+        "title": "File:USP Full Size 45 caliber.jpg",
+        "licenseType": "public-domain"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-10",
+  "reviewStatus": "compiled",
+  "references": [
+    {
+      "key": "wp-heckler-koch-usp",
+      "type": "wikipedia",
+      "title": "Heckler & Koch USP",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1385968266",
+      "lang": "en",
+      "revision": "1385968266",
+      "accessed": "2026-12-10",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

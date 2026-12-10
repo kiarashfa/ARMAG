@@ -1,0 +1,195 @@
+{
+  "id": "m1903-springfield",
+  "name": "M1903 Springfield",
+  "kind": "model",
+  "wikidataId": "Q217153",
+  "makerRef": "springfield-armory",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    {
+      "name": "U.S. Rifle, Caliber .30, M1903",
+      "kind": "military",
+      "market": "US"
+    }
+  ],
+  "lineage": {
+    "derivedFrom": "mauser-98",
+    "successorOf": "krag-jorgensen"
+  },
+  "type": "rifle",
+  "action": "bolt",
+  "operatingSystem": "manual",
+  "designedIn": "united-states",
+  "producedIn": [
+    "united-states"
+  ],
+  "introduced": 1903,
+  "productionYears": {
+    "start": 1903,
+    "end": 1949
+  },
+  "fireModes": [
+    "single-shot"
+  ],
+  "feedSystem": [
+    "fixed-box",
+    "stripper"
+  ],
+  "roles": [
+    "service-rifle",
+    "sniper"
+  ],
+  "massEmpty": {
+    "value": 3.94,
+    "unit": "kg",
+    "status": "verified",
+    "source": "fm-23-10",
+    "sourceUrl": "https://ibiblio.org/hyperwar/USA/ref/FM/PDFs/FM23-10.pdf",
+    "sourceNote": "The 1940 Basic Field Manual gives 8.69 lb as the weight without bayonet. Converted here."
+  },
+  "length": {
+    "value": 1097.28,
+    "unit": "mm",
+    "status": "verified",
+    "source": "historynet-m1903",
+    "sourceUrl": "https://www.historynet.com/?p=13755772",
+    "sourceNote": "The HistoryNet specification box gives an overall length of 43.2 inches. Converted here."
+  },
+  "barrelLength": {
+    "value": 609.6,
+    "unit": "mm",
+    "status": "verified",
+    "source": "historynet-m1903",
+    "sourceUrl": "https://www.historynet.com/?p=13755772",
+    "sourceNote": "The HistoryNet specification box gives a 24-inch barrel. Converted here."
+  },
+  "sightGraduation": {
+    "value": 2606.04,
+    "unit": "m",
+    "status": "verified",
+    "source": "fm-23-10",
+    "sourceUrl": "https://ibiblio.org/hyperwar/USA/ref/FM/PDFs/FM23-10.pdf",
+    "sourceNote": "The rear sight leaf is graduated to 2,850 yards in the 1940 Basic Field Manual. Converted here."
+  },
+  "triggerPull": {
+    "value": 13.34,
+    "unit": "N",
+    "status": "verified",
+    "source": "fm-23-10",
+    "sourceUrl": "https://ibiblio.org/hyperwar/USA/ref/FM/PDFs/FM23-10.pdf",
+    "sourceNote": "The 1940 Basic Field Manual gives a minimum trigger pull of 3.0 pounds. Converted here."
+  },
+  "riflingTwist": {
+    "value": 254,
+    "unit": "mm",
+    "status": "verified",
+    "source": "fm-23-10",
+    "sourceUrl": "https://ibiblio.org/hyperwar/USA/ref/FM/PDFs/FM23-10.pdf",
+    "sourceNote": "The 1940 Basic Field Manual gives one turn in 10 inches. Converted here."
+  },
+  "riflingGrooves": 4,
+  "twistDirection": "right",
+  "chamberings": [
+    {
+      "cartridgeRef": "30-06-springfield",
+      "capacity": {
+        "value": 5,
+        "unit": "",
+        "status": "verified",
+        "source": "fm-23-10",
+        "sourceUrl": "https://ibiblio.org/hyperwar/USA/ref/FM/PDFs/FM23-10.pdf",
+        "sourceNote": "The 1940 Basic Field Manual gives a magazine capacity of five rounds, loaded from stripper clips."
+      },
+      "primary": true
+    },
+    {
+      "cartridgeRef": "30-03-springfield",
+      "capacity": {
+        "value": 5,
+        "unit": "",
+        "status": "estimated",
+        "source": "historynet-m1903",
+        "sourceUrl": "https://www.historynet.com/?p=13755772",
+        "sourceNote": "The five-round magazine is the one the manual and the HistoryNet page give for the rifle; the page does not say which cartridge it applies to, so this is recorded as an estimate for the .30-03 chambering."
+      },
+      "primary": false
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/m1903-springfield/hero.webp",
+      "alt": "A bolt-action rifle with a wooden stock and a long barrel, shown in two views on a pale background, with its sights and bolt visible.",
+      "caption": "An M1903 Springfield in the collection of the Swedish Army Museum, shown in two views.",
+      "width": 1600,
+      "height": 808,
+      "credit": {
+        "author": "Armémuseum (The Swedish Army Museum)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:M1903_Springfield_-_USA_-_30-06_-_Armémuseum.jpg",
+        "title": "File:M1903 Springfield - USA - 30-06 - Armémuseum.jpg",
+        "licenseType": "public-domain"
+      }
+    },
+    {
+      "src": "images/guns/m1903-springfield/receiver-detail.webp",
+      "alt": "A close-up of a wooden stock beside the bolt of a rifle, with a serial number stamped into the wood.",
+      "caption": "A close-up of a Springfield Armory M1903 showing its serial number, stamped into the wood of the stock.",
+      "width": 1200,
+      "height": 900,
+      "credit": {
+        "author": "The Smithsonian Institution",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Springfield_Model_1903_Bolt_Action_Rifle-NMAH-AHB2015q035912.jpg",
+        "title": "File:Springfield Model 1903 Bolt Action Rifle-NMAH-AHB2015q035912.jpg",
+        "licenseType": "public-domain"
+      }
+    },
+    {
+      "src": "images/guns/m1903-springfield/two-soldiers.webp",
+      "alt": "Two soldiers in field uniform stand in a camp beside tents, one holding a rifle with a rod bayonet fixed along its barrel, the other with his rifle at his side.",
+      "caption": "Two soldiers in a camp with a Model 1903 rifle fitted with a rod bayonet. The source notes that initial production of the Model 1903 used a rod bayonet.",
+      "width": 1023,
+      "height": 734,
+      "credit": {
+        "author": "Springfield Armory Museum",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:M1903_and_Soldier.jpg",
+        "title": "File:M1903 and Soldier.jpg",
+        "licenseType": "public-domain"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-10",
+  "reviewStatus": "compiled",
+  "references": [
+    {
+      "key": "wp-m1903-springfield",
+      "type": "wikipedia",
+      "title": "M1903 Springfield",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1390027804",
+      "lang": "en",
+      "revision": "1390027804",
+      "accessed": "2026-12-10",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "fm-23-10",
+      "type": "military-manual",
+      "title": "Basic Field Manual: U.S. Rifle, Caliber .30, M1903",
+      "publisher": "War Department (Government Printing Office)",
+      "url": "https://ibiblio.org/hyperwar/USA/ref/FM/PDFs/FM23-10.pdf",
+      "revision": "FM 23-10, 1940",
+      "accessed": "2026-12-10"
+    },
+    {
+      "key": "historynet-m1903",
+      "type": "periodical",
+      "title": "M1903 Springfield specifications (HistoryNet)",
+      "publisher": "HistoryNet",
+      "url": "https://www.historynet.com/?p=13755772",
+      "lang": "en",
+      "accessed": "2026-12-10"
+    }
+  ]
+}

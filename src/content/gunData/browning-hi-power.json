@@ -1,0 +1,145 @@
+{
+  "id": "browning-hi-power",
+  "name": "Browning Hi-Power",
+  "kind": "model",
+  "wikidataId": "Q248874",
+  "makerRef": "fn-herstal",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    {
+      "name": "High Power",
+      "kind": "commercial"
+    },
+    {
+      "name": "Grande Puissance",
+      "kind": "native",
+      "market": "BE"
+    }
+  ],
+  "lineage": {},
+  "type": "pistol",
+  "action": "self-loading",
+  "operatingSystem": "short-recoil",
+  "designedIn": "belgium",
+  "producedIn": ["belgium", "canada", "argentina", "united-states"],
+  "introduced": 1935,
+  "fireModes": ["semi"],
+  "feedSystem": ["detachable-box"],
+  "roles": ["duty-sidearm"],
+  "massEmpty": {
+    "value": 0.915,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-browning-hi-power",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1387990358",
+    "sourceNote": "From the Wikipedia infobox, which gives 32 oz without a citation. It does not say whether a magazine is included."
+  },
+  "length": {
+    "value": 199,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-browning-hi-power",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1387990358",
+    "sourceNote": "From the Wikipedia infobox, which gives 7.8 inches without a citation."
+  },
+  "height": {
+    "value": 127.5,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-browning-hi-power",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1387990358",
+    "sourceNote": "From the Wikipedia infobox, which gives 5.01 inches without a citation."
+  },
+  "barrelLength": {
+    "value": 118,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-browning-hi-power",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1387990358",
+    "sourceNote": "From the Wikipedia infobox, which gives 4.65 inches without a citation."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "9x19mm-parabellum",
+      "capacity": {
+        "value": 13,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-browning-hi-power",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1387990358",
+        "sourceNote": "The 13-round magazine that the article gives as the pistol's design capacity. The infobox lists other 9mm magazine sizes for later models."
+      },
+      "primary": true
+    },
+    {
+      "cartridgeRef": "40-sw",
+      "capacity": {
+        "value": 10,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-browning-hi-power",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1387990358",
+        "sourceNote": "The 10-round magazine the article gives for the .40 S&W Practical model."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "7-65x21mm-parabellum",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "No source in this entry gives a magazine capacity for the 7.65mm Parabellum version."
+      },
+      "primary": false
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/browning-hi-power/hero.webp",
+      "alt": "A black semi-automatic pistol with a checkered grip and a lanyard ring at the base of the grip, shown in right-side profile on a white ground.",
+      "caption": "A Browning Hi-Power manufactured by FN Herstal, chambered in 9mm.",
+      "width": 1600,
+      "height": 1117,
+      "credit": {
+        "author": "U.S. Bureau of Alcohol, Tobacco, Firearms and Explosives",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:FN_Hi_Power.jpg",
+        "title": "File:FN Hi Power.jpg",
+        "licenseType": "public-domain"
+      }
+    },
+    {
+      "src": "images/guns/browning-hi-power/fn-marking.webp",
+      "alt": "A black pistol in right-side profile on a white ground, with a stamped marking on the slide reading Fabrique Nationale d'Armes de Guerre, Herstal, Belgique.",
+      "caption": "A Hi-Power with the Fabrique Nationale d'Armes de Guerre, Herstal, Belgium marking stamped on its slide.",
+      "width": 1200,
+      "height": 799,
+      "credit": {
+        "author": "Rama",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Browning_High-Power_9mm_IMG_1526.jpg",
+        "title": "File:Browning High-Power 9mm IMG 1526.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/fr/deed.en"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-10",
+  "reviewStatus": "compiled",
+  "references": [
+    {
+      "key": "wp-browning-hi-power",
+      "type": "wikipedia",
+      "title": "Browning Hi-Power",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1387990358",
+      "lang": "en",
+      "revision": "1387990358",
+      "accessed": "2026-12-10",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

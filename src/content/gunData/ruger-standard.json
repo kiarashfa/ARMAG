@@ -1,0 +1,121 @@
+{
+  "id": "ruger-standard",
+  "name": "Ruger Standard",
+  "kind": "model",
+  "wikidataId": "Q7378548",
+  "makerRef": "sturm-ruger",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    {
+      "name": "Standard Model",
+      "kind": "commercial"
+    }
+  ],
+  "lineage": {},
+  "type": "pistol",
+  "action": "self-loading",
+  "operatingSystem": "blowback-simple",
+  "designedIn": "united-states",
+  "producedIn": [
+    "united-states"
+  ],
+  "introduced": 1949,
+  "fireModes": [
+    "semi"
+  ],
+  "feedSystem": [
+    "detachable-box"
+  ],
+  "roles": [
+    "target"
+  ],
+  "barrelLength": {
+    "value": 120.65,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-ruger-standard",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1380764012",
+    "sourceNote": "The 4.75-inch tapered barrel of the original Standard model, from the Wikipedia article's text, which gives no citation for it. Converted here."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "22-long-rifle",
+      "capacity": {
+        "value": 9,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-ruger-standard",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1380764012",
+        "sourceNote": "The nine-round magazine described in the Wikipedia article's text, which gives no citation for it. The infobox also gives a 10-round magazine."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [
+    {
+      "id": "mk-ii",
+      "name": "MK II",
+      "summary": "The Mark II, made from 1982 to 2005, with a slide stop that holds the slide open on the last round and a range of barrel lengths and target models. It replaced the original Standard and the MK I Target.",
+      "overrides": {}
+    },
+    {
+      "id": "mk-iii",
+      "name": "MK III",
+      "summary": "The Mark III, the next mechanical revision of the Mark series after the MK II, introduced in 2004.",
+      "overrides": {}
+    },
+    {
+      "id": "mk-iv",
+      "name": "MK IV",
+      "summary": "The Mark IV, the third mechanical Mark-series revision, introduced in 2016.",
+      "overrides": {}
+    }
+  ],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/ruger-standard/hero.webp",
+      "alt": "A blued pistol with a long tapered barrel and wooden grips, shown from its right side on a white ground.",
+      "caption": "A Ruger Standard pistol with factory wood grips.",
+      "width": 1600,
+      "height": 994,
+      "credit": {
+        "author": "Faceless Enemy",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ruger_Standard_Pistol_wood_grips.jpg",
+        "title": "File:Ruger Standard Pistol wood grips.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    },
+    {
+      "src": "images/guns/ruger-standard/design-patent.webp",
+      "alt": "Three line drawings of a pistol, showing its side profile, the underside of its grip and its rear, with the inventor's name at the foot of the sheet.",
+      "caption": "Drawings from a design patent by William B. Ruger for a pistol of his design, showing its side, grip and rear.",
+      "width": 817,
+      "height": 1200,
+      "credit": {
+        "author": "William B. Ruger",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ruger_Pistol_Design_Patent_Drawing.png",
+        "title": "File:Ruger Pistol Design Patent Drawing.png",
+        "licenseType": "public-domain"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-10",
+  "reviewStatus": "compiled",
+  "references": [
+    {
+      "key": "wp-ruger-standard",
+      "type": "wikipedia",
+      "title": "Ruger Standard",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1380764012",
+      "lang": "en",
+      "revision": "1380764012",
+      "accessed": "2026-12-10",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

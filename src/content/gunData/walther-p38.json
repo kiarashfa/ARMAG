@@ -1,0 +1,128 @@
+{
+  "id": "walther-p38",
+  "name": "Walther P38",
+  "kind": "model",
+  "wikidataId": "Q157586",
+  "makerRef": "carl-walther",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [],
+  "lineage": {},
+  "type": "pistol",
+  "action": "self-loading",
+  "operatingSystem": "short-recoil",
+  "designedIn": "germany",
+  "producedIn": [
+    "germany",
+    "france"
+  ],
+  "introduced": 1938,
+  "productionYears": {
+    "start": 1939,
+    "end": 1945
+  },
+  "fireModes": [
+    "semi"
+  ],
+  "feedSystem": [
+    "detachable-box"
+  ],
+  "roles": [
+    "duty-sidearm"
+  ],
+  "massEmpty": {
+    "value": 0.96,
+    "unit": "kg",
+    "status": "verified",
+    "source": "shootingtimes-p38",
+    "sourceUrl": "https://www.shootingtimes.com/editorial/handgun_reviews_the_walther_p-38_102510/99823",
+    "sourceNote": "A magazine review's specification table gives 34 oz empty, converted here and rounded. The Wikipedia infobox gives 960 g. The review does not say whether a magazine is included."
+  },
+  "length": {
+    "value": null,
+    "unit": "mm",
+    "status": "conflicting-sources",
+    "source": "shootingtimes-p38",
+    "sourceUrl": "https://www.shootingtimes.com/editorial/handgun_reviews_the_walther_p-38_102510/99823",
+    "sourceNote": "A magazine review gives an overall length of 8.4 inches. The Wikipedia infobox gives 216 mm (8.5 inches). The two do not agree, so neither is recorded."
+  },
+  "barrelLength": {
+    "value": null,
+    "unit": "mm",
+    "status": "conflicting-sources",
+    "source": "shootingtimes-p38",
+    "sourceUrl": "https://www.shootingtimes.com/editorial/handgun_reviews_the_walther_p-38_102510/99823",
+    "sourceNote": "A magazine review gives a 5-inch barrel. The Wikipedia infobox gives 125 mm (4.9 inches). The two do not agree, so neither is recorded."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "9x19mm-parabellum",
+      "capacity": {
+        "value": 8,
+        "unit": "",
+        "status": "verified",
+        "source": "shootingtimes-p38",
+        "sourceUrl": "https://www.shootingtimes.com/editorial/handgun_reviews_the_walther_p-38_102510/99823",
+        "sourceNote": "A magazine review's specification table gives a magazine capacity of 8 rounds."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/walther-p38/hero.webp",
+      "alt": "A black semi-automatic pistol with a chequered grip and a long slide, lying on a light ground beside a brown leather holster.",
+      "caption": "A Walther P38 pistol beside its leather holster, in a photograph from a collection.",
+      "width": 1500,
+      "height": 1152,
+      "credit": {
+        "author": "Armurerie-roussel",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Walther-p38.jpg",
+        "title": "File:Walther-p38.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    },
+    {
+      "src": "images/guns/walther-p38/cutaway.webp",
+      "alt": "A cutaway model of a pistol showing the internal parts of its slide, barrel, locking block and grip, with a sprung trigger mechanism.",
+      "caption": "A cutaway model of a Walther P38, showing the locking block and the internal parts.",
+      "width": 1200,
+      "height": 900,
+      "credit": {
+        "author": "M11rtinb",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Walther_P38_cutaway.jpg",
+        "title": "File:Walther P38 cutaway.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-10",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-walther-p38",
+      "type": "wikipedia",
+      "title": "Walther P38",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1388361121",
+      "lang": "en",
+      "revision": "1388361121",
+      "accessed": "2026-12-10",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "shootingtimes-p38",
+      "type": "periodical",
+      "title": "Handgun reviews: the Walther P-38",
+      "publisher": "Shooting Times",
+      "url": "https://www.shootingtimes.com/editorial/handgun_reviews_the_walther_p-38_102510/99823",
+      "accessed": "2026-12-10"
+    }
+  ]
+}

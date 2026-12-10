@@ -1,0 +1,120 @@
+{
+  "id": "beretta-92",
+  "name": "Beretta 92",
+  "kind": "model",
+  "wikidataId": "Q211333",
+  "makerRef": "beretta",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [],
+  "lineage": {},
+  "type": "pistol",
+  "action": "self-loading",
+  "operatingSystem": "short-recoil",
+  "designedIn": "italy",
+  "producedIn": [
+    "italy"
+  ],
+  "introduced": 1976,
+  "fireModes": [
+    "semi"
+  ],
+  "feedSystem": [
+    "detachable-box"
+  ],
+  "roles": [
+    "duty-sidearm"
+  ],
+  "massEmpty": {
+    "value": 0.95,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-beretta-92",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1378075960",
+    "sourceNote": "The base 92 at 950 g, from the Wikipedia infobox, which gives no citation for it. It does not say whether a magazine is included."
+  },
+  "length": {
+    "value": 217,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-beretta-92",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1378075960",
+    "sourceNote": "The base 92's overall length, from the Wikipedia infobox, which gives no citation for it."
+  },
+  "barrelLength": {
+    "value": 125,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-beretta-92",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1378075960",
+    "sourceNote": "The base 92's barrel length, from the Wikipedia infobox, which gives no citation for it."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "9x19mm-parabellum",
+      "capacity": {
+        "value": 15,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-beretta-92",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1378075960",
+        "sourceNote": "The factory-standard 15-round magazine that the Wikipedia article describes for the 92 series."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [
+    {
+      "id": "92fs",
+      "name": "92FS",
+      "summary": "The 92 with an enlarged hammer pin that keeps the slide from leaving the frame if the slide cracks. It keeps the same action and 9mm chambering.",
+      "overrides": {}
+    }
+  ],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/beretta-92/hero.webp",
+      "alt": "A black semi-automatic pistol with a checkered grip and a flat-topped slide, shown in side view on a white ground.",
+      "caption": "A Beretta 92FS in 9mm.",
+      "width": 1600,
+      "height": 1132,
+      "credit": {
+        "author": "U.S. Bureau of Alcohol, Tobacco, Firearms and Explosives",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Beretta_92FS_hand_gun.jpg",
+        "title": "File:Beretta 92FS hand gun.jpg",
+        "licenseType": "public-domain"
+      }
+    },
+    {
+      "src": "images/guns/beretta-92/magazines.webp",
+      "alt": "A black pistol with wooden grips lies on a tray among several spare magazines, a row of 9mm cartridges and a holster with a Beretta Team patch.",
+      "caption": "A Beretta 92FS with a set of spare magazines, 9mm cartridges and a holster, arranged on a wooden tray.",
+      "width": 665,
+      "height": 549,
+      "credit": {
+        "author": "clifford",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Beretta_92FS.jpg",
+        "title": "File:Beretta 92FS.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-10",
+  "reviewStatus": "compiled",
+  "references": [
+    {
+      "key": "wp-beretta-92",
+      "type": "wikipedia",
+      "title": "Beretta 92",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1378075960",
+      "lang": "en",
+      "revision": "1378075960",
+      "accessed": "2026-12-10",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

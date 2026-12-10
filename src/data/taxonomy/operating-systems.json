@@ -15,6 +15,11 @@
       "description": "A piston travels less than the full bolt stroke and separates from the carrier."
     },
     {
+      "id": "gas-operated",
+      "label": "Gas-operated, unspecified",
+      "description": "Propellant gas cycles the action, but the sources do not say whether the piston is short-stroke or long-stroke, or whether the gas acts on the bolt carrier directly."
+    },
+    {
       "id": "gas-long-stroke",
       "label": "Gas, long-stroke piston",
       "description": "A piston fixed to the carrier travels the full stroke with it."
@@ -43,6 +48,11 @@
       "id": "blowback-simple",
       "label": "Blowback, simple",
       "description": "Breech held only by bolt mass and spring."
+    },
+    {
+      "id": "blowback-delayed",
+      "label": "Blowback, delayed",
+      "description": "Bolt opening is retarded, but the published descriptions of the arm do not name the mechanism more precisely."
     },
     {
       "id": "blowback-delayed-roller",

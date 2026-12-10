@@ -1,0 +1,42 @@
+{
+  "id": "knights-armament-company",
+  "name": "Knight's Armament Company",
+  "wikidataId": "Q238620",
+  "country": "united-states",
+  "dissolved": null,
+  "lastVerified": "2026-12-10",
+  "reviewStatus": "compiled",
+  "references": [
+    {
+      "key": "wp-knight-s-armament-company",
+      "type": "wikipedia",
+      "title": "Knight's Armament Company",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1390422162",
+      "lang": "en",
+      "revision": "1390422162",
+      "license": "CC BY-SA 4.0",
+      "accessed": "2026-12-10"
+    },
+    {
+      "key": "kac-m110-export-sheet",
+      "type": "manufacturer-spec",
+      "title": "M110 SASS (Export Version) specification sheet",
+      "publisher": "Knight's Armament Company",
+      "url": "https://www.knightarmco.com/wp-content/uploads/2018/02/m110_exportversion.pdf",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "logo": {
+    "src": "images/makers/knights-armament-company/logo.webp",
+    "alt": "The Knight's Armament mark: a black shield with crossed swords, an axe and a fleur-de-lis, with KNIGHT'S above ARMAMENT in black letters.",
+    "caption": "The Knight's Armament Company wordmark, as uploaded to the company's Wikipedia article.",
+    "width": 410,
+    "height": 177,
+    "credit": {
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1390422162",
+      "licenseType": "trademark-nominative-use",
+      "licenseNote": "The mark itself is its owner's trademark, reproduced here to identify the manufacturer whose entry it appears on, which is nominative use. Taken from the Wikipedia article about the company."
+    }
+  }
+}
