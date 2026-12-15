@@ -1,0 +1,129 @@
+{
+  "id": "benelli-m3",
+  "name": "Benelli M3",
+  "kind": "model",
+  "wikidataId": "Q817122",
+  "makerRef": "benelli-armi",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [],
+  "lineage": {},
+  "type": "shotgun",
+  "action": "self-loading",
+  "operatingSystem": "recoil-operated",
+  "designedIn": "italy",
+  "producedIn": [
+    "italy"
+  ],
+  "introduced": 1989,
+  "productionYears": {
+    "start": 1989,
+    "end": null
+  },
+  "fireModes": [
+    "single-shot",
+    "semi"
+  ],
+  "feedSystem": [
+    "tube"
+  ],
+  "roles": [
+    "personal-defence",
+    "law-enforcement"
+  ],
+  "massEmpty": {
+    "value": 3.3,
+    "unit": "kg",
+    "status": "verified",
+    "source": "weaponsystems-m3",
+    "sourceUrl": "https://old.weaponsystems.net/weaponsystem/AA03%20-%20M3%20Super%2090.html",
+    "sourceNote": "The reference sheet gives 3.3 kg empty for the M3 Super 90 model."
+  },
+  "length": {
+    "value": 1041,
+    "unit": "mm",
+    "status": "verified",
+    "source": "weaponsystems-m3",
+    "sourceUrl": "https://old.weaponsystems.net/weaponsystem/AA03%20-%20M3%20Super%2090.html",
+    "sourceNote": "The reference sheet gives an overall length of 1041 mm for the M3 Super 90 model."
+  },
+  "barrelLength": {
+    "value": 502,
+    "unit": "mm",
+    "status": "verified",
+    "source": "weaponsystems-m3",
+    "sourceUrl": "https://old.weaponsystems.net/weaponsystem/AA03%20-%20M3%20Super%2090.html",
+    "sourceNote": "The reference sheet gives a 502 mm barrel for the M3 Super 90 model."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "12-gauge",
+      "capacity": {
+        "value": 7,
+        "unit": "",
+        "status": "verified",
+        "source": "weaponsystems-m3",
+        "sourceUrl": "https://old.weaponsystems.net/weaponsystem/AA03%20-%20M3%20Super%2090.html",
+        "sourceNote": "The reference sheet gives a 7-round tubular magazine for the M3 Super 90 model. The round in the chamber is not counted."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/benelli-m3/hero.webp",
+      "alt": "A black Benelli M3 shotgun in side view on a white ground, with a synthetic stock and pistol grip, a sight on the receiver and a short barrel with a sight at its muzzle.",
+      "caption": "A Benelli M3 shotgun photographed on a plain ground, from the Wikimedia Commons file of the same name.",
+      "width": 1600,
+      "height": 767,
+      "credit": {
+        "author": "Blocatul",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Benelli_M3.png",
+        "title": "File:Benelli M3.png",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "src": "images/guns/benelli-m3/estonia-training.webp",
+      "alt": "A soldier in camouflage uniform and a body armour carrier fires a dark shotgun from the shoulder on an open field, with pine trees behind him and a sling hanging from the gun.",
+      "caption": "A US Army soldier fires a Benelli M3 during counter-drone training with the Estonian Land Forces in Estonia, in August 2025.",
+      "width": 1200,
+      "height": 870,
+      "credit": {
+        "author": "Pfc. Gabriel Martinez",
+        "sourceUrl": "https://www.dvidshub.net/image/9277833/us-soldier-tries-out-estonian-shot-gun-dual-training",
+        "title": "U.S. Soldier tries out Estonian shot gun at dual training",
+        "licenseType": "public-domain",
+        "licenseNote": "Work of the United States Government, uncopyrighted under 17 U.S.C. §105: photographed for the Army (100th Mobile Public Affairs Detachment), VIRIN 250823-Z-NV643-1005. DVIDS states no separate licence per asset."
+      }
+    }
+  ],
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-benelli-m3",
+      "type": "wikipedia",
+      "title": "Benelli M3",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1382343897",
+      "lang": "en",
+      "revision": "1382343897",
+      "accessed": "2026-12-15",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "weaponsystems-m3",
+      "type": "web",
+      "title": "M3 Super 90",
+      "publisher": "Weaponsystems.net",
+      "url": "https://old.weaponsystems.net/weaponsystem/AA03%20-%20M3%20Super%2090.html",
+      "lang": "en",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

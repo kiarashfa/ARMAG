@@ -1,0 +1,126 @@
+{
+  "id": "saiga-12",
+  "name": "Saiga-12",
+  "kind": "model",
+  "wikidataId": "Q1278439",
+  "makerRef": "izhmash",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [],
+  "lineage": {},
+  "type": "shotgun",
+  "action": "self-loading",
+  "operatingSystem": "gas-long-stroke",
+  "designedIn": "russia",
+  "producedIn": [
+    "russia"
+  ],
+  "introduced": 1997,
+  "fireModes": [
+    "semi"
+  ],
+  "feedSystem": [
+    "detachable-box"
+  ],
+  "roles": [
+    "law-enforcement"
+  ],
+  "length": {
+    "value": 1145,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-saiga-12",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1390525702",
+    "sourceNote": "From the Wikipedia infobox, for the standard version with a 580 mm barrel and a fixed stock. The infobox gives shorter lengths for the folding-stock versions."
+  },
+  "barrelLength": {
+    "value": 580,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-saiga-12",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1390525702",
+    "sourceNote": "From the Wikipedia infobox, which gives 580 mm as the part length of the standard version. The shorter 430 mm version is a different configuration."
+  },
+  "cyclicRate": {
+    "value": 200,
+    "unit": "rpm",
+    "status": "estimated",
+    "source": "wp-saiga-12",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1390525702",
+    "sourceNote": "From the Wikipedia infobox, for semi-automatic fire. The infobox gives the figure without a citation, and a figure for another firing mode is not recorded."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "12-gauge",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "The sources give 2, 5, 8 and 10 round box magazines and drum magazines, and say that factory magazines from Russia exist only in 5, 7 and 8 round box form. No single capacity is given for the standard model."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/saiga-12/hero.webp",
+      "alt": "A black Saiga-12 shotgun with a rail-mounted red-dot sight, a vertical foregrip and a long folding stock, standing on gravel with its box magazine in the well.",
+      "caption": "A Saiga-12 by Izhmash with a red-dot sight on a rail above the receiver, photographed outdoors.",
+      "width": 900,
+      "height": 599,
+      "credit": {
+        "author": "SpetsnazAlpha",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Saiga_12_shotgun.jpg",
+        "title": "File:Saiga 12 shotgun.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "src": "images/guns/saiga-12/magazines.webp",
+      "alt": "A black Saiga-style shotgun with a long sling lying on a carpet, with a black box magazine in the rifle and two green pouches holding spare magazines in front of it.",
+      "caption": "A Saiga-12K with spare box magazines in green pouches. This is the short-barrelled K version, not the standard 580 mm model.",
+      "width": 1200,
+      "height": 719,
+      "credit": {
+        "author": "Hrd10",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Saiga_12K.JPG",
+        "title": "File:Saiga 12K.JPG",
+        "licenseType": "cc0"
+      }
+    },
+    {
+      "src": "images/guns/saiga-12/dust-cover.webp",
+      "alt": "A close view of a Saiga-12 receiver with its dust cover removed, showing the bolt carrier, the gas tube and a metal flap that seals the action.",
+      "caption": "A Saiga-12 with the dust cover removed, showing the bolt carrier and the metal flap that closes the action when the bolt is forward.",
+      "width": 470,
+      "height": 259,
+      "credit": {
+        "author": "Beerslurpy at English Wikipedia",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Saiga_dust_cover_flap.jpg",
+        "title": "File:Saiga dust cover flap.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "compiled",
+  "references": [
+    {
+      "key": "wp-saiga-12",
+      "type": "wikipedia",
+      "title": "Saiga-12",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1390525702",
+      "lang": "en",
+      "revision": "1390525702",
+      "accessed": "2026-12-15",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

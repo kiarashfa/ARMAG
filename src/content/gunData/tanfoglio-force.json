@@ -1,0 +1,184 @@
+{
+  "id": "tanfoglio-force",
+  "name": "Tanfoglio Force",
+  "kind": "model",
+  "makerRef": "tanfoglio",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [],
+  "lineage": {},
+  "type": "pistol",
+  "action": "self-loading",
+  "operatingSystem": "short-recoil",
+  "designedIn": "italy",
+  "producedIn": [
+    "italy"
+  ],
+  "introduced": 1997,
+  "productionYears": {
+    "start": 1997,
+    "end": null
+  },
+  "fireModes": [
+    "semi"
+  ],
+  "feedSystem": [
+    "detachable-box"
+  ],
+  "roles": [
+    "personal-defence"
+  ],
+  "massEmpty": {
+    "value": 0.865,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "mf-tanfoglio-force",
+    "sourceUrl": "https://modernfirearms.net/?p=6925",
+    "sourceNote": "Modern Firearms gives 850 to 880 g unloaded, depending on calibre, without naming a model. The midpoint of that range is recorded here as an estimate. The Wikipedia infobox gives 850 g for the Force, with no citation for that figure."
+  },
+  "length": {
+    "value": 210,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-tanfoglio-force",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1346748469",
+    "sourceNote": "The Wikipedia infobox gives 210 mm for the Force, with no citation for that figure. Modern Firearms gives 205 mm for the Force and Force 99 without naming a model."
+  },
+  "barrelLength": {
+    "value": 113,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-tanfoglio-force",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1346748469",
+    "sourceNote": "The Wikipedia infobox gives 113 mm for the Force, with no citation for that figure. Modern Firearms gives 115 mm for the Force and Force 99 without naming a model."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "9x19mm-parabellum",
+      "capacity": {
+        "value": 16,
+        "unit": "",
+        "status": "verified",
+        "source": "mf-tanfoglio-force",
+        "sourceUrl": "https://modernfirearms.net/?p=6925",
+        "sourceNote": "Modern Firearms gives 16 rounds for the 9mm chambering of the Force models."
+      },
+      "primary": true
+    },
+    {
+      "cartridgeRef": "9x21mm",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "The sources name this chambering but give no capacity specific to it."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "38-super",
+      "capacity": {
+        "value": 17,
+        "unit": "",
+        "status": "verified",
+        "source": "mf-tanfoglio-force",
+        "sourceUrl": "https://modernfirearms.net/?p=6925",
+        "sourceNote": "Modern Firearms gives 17 rounds for the .38 Super chambering of the Force models."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "40-sw",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "conflicting-sources",
+        "source": "mf-tanfoglio-force",
+        "sourceUrl": "https://modernfirearms.net/?p=6925",
+        "sourceNote": "Modern Firearms gives 12 rounds for the .40 S&W chambering, and Wikipedia gives 14 rounds for the Force in that chambering. The two are not reconciled here."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "10mm-auto",
+      "capacity": {
+        "value": 11,
+        "unit": "",
+        "status": "verified",
+        "source": "mf-tanfoglio-force",
+        "sourceUrl": "https://modernfirearms.net/?p=6925",
+        "sourceNote": "Modern Firearms gives 11 rounds for the 10mm Auto chambering of the Force models."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "45-acp",
+      "capacity": {
+        "value": 10,
+        "unit": "",
+        "status": "verified",
+        "source": "mf-tanfoglio-force",
+        "sourceUrl": "https://modernfirearms.net/?p=6925",
+        "sourceNote": "Modern Firearms gives 10 rounds for the .45 ACP chambering of the Force models."
+      },
+      "primary": false
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/tanfoglio-force/hero.webp",
+      "alt": "A black polymer-framed pistol in side view on a white ground, with a rear sight and a textured grip.",
+      "caption": "A Tanfoglio Force pistol in side view on a white ground.",
+      "width": 617,
+      "height": 438,
+      "credit": {
+        "author": "Francis Flinch",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:TANFOGLIO_FORCE.jpg",
+        "title": "File:TANFOGLIO FORCE.jpg",
+        "licenseType": "cc-by",
+        "licenseVersion": "3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+      }
+    },
+    {
+      "src": "images/guns/tanfoglio-force/malaysia-police.webp",
+      "alt": "A grey polymer-framed pistol lying in an orange case beside two spare magazines and a cleaning brush and rod, in a foam-lined tray.",
+      "caption": "A Tanfoglio Force pistol in its case with spare magazines, in a photograph that the Commons file identifies as belonging to the Royal Malaysia Police.",
+      "width": 1200,
+      "height": 734,
+      "credit": {
+        "author": "Kistara",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tanfoglio_Force_of_Royal_Malaysia_Police.jpg",
+        "title": "File:Tanfoglio Force of Royal Malaysia Police.jpg",
+        "licenseType": "cc0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-tanfoglio-force",
+      "type": "wikipedia",
+      "title": "Tanfoglio Force",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1346748469",
+      "lang": "en",
+      "revision": "1346748469",
+      "accessed": "2026-12-15",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "mf-tanfoglio-force",
+      "type": "web",
+      "title": "Tanfoglio Force",
+      "publisher": "Modern Firearms",
+      "url": "https://modernfirearms.net/?p=6925",
+      "lang": "en",
+      "accessed": "2026-12-15"
+    }
+  ],
+  "wikidataId": "Q2076370"
+}

@@ -1,0 +1,128 @@
+{
+  "id": "9-5x57mm-mannlicher-schonauer",
+  "name": "9.5×57mm Mannlicher–Schönauer",
+  "wikidataId": "Q4645543",
+  "aliases": [
+    {
+      "name": "9.5×56mm MS",
+      "kind": "metric"
+    },
+    {
+      "name": ".375 Rimless Nitro Express",
+      "kind": "commercial"
+    }
+  ],
+  "introduced": 1910,
+  "standard": "cip",
+  "caseType": "rimless",
+  "caseShape": "bottleneck",
+  "caseLength": {
+    "value": 57,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-9-5-x-57-m-sch",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page72.pdf",
+    "sourceNote": "C.I.P. L3, maximum case length."
+  },
+  "overallLength": {
+    "value": 75,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-9-5-x-57-m-sch",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page72.pdf",
+    "sourceNote": "C.I.P. L6, maximum cartridge overall length."
+  },
+  "bulletDiameter": {
+    "value": 9.55,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-9-5-x-57-m-sch",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page72.pdf",
+    "sourceNote": "C.I.P. G1, maximum bullet diameter."
+  },
+  "neckDiameter": {
+    "value": 10.18,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-9-5-x-57-m-sch",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page72.pdf",
+    "sourceNote": "C.I.P. H2, neck diameter."
+  },
+  "rimDiameter": {
+    "value": 11.9,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-9-5-x-57-m-sch",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page72.pdf",
+    "sourceNote": "C.I.P. R1, rim diameter."
+  },
+  "baseDiameter": {
+    "value": 11.9,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-9-5-x-57-m-sch",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page72.pdf",
+    "sourceNote": "C.I.P. P1, base diameter."
+  },
+  "maxPressure": {
+    "value": 305,
+    "unit": "MPa",
+    "status": "verified",
+    "source": "cip-9-5-x-57-m-sch",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page72.pdf",
+    "sourceNote": "C.I.P. Pmax 3050 bar; 1 bar = 0.1 MPa exactly."
+  },
+  "pressureStandard": "cip",
+  "loads": [
+    {
+      "id": "270gr-round-nose",
+      "name": "270 gr round nose",
+      "bulletMass": {
+        "value": 17.5,
+        "unit": "g",
+        "status": "estimated",
+        "sourceNote": "270 gr, converted from the grain weight in the Wikipedia article. The article gives velocities of 2,150 ft/s from the carbine and 2,250 ft/s from the rifle without a barrel length for either, so no velocity is recorded."
+      },
+      "bulletType": "Round nose"
+    }
+  ],
+  "images": [
+    {
+      "src": "images/cartridges/9-5x57mm-mannlicher-schonauer/hero.webp",
+      "alt": "A hand-drawn engineering drawing on white paper titled Eley 9.5 mm Mann. Schön. Cartridge, showing a bottlenecked rimless case in profile with its dimensions in inches, the solid and soft-nosed bullet profiles, and a 270 grain bullet weight.",
+      "caption": "A 1919 Eley Brothers working drawing of the 9.5×57mm cartridge, with dimensions in inches and the bullet weight noted as 270 grains.",
+      "width": 790,
+      "height": 1023,
+      "credit": {
+        "author": "Eley Brothers machinists drawing 1919",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:9.5×57mm_Mannlicher–Schönauer_Cartridge_Drawing_(Eley_-_1919).jpg",
+        "title": "File:9.5×57mm Mannlicher–Schönauer Cartridge Drawing (Eley - 1919).jpg",
+        "licenseType": "public-domain"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "compiled",
+  "references": [
+    {
+      "key": "wp-9-5-57mm-mannlicher-schonauer",
+      "type": "wikipedia",
+      "title": "9.5×57mm Mannlicher–Schönauer",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1332022119",
+      "lang": "en",
+      "revision": "1332022119",
+      "accessed": "2026-12-15",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "cip-9-5-x-57-m-sch",
+      "type": "standards-body",
+      "title": "C.I.P. TDCC datasheet: 9,5 x 57 M.-Sch.",
+      "publisher": "Commission Internationale Permanente pour l’Épreuve des Armes à Feu Portatives",
+      "url": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page72.pdf",
+      "revision": "2002-05-15",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

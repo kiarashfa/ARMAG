@@ -1,0 +1,78 @@
+{
+  "id": "9mm-winchester-magnum",
+  "name": "9mm Winchester Magnum",
+  "wikidataId": "Q4646477",
+  "aliases": [
+    {
+      "name": "9×29mm",
+      "kind": "metric"
+    }
+  ],
+  "standard": "none",
+  "caseType": "rimless",
+  "caseShape": "straight",
+  "caseLength": {
+    "value": 29.46,
+    "unit": "mm",
+    "status": "estimated",
+    "sourceNote": "Converted from 1.160 in, via the Wikipedia infobox. No C.I.P. or SAAMI dimensional drawing has been located for this cartridge."
+  },
+  "overallLength": {
+    "value": 40.01,
+    "unit": "mm",
+    "status": "estimated",
+    "sourceNote": "Converted from 1.575 in, via the Wikipedia infobox."
+  },
+  "bulletDiameter": {
+    "value": 9.02,
+    "unit": "mm",
+    "status": "estimated",
+    "sourceNote": "Converted from .355 in, via the Wikipedia infobox."
+  },
+  "neckDiameter": {
+    "value": 9.63,
+    "unit": "mm",
+    "status": "estimated",
+    "sourceNote": "Converted from .379 in, via the Wikipedia infobox."
+  },
+  "rimDiameter": {
+    "value": 10.01,
+    "unit": "mm",
+    "status": "estimated",
+    "sourceNote": "Converted from .394 in, via the Wikipedia infobox."
+  },
+  "baseDiameter": {
+    "value": 9.93,
+    "unit": "mm",
+    "status": "estimated",
+    "sourceNote": "Converted from .391 in, via the Wikipedia infobox."
+  },
+  "loads": [
+    {
+      "id": "115gr",
+      "name": "115 gr",
+      "bulletMass": {
+        "value": 7.45,
+        "unit": "g",
+        "status": "estimated",
+        "sourceNote": "115 gr, converted from the grain weight in the Wikipedia infobox. The infobox gives a velocity but no test barrel, so no velocity is recorded."
+      }
+    }
+  ],
+  "images": [],
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "compiled",
+  "references": [
+    {
+      "key": "wp-9mm-winchester-magnum",
+      "type": "wikipedia",
+      "title": "9mm Winchester Magnum",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1205560406",
+      "lang": "en",
+      "revision": "1205560406",
+      "license": "CC BY-SA 4.0",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

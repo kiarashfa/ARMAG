@@ -1,0 +1,176 @@
+{
+  "id": "snider-enfield",
+  "name": "Snider–Enfield",
+  "kind": "model",
+  "wikidataId": "Q1475246",
+  "makerRef": "rsaf-enfield",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    {
+      "name": "Snider",
+      "kind": "nickname",
+      "note": "The name the article gives for the rifle when used alone."
+    }
+  ],
+  "lineage": {},
+  "type": "rifle",
+  "action": "hinged-block",
+  "operatingSystem": "manual",
+  "designedIn": "united-kingdom",
+  "producedIn": [
+    "united-kingdom"
+  ],
+  "introduced": 1866,
+  "fireModes": [
+    "single-shot"
+  ],
+  "feedSystem": [],
+  "roles": [
+    "service-rifle"
+  ],
+  "massEmpty": {
+    "value": 3.88,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-snider-enfield",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1390546471",
+    "sourceNote": "From the Wikipedia infobox, which gives 8 lb 9 oz unloaded, converted here. The figure is for the rifle as the infobox describes it, not for a named variant."
+  },
+  "effectiveRange": {
+    "value": 548.64,
+    "unit": "m",
+    "status": "estimated",
+    "source": "wp-snider-enfield",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1390546471",
+    "sourceNote": "From the Wikipedia infobox, which gives an effective range of 600 yards, converted here."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "577-snider",
+      "capacity": {
+        "value": 1,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-snider-enfield",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1390546471",
+        "sourceNote": "Derived from the article's description of the rifle as a breech-loader with a single round loaded at a time."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [
+    {
+      "id": "long-rifle",
+      "name": "Long Rifle",
+      "summary": "The rifled musket issued to line infantry, with three barrel bands and three-groove rifling.",
+      "overrides": {
+        "barrelLength": {
+          "value": 927.1,
+          "unit": "mm",
+          "status": "estimated",
+          "source": "wp-snider-enfield",
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1390546471",
+          "sourceNote": "Converted from the 36½-inch barrel the article gives for the Long Rifle."
+        }
+      },
+      "configurations": []
+    },
+    {
+      "id": "short-rifle",
+      "name": "Short Rifle",
+      "summary": "Issued to sergeants of line infantry and rifle units, with two barrel bands and five-groove rifling.",
+      "overrides": {
+        "barrelLength": {
+          "value": 774.7,
+          "unit": "mm",
+          "status": "estimated",
+          "source": "wp-snider-enfield",
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1390546471",
+          "sourceNote": "Converted from the 30½-inch barrel the article gives for the Short Rifle."
+        }
+      },
+      "configurations": []
+    },
+    {
+      "id": "cavalry-carbine",
+      "name": "Cavalry Carbine",
+      "summary": "A half-stocked carbine with one barrel band and the same rifling as the Short Rifle.",
+      "overrides": {
+        "barrelLength": {
+          "value": 495.3,
+          "unit": "mm",
+          "status": "estimated",
+          "source": "wp-snider-enfield",
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1390546471",
+          "sourceNote": "Converted from the 19½-inch barrel the article gives for the Cavalry Carbine."
+        }
+      },
+      "configurations": []
+    },
+    {
+      "id": "artillery-carbine",
+      "name": "Artillery Carbine",
+      "summary": "A full-stocked carbine with two barrel bands and the same rifling as the Short Rifle.",
+      "overrides": {
+        "barrelLength": {
+          "value": 539.75,
+          "unit": "mm",
+          "status": "estimated",
+          "source": "wp-snider-enfield",
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1390546471",
+          "sourceNote": "Converted from the 21¼-inch barrel the article gives for the Artillery Carbine."
+        }
+      },
+      "configurations": []
+    }
+  ],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/snider-enfield/hero.webp",
+      "alt": "A Snider–Enfield carbine with a dark barrel, a wooden stock and a brass trigger guard, standing in a glass museum case with printed labels around it.",
+      "caption": "A Snider–Enfield cavalry carbine in a museum case in Maldon, Essex. The label beside it describes it as an Enfield Snider cavalry carbine in .577 calibre.",
+      "width": 1600,
+      "height": 1200,
+      "credit": {
+        "author": "Tedster007",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Frederick_Corbett's_Snider–Enfield_rifle_in_the_Combined_Military_Services_Museum_in_Maldon,_Essex.jpg",
+        "title": "File:Frederick Corbett's Snider–Enfield rifle in the Combined Military Services Museum in Maldon, Essex.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "src": "images/guns/snider-enfield/breech.webp",
+      "alt": "A close side view of a dark metal breech block and hammer on a wooden rifle stock, with the trigger guard below and a barrel to the right, against a grey ground.",
+      "caption": "The breech block, hammer and trigger guard of a Snider–Enfield, seen from the right side.",
+      "width": 1021,
+      "height": 606,
+      "credit": {
+        "author": "Uploadalt",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Snider_breech_loading_mechanism.jpg",
+        "title": "File:Snider breech loading mechanism.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-snider-enfield",
+      "type": "wikipedia",
+      "title": "Snider–Enfield",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1390546471",
+      "lang": "en",
+      "revision": "1390546471",
+      "accessed": "2026-12-15",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "id": "440-cor-bon",
+  "name": ".440 Cor-Bon",
+  "wikidataId": "Q4545346",
+  "aliases": [],
+  "introduced": 1998,
+  "standard": "none",
+  "caseType": "rebated-rim",
+  "caseShape": "bottleneck",
+  "caseLength": {
+    "value": 32.51,
+    "unit": "mm",
+    "status": "estimated",
+    "sourceNote": "Converted from 1.280 in, via the Wikipedia infobox. No C.I.P. or SAAMI dimensional drawing has been located for this cartridge."
+  },
+  "overallLength": {
+    "value": 40.39,
+    "unit": "mm",
+    "status": "estimated",
+    "sourceNote": "Converted from 1.590 in, via the Wikipedia infobox. No C.I.P. or SAAMI dimensional drawing has been located for this cartridge."
+  },
+  "bulletDiameter": {
+    "value": 10.91,
+    "unit": "mm",
+    "status": "estimated",
+    "sourceNote": "Converted from .429 in, via the Wikipedia infobox."
+  },
+  "neckDiameter": {
+    "value": 11.71,
+    "unit": "mm",
+    "status": "estimated",
+    "sourceNote": "Converted from .461 in, via the Wikipedia infobox."
+  },
+  "rimDiameter": {
+    "value": 12.95,
+    "unit": "mm",
+    "status": "estimated",
+    "sourceNote": "Converted from .510 in, via the Wikipedia infobox."
+  },
+  "baseDiameter": {
+    "value": 13.67,
+    "unit": "mm",
+    "status": "estimated",
+    "sourceNote": "Converted from .538 in, via the Wikipedia infobox."
+  },
+  "maxPressure": {
+    "value": 248.21,
+    "unit": "MPa",
+    "status": "estimated",
+    "sourceNote": "Converted from a published 36,000 psi SAAMI maximum, via the Wikipedia infobox."
+  },
+  "pressureStandard": "saami",
+  "loads": [
+    {
+      "id": "240gr-jhp",
+      "name": "240 gr JHP",
+      "bulletMass": {
+        "value": 15.55,
+        "unit": "g",
+        "status": "estimated",
+        "sourceNote": "240 gr, converted from the grain weight in the Wikipedia infobox. The infobox gives no test barrel for this load, so no velocity is recorded."
+      },
+      "bulletType": "JHP"
+    },
+    {
+      "id": "260gr-bchp",
+      "name": "260 gr BCHP",
+      "bulletMass": {
+        "value": 16.85,
+        "unit": "g",
+        "status": "estimated",
+        "sourceNote": "260 gr, converted from the grain weight in the Wikipedia infobox. The infobox gives no test barrel for this load, so no velocity is recorded."
+      },
+      "bulletType": "BCHP"
+    },
+    {
+      "id": "305gr-rnpn",
+      "name": "305 gr RNPN",
+      "bulletMass": {
+        "value": 19.76,
+        "unit": "g",
+        "status": "estimated",
+        "sourceNote": "305 gr, converted from the grain weight in the Wikipedia infobox. The infobox gives no test barrel for this load, so no velocity is recorded."
+      },
+      "bulletType": "RNPN"
+    }
+  ],
+  "images": [
+    {
+      "src": "images/cartridges/440-cor-bon/hero.webp",
+      "alt": "Three cartridges standing on a white ground: on the left a straight-sided .50 Action Express round, in the centre a .440 Cor-Bon with a shouldered bottleneck case and a shorter bullet, and on the right a straight-sided .44 Magnum round. All three have copper-jacketed bullets with grey tips.",
+      "caption": "The .440 Cor-Bon (centre) beside the .50 Action Express it was necked down from and the .44 Magnum whose bullet diameter it takes.",
+      "width": 1600,
+      "height": 1200,
+      "credit": {
+        "author": "Drake00",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:50_AE,_440_Corbon,_44_Magnum.JPG",
+        "title": "File:50 AE, 440 Corbon, 44 Magnum.JPG",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "compiled",
+  "references": [
+    {
+      "key": "wp-440-cor-bon",
+      "type": "wikipedia",
+      "title": ".440 Cor-Bon",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1361161398",
+      "lang": "en",
+      "revision": "1361161398",
+      "license": "CC BY-SA 4.0",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

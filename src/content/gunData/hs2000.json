@@ -1,0 +1,120 @@
+{
+  "id": "hs2000",
+  "name": "HS2000",
+  "kind": "model",
+  "wikidataId": "Q2275584",
+  "makerRef": "hs-produkt",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [],
+  "lineage": {},
+  "type": "pistol",
+  "action": "self-loading",
+  "operatingSystem": "short-recoil",
+  "designedIn": "croatia",
+  "producedIn": [
+    "croatia"
+  ],
+  "introduced": 1999,
+  "fireModes": [
+    "semi"
+  ],
+  "feedSystem": [
+    "detachable-box"
+  ],
+  "roles": [
+    "duty-sidearm",
+    "law-enforcement"
+  ],
+  "chamberings": [
+    {
+      "cartridgeRef": "9x19mm-parabellum",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "The sources give magazine capacities for the XDM models, 19 rounds plus one in the chamber for 9mm, but none for the standard HS2000 in this chambering."
+      },
+      "primary": true
+    },
+    {
+      "cartridgeRef": "357-sig",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "The manufacturer's listing names this chambering, but no magazine capacity is given for it in the sources read."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "40-sw",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "The manufacturer's listing names this chambering, but no magazine capacity is given for it in the sources read."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "45-acp",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "The manufacturer's listing names this chambering, but no magazine capacity is given for it in the sources read."
+      },
+      "primary": false
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/hs2000/hero.webp",
+      "alt": "A black polymer pistol with a grooved slide and stippled grip panels, lying in a foam-lined case beside a cleaning rod and a small oil bottle.",
+      "caption": "An HS 2000 in 9×19mm, with the model and calibre marked on the slide.",
+      "width": 972,
+      "height": 710,
+      "credit": {
+        "author": "קשישא",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:HS-2000_(cropped_-_version_2).jpg",
+        "title": "File:HS-2000 (cropped - version 2).jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "src": "images/guns/hs2000/xd-presentation.webp",
+      "alt": "A black pistol with gold-coloured trigger and safety parts and an engraved slide, with a magazine, a cleaning rod and an oil bottle laid out in a blue-lined case.",
+      "caption": "A Springfield Armory XD presentation pistol, the US-market name for this design, with its magazine and accessories in a case at the Tula State Museum of Weapons.",
+      "width": 1200,
+      "height": 800,
+      "credit": {
+        "author": "Vitaly V. Kuzmin",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:HS2000_at_Tula_State_Museum_of_Weapons.jpg",
+        "title": "File:HS2000 at Tula State Museum of Weapons.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "compiled",
+  "references": [
+    {
+      "key": "wp-hs2000",
+      "type": "wikipedia",
+      "title": "HS2000",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1389352314",
+      "lang": "en",
+      "revision": "1389352314",
+      "accessed": "2026-12-15",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

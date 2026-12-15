@@ -1,0 +1,195 @@
+{
+  "id": "steyr-hs-50",
+  "name": "Steyr HS .50",
+  "kind": "model",
+  "wikidataId": "Q701683",
+  "makerRef": "steyr-arms",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [],
+  "lineage": {},
+  "type": "rifle",
+  "action": "bolt",
+  "operatingSystem": "manual",
+  "designedIn": "austria",
+  "producedIn": [
+    "austria"
+  ],
+  "introduced": 2004,
+  "productionYears": {
+    "start": 2004,
+    "end": null
+  },
+  "fireModes": [
+    "single-shot"
+  ],
+  "feedSystem": [],
+  "roles": [
+    "sniper"
+  ],
+  "massEmpty": {
+    "value": 12.4,
+    "unit": "kg",
+    "status": "verified",
+    "source": "mf-steyr-hs-50",
+    "sourceUrl": "https://modernfirearms.net/?p=7287",
+    "sourceNote": "Modern Firearms gives an empty weight of 12.4 kg for the HS .50."
+  },
+  "length": {
+    "value": 1370,
+    "unit": "mm",
+    "status": "verified",
+    "source": "mf-steyr-hs-50",
+    "sourceUrl": "https://modernfirearms.net/?p=7287",
+    "sourceNote": "Modern Firearms gives an overall length of 1370 mm for the HS .50."
+  },
+  "barrelLength": {
+    "value": 833,
+    "unit": "mm",
+    "status": "verified",
+    "source": "mf-steyr-hs-50",
+    "sourceUrl": "https://modernfirearms.net/?p=7287",
+    "sourceNote": "Modern Firearms gives a barrel length of 833 mm for the HS .50."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "50-bmg",
+      "capacity": {
+        "value": 1,
+        "unit": "",
+        "status": "verified",
+        "source": "mf-steyr-hs-50",
+        "sourceUrl": "https://modernfirearms.net/?p=7287",
+        "sourceNote": "Modern Firearms gives a magazine capacity of 1 round for the single-shot HS .50, which is loaded into the chamber by hand."
+      },
+      "primary": true
+    },
+    {
+      "cartridgeRef": "460-steyr",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "The HS .460 version is chambered for the .460 Steyr, but the sources give no magazine capacity for it."
+      },
+      "primary": false
+    }
+  ],
+  "variants": [
+    {
+      "id": "hs-50-m1",
+      "name": "HS .50 M1",
+      "summary": "The magazine-fed version, with a five-round detachable magazine that loads from the side, a longer top rail, side rails, an adjustable cheekpiece and a monopod at the butt.",
+      "overrides": {
+        "feedSystem": [
+          "detachable-box"
+        ],
+        "length": {
+          "value": 1460,
+          "unit": "mm",
+          "status": "verified",
+          "source": "steyr-arms-us-hs-50-m1",
+          "sourceUrl": "https://steyr-arms.us/firearms/tactical-rifles/hs-50-m1/",
+          "sourceNote": "The manufacturer's page gives an overall length of 57.5 in, or 1460 mm."
+        },
+        "barrelLength": {
+          "value": 900,
+          "unit": "mm",
+          "status": "verified",
+          "source": "steyr-arms-us-hs-50-m1",
+          "sourceUrl": "https://steyr-arms.us/firearms/tactical-rifles/hs-50-m1/",
+          "sourceNote": "The manufacturer's page gives a 35.4 in barrel, or 900 mm, and offers no other barrel length."
+        },
+        "massEmpty": {
+          "value": 13.8,
+          "unit": "kg",
+          "status": "estimated",
+          "source": "steyr-arms-us-hs-50-m1",
+          "sourceUrl": "https://steyr-arms.us/firearms/tactical-rifles/hs-50-m1/",
+          "sourceNote": "The manufacturer's page gives an approximate weight of 13.8 kg, without saying whether the magazine is included."
+        },
+        "chamberings": [
+          {
+            "cartridgeRef": "50-bmg",
+            "capacity": {
+              "value": 5,
+              "unit": "",
+              "status": "verified",
+              "source": "steyr-arms-us-hs-50-m1",
+              "sourceUrl": "https://steyr-arms.us/firearms/tactical-rifles/hs-50-m1/",
+              "sourceNote": "The manufacturer's page gives a 5-round detachable magazine."
+            },
+            "primary": true
+          }
+        ]
+      },
+      "configurations": []
+    }
+  ],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/steyr-hs-50/hero.webp",
+      "alt": "A long-barrelled black rifle with a bipod, a scope on a rail above the action, a large multi-port muzzle brake and a square-ended stock, shown on a white ground.",
+      "caption": "A Steyr HS .50 seen from the right side with a scope and bipod, photographed by the manufacturer.",
+      "width": 890,
+      "height": 544,
+      "credit": {
+        "author": "Steyr Mannlicher",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Steyr_HS_.50-right_side-scope.jpg",
+        "title": "File:Steyr HS .50-right side-scope.jpg",
+        "licenseType": "cc-by",
+        "licenseVersion": "2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+      }
+    },
+    {
+      "src": "images/guns/steyr-hs-50/ukraine-soldier.webp",
+      "alt": "A soldier in camouflage and a helmet, seen from behind, carries a long black rifle with a scope and a muzzle brake through a pine forest.",
+      "caption": "A soldier of Ukraine's HUR military intelligence with an HS .50 rifle in a forest, from a photograph released by the Ukrainian General Staff.",
+      "width": 1020,
+      "height": 680,
+      "credit": {
+        "author": "General Staff of the Armed Forces of Ukraine",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:UA_HUR_soldier_with_HS_.50.jpg",
+        "title": "File:UA HUR soldier with HS .50.jpg",
+        "licenseType": "cc-by",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-steyr-hs-50",
+      "type": "wikipedia",
+      "title": "Steyr HS .50",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1383264617",
+      "lang": "en",
+      "revision": "1383264617",
+      "accessed": "2026-12-15",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "mf-steyr-hs-50",
+      "type": "web",
+      "title": "Steyr .50 HS",
+      "publisher": "Modern Firearms",
+      "url": "https://modernfirearms.net/?p=7287",
+      "lang": "en",
+      "accessed": "2026-12-15"
+    },
+    {
+      "key": "steyr-arms-us-hs-50-m1",
+      "type": "manufacturer-spec",
+      "title": "HS .50 M1",
+      "publisher": "Steyr Arms",
+      "url": "https://steyr-arms.us/firearms/tactical-rifles/hs-50-m1/",
+      "lang": "en",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

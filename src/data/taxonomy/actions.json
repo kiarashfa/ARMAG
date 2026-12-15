@@ -47,6 +47,14 @@
       "description": "A single-shot breech block that slides or tilts vertically in the frame to clear the chamber, usually worked by an underlever. Unlike a lever action, it cycles no magazine."
     },
     {
+      "id": "hinged-block",
+      "label": "Hinged breech block",
+      "aka": [
+        "trapdoor"
+      ],
+      "description": "A single-shot breech block hinged at one side or at the front, which swings up and over to open the chamber for loading. Unlike a falling block, it does not slide or tilt vertically."
+    },
+    {
       "id": "self-loading",
       "label": "Self-loading",
       "aka": [

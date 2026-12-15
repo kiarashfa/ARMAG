@@ -1,0 +1,134 @@
+{
+  "id": "henry-rifle",
+  "name": "Henry rifle",
+  "kind": "model",
+  "wikidataId": "Q1606404",
+  "makerRef": "new-haven-arms-company",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [],
+  "lineage": {},
+  "type": "rifle",
+  "action": "lever",
+  "operatingSystem": "manual",
+  "designedIn": "united-states",
+  "producedIn": [
+    "united-states"
+  ],
+  "introduced": 1860,
+  "productionYears": {
+    "start": 1860,
+    "end": 1866
+  },
+  "fireModes": [
+    "single-shot"
+  ],
+  "feedSystem": [
+    "tube"
+  ],
+  "roles": [],
+  "massEmpty": {
+    "value": 4.196,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-henry-rifle",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1376485360",
+    "sourceNote": "The Wikipedia infobox gives 9 lb 4 oz, with no citation for that figure. Converted at 1 lb = 0.45359237 kg exactly."
+  },
+  "length": {
+    "value": 1136.7,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-henry-rifle",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1376485360",
+    "sourceNote": "The Wikipedia infobox gives 44.75 in, with no citation for that figure. Converted at 1 in = 25.4 mm exactly."
+  },
+  "barrelLength": {
+    "value": 609.6,
+    "unit": "mm",
+    "status": "verified",
+    "source": "shooting-times-henry",
+    "sourceUrl": "https://www.shootingtimes.com/editorial/iron-frame-model-1860-henry/390482",
+    "sourceNote": "The article describes a standard rifle-length model with a 24 inch barrel. Converted at 1 in = 25.4 mm exactly."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "44-henry",
+      "capacity": {
+        "value": 15,
+        "unit": "",
+        "status": "verified",
+        "source": "shooting-times-henry",
+        "sourceUrl": "https://www.shootingtimes.com/editorial/iron-frame-model-1860-henry/390482",
+        "sourceNote": "The article says a full 15 rounds fit the magazine of the standard rifle-length model. Another article gives 16 shots, which counts the round in the chamber."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/henry-rifle/hero.webp",
+      "alt": "The barrel of a Henry rifle on a black ground, stamped with the patent date and the New Haven Arms Company name, with a rear sight block on the barrel.",
+      "caption": "The barrel of a Henry rifle in the Smithsonian collection, stamped with Henry's patent date and the New Haven Arms Company name.",
+      "width": 1200,
+      "height": 900,
+      "credit": {
+        "author": "Smithsonian National Museum of American History",
+        "sourceUrl": "https://collections.si.edu/search/detail/edanmdm:NMAH-AHB2015q029526",
+        "title": "New Haven Arms Co. Henry's Patent Model 1860 Lever Action Rimfire Rifle",
+        "licenseType": "cc0",
+        "licenseNote": "Smithsonian Open Access, released CC0 by the NMAH. Record NMAH-AHB2015q029526."
+      }
+    },
+    {
+      "src": "images/guns/henry-rifle/receiver.webp",
+      "alt": "A lever-action rifle with a brass receiver, a looped lever and a dark walnut stock, shown from the right side on a sandy ground.",
+      "caption": "The brass receiver and lever of a Henry rifle, photographed on a plain ground.",
+      "width": 1200,
+      "height": 555,
+      "credit": {
+        "author": "Hmaag",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Henry_Rifle_Receiver.JPG",
+        "title": "File:Henry Rifle Receiver.JPG",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-henry-rifle",
+      "type": "wikipedia",
+      "title": "Henry rifle",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1376485360",
+      "lang": "en",
+      "revision": "1376485360",
+      "accessed": "2026-12-15",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "shooting-times-henry",
+      "type": "web",
+      "title": "Iron Frame Model 1860 Henry",
+      "publisher": "Shooting Times",
+      "url": "https://www.shootingtimes.com/editorial/iron-frame-model-1860-henry/390482",
+      "lang": "en",
+      "accessed": "2026-12-15"
+    },
+    {
+      "key": "sh-henry-rifle",
+      "type": "web",
+      "title": "New Haven Arms Co. Henry's Patent Model 1860 Lever Action Rimfire Rifle",
+      "publisher": "Smithsonian National Museum of American History",
+      "url": "https://collections.si.edu/search/detail/edanmdm:NMAH-AHB2015q029526",
+      "lang": "en",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

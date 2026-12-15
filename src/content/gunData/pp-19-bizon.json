@@ -1,0 +1,154 @@
+{
+  "id": "pp-19-bizon",
+  "name": "PP-19 Bizon",
+  "kind": "model",
+  "wikidataId": "Q1323550",
+  "makerRef": "izhmash",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [],
+  "lineage": {
+    "derivedFrom": "aks-74u"
+  },
+  "type": "submachine-gun",
+  "action": "self-loading",
+  "operatingSystem": "blowback-simple",
+  "designedIn": "russia",
+  "producedIn": [
+    "russia"
+  ],
+  "introduced": 1996,
+  "fireModes": [
+    "semi",
+    "automatic"
+  ],
+  "feedSystem": [
+    "helical"
+  ],
+  "roles": [
+    "law-enforcement"
+  ],
+  "length": {
+    "value": 660,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-pp-19-bizon",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1391054919",
+    "sourceNote": "From the Wikipedia infobox, for the original Bizon with its stock extended. The infobox gives 425 mm with the stock folded and 690 mm extended for the Bizon-2."
+  },
+  "barrelLength": {
+    "value": 195,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-pp-19-bizon",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1391054919",
+    "sourceNote": "From the Wikipedia infobox, which gives 195 mm as the part length of the original Bizon. The infobox gives 230 mm for the Bizon-2 in 9×18mm Makarov."
+  },
+  "cyclicRate": {
+    "value": 680,
+    "unit": "rpm",
+    "status": "estimated",
+    "source": "wp-pp-19-bizon",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1391054919",
+    "sourceNote": "From the Wikipedia article's text, for the 9×18mm Makarov loading. The article gives 700 to 750 rounds a minute for the higher-powered loadings, which is not recorded here."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "9x18mm-makarov",
+      "capacity": {
+        "value": 64,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-pp-19-bizon",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1391054919",
+        "sourceNote": "From the Wikipedia infobox, which gives a 64 round helical magazine for the 9×18mm Makarov."
+      },
+      "primary": true
+    },
+    {
+      "cartridgeRef": "9x19mm-parabellum",
+      "capacity": {
+        "value": 53,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-pp-19-bizon",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1391054919",
+        "sourceNote": "From the Wikipedia article's variant table, which gives a 53 round magazine for the 9×19mm Parabellum version."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "380-acp",
+      "capacity": {
+        "value": 64,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-pp-19-bizon",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1391054919",
+        "sourceNote": "From the Wikipedia article's variant table, which gives a 64 round magazine for the .380 ACP version."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "7-62x25mm-tokarev",
+      "capacity": {
+        "value": 35,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-pp-19-bizon",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1391054919",
+        "sourceNote": "From the Wikipedia article's variant table, which gives a 35 round steel box magazine for the 7.62×25mm Tokarev version."
+      },
+      "primary": false
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/pp-19-bizon/hero.webp",
+      "alt": "A black submachine gun with a folding wire-framed stock with an olive strap, a grip with a stippled panel and a black cylindrical helical magazine beneath the receiver, on a pale wooden table.",
+      "caption": "A PP-19 Bizon-2 in 9×18mm Makarov with its folding stock and helical magazine.",
+      "width": 1600,
+      "height": 956,
+      "credit": {
+        "author": "Vitaly V. Kuzmin",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:PP-19_(348-08).jpg",
+        "title": "File:PP-19 (348-08).jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "src": "images/guns/pp-19-bizon/magazine-front.webp",
+      "alt": "A close view of the end of a black helical magazine, with a ringed cap and arrow markings, beside a slotted muzzle device and a metal sling loop.",
+      "caption": "The end of a Bizon helical magazine, with its ringed cap and arrow markings, beside the muzzle device.",
+      "width": 1024,
+      "height": 683,
+      "credit": {
+        "author": "Vitaly Kuzmin",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:PP-19_Bizon_front_view_of_the_magazine.jpg",
+        "title": "File:PP-19 Bizon front view of the magazine.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "compiled",
+  "references": [
+    {
+      "key": "wp-pp-19-bizon",
+      "type": "wikipedia",
+      "title": "PP-19 Bizon",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1391054919",
+      "lang": "en",
+      "revision": "1391054919",
+      "accessed": "2026-12-15",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "id": "276-enfield",
+  "name": ".276 Enfield",
+  "wikidataId": "Q4545228",
+  "aliases": [
+    {
+      "name": "7×60mmRB",
+      "kind": "metric",
+      "note": "The metric designation the article gives."
+    }
+  ],
+  "designedBy": "Royal Laboratory",
+  "introduced": 1912,
+  "standard": "none",
+  "caseType": "rebated-rim",
+  "caseShape": "bottleneck",
+  "bulletDiameter": {
+    "value": 7.16,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-276-enfield",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1360021941",
+    "sourceNote": "The Wikipedia infobox gives 0.282 in (7.16 mm), with no citation for that figure. This was an experimental round, so no free dimensional standard exists."
+  },
+  "neckDiameter": {
+    "value": 8.2,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-276-enfield",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1360021941",
+    "sourceNote": "The Wikipedia infobox gives 0.323 in (8.20 mm), with no citation for that figure. This was an experimental round, so no free dimensional standard exists."
+  },
+  "baseDiameter": {
+    "value": 13.41,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-276-enfield",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1360021941",
+    "sourceNote": "The Wikipedia infobox gives 0.528 in (13.41 mm), with no citation for that figure. This was an experimental round, so no free dimensional standard exists."
+  },
+  "rimDiameter": {
+    "value": 13.13,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-276-enfield",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1360021941",
+    "sourceNote": "The Wikipedia infobox gives 0.517 in (13.13 mm), with no citation for that figure. This was an experimental round, so no free dimensional standard exists."
+  },
+  "caseLength": {
+    "value": 59.69,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-276-enfield",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1360021941",
+    "sourceNote": "The Wikipedia infobox gives 2.35 in (59.69 mm), with no citation for that figure. Converted at 1 in = 25.4 mm exactly."
+  },
+  "overallLength": {
+    "value": 82.04,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-276-enfield",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1360021941",
+    "sourceNote": "The Wikipedia infobox gives 3.23 in (82.04 mm), with no citation for that figure. Converted at 1 in = 25.4 mm exactly."
+  },
+  "loads": [],
+  "images": [],
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-276-enfield",
+      "type": "wikipedia",
+      "title": ".276 Enfield",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1360021941",
+      "lang": "en",
+      "revision": "1360021941",
+      "accessed": "2026-12-15",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

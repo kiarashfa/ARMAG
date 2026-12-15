@@ -1,0 +1,141 @@
+{
+  "id": "pkp-pecheneg",
+  "name": "PKP Pecheneg",
+  "kind": "model",
+  "wikidataId": "Q1935902",
+  "makerRef": "degtyarev-plant",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [],
+  "lineage": {
+    "derivedFrom": "pkm"
+  },
+  "type": "machine-gun",
+  "action": "self-loading",
+  "operatingSystem": "gas-operated",
+  "designedIn": "russia",
+  "producedIn": [
+    "russia"
+  ],
+  "introduced": 2001,
+  "fireModes": [
+    "automatic"
+  ],
+  "feedSystem": [
+    "belt"
+  ],
+  "roles": [
+    "general-purpose"
+  ],
+  "length": {
+    "value": 1155,
+    "unit": "mm",
+    "status": "verified",
+    "source": "mf-pkp-pecheneg",
+    "sourceUrl": "https://modernfirearms.net/en/machine-guns/russia-machine-guns/pecheneg-eng/",
+    "sourceNote": "The length in Modern Firearms' specification list for the Pecheneg, which is a reference site rather than the maker."
+  },
+  "barrelLength": {
+    "value": 658,
+    "unit": "mm",
+    "status": "verified",
+    "source": "mf-pkp-pecheneg",
+    "sourceUrl": "https://modernfirearms.net/en/machine-guns/russia-machine-guns/pecheneg-eng/",
+    "sourceNote": "The barrel length in the same specification list."
+  },
+  "cyclicRate": {
+    "value": 650,
+    "unit": "rpm",
+    "status": "verified",
+    "source": "mf-pkp-pecheneg",
+    "sourceUrl": "https://modernfirearms.net/en/machine-guns/russia-machine-guns/pecheneg-eng/",
+    "sourceNote": "The rate of fire in the same specification list. Wikipedia gives a range of 600 to 800 rounds a minute, which is not recorded here."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "7-62x54mmr",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "conflicting-sources",
+        "source": "mf-pkp-pecheneg",
+        "sourceUrl": "https://modernfirearms.net/en/machine-guns/russia-machine-guns/pecheneg-eng/",
+        "sourceNote": "The sources give different belt sizes. Modern Firearms gives belts of 100 or 200 rounds, and Wikipedia gives 100, 200 and 250 round links, so no single count is recorded."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/pkp-pecheneg/hero.webp",
+      "alt": "A black machine gun with a long barrel and a pistol-grip stock lying on grass, with a green belt box and a sling beside it.",
+      "caption": "A PKP Pecheneg on grass, with its belt box and sling beside it.",
+      "width": 1360,
+      "height": 883,
+      "credit": {
+        "author": "Vitaly V. Kuzmin",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pecheneg_machine_gun-01.jpg",
+        "title": "File:Pecheneg machine gun-01.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "src": "images/guns/pkp-pecheneg/special-purpose-regiment.webp",
+      "alt": "A black machine gun with a long barrel and a belt box lies in long green grass with pink flowers, its stock and receiver partly hidden.",
+      "caption": "A machine gun with its belt box lying in long grass, from a photograph taken with the 45th Guards Special Purpose Regiment.",
+      "width": 1020,
+      "height": 647,
+      "credit": {
+        "author": "Vitaly V. Kuzmin",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:PKP_Pecheneg_45th_Separate_Guards_Special_Purpose_Regiment_01.jpg",
+        "title": "File:PKP Pecheneg 45th Separate Guards Special Purpose Regiment 01.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "src": "images/guns/pkp-pecheneg/airborne-regiment.webp",
+      "alt": "Three black machine guns with long barrels, stocks with cut-outs, bipods and belt boxes lie side by side on gravel in front of a grey shelter, with a soldier's boots at the right edge.",
+      "caption": "Three Pecheneg machine guns on gravel with their belt boxes and bipods, photographed with the 51st Airborne Regiment.",
+      "width": 1200,
+      "height": 763,
+      "credit": {
+        "author": "Vitaly V. Kuzmin",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:PKP_Pecheneg_-_51AirborneRegiment16.jpg",
+        "title": "File:PKP Pecheneg - 51AirborneRegiment16.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "compiled",
+  "references": [
+    {
+      "key": "wp-pkp-pecheneg",
+      "type": "wikipedia",
+      "title": "PKP Pecheneg",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1372554050",
+      "lang": "en",
+      "revision": "1372554050",
+      "accessed": "2026-12-15",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "mf-pkp-pecheneg",
+      "type": "web",
+      "title": "Pecheneg light machine gun (PKP)",
+      "publisher": "Modern Firearms",
+      "url": "https://modernfirearms.net/en/machine-guns/russia-machine-guns/pecheneg-eng/",
+      "lang": "en",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

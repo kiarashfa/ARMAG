@@ -1,0 +1,153 @@
+{
+  "id": "416-rigby",
+  "name": ".416 Rigby",
+  "wikidataId": "Q2510141",
+  "aliases": [
+    {
+      "name": "10.57×73mm",
+      "kind": "metric",
+      "note": "The metric designation, as the article gives it."
+    }
+  ],
+  "designedBy": "John Rigby & Company",
+  "introduced": 1912,
+  "standard": "cip",
+  "caseType": "rimless",
+  "caseShape": "bottleneck",
+  "bulletDiameter": {
+    "value": 10.57,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-416-rigby",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/416-rigby-210225-en.pdf",
+    "sourceNote": "C.I.P. dimension G1."
+  },
+  "neckDiameter": {
+    "value": 11.33,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-416-rigby",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/416-rigby-210225-en.pdf",
+    "sourceNote": "C.I.P. dimension H2."
+  },
+  "baseDiameter": {
+    "value": 14.96,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-416-rigby",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/416-rigby-210225-en.pdf",
+    "sourceNote": "C.I.P. dimension P1."
+  },
+  "rimDiameter": {
+    "value": 14.99,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-416-rigby",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/416-rigby-210225-en.pdf",
+    "sourceNote": "C.I.P. dimension R1."
+  },
+  "caseLength": {
+    "value": 73.66,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-416-rigby",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/416-rigby-210225-en.pdf",
+    "sourceNote": "Cartridge maximum, C.I.P. dimension L3."
+  },
+  "overallLength": {
+    "value": 95.25,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-416-rigby",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/416-rigby-210225-en.pdf",
+    "sourceNote": "Cartridge maximum, C.I.P. dimension L6."
+  },
+  "maxPressure": {
+    "value": 325,
+    "unit": "MPa",
+    "status": "verified",
+    "source": "cip-416-rigby",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/416-rigby-210225-en.pdf",
+    "sourceNote": "C.I.P. maximum pressure of 3250 bar, converted at 1 bar = 0.1 MPa exactly."
+  },
+  "pressureStandard": "cip",
+  "loads": [
+    {
+      "id": "federal-400-trophy-bonded-bear-claw",
+      "name": "Federal 400 gr Trophy Bonded Bear Claw",
+      "manufacturer": "Federal Premium",
+      "bulletType": "Trophy Bonded Bear Claw",
+      "bulletMass": {
+        "value": 25.92,
+        "unit": "g",
+        "status": "verified",
+        "source": "federal-416-rigby-400-bear-claw",
+        "sourceUrl": "https://www.federalpremium.com/rifle/premium-safari/safari-trophy-bonded-bear-claw/11-P416T1.html",
+        "sourceNote": "The manufacturer lists a 400 grain bullet, converted at 1 gr = 0.06479891 g exactly."
+      },
+      "velocityByBarrel": []
+    }
+  ],
+  "images": [
+    {
+      "src": "images/cartridges/416-rigby/hero.webp",
+      "alt": "A nickel-finished rifle cartridge lying on a blue leather surface, with a copper-coloured bullet and a Russian one-rouble coin beside it for scale.",
+      "caption": "A .416 Rigby cartridge, with a coin beside it for scale.",
+      "width": 1200,
+      "height": 1600,
+      "credit": {
+        "author": "Lord Mountbatten",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:.416_Rigby.jpg",
+        "title": "File:.416 Rigby.jpg",
+        "licenseType": "public-domain"
+      }
+    },
+    {
+      "src": "images/cartridges/416-rigby/rifle-smithsonian.webp",
+      "alt": "A close view of a dark, grained walnut stock with a small stamped mark and a metal fitting at the lower edge.",
+      "caption": "The stock of a Griffin and Howe bolt-action rifle chambered for .416 Rigby, in the Smithsonian collection, showing its stamped mark.",
+      "width": 1200,
+      "height": 900,
+      "credit": {
+        "author": "Smithsonian National Museum of American History",
+        "sourceUrl": "https://collections.si.edu/search/detail/edanmdm:NMAH-AHB2015q038359",
+        "title": "Griffin & Howe 416 No. 934 Rigby Bolt Action Centerfire Rifle",
+        "licenseType": "cc0",
+        "licenseNote": "Smithsonian Open Access, released CC0 by the NMAH. Record NMAH-AHB2015q038359."
+      }
+    }
+  ],
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-416-rigby",
+      "type": "wikipedia",
+      "title": ".416 Rigby",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1386077230",
+      "lang": "en",
+      "revision": "1386077230",
+      "accessed": "2026-12-15",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "cip-416-rigby",
+      "type": "standards-body",
+      "title": "C.I.P. TDCC datasheet: 416 Rigby",
+      "publisher": "Commission Internationale Permanente pour l'Épreuve des Armes à Feu Portatives",
+      "url": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/416-rigby-210225-en.pdf",
+      "revision": "2021-04-07",
+      "accessed": "2026-12-15"
+    },
+    {
+      "key": "federal-416-rigby-400-bear-claw",
+      "type": "manufacturer-spec",
+      "title": "Safari Trophy Bonded Bear Claw 416 Rigby",
+      "publisher": "Federal Premium Ammunition",
+      "url": "https://www.federalpremium.com/rifle/premium-safari/safari-trophy-bonded-bear-claw/11-P416T1.html",
+      "lang": "en",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

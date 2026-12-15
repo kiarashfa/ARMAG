@@ -1,0 +1,135 @@
+{
+  "id": "type-79-submachine-gun",
+  "name": "Type 79 submachine gun",
+  "kind": "model",
+  "wikidataId": "Q3353343",
+  "makerRef": "norinco",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [],
+  "lineage": {},
+  "type": "submachine-gun",
+  "action": "self-loading",
+  "operatingSystem": "gas-short-stroke",
+  "designedIn": "china",
+  "producedIn": [
+    "china"
+  ],
+  "introduced": 1979,
+  "fireModes": [
+    "semi",
+    "burst",
+    "automatic"
+  ],
+  "feedSystem": [
+    "detachable-box"
+  ],
+  "roles": [
+    "personal-defence",
+    "law-enforcement"
+  ],
+  "massEmpty": {
+    "value": 1.75,
+    "unit": "kg",
+    "status": "verified",
+    "source": "mf-type-79",
+    "sourceUrl": "https://modernfirearms.net/en/submachine-guns/china-submachine-guns/tip-79-eng/",
+    "sourceNote": "The weight empty in the specification table of Modern Firearms' page on the submachine gun, which is a reference site rather than the maker. The same table gives 2.1 kg loaded, which is not recorded here."
+  },
+  "length": {
+    "value": 740,
+    "unit": "mm",
+    "status": "verified",
+    "source": "mf-type-79",
+    "sourceUrl": "https://modernfirearms.net/en/submachine-guns/china-submachine-guns/tip-79-eng/",
+    "sourceNote": "The overall length with the stock extended, in the same specification table. The table gives 470 mm with the stock folded, which is not recorded here."
+  },
+  "barrelLength": {
+    "value": 250,
+    "unit": "mm",
+    "status": "verified",
+    "source": "mf-type-79",
+    "sourceUrl": "https://modernfirearms.net/en/submachine-guns/china-submachine-guns/tip-79-eng/",
+    "sourceNote": "The barrel length in the same specification table."
+  },
+  "cyclicRate": {
+    "value": 1000,
+    "unit": "rpm",
+    "status": "verified",
+    "source": "mf-type-79",
+    "sourceUrl": "https://modernfirearms.net/en/submachine-guns/china-submachine-guns/tip-79-eng/",
+    "sourceNote": "The cyclic rate of fire in the same specification table."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "7-62x25mm-tokarev",
+      "capacity": {
+        "value": 20,
+        "unit": "",
+        "status": "verified",
+        "source": "mf-type-79",
+        "sourceUrl": "https://modernfirearms.net/en/submachine-guns/china-submachine-guns/tip-79-eng/",
+        "sourceNote": "The magazine capacity in the same specification table, for the 7.62×25mm Tokarev rifle."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/type-79-submachine-gun/hero.webp",
+      "alt": "A grey-metal submachine gun with a wooden-coloured handguard, a pistol grip with chequered panels, a box magazine and a wire-framed stock folded out to the left, hung on a grey pegboard.",
+      "caption": "A Type 79 with its folding stock extended and a 20 round box magazine, displayed on a pegboard in an exhibition.",
+      "width": 1600,
+      "height": 697,
+      "credit": {
+        "author": "Isaac0100",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Type_79_chinese_submachine_gun.jpg",
+        "title": "File:Type 79 chinese submachine gun.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "src": "images/guns/type-79-submachine-gun/line-drawing.webp",
+      "alt": "A black-and-white line drawing of a submachine gun in side view, with its box magazine, trigger group and receiver outlined and numbered parts.",
+      "caption": "A line drawing of the Type 79 in side view, showing the receiver, trigger group and box magazine.",
+      "width": 801,
+      "height": 371,
+      "credit": {
+        "author": "Evers",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Evers_Type_79_SMG.PNG",
+        "title": "File:Evers Type 79 SMG.PNG",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "compiled",
+  "references": [
+    {
+      "key": "wp-type-79-submachine-gun",
+      "type": "wikipedia",
+      "title": "Type 79 submachine gun",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1388109134",
+      "lang": "en",
+      "revision": "1388109134",
+      "accessed": "2026-12-15",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "mf-type-79",
+      "type": "web",
+      "title": "Type 79 submachine gun (PR China)",
+      "publisher": "Modern Firearms",
+      "url": "https://modernfirearms.net/en/submachine-guns/china-submachine-guns/tip-79-eng/",
+      "lang": "en",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

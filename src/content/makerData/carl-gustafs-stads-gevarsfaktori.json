@@ -1,0 +1,22 @@
+{
+  "id": "carl-gustafs-stads-gevarsfaktori",
+  "name": "Carl Gustafs stads gevärsfaktori",
+  "wikidataId": "Q2908607",
+  "country": "sweden",
+  "dissolved": 2005,
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-carl-gustafs-stads-gevarsfaktori",
+      "type": "wikipedia",
+      "title": "Carl Gustafs stads gevärsfaktori",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1390425295",
+      "lang": "en",
+      "revision": "1390425295",
+      "accessed": "2026-12-15",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,182 @@
+{
+  "id": "350-legend",
+  "name": ".350 Legend",
+  "wikidataId": "Q85719502",
+  "aliases": [
+    {
+      "name": ".350 LGND",
+      "kind": "commercial"
+    },
+    {
+      "name": "9×43mmRB",
+      "kind": "metric"
+    }
+  ],
+  "introduced": 2019,
+  "standard": "none",
+  "caseType": "rebated-rim",
+  "caseShape": "straight",
+  "caseLength": {
+    "value": 43.43,
+    "unit": "mm",
+    "status": "estimated",
+    "sourceNote": "Converted from 1.71 in, via the Wikipedia infobox. No C.I.P. or SAAMI dimensional drawing has been located for this cartridge."
+  },
+  "overallLength": {
+    "value": null,
+    "unit": "mm",
+    "status": "conflicting-sources",
+    "sourceNote": "Wikipedia's infobox gives 2.25 in and its text gives 2.26 in. No dimensional drawing has been located to settle the difference.",
+    "source": "wp-350-legend",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1367402762"
+  },
+  "bulletDiameter": {
+    "value": 9,
+    "unit": "mm",
+    "status": "estimated",
+    "sourceNote": "The midpoint of the .354 to .355 in range that the article text gives for measured bullets. The infobox's SAAMI bullet entry reads .357 with a .003 tolerance, which is not a measured diameter."
+  },
+  "neckDiameter": {
+    "value": 9.6,
+    "unit": "mm",
+    "status": "estimated",
+    "sourceNote": "Converted from .378 in, via the Wikipedia infobox."
+  },
+  "rimDiameter": {
+    "value": 9.6,
+    "unit": "mm",
+    "status": "estimated",
+    "sourceNote": "Converted from .378 in, via the Wikipedia infobox."
+  },
+  "baseDiameter": {
+    "value": 9.91,
+    "unit": "mm",
+    "status": "estimated",
+    "sourceNote": "Converted from .390 in, via the Wikipedia infobox."
+  },
+  "maxPressure": {
+    "value": 379.21,
+    "unit": "MPa",
+    "status": "estimated",
+    "sourceNote": "Converted from a published 55,000 psi SAAMI maximum, via the Wikipedia infobox."
+  },
+  "pressureStandard": "saami",
+  "loads": [
+    {
+      "id": "160gr-federal-fusion",
+      "name": "160 gr Federal Fusion",
+      "manufacturer": "Federal",
+      "bulletMass": {
+        "value": 10.37,
+        "unit": "g",
+        "status": "estimated",
+        "sourceNote": "160 gr, converted from the grain weight in the Wikipedia infobox."
+      },
+      "bulletType": "Fusion",
+      "velocityByBarrel": [
+        {
+          "barrelLength": {
+            "value": 508,
+            "unit": "mm",
+            "status": "estimated",
+            "sourceNote": "The infobox gives a 20 inch test barrel, converted from inches, for its three loads."
+          },
+          "velocity": {
+            "value": 701.04,
+            "unit": "m/s",
+            "status": "estimated",
+            "sourceNote": "Published as 2,300 ft/s in the Wikipedia infobox, converted from feet per second."
+          }
+        }
+      ]
+    },
+    {
+      "id": "165gr-hornady-ftx",
+      "name": "165 gr Hornady FTX",
+      "manufacturer": "Hornady",
+      "bulletMass": {
+        "value": 10.69,
+        "unit": "g",
+        "status": "estimated",
+        "sourceNote": "165 gr, converted from the grain weight in the Wikipedia infobox."
+      },
+      "bulletType": "FTX",
+      "velocityByBarrel": [
+        {
+          "barrelLength": {
+            "value": 508,
+            "unit": "mm",
+            "status": "estimated",
+            "sourceNote": "The infobox gives a 20 inch test barrel, converted from inches, for its three loads."
+          },
+          "velocity": {
+            "value": 670.56,
+            "unit": "m/s",
+            "status": "estimated",
+            "sourceNote": "Published as 2,200 ft/s in the Wikipedia infobox, converted from feet per second."
+          }
+        }
+      ]
+    },
+    {
+      "id": "180gr-power-point",
+      "name": "180 gr Power Point",
+      "manufacturer": "Winchester",
+      "bulletMass": {
+        "value": 11.66,
+        "unit": "g",
+        "status": "estimated",
+        "sourceNote": "180 gr, converted from the grain weight in the Wikipedia infobox."
+      },
+      "bulletType": "Power-Point",
+      "velocityByBarrel": [
+        {
+          "barrelLength": {
+            "value": 508,
+            "unit": "mm",
+            "status": "estimated",
+            "sourceNote": "The infobox gives a 20 inch test barrel, converted from inches, for its three loads."
+          },
+          "velocity": {
+            "value": 640.08,
+            "unit": "m/s",
+            "status": "estimated",
+            "sourceNote": "Published as 2,100 ft/s in the Wikipedia infobox, converted from feet per second."
+          }
+        }
+      ]
+    }
+  ],
+  "images": [
+    {
+      "src": "images/cartridges/350-legend/hero.webp",
+      "alt": "Three rifle cartridges standing side by side on a pale ground: on the left a .223 Remington with a pointed bullet on a bottlenecked case, in the centre a .350 Legend with a straight-sided case and a dark-tipped bullet, and on the right a .400 Legend, also straight-sided, with a larger bullet.",
+      "caption": "The .350 Legend (centre) between the .223 Remington, which shares its rim diameter, and the .400 Legend, a larger straight-walled round.",
+      "width": 1250,
+      "height": 1600,
+      "credit": {
+        "author": "Hellbus",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:223_350_400_rounds.jpg",
+        "title": "File:223 350 400 rounds.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "compiled",
+  "references": [
+    {
+      "key": "wp-350-legend",
+      "type": "wikipedia",
+      "title": ".350 Legend",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1367402762",
+      "lang": "en",
+      "revision": "1367402762",
+      "license": "CC BY-SA 4.0",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

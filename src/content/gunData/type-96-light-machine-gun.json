@@ -1,0 +1,159 @@
+{
+  "id": "type-96-light-machine-gun",
+  "name": "Type 96 light machine gun",
+  "kind": "model",
+  "wikidataId": "Q1151320",
+  "makerRef": null,
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    {
+      "name": "Kyūroku-shiki Kei-kikanjū",
+      "kind": "military",
+      "market": "JP"
+    }
+  ],
+  "lineage": {},
+  "type": "machine-gun",
+  "action": "self-loading",
+  "operatingSystem": "gas-operated",
+  "designedIn": "japan",
+  "producedIn": [
+    "japan",
+    "manchukuo"
+  ],
+  "introduced": 1936,
+  "productionYears": {
+    "start": 1936,
+    "end": 1943
+  },
+  "fireModes": [
+    "automatic"
+  ],
+  "feedSystem": [
+    "detachable-box"
+  ],
+  "roles": [],
+  "massEmpty": {
+    "value": 9,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-type-96-light-machine-gun",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1359251732",
+    "sourceNote": "From the Wikipedia infobox and text, which give a weapon weight of 9 kg without saying whether the magazine is included."
+  },
+  "length": {
+    "value": 1070,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-type-96-light-machine-gun",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1359251732",
+    "sourceNote": "From the Wikipedia infobox, which gives an overall length of 1,070 mm without a citation there."
+  },
+  "barrelLength": {
+    "value": 550,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-type-96-light-machine-gun",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1359251732",
+    "sourceNote": "From the Wikipedia infobox, which gives 550 mm as the part length, without a citation there."
+  },
+  "sightGraduation": {
+    "value": 1500,
+    "unit": "m",
+    "status": "estimated",
+    "source": "wp-type-96-light-machine-gun",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1359251732",
+    "sourceNote": "The top graduation of a leaf rear sight running from 200 to 1,500 metres, as the article gives it from a 1943 War Department manual."
+  },
+  "cyclicRate": {
+    "value": 550,
+    "unit": "rpm",
+    "status": "estimated",
+    "source": "wp-type-96-light-machine-gun",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1359251732",
+    "sourceNote": "From the Wikipedia infobox, which gives a single rate of 550 rounds per minute, without a citation there."
+  },
+  "productionTotal": {
+    "value": 41000,
+    "unit": "",
+    "status": "estimated",
+    "source": "wp-type-96-light-machine-gun",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1359251732",
+    "sourceNote": "The total run of about 41,000 that the article gives for production at Kokura, Nagoya and Mukden, from a Japanese weapons reference site it cites."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "6-5x50mmsr-arisaka",
+      "capacity": {
+        "value": 30,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-type-96-light-machine-gun",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1359251732",
+        "sourceNote": "From the Wikipedia article, which gives a 30-round top-mounted detachable box magazine."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/type-96-light-machine-gun/hero.webp",
+      "alt": "A light machine gun with a finned barrel jacket, a curved top magazine fitted, a bipod and a wooden carrying handle, lying on a gravel and plank floor.",
+      "caption": "A Type 96 light machine gun with its curved top magazine fitted, on display at a military museum in Petaluma, California.",
+      "width": 1600,
+      "height": 1200,
+      "credit": {
+        "author": "BrokenSphere",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Type_96_light_machine_gun.JPG",
+        "title": "File:Type 96 light machine gun.JPG",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    },
+    {
+      "src": "images/guns/type-96-light-machine-gun/in-use.webp",
+      "alt": "Two helmeted men lie in a dirt foxhole in black and white, with a light machine gun on a bipod and a magazine box beside them, among scrub vegetation.",
+      "caption": "Two US Marines in a foxhole with a captured Type 96 on its bipod, the magazine fitted.",
+      "width": 500,
+      "height": 364,
+      "credit": {
+        "author": "Unknown U.S Marine photographer",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Marines_with_captured_Type_96.jpg",
+        "title": "File:Marines with captured Type 96.jpg",
+        "licenseType": "public-domain"
+      }
+    },
+    {
+      "src": "images/guns/type-96-light-machine-gun/shield.webp",
+      "alt": "A black and white photograph of a light machine gun on a bipod fitted with a large curved armour shield, with a spare magazine and a telescopic sight on a wooden table.",
+      "caption": "A Type 96 with the Type 99 armour shield, which was a separate 1939 accessory, fitted to its bipod, with a spare magazine and a telescopic sight beside it.",
+      "width": 640,
+      "height": 500,
+      "credit": {
+        "author": "US War Department",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Type_96_LMG_with_Type_99_shield.jpg",
+        "title": "File:Type 96 LMG with Type 99 shield.jpg",
+        "licenseType": "public-domain"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-type-96-light-machine-gun",
+      "type": "wikipedia",
+      "title": "Type 96 light machine gun",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1359251732",
+      "lang": "en",
+      "revision": "1359251732",
+      "accessed": "2026-12-15",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

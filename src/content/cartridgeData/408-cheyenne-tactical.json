@@ -1,0 +1,146 @@
+{
+  "id": "408-cheyenne-tactical",
+  "name": ".408 Cheyenne Tactical",
+  "wikidataId": "Q158774",
+  "aliases": [
+    {
+      "name": ".408 CheyTac",
+      "kind": "commercial",
+      "note": "The common short name for the cartridge."
+    }
+  ],
+  "designedBy": "John Taylor and William O. Wordman",
+  "introduced": 2001,
+  "standard": "cip",
+  "caseType": "rimless",
+  "caseShape": "bottleneck",
+  "bulletDiameter": {
+    "value": 10.36,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-408-chey-tac",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/408-chey-tac-en.pdf",
+    "sourceNote": "C.I.P. dimension G1."
+  },
+  "neckDiameter": {
+    "value": 11.12,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-408-chey-tac",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/408-chey-tac-en.pdf",
+    "sourceNote": "C.I.P. dimension H2."
+  },
+  "baseDiameter": {
+    "value": 16.18,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-408-chey-tac",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/408-chey-tac-en.pdf",
+    "sourceNote": "C.I.P. dimension P1."
+  },
+  "rimDiameter": {
+    "value": 16.25,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-408-chey-tac",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/408-chey-tac-en.pdf",
+    "sourceNote": "C.I.P. dimension R1."
+  },
+  "caseLength": {
+    "value": 77.21,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-408-chey-tac",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/408-chey-tac-en.pdf",
+    "sourceNote": "Cartridge maximum, C.I.P. dimension L3."
+  },
+  "overallLength": {
+    "value": 115.5,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-408-chey-tac",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/408-chey-tac-en.pdf",
+    "sourceNote": "Cartridge maximum, C.I.P. dimension L6."
+  },
+  "maxPressure": {
+    "value": 440,
+    "unit": "MPa",
+    "status": "verified",
+    "source": "cip-408-chey-tac",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/408-chey-tac-en.pdf",
+    "sourceNote": "C.I.P. maximum pressure of 4400 bar, converted at 1 bar = 0.1 MPa exactly."
+  },
+  "pressureStandard": "cip",
+  "loads": [
+    {
+      "id": "cheytac-419gr-match",
+      "name": "CheyTac 419 gr Match",
+      "manufacturer": "CheyTac USA",
+      "bulletMass": {
+        "value": 27.15,
+        "unit": "g",
+        "status": "verified",
+        "source": "cheytac-408-419gr",
+        "sourceUrl": "https://cheytac.com/product/cheytac-408-419-gr-ammunition/",
+        "sourceNote": "The manufacturer lists a 419 grain projectile, converted at 1 gr = 0.06479891 g exactly."
+      },
+      "bulletType": "Match grade copper alloy",
+      "bcG1": {
+        "value": 0.949,
+        "unit": "",
+        "status": "verified",
+        "source": "cheytac-408-419gr",
+        "sourceUrl": "https://cheytac.com/product/cheytac-408-419-gr-ammunition/",
+        "sourceNote": "The manufacturer gives a G1 ballistic coefficient of 0.949."
+      },
+      "velocityByBarrel": []
+    }
+  ],
+  "images": [
+    {
+      "src": "images/cartridges/408-cheyenne-tactical/hero.webp",
+      "alt": "Two cartridges side by side on a pale ground: a long brass .50 BMG round on the left and a shorter brass round with a copper bullet on the right.",
+      "caption": "A .408 Cheytac cartridge on the right beside a .50 BMG cartridge on the left, for size comparison.",
+      "width": 680,
+      "height": 1600,
+      "credit": {
+        "author": "Darkman IV",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:408cheytacand50bmg.png",
+        "title": "File:408cheytacand50bmg.png",
+        "licenseType": "cc0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-408-cheyenne-tactical",
+      "type": "wikipedia",
+      "title": ".408 Cheyenne Tactical",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1381061150",
+      "lang": "en",
+      "revision": "1381061150",
+      "accessed": "2026-12-15",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "cip-408-chey-tac",
+      "type": "standards-body",
+      "title": "C.I.P. TDCC datasheet: 408 Chey Tac",
+      "publisher": "Commission Internationale Permanente pour l'Épreuve des Armes à Feu Portatives",
+      "url": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/408-chey-tac-en.pdf",
+      "revision": "2016-10-18",
+      "accessed": "2026-12-15"
+    },
+    {
+      "key": "cheytac-408-419gr",
+      "type": "manufacturer-spec",
+      "title": "CheyTac .408 419 gr Ammunition",
+      "publisher": "CheyTac USA",
+      "url": "https://cheytac.com/product/cheytac-408-419-gr-ammunition/",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

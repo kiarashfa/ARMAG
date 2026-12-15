@@ -1,0 +1,100 @@
+{
+  "id": "44-russian",
+  "name": ".44 Russian",
+  "wikidataId": "Q4027899",
+  "aliases": [
+    {
+      "name": ".44 S&W Russian",
+      "kind": "commercial"
+    },
+    {
+      "name": "10.9×24mmR",
+      "kind": "metric"
+    }
+  ],
+  "introduced": 1870,
+  "standard": "none",
+  "caseType": "rimmed",
+  "caseShape": "straight",
+  "caseLength": {
+    "value": 24.64,
+    "unit": "mm",
+    "status": "estimated",
+    "sourceNote": "Converted from 0.970 in, via the Wikipedia infobox and article text. No C.I.P. or SAAMI dimensional drawing has been located for this cartridge."
+  },
+  "overallLength": {
+    "value": 36.32,
+    "unit": "mm",
+    "status": "estimated",
+    "sourceNote": "Converted from 1.43 in, via the Wikipedia infobox."
+  },
+  "bulletDiameter": {
+    "value": 10.9,
+    "unit": "mm",
+    "status": "estimated",
+    "sourceNote": "Converted from .429 in, via the Wikipedia infobox and article text."
+  },
+  "neckDiameter": {
+    "value": 11.61,
+    "unit": "mm",
+    "status": "estimated",
+    "sourceNote": "Converted from .457 in, via the Wikipedia infobox."
+  },
+  "rimDiameter": {
+    "value": 13.08,
+    "unit": "mm",
+    "status": "estimated",
+    "sourceNote": "Converted from .515 in, via the Wikipedia infobox."
+  },
+  "baseDiameter": {
+    "value": 11.61,
+    "unit": "mm",
+    "status": "estimated",
+    "sourceNote": "Converted from .457 in, via the Wikipedia infobox."
+  },
+  "loads": [
+    {
+      "id": "246gr-lead-round-nose",
+      "name": "246 gr lead round nose",
+      "bulletMass": {
+        "value": 15.94,
+        "unit": "g",
+        "status": "estimated",
+        "sourceNote": "246 gr, converted from the grain weight in the Wikipedia infobox and article text. The published velocity of about 750 ft/s has no test barrel stated, so no velocity is recorded."
+      },
+      "bulletType": "Lead round nose"
+    }
+  ],
+  "images": [
+    {
+      "src": "images/cartridges/44-russian/hero.webp",
+      "alt": "A single .44 Russian cartridge lying on a wooden table beside a steel tape measure. Its bullet is a plain lead round nose, and its brass case is straight-sided with a rim at the base.",
+      "caption": "A .44 Russian cartridge beside a tape measure for scale.",
+      "width": 1600,
+      "height": 1200,
+      "credit": {
+        "author": "User:Avinacco147",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:-44_Russian_w-_scale_2013-09-22_15-10.jpg",
+        "title": "File:-44 Russian w- scale 2013-09-22 15-10.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "compiled",
+  "references": [
+    {
+      "key": "wp-44-russian",
+      "type": "wikipedia",
+      "title": ".44 Russian",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1368969591",
+      "lang": "en",
+      "revision": "1368969591",
+      "accessed": "2026-12-15",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "id": "colt-ar-15",
+  "name": "Colt AR-15",
+  "kind": "model",
+  "wikidataId": "Q28028426",
+  "makerRef": "colt",
+  "familyRef": "ar-15",
+  "alsoInFamilies": [],
+  "aliases": [
+    {
+      "name": "AR-15 Sporter",
+      "kind": "commercial"
+    },
+    {
+      "name": "SP1",
+      "kind": "commercial",
+      "note": "The Colt designation of the first civilian model."
+    }
+  ],
+  "lineage": {
+    "derivedFrom": "ar-15"
+  },
+  "type": "rifle",
+  "action": "self-loading",
+  "operatingSystem": "gas-direct-impingement",
+  "designedIn": "united-states",
+  "fireModes": [
+    "semi"
+  ],
+  "feedSystem": [
+    "detachable-box"
+  ],
+  "roles": [],
+  "producedIn": [
+    "united-states"
+  ],
+  "introduced": 1964,
+  "barrelLength": {
+    "value": 508,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-colt-ar-15",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388962728",
+    "sourceNote": "The standard civilian barrel, 20 in. The 16 in. carbine and 24 in. target barrels are also offered, so this is one of three lengths the line uses."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "223-remington",
+      "capacity": {
+        "value": 30,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-colt-ar-15",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388962728",
+        "sourceNote": "The larger of the 20- and 30-round STANAG magazines the article gives for civilian rifles."
+      },
+      "primary": true
+    },
+    {
+      "cartridgeRef": "5-56x45mm-nato",
+      "capacity": {
+        "value": 20,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-colt-ar-15",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388962728",
+        "sourceNote": "The 20-round magazine the article gives for the military Colt rifles sold abroad in the early years."
+      },
+      "primary": false
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/colt-ar-15/hero.webp",
+      "alt": "A dark Colt AR-15 rifle with a collapsible stock and a carrying handle, laid on a white surface beside its fixed buttstock, a yellow Colt instruction manual, a bag of loose cartridges and four magazines of different lengths",
+      "caption": "A Colt AR-15 Sporter set out with its collapsible and fixed buttstocks, the Colt manual for the Sporter rifle and carbine, loose cartridges and magazines.",
+      "width": 1600,
+      "height": 900,
+      "credit": {
+        "author": "Steve Rainwater from Irving, US",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Colt_AR-15_Sporter_Lightweight_rifle_-_set_(8378298853).jpg",
+        "title": "File:Colt AR-15 Sporter Lightweight rifle - set (8378298853).jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+      }
+    },
+    {
+      "src": "images/guns/colt-ar-15/sp1-1973.webp",
+      "alt": "A tall, narrow photograph of a 1973 Colt AR-15 SP1 in black, with its fixed stock at the bottom, a magazine in the well and a long carrying handle above the barrel, on a pale grey background",
+      "caption": "Colt's 1973 SP1, an early civilian model, shown with its fixed stock. It is not the Sporter Lightweight in the other two photographs.",
+      "width": 304,
+      "height": 1200,
+      "credit": {
+        "author": "Steelerdon",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:1973_Colt_AR15_SP1_R.jpg",
+        "title": "File:1973 Colt AR15 SP1 R.jpg",
+        "licenseType": "cc-by",
+        "licenseVersion": "3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+      }
+    },
+    {
+      "src": "images/guns/colt-ar-15/upper-lower-hinge.webp",
+      "alt": "An upper receiver tilted away from its lower receiver on a white surface, with the lower's side marked Colt Sporter Lightweight and Cal .223, and its pistol grip and trigger group visible",
+      "caption": "The upper and lower receivers separated. The lower is marked as a Colt Sporter Lightweight in .223, the chambering of the first civilian model.",
+      "width": 800,
+      "height": 1200,
+      "credit": {
+        "author": "Steve Rainwater from Irving, US",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Colt_AR-15_Sporter_Lightweight_rifle_-_upper_lower_break_(8378298627).jpg",
+        "title": "File:Colt AR-15 Sporter Lightweight rifle - upper lower break (8378298627).jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-colt-ar-15",
+      "type": "wikipedia",
+      "title": "Colt AR-15",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1388962728",
+      "lang": "en",
+      "revision": "1388962728",
+      "accessed": "2026-12-15",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

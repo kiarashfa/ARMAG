@@ -1,0 +1,102 @@
+{
+  "id": "22-tcm",
+  "name": ".22 TCM",
+  "wikidataId": "Q15964367",
+  "aliases": [
+    {
+      "name": ".22 TCM",
+      "kind": "commercial",
+      "note": "The commercial designation."
+    },
+    {
+      "name": "5.56×26mm",
+      "kind": "metric",
+      "note": "The metric designation the article gives."
+    }
+  ],
+  "designedBy": "Fred Craig",
+  "standard": "none",
+  "caseType": "rimless",
+  "caseShape": "bottleneck",
+  "bulletDiameter": {
+    "value": 5.7,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-22-tcm",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1384898248",
+    "sourceNote": "The Wikipedia infobox gives 0.224 in (5.70 mm), with no citation for that figure. No free dimensional standard exists for this proprietary round."
+  },
+  "neckDiameter": {
+    "value": 6.48,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-22-tcm",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1384898248",
+    "sourceNote": "The Wikipedia infobox gives 0.255 in (6.48 mm), with no citation for that figure. No free dimensional standard exists for this proprietary round."
+  },
+  "baseDiameter": {
+    "value": 9.55,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-22-tcm",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1384898248",
+    "sourceNote": "The Wikipedia infobox gives 0.376 in (9.55 mm), with no citation for that figure. No free dimensional standard exists for this proprietary round."
+  },
+  "rimDiameter": {
+    "value": 9.6,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-22-tcm",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1384898248",
+    "sourceNote": "The Wikipedia infobox gives 0.378 in (9.60 mm), with no citation for that figure. No free dimensional standard exists for this proprietary round."
+  },
+  "caseLength": {
+    "value": 25.96,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-22-tcm",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1384898248",
+    "sourceNote": "The Wikipedia infobox gives 1.022 in, which is 25.96 mm at 1 in = 25.4 mm exactly, with no citation for that figure."
+  },
+  "overallLength": {
+    "value": 32.13,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-22-tcm",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1384898248",
+    "sourceNote": "The Wikipedia infobox gives 1.265 in, which is 32.13 mm at 1 in = 25.4 mm exactly, with no citation for that figure."
+  },
+  "loads": [],
+  "images": [
+    {
+      "src": "images/cartridges/22-tcm/hero.webp",
+      "alt": "Three cartridges standing side by side on a dark ground: a short .22 TCM on the left, a 5.7 millimetre FN cartridge in the middle and a long .223 Remington on the right.",
+      "caption": "A .22 TCM cartridge on the left, beside a 5.7×28mm FN cartridge and a .223 Remington.",
+      "width": 1058,
+      "height": 1600,
+      "credit": {
+        "author": "Hellbus",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:TCM_FN_Rem.jpg",
+        "title": "File:TCM FN Rem.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-22-tcm",
+      "type": "wikipedia",
+      "title": ".22 TCM",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1384898248",
+      "lang": "en",
+      "revision": "1384898248",
+      "accessed": "2026-12-15",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

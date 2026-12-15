@@ -1,0 +1,128 @@
+{
+  "id": "nambu-pistol",
+  "name": "Nambu pistol",
+  "kind": "model",
+  "wikidataId": "Q3335437",
+  "makerRef": "koishikawa-arsenal",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [],
+  "lineage": {},
+  "type": "pistol",
+  "action": "self-loading",
+  "operatingSystem": "recoil-operated",
+  "designedIn": "japan",
+  "producedIn": [
+    "japan"
+  ],
+  "introduced": 1926,
+  "fireModes": [
+    "semi"
+  ],
+  "feedSystem": [
+    "detachable-box"
+  ],
+  "roles": [
+    "duty-sidearm"
+  ],
+  "massEmpty": {
+    "value": 0.9,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-nambu-pistol",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1373616233",
+    "sourceNote": "From the Wikipedia infobox, which gives 900 g unloaded for the Type 14."
+  },
+  "length": {
+    "value": 230,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-nambu-pistol",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1373616233",
+    "sourceNote": "From the Wikipedia infobox, for the Type 14."
+  },
+  "barrelLength": {
+    "value": 117,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-nambu-pistol",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1373616233",
+    "sourceNote": "From the Wikipedia infobox, which gives 117 mm as the part length of the Type 14."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "8x22mm-nambu",
+      "capacity": {
+        "value": 8,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-nambu-pistol",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1373616233",
+        "sourceNote": "From the Wikipedia article's text and infobox, which give an eight round magazine for the Type 14. The Type B takes seven rounds and is not recorded here."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/nambu-pistol/hero.webp",
+      "alt": "A Type 14 pistol with a dark slide, a grooved wooden grip and a tubular barrel, lying on a plain pale ground in a museum display.",
+      "caption": "A Type 14 Nambu pistol on display at the Imperial War Museum, Duxford.",
+      "width": 1600,
+      "height": 1067,
+      "credit": {
+        "author": "Rama",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nambu_pistol-IMG_6531-white.jpg",
+        "title": "File:Nambu pistol-IMG 6531-white.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "src": "images/guns/nambu-pistol/safety-catch.webp",
+      "alt": "A close view of a pistol slide with a rectangular safety lever, Japanese characters engraved on the slide for its two positions, and a checkered grip panel.",
+      "caption": "The safety lever of a Type 14, with the characters for fire and safe engraved on the slide either side of its travel.",
+      "width": 1200,
+      "height": 1200,
+      "credit": {
+        "author": "Real.mrcleaner",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nambu_14_safety.jpg",
+        "title": "File:Nambu 14 safety.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "src": "images/guns/nambu-pistol/captured-examined.webp",
+      "alt": "Two Australian soldiers in tropical uniform and steel helmets stand in a jungle clearing, one examining a small pistol in his hands while the other watches, with rifles slung nearby.",
+      "caption": "Two Australian soldiers examine a Japanese pistol at Dumpu, New Guinea, in 1943. The photograph does not confirm the model as a Nambu.",
+      "width": 640,
+      "height": 488,
+      "credit": {
+        "author": "Norman Bradford Stuckey",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:DUMPU,_NEW_GUINEA._1943-10-15_(AWM_059002).jpg",
+        "title": "File:DUMPU, NEW GUINEA. 1943-10-15 (AWM 059002).jpg",
+        "licenseType": "public-domain"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "compiled",
+  "references": [
+    {
+      "key": "wp-nambu-pistol",
+      "type": "wikipedia",
+      "title": "Nambu pistol",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1373616233",
+      "lang": "en",
+      "revision": "1373616233",
+      "accessed": "2026-12-15",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "id": "sv-98",
+  "name": "SV-98",
+  "kind": "model",
+  "wikidataId": "Q1196316",
+  "makerRef": "izhmash",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [],
+  "lineage": {},
+  "type": "rifle",
+  "action": "bolt",
+  "operatingSystem": "manual",
+  "designedIn": "russia",
+  "producedIn": [
+    "russia"
+  ],
+  "introduced": 1998,
+  "fireModes": [
+    "single-shot"
+  ],
+  "feedSystem": [
+    "detachable-box"
+  ],
+  "roles": [
+    "sniper"
+  ],
+  "massEmpty": {
+    "value": 5.8,
+    "unit": "kg",
+    "status": "verified",
+    "source": "mf-sv-98",
+    "sourceUrl": "https://modernfirearms.net/en/sniper-rifles/standart-caliber-rifles/russia-standart-caliber-rifles/sv-98-eng/",
+    "sourceNote": "The weight empty in the specification table of Modern Firearms' page on the rifle, which is a reference site rather than the maker."
+  },
+  "length": {
+    "value": 1200,
+    "unit": "mm",
+    "status": "verified",
+    "source": "mf-sv-98",
+    "sourceUrl": "https://modernfirearms.net/en/sniper-rifles/standart-caliber-rifles/russia-standart-caliber-rifles/sv-98-eng/",
+    "sourceNote": "The overall length in the same specification table, with the 650 mm barrel fitted. The table gives 910 mm with the stock folded, which is not recorded here."
+  },
+  "barrelLength": {
+    "value": 650,
+    "unit": "mm",
+    "status": "verified",
+    "source": "mf-sv-98",
+    "sourceUrl": "https://modernfirearms.net/en/sniper-rifles/standart-caliber-rifles/russia-standart-caliber-rifles/sv-98-eng/",
+    "sourceNote": "The barrel length in the same specification table."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "7-62x54mmr",
+      "capacity": {
+        "value": 10,
+        "unit": "",
+        "status": "verified",
+        "source": "mf-sv-98",
+        "sourceUrl": "https://modernfirearms.net/en/sniper-rifles/standart-caliber-rifles/russia-standart-caliber-rifles/sv-98-eng/",
+        "sourceNote": "The magazine capacity in the same specification table, for the 7.62×54mmR rifle."
+      },
+      "primary": true
+    },
+    {
+      "cartridgeRef": "7-62x51mm-nato",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "The export version is chambered for this cartridge, but no magazine capacity is given for it in the sources read."
+      },
+      "primary": false
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/sv-98/hero.webp",
+      "alt": "A dark green bolt-action rifle with a folding bipod, a scope in a mount on top and a long suppressor on the muzzle, standing on a blue-draped table at an exhibition, with a card labelled 7.62×54R in front.",
+      "caption": "An SV-98 with a suppressor on an exhibition table, with a card naming the 7.62×54R cartridge.",
+      "width": 1600,
+      "height": 1015,
+      "credit": {
+        "author": "Vitaly V. Kuzmin",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:SV-98_Engineering_technologies_-_2010.jpg",
+        "title": "File:SV-98 Engineering technologies - 2010.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "src": "images/guns/sv-98/sv-98m-army-2016.webp",
+      "alt": "An upgraded rifle with a tan skeleton stock, a rail on top of the receiver carrying a scope with a large front attachment, a bipod and a long suppressor, on a grey shelf.",
+      "caption": "An upgraded SV-98, the SV-98M line, with a tan skeleton stock and a suppressor, displayed at the ARMY-2016 forum.",
+      "width": 1200,
+      "height": 776,
+      "credit": {
+        "author": "Vitaly V. Kuzmin",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:SV-98_sniper_rifle_at_Military-technical_forum_ARMY-2016_01.jpg",
+        "title": "File:SV-98 sniper rifle at Military-technical forum ARMY-2016 01.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "src": "images/guns/sv-98/sniping-competition.webp",
+      "alt": "Several dark green sniper rifles with bipods laid out on a grey surface outdoors beside a green fabric sling, as if for a shooting competition.",
+      "caption": "SV-98 rifles laid out for a sniping competition at the Armourers Day event.",
+      "width": 1200,
+      "height": 773,
+      "credit": {
+        "author": "Vitaly V. Kuzmin",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:SV-98_Sniping_competition_for_The_Armourers_Day_05.jpg",
+        "title": "File:SV-98 Sniping competition for The Armourers Day 05.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "compiled",
+  "references": [
+    {
+      "key": "wp-sv-98",
+      "type": "wikipedia",
+      "title": "SV-98",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1373747457",
+      "lang": "en",
+      "revision": "1373747457",
+      "accessed": "2026-12-15",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "mf-sv-98",
+      "type": "web",
+      "title": "SV-98 sniper rifle (Russia)",
+      "publisher": "Modern Firearms",
+      "url": "https://modernfirearms.net/en/sniper-rifles/standart-caliber-rifles/russia-standart-caliber-rifles/sv-98-eng/",
+      "lang": "en",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

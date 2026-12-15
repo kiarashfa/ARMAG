@@ -1,0 +1,118 @@
+{
+  "id": "450-adams",
+  "name": ".450 Adams",
+  "wikidataId": "Q4545355",
+  "aliases": [
+    {
+      "name": ".450 Boxer Mk I",
+      "kind": "military"
+    },
+    {
+      "name": ".450 Revolver",
+      "kind": "commercial"
+    },
+    {
+      "name": ".450 Colt",
+      "kind": "commercial"
+    },
+    {
+      "name": ".450 Short",
+      "kind": "commercial"
+    },
+    {
+      "name": ".450 Corto",
+      "kind": "commercial"
+    },
+    {
+      "name": ".450 Mark III",
+      "kind": "military"
+    },
+    {
+      "name": ".45 Webley",
+      "kind": "commercial"
+    }
+  ],
+  "introduced": 1868,
+  "standard": "none",
+  "caseType": "rimmed",
+  "caseShape": "straight",
+  "caseLength": {
+    "value": 17.53,
+    "unit": "mm",
+    "status": "estimated",
+    "sourceNote": "Converted from .69 in, via the Wikipedia infobox. A dimensioned drawing labelled Mk II gives 17.06 mm, which is not reconciled here. No C.I.P. or SAAMI dimensional drawing has been located."
+  },
+  "overallLength": {
+    "value": 27.94,
+    "unit": "mm",
+    "status": "estimated",
+    "sourceNote": "Converted from 1.10 in, via the Wikipedia infobox."
+  },
+  "bulletDiameter": {
+    "value": 11.56,
+    "unit": "mm",
+    "status": "estimated",
+    "sourceNote": "Converted from .455 in, via the Wikipedia infobox."
+  },
+  "neckDiameter": {
+    "value": 12.07,
+    "unit": "mm",
+    "status": "estimated",
+    "sourceNote": "Converted from .475 in, via the Wikipedia infobox."
+  },
+  "rimDiameter": {
+    "value": 12.95,
+    "unit": "mm",
+    "status": "estimated",
+    "sourceNote": "Converted from .510 in, via the Wikipedia infobox."
+  },
+  "baseDiameter": {
+    "value": 12.12,
+    "unit": "mm",
+    "status": "estimated",
+    "sourceNote": "Converted from .477 in, via the Wikipedia infobox."
+  },
+  "loads": [
+    {
+      "id": "225gr-ball",
+      "name": "225 gr ball",
+      "bulletMass": {
+        "value": 14.58,
+        "unit": "g",
+        "status": "estimated",
+        "sourceNote": "225 gr, converted from the grain weight in the Wikipedia infobox. The infobox gives velocities with no test barrel stated, so no velocity is recorded."
+      },
+      "bulletType": "Ball"
+    }
+  ],
+  "images": [
+    {
+      "src": "images/cartridges/450-adams/hero.webp",
+      "alt": "A dimensioned line drawing of a revolver cartridge in profile on a white ground: a yellow rimmed case with a grey round-nosed bullet, with diameters and lengths in millimetres marked by dotted leader lines.",
+      "caption": "A dimensioned drawing of the .450 Adams, labelled as the Mk II, with figures in millimetres. The drawing's figures are not the same as those recorded on this page.",
+      "width": 490,
+      "height": 600,
+      "credit": {
+        "author": "Undefined",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:450_Adams_Mk_II_dimensions.png",
+        "title": "File:450 Adams Mk II dimensions.png",
+        "licenseType": "public-domain"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "compiled",
+  "references": [
+    {
+      "key": "wp-450-adams",
+      "type": "wikipedia",
+      "title": ".450 Adams",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1332021972",
+      "lang": "en",
+      "revision": "1332021972",
+      "accessed": "2026-12-15",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

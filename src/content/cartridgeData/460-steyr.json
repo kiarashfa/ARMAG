@@ -1,0 +1,118 @@
+{
+  "id": "460-steyr",
+  "name": ".460 Steyr",
+  "wikidataId": "Q18404479",
+  "aliases": [
+    {
+      "name": "460 Steyr",
+      "kind": "commercial",
+      "note": "The C.I.P. name."
+    },
+    {
+      "name": "11.6×90mm Grillmayer",
+      "kind": "metric"
+    }
+  ],
+  "designedBy": "Horst Grillmayer (cartridge) and Guido Wasser (projectile)",
+  "introduced": 2004,
+  "standard": "cip",
+  "caseType": "rimless",
+  "caseShape": "bottleneck",
+  "bulletDiameter": {
+    "value": 11.65,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-460-steyr",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page151.pdf",
+    "sourceNote": "C.I.P. G1, maximum bullet diameter."
+  },
+  "caseLength": {
+    "value": 90,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-460-steyr",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page151.pdf",
+    "sourceNote": "C.I.P. L3, maximum case length."
+  },
+  "overallLength": {
+    "value": 140,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-460-steyr",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page151.pdf",
+    "sourceNote": "C.I.P. L6, maximum cartridge overall length."
+  },
+  "rimDiameter": {
+    "value": 20.42,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-460-steyr",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page151.pdf",
+    "sourceNote": "C.I.P. R1."
+  },
+  "baseDiameter": {
+    "value": 20.42,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-460-steyr",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page151.pdf",
+    "sourceNote": "C.I.P. P1."
+  },
+  "neckDiameter": {
+    "value": 12.72,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-460-steyr",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page151.pdf",
+    "sourceNote": "C.I.P. H2."
+  },
+  "maxPressure": {
+    "value": 370,
+    "unit": "MPa",
+    "status": "verified",
+    "source": "cip-460-steyr",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page151.pdf",
+    "sourceNote": "C.I.P. Pmax 3700 bar; 1 bar = 0.1 MPa exactly."
+  },
+  "pressureStandard": "cip",
+  "loads": [
+    {
+      "id": "monolithic-600gr",
+      "name": "600 gr monolithic",
+      "bulletType": "Monolithic",
+      "bulletMass": {
+        "value": 38.88,
+        "unit": "g",
+        "status": "estimated",
+        "source": "wp-460-steyr",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1377634223",
+        "sourceNote": "From the Wikipedia infobox, which gives a 600-grain monolithic bullet, converted here. No velocity is recorded for this load, because the infobox gives none with a barrel length."
+      }
+    }
+  ],
+  "images": [],
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "cip-460-steyr",
+      "type": "standards-body",
+      "title": "C.I.P. TDCC datasheet: 460 Steyr",
+      "publisher": "Commission Internationale Permanente pour l’Épreuve des Armes à Feu Portatives",
+      "url": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page151.pdf",
+      "revision": "2006-05-16",
+      "accessed": "2026-12-15"
+    },
+    {
+      "key": "wp-460-steyr",
+      "type": "wikipedia",
+      "title": ".460 Steyr",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1377634223",
+      "lang": "en",
+      "revision": "1377634223",
+      "accessed": "2026-12-15",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "id": "colt-official-police",
+  "name": "Colt Official Police",
+  "kind": "model",
+  "wikidataId": "Q2806384",
+  "makerRef": "colt",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [],
+  "lineage": {},
+  "type": "revolver",
+  "action": "revolver",
+  "operatingSystem": "manual",
+  "designedIn": "united-states",
+  "producedIn": [
+    "united-states"
+  ],
+  "introduced": 1908,
+  "productionYears": {
+    "start": 1908,
+    "end": 1969
+  },
+  "fireModes": [
+    "single-shot"
+  ],
+  "feedSystem": [
+    "cylinder"
+  ],
+  "roles": [
+    "duty-sidearm",
+    "law-enforcement"
+  ],
+  "chamberings": [
+    {
+      "cartridgeRef": "38-special",
+      "capacity": {
+        "value": 6,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-colt-official-police",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1368990341",
+        "sourceNote": "The Wikipedia infobox gives a six round cylinder, with no citation for that figure."
+      },
+      "primary": true
+    },
+    {
+      "cartridgeRef": "38-s-w",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "The British contract guns were chambered in .38 Colt New Police, the name Colt gave this cartridge, but the sources give no cylinder capacity for that chambering."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "41-long-colt",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "The .41 Long Colt article lists the Army Special, later the Official Police, among the Colt models chambered for the round, but gives no cylinder capacity for it."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "22-long-rifle",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "The sources name this chambering but give no magazine or cylinder capacity for it."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "32-20-winchester",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "The sources name this chambering but give no cylinder capacity for it."
+      },
+      "primary": false
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/colt-official-police/hero.webp",
+      "alt": "A close view of a blued revolver frame with a chequered wooden grip bearing a Colt medallion, the cylinder with its chambers visible and the barrel running off to the right.",
+      "caption": "A detail of a Colt Official Police .38 revolver in the Smithsonian collection, showing the frame, cylinder and grip.",
+      "width": 1600,
+      "height": 1200,
+      "credit": {
+        "author": "Smithsonian Institution",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Colt_Official_Police_38_Revolver-NMAH-AHB2015q021221.jpg",
+        "title": "File:Colt Official Police 38 Revolver-NMAH-AHB2015q021221.jpg",
+        "licenseType": "public-domain"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-colt-official-police",
+      "type": "wikipedia",
+      "title": "Colt Official Police",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1368990341",
+      "lang": "en",
+      "revision": "1368990341",
+      "accessed": "2026-12-15",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "st-colt-official-police",
+      "type": "web",
+      "title": "Colt's Official Police Revolver",
+      "publisher": "Shooting Times",
+      "url": "https://www.shootingtimes.com/editorial/colts-official-police-revolver/99301",
+      "lang": "en",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

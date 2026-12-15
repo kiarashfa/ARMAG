@@ -1,0 +1,171 @@
+{
+  "id": "colt-new-service",
+  "name": "Colt New Service",
+  "kind": "model",
+  "wikidataId": "Q2294452",
+  "makerRef": "colt",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [],
+  "lineage": {},
+  "type": "revolver",
+  "action": "revolver",
+  "operatingSystem": "manual",
+  "designedIn": "united-states",
+  "producedIn": [
+    "united-states"
+  ],
+  "introduced": 1898,
+  "fireModes": [
+    "single-shot"
+  ],
+  "feedSystem": [
+    "cylinder"
+  ],
+  "roles": [
+    "duty-sidearm",
+    "law-enforcement"
+  ],
+  "barrelLength": {
+    "value": 139.7,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-colt-new-service",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1368990335",
+    "sourceNote": "The 5½ inch barrel of the .45 Colt Model 1909 military version, converted to millimetres. The article gives other barrel lengths from 4 to 7½ inches, which are not recorded here."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "45-colt",
+      "capacity": {
+        "value": 6,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-colt-new-service",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1368990335",
+        "sourceNote": "From the Wikipedia infobox, which gives a six round cylinder for the revolver."
+      },
+      "primary": true
+    },
+    {
+      "cartridgeRef": "455-webley",
+      "capacity": {
+        "value": 6,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-colt-new-service",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1368990335",
+        "sourceNote": "From the Wikipedia infobox, which gives a six round cylinder for the revolver."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "38-special",
+      "capacity": {
+        "value": 6,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-colt-new-service",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1368990335",
+        "sourceNote": "From the Wikipedia infobox, which gives a six round cylinder for the revolver."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "357-magnum",
+      "capacity": {
+        "value": 6,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-colt-new-service",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1368990335",
+        "sourceNote": "From the Wikipedia infobox, which gives a six round cylinder for the revolver."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "44-russian",
+      "capacity": {
+        "value": 6,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-colt-new-service",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1368990335",
+        "sourceNote": "From the Wikipedia infobox, which gives a six round cylinder for the revolver."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "450-adams",
+      "capacity": {
+        "value": 6,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-colt-new-service",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1368990335",
+        "sourceNote": "From the Wikipedia infobox, which gives a six round cylinder for the revolver. The article names the .450 Boxer, which the .450 Adams article identifies as the same round under its official designation."
+      },
+      "primary": false
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/colt-new-service/hero.webp",
+      "alt": "A blued revolver with a swing-out cylinder, a checkered walnut grip and a long barrel, lying on a dark ground in a museum display, with a card beside it.",
+      "caption": "A New Service revolver with a label reading 11.43 mm, 6 rounds, in the Musée Somme 1916 at Albert, France.",
+      "width": 1600,
+      "height": 1203,
+      "credit": {
+        "author": "Alf van Beem",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Colt_New_Service,_11,43mm_6_rounds,_Mus%C3%A9e_Somme_1916,_pic-032.JPG",
+        "title": "File:Colt New Service, 11,43mm 6 rounds, Musée Somme 1916, pic-032.JPG",
+        "licenseType": "cc0"
+      }
+    },
+    {
+      "src": "images/guns/colt-new-service/british-455.webp",
+      "alt": "A grey-finished revolver with a long barrel and a checkered brown grip lies beside a white ruler marked in centimetres and inches.",
+      "caption": "A Colt New Service photographed beside a ruler. It is a .455 calibre example of the kind issued to British and Commonwealth forces in the First World War.",
+      "width": 1200,
+      "height": 900,
+      "credit": {
+        "author": "Colt's Manufacturing Company",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Revolver_(AM_1977.62-14).jpg",
+        "title": "File:Revolver (AM 1977.62-14).jpg",
+        "licenseType": "cc-by",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+      }
+    },
+    {
+      "src": "images/guns/colt-new-service/army-manual-1909.webp",
+      "alt": "A black-and-white side drawing of a double-action revolver with a long barrel, a ribbed ejector rod housing under the barrel and a lanyard ring in the grip.",
+      "caption": "The Colt Double-Action Revolver, Caliber .45, Model of 1909, as drawn in the U.S. Army's 1909 manual for the revolver.",
+      "width": 1200,
+      "height": 671,
+      "credit": {
+        "author": "U.S. Army, Ordnance Department",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Colt_M1909_revolver_from_1909_Army_manual.png",
+        "title": "File:Colt M1909 revolver from 1909 Army manual.png",
+        "licenseType": "public-domain"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "compiled",
+  "references": [
+    {
+      "key": "wp-colt-new-service",
+      "type": "wikipedia",
+      "title": "Colt New Service",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1368990335",
+      "lang": "en",
+      "revision": "1368990335",
+      "accessed": "2026-12-15",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

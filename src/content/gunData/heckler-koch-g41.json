@@ -1,0 +1,115 @@
+{
+  "id": "heckler-koch-g41",
+  "name": "Heckler & Koch G41",
+  "kind": "model",
+  "wikidataId": "Q1538652",
+  "makerRef": "heckler-koch",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [],
+  "lineage": {},
+  "type": "rifle",
+  "action": "self-loading",
+  "operatingSystem": "blowback-delayed",
+  "designedIn": "germany",
+  "producedIn": [
+    "germany"
+  ],
+  "introduced": 1981,
+  "fireModes": [
+    "semi",
+    "burst",
+    "automatic"
+  ],
+  "feedSystem": [
+    "detachable-box"
+  ],
+  "roles": [
+    "assault-rifle"
+  ],
+  "length": {
+    "value": 997,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-heckler-koch-g41",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1385479638",
+    "sourceNote": "From the Wikipedia infobox, for the standard G41 with its fixed stock. The infobox gives shorter lengths for the telescoping-stock versions."
+  },
+  "barrelLength": {
+    "value": 450,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-heckler-koch-g41",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1385479638",
+    "sourceNote": "From the Wikipedia infobox, which gives 450 mm as the part length of the standard G41."
+  },
+  "cyclicRate": {
+    "value": 850,
+    "unit": "rpm",
+    "status": "estimated",
+    "source": "wp-heckler-koch-g41",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1385479638",
+    "sourceNote": "From the Wikipedia infobox, which gives 850 rounds a minute without a citation."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "5-56x45mm-nato",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "The sources say the rifle takes STANAG magazines but give no capacity for them."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/heckler-koch-g41/hero.webp",
+      "alt": "A black assault rifle with a plastic fixed stock, a carry handle over the receiver and a black magazine in the well, displayed on a blue carpet in a glass case.",
+      "caption": "An HK G41 in the Wehrtechnische Studiensammlung museum at Koblenz, with a STANAG magazine in the well.",
+      "width": 1600,
+      "height": 524,
+      "credit": {
+        "author": "Verein der Freunde und Förderer der Wehrtechnischen Studiensammlung Koblenz e. V.",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:HK_G41_(2).jpg",
+        "title": "File:HK G41 (2).jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "src": "images/guns/heckler-koch-g41/selector.webp",
+      "alt": "A close view of a black pistol grip and trigger on a rifle receiver, with a dark ambidextrous selector lever, red pictograms and a small white marking beside the lever.",
+      "caption": "The fire selector of a G41 in the museum display, with its pictogram markings beside the lever.",
+      "width": 884,
+      "height": 876,
+      "credit": {
+        "author": "Verein der Freunde und Förderer der Wehrtechnischen Studiensammlung Koblenz e. V.",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:HK_41-_Sicherung.jpg",
+        "title": "File:HK 41- Sicherung.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "compiled",
+  "references": [
+    {
+      "key": "wp-heckler-koch-g41",
+      "type": "wikipedia",
+      "title": "Heckler & Koch G41",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1385479638",
+      "lang": "en",
+      "revision": "1385479638",
+      "accessed": "2026-12-15",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

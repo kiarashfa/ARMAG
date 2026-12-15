@@ -1,0 +1,108 @@
+{
+  "id": "daewoo-precision-industries-k3",
+  "name": "Daewoo Precision Industries K3",
+  "kind": "model",
+  "wikidataId": "Q483624",
+  "makerRef": "snt-motiv",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [],
+  "lineage": {},
+  "type": "machine-gun",
+  "action": "self-loading",
+  "operatingSystem": "gas-operated",
+  "designedIn": "south-korea",
+  "producedIn": [
+    "south-korea"
+  ],
+  "introduced": 1988,
+  "fireModes": [
+    "automatic"
+  ],
+  "feedSystem": [
+    "belt",
+    "detachable-box"
+  ],
+  "roles": [],
+  "length": {
+    "value": 1030,
+    "unit": "mm",
+    "status": "verified",
+    "source": "mf-daewoo-k3",
+    "sourceUrl": "https://modernfirearms.net/en/machine-guns/south-korea-machine-guns/daewoo-k3-eng/",
+    "sourceNote": "The length in Modern Firearms' specification list for the K3, which is a reference site rather than the maker."
+  },
+  "barrelLength": {
+    "value": 533,
+    "unit": "mm",
+    "status": "verified",
+    "source": "mf-daewoo-k3",
+    "sourceUrl": "https://modernfirearms.net/en/machine-guns/south-korea-machine-guns/daewoo-k3-eng/",
+    "sourceNote": "The barrel length in the same specification list."
+  },
+  "cyclicRate": {
+    "value": 700,
+    "unit": "rpm",
+    "status": "verified",
+    "source": "mf-daewoo-k3",
+    "sourceUrl": "https://modernfirearms.net/en/machine-guns/south-korea-machine-guns/daewoo-k3-eng/",
+    "sourceNote": "The rate of fire for belt feeding in the same specification list. The list gives 1,000 rounds a minute for magazine feeding, which is not recorded here."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "5-56x45mm-nato",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "conflicting-sources",
+        "source": "wp-daewoo-k3",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1390789919",
+        "sourceNote": "The sources give different belt sizes. Wikipedia gives a 200 round disintegrating belt, and Modern Firearms gives a 250 round belt, so neither is recorded."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/daewoo-precision-industries-k3/hero.webp",
+      "alt": "A black light machine gun on a bipod, with a long barrel and a flash hider, a folding carry handle over the receiver and a black stock, displayed on a white surface beside a grey label.",
+      "caption": "A K3 machine gun displayed at the War Memorial of Korea, with its Korean-language label beside it.",
+      "width": 1600,
+      "height": 913,
+      "credit": {
+        "author": "Shotgunlee",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Daewoo_K3_machine_gun_0.jpg",
+        "title": "File:Daewoo K3 machine gun 0.jpg",
+        "licenseType": "cc-by",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "compiled",
+  "references": [
+    {
+      "key": "wp-daewoo-k3",
+      "type": "wikipedia",
+      "title": "Daewoo Precision Industries K3",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1390789919",
+      "lang": "en",
+      "revision": "1390789919",
+      "accessed": "2026-12-15",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "mf-daewoo-k3",
+      "type": "web",
+      "title": "Daewoo K3",
+      "publisher": "Modern Firearms",
+      "url": "https://modernfirearms.net/en/machine-guns/south-korea-machine-guns/daewoo-k3-eng/",
+      "lang": "en",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

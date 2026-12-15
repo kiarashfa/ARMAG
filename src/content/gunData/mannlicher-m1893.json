@@ -1,0 +1,179 @@
+{
+  "id": "mannlicher-m1893",
+  "name": "Mannlicher M1893",
+  "kind": "model",
+  "wikidataId": "Q19840406",
+  "makerRef": "steyr-arms",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    {
+      "name": "M93",
+      "kind": "military",
+      "market": "RO"
+    },
+    {
+      "name": "Romanian repeating rifle model 1893",
+      "kind": "military",
+      "market": "RO"
+    }
+  ],
+  "lineage": {},
+  "type": "rifle",
+  "action": "bolt",
+  "operatingSystem": "manual",
+  "designedIn": "austria-hungary",
+  "producedIn": [
+    "austria-hungary"
+  ],
+  "fireModes": [
+    "single-shot"
+  ],
+  "feedSystem": [
+    "fixed-box",
+    "en-bloc"
+  ],
+  "roles": [
+    "service-rifle"
+  ],
+  "introduced": 1893,
+  "productionYears": {
+    "start": 1893,
+    "end": 1914
+  },
+  "massEmpty": {
+    "value": 4.06,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-mannlicher-m1893",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1362861771",
+    "sourceNote": "The infobox weight for the rifle. The infobox does not say whether a magazine is included."
+  },
+  "length": {
+    "value": 1227,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-mannlicher-m1893",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1362861771",
+    "sourceNote": "The infobox overall length for the rifle. The carbine is recorded on its variant."
+  },
+  "barrelLength": {
+    "value": 725,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-mannlicher-m1893",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1362861771",
+    "sourceNote": "The infobox barrel length for the rifle. The carbine is recorded on its variant."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "6-5x53mmr",
+      "capacity": {
+        "value": 5,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-mannlicher-m1893",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1362861771",
+        "sourceNote": "The infobox gives a 5-round en bloc clip with an integral box magazine."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [
+    {
+      "id": "m1893-carbine",
+      "name": "M1893 carbine",
+      "summary": "The carbine, about 98 cm long with a bent bolt handle, issued to cavalry and artillery units. As issued it could not take a bayonet.",
+      "overrides": {
+        "length": {
+          "value": 978,
+          "unit": "mm",
+          "status": "estimated",
+          "source": "wp-mannlicher-m1893",
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1362861771",
+          "sourceNote": "The infobox overall length for the carbine."
+        },
+        "barrelLength": {
+          "value": 450,
+          "unit": "mm",
+          "status": "estimated",
+          "source": "wp-mannlicher-m1893",
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1362861771",
+          "sourceNote": "The infobox barrel length for the carbine."
+        },
+        "massEmpty": {
+          "value": 3.29,
+          "unit": "kg",
+          "status": "estimated",
+          "source": "wp-mannlicher-m1893",
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1362861771",
+          "sourceNote": "The infobox weight for the carbine. The infobox does not say whether a magazine is included."
+        }
+      },
+      "configurations": []
+    }
+  ],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/mannlicher-m1893/hero.webp",
+      "alt": "A rifle and a shorter carbine lie one above the other in a glass museum case, both with dark walnut stocks and a bolt on the side of the receiver",
+      "caption": "The rifle, above, and the carbine, below, in a museum case.",
+      "width": 1600,
+      "height": 553,
+      "credit": {
+        "author": "Tilemahos from Athens, Greece",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mannlicher_M1893.jpg",
+        "title": "File:Mannlicher M1893.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+      }
+    },
+    {
+      "src": "images/guns/mannlicher-m1893/bolt-knob.webp",
+      "alt": "A close view of the metal ball-shaped bolt handle of a turn-bolt rifle, with part of the receiver and barrel beside it on a plain background",
+      "caption": "The turning bolt, with its ball-shaped handle. The bolt turns to lock, unlike the straight-pull action of the Mannlicher M1895.",
+      "width": 1148,
+      "height": 462,
+      "credit": {
+        "author": "Armémuseum (The Swedish Army Museum)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mannlicher_M93_bolt.jpg",
+        "title": "File:Mannlicher M93 bolt.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    },
+    {
+      "src": "images/guns/mannlicher-m1893/bayonet-display.webp",
+      "alt": "A bayonet on its rifle stands upright in a museum display case beside a mannequin in a period Romanian uniform with a peaked cap",
+      "caption": "A bayonet for the Romanian Mannlicher, shown in a museum display with period uniforms.",
+      "width": 900,
+      "height": 1200,
+      "credit": {
+        "author": "M11rtinb",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Romanian_bayonet.jpg",
+        "title": "File:Romanian bayonet.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-mannlicher-m1893",
+      "type": "wikipedia",
+      "title": "Mannlicher M1893",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1362861771",
+      "lang": "en",
+      "revision": "1362861771",
+      "accessed": "2026-12-15",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

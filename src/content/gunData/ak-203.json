@@ -1,0 +1,131 @@
+{
+  "id": "ak-203",
+  "name": "AK-203",
+  "kind": "model",
+  "wikidataId": "Q109236235",
+  "makerRef": "kalashnikov-concern",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [],
+  "lineage": {},
+  "type": "rifle",
+  "action": "self-loading",
+  "operatingSystem": "gas-long-stroke",
+  "designedIn": "russia",
+  "producedIn": [
+    "russia",
+    "india"
+  ],
+  "introduced": 2022,
+  "fireModes": [
+    "semi",
+    "automatic"
+  ],
+  "feedSystem": [
+    "detachable-box"
+  ],
+  "roles": [
+    "assault-rifle",
+    "service-rifle"
+  ],
+  "length": {
+    "value": 910,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-ak-203",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1391140834",
+    "sourceNote": "The midpoint of the 880 to 940 mm range given for the stock extended. Published figures for the stock folded are not recorded."
+  },
+  "barrelLength": {
+    "value": 415,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-ak-203",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1391140834",
+    "sourceNote": "From the Wikipedia infobox, which gives 415 mm as the part length of the rifle. No separate barrel measurement is given."
+  },
+  "cyclicRate": {
+    "value": 700,
+    "unit": "rpm",
+    "status": "estimated",
+    "source": "wp-ak-203",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1391140834",
+    "sourceNote": "From the Wikipedia infobox and design section, which both give about 700 rounds per minute as a single figure."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "7-62x39mm",
+      "capacity": {
+        "value": 30,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-ak-203",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1391140834",
+        "sourceNote": "From the Wikipedia infobox, which gives a 30 round detachable box magazine, citing the maker's export catalogue. A 50 round quad-column magazine is also listed and is not recorded here."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/ak-203/hero.webp",
+      "alt": "A black AK-203 rifle with a long handguard, a pistol grip and a folding stock lying on sand beside a sack, with a black sling trailing across the ground.",
+      "caption": "An AK-203 lying on dry ground, with its model marking on the receiver and a box magazine in place.",
+      "width": 1600,
+      "height": 635,
+      "credit": {
+        "author": "Sumbria.vikramaditya",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:IndianArmyAK203_1.jpg",
+        "title": "File:IndianArmyAK203 1.jpg",
+        "licenseType": "cc0"
+      }
+    },
+    {
+      "src": "images/guns/ak-203/optic-sight.webp",
+      "alt": "A black AK-203 rifle with a rail-mounted sight and a small optic on its top rail, standing in front of a wire fence.",
+      "caption": "An AK-203 fitted with a Stalker sight on the top rail, shown at the ISF 2026 forum.",
+      "width": 1200,
+      "height": 554,
+      "credit": {
+        "author": "F.Alexsandr",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:AK-203_with_Stalker_sight.jpg",
+        "title": "File:AK-203 with Stalker sight.jpg",
+        "licenseType": "cc-by",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+      }
+    },
+    {
+      "src": "images/guns/ak-203/in-use.webp",
+      "alt": "A soldier in camouflage and a helmet with a national flag patch aims a black AK-pattern rifle over a riot shield against a concrete wall, with a black face covering.",
+      "caption": "An Indian soldier aims an AK-pattern rifle over a shield in an urban setting. The photograph does not confirm the rifle's model.",
+      "width": 655,
+      "height": 554,
+      "credit": {
+        "author": "Rikujojieitai Boueisho (Japan Ground Self-Defense Force)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Indian_soldier_with_AK_and_shield.png",
+        "title": "File:Indian soldier with AK and shield.png",
+        "licenseType": "cc-by",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "compiled",
+  "references": [
+    {
+      "key": "wp-ak-203",
+      "type": "wikipedia",
+      "title": "AK-203",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1391140834",
+      "lang": "en",
+      "revision": "1391140834",
+      "accessed": "2026-12-15",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "id": "6-5mm-grendel",
+  "name": "6.5mm Grendel",
+  "wikidataId": "Q245478",
+  "aliases": [
+    {
+      "name": "6.5 Grendel",
+      "kind": "commercial",
+      "note": "The name without the unit."
+    },
+    {
+      "name": "6.5×39mm",
+      "kind": "metric",
+      "note": "The metric designation the article gives."
+    }
+  ],
+  "designedBy": "Bill Alexander, Arne Brennan and Janne Pohjoispää",
+  "introduced": 2003,
+  "standard": "cip",
+  "caseType": "rimless",
+  "caseShape": "bottleneck",
+  "bulletDiameter": {
+    "value": 6.71,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-6-5mm-grendel",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1391479265",
+    "sourceNote": "The Wikipedia infobox gives 6.71 mm, with no citation for that figure."
+  },
+  "neckDiameter": {
+    "value": 7.44,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-6-5mm-grendel",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1391479265",
+    "sourceNote": "The Wikipedia infobox gives 7.44 mm, with no citation for that figure."
+  },
+  "baseDiameter": {
+    "value": 11.15,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-6-5mm-grendel",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1391479265",
+    "sourceNote": "The Wikipedia infobox gives 11.15 mm, with no citation for that figure."
+  },
+  "rimDiameter": {
+    "value": 11.2,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-6-5mm-grendel",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1391479265",
+    "sourceNote": "The Wikipedia infobox gives 11.2 mm, with no citation for that figure."
+  },
+  "caseLength": {
+    "value": 38.7,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-6-5mm-grendel",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1391479265",
+    "sourceNote": "The Wikipedia infobox gives 38.7 mm, with no citation for that figure."
+  },
+  "overallLength": {
+    "value": 57.5,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-6-5mm-grendel",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1391479265",
+    "sourceNote": "The Wikipedia infobox gives 57.5 mm, with no citation for that figure."
+  },
+  "loads": [],
+  "images": [
+    {
+      "src": "images/cartridges/6-5mm-grendel/hero.webp",
+      "alt": "A brass rifle cartridge with a pointed bullet on the left, beside a sectioned cartridge and four sectioned bullets of different weights on a blue ground.",
+      "caption": "A 6.5mm Grendel cartridge with sectioned cartridges and bullets of four weights, photographed on a plain ground.",
+      "width": 468,
+      "height": 394,
+      "credit": {
+        "author": "Reginhild",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:65G_144_123_129_120_90.jpg",
+        "title": "File:65G 144 123 129 120 90.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-6-5mm-grendel",
+      "type": "wikipedia",
+      "title": "6.5mm Grendel",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1391479265",
+      "lang": "en",
+      "revision": "1391479265",
+      "accessed": "2026-12-15",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

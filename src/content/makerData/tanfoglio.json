@@ -1,0 +1,44 @@
+{
+  "id": "tanfoglio",
+  "name": "Tanfoglio",
+  "wikidataId": "Q1804140",
+  "country": "italy",
+  "founded": 1969,
+  "dissolved": null,
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "compiled",
+  "references": [
+    {
+      "key": "wp-tanfoglio",
+      "type": "wikipedia",
+      "title": "Tanfoglio",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1390613890",
+      "lang": "en",
+      "revision": "1390613890",
+      "accessed": "2026-12-15",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "tanfoglio-who-we-are",
+      "type": "manufacturer-spec",
+      "title": "Who We Are",
+      "publisher": "Fratelli Tanfoglio S.N.C.",
+      "url": "https://www.tanfoglio.it/en_GB/company/who-we-are",
+      "lang": "en",
+      "accessed": "2026-12-15"
+    }
+  ],
+  "logo": {
+    "src": "images/makers/tanfoglio/logo.webp",
+    "alt": "The word TANFOGLIO in large white capitals inside a red rectangle with a white border.",
+    "caption": "The Tanfoglio wordmark, rendered from the file linked on the company's Wikipedia article.",
+    "width": 427,
+    "height": 78,
+    "credit": {
+      "sourceUrl": "https://en.wikipedia.org/wiki/Tanfoglio",
+      "licenseType": "trademark-nominative-use",
+      "licenseNote": "The mark itself is its owner's trademark, reproduced here to identify the manufacturer whose entry it appears on, which is nominative use. Taken from the Wikipedia article about the company."
+    }
+  }
+}

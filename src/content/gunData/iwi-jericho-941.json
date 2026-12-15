@@ -1,0 +1,126 @@
+{
+  "id": "iwi-jericho-941",
+  "name": "IWI Jericho 941",
+  "kind": "model",
+  "wikidataId": "Q797850",
+  "makerRef": "israel-weapon-industries",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [],
+  "lineage": {
+    "derivedFrom": "cz-75"
+  },
+  "type": "pistol",
+  "action": "self-loading",
+  "operatingSystem": "short-recoil",
+  "designedIn": "israel",
+  "producedIn": [
+    "israel"
+  ],
+  "introduced": 1990,
+  "fireModes": [
+    "semi"
+  ],
+  "feedSystem": [
+    "detachable-box"
+  ],
+  "roles": [
+    "duty-sidearm",
+    "law-enforcement"
+  ],
+  "chamberings": [
+    {
+      "cartridgeRef": "9x19mm-parabellum",
+      "capacity": {
+        "value": 16,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-iwi-jericho-941",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1391473810",
+        "sourceNote": "From the Wikipedia infobox, which gives 16 rounds for the 9mm."
+      },
+      "primary": true
+    },
+    {
+      "cartridgeRef": "40-sw",
+      "capacity": {
+        "value": 12,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-iwi-jericho-941",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1391473810",
+        "sourceNote": "From the Wikipedia infobox, which gives 12 rounds for the .40 S&W."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "45-acp",
+      "capacity": {
+        "value": 10,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-iwi-jericho-941",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1391473810",
+        "sourceNote": "From the Wikipedia infobox, which gives 10 rounds for the .45 ACP. The infobox marks this chambering as discontinued."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "41-action-express",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "The sources name this chambering, which was discontinued, but give no magazine capacity for it."
+      },
+      "primary": false
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/iwi-jericho-941/hero.webp",
+      "alt": "A black pistol with a grooved slide, a textured grip and a marked 9x19 slide top, lying on a pale marble floor beside its magazine, which has a cartridge sitting in its top.",
+      "caption": "A Jericho 941 in 9×19mm with its magazine removed and laid beside it.",
+      "width": 1280,
+      "height": 960,
+      "credit": {
+        "author": "Jpogi at English Wikipedia",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jehrico_941_F.jpg",
+        "title": "File:Jehrico 941 F.jpg",
+        "licenseType": "public-domain"
+      }
+    },
+    {
+      "src": "images/guns/iwi-jericho-941/rail-and-safety.webp",
+      "alt": "A black pistol on a round wooden table, showing its slide with the maker's marking, a flat accessory rail beneath the frame and a textured grip with a circular emblem.",
+      "caption": "A Jericho 941 with the accessory rail on its frame, marked Israel Weapon Industries (IWI) Ltd on the slide.",
+      "width": 900,
+      "height": 1200,
+      "credit": {
+        "author": "Shistorybuff",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:IWI_Jericho_941_mine.jpg",
+        "title": "File:IWI Jericho 941 mine.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "compiled",
+  "references": [
+    {
+      "key": "wp-iwi-jericho-941",
+      "type": "wikipedia",
+      "title": "IWI Jericho 941",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1391473810",
+      "lang": "en",
+      "revision": "1391473810",
+      "accessed": "2026-12-15",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

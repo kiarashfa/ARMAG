@@ -1,0 +1,84 @@
+{
+  "id": "44-amp",
+  "name": ".44 AMP",
+  "wikidataId": "Q118896113",
+  "aliases": [
+    {
+      "name": ".44 Auto Magnum",
+      "kind": "commercial"
+    }
+  ],
+  "designedBy": "Harry Sanford",
+  "introduced": 1971,
+  "standard": "none",
+  "caseType": "rimless",
+  "caseShape": "straight",
+  "caseLength": {
+    "value": 32.97,
+    "unit": "mm",
+    "status": "estimated",
+    "sourceNote": "Converted from 1.298 in, via the Wikipedia infobox. No C.I.P. or SAAMI dimensional drawing has been located for this cartridge."
+  },
+  "overallLength": {
+    "value": 40.64,
+    "unit": "mm",
+    "status": "estimated",
+    "sourceNote": "Converted from 1.6 in, via the Wikipedia infobox."
+  },
+  "bulletDiameter": {
+    "value": 10.9,
+    "unit": "mm",
+    "status": "estimated",
+    "sourceNote": "Converted from .429 in, via the Wikipedia infobox."
+  },
+  "neckDiameter": {
+    "value": 11.61,
+    "unit": "mm",
+    "status": "estimated",
+    "sourceNote": "Converted from .457 in, via the Wikipedia infobox."
+  },
+  "rimDiameter": {
+    "value": 11.94,
+    "unit": "mm",
+    "status": "estimated",
+    "sourceNote": "Converted from .470 in, via the Wikipedia infobox."
+  },
+  "baseDiameter": {
+    "value": 11.94,
+    "unit": "mm",
+    "status": "estimated",
+    "sourceNote": "Converted from .470 in, via the Wikipedia infobox."
+  },
+  "loads": [],
+  "images": [
+    {
+      "src": "images/cartridges/44-amp/hero.webp",
+      "alt": "Two straight-sided cartridges standing side by side on a warm grey ground: on the left a .44 AMP with a round-nosed copper-jacketed bullet and a plain brass case, on the right a .44 Magnum with a jacketed hollow point.",
+      "caption": "The .44 AMP (left) beside a .44 Remington Magnum, as the photograph caption identifies them.",
+      "width": 1250,
+      "height": 1600,
+      "credit": {
+        "author": "Darkman IV",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:44ampand44mag.png",
+        "title": "File:44ampand44mag.png",
+        "licenseType": "cc0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "compiled",
+  "references": [
+    {
+      "key": "wp-44-amp",
+      "type": "wikipedia",
+      "title": ".44 AMP",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1337960665",
+      "lang": "en",
+      "revision": "1337960665",
+      "license": "CC BY-SA 4.0",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "magnum-research",
+  "name": "Magnum Research",
+  "wikidataId": "Q6732036",
+  "country": "united-states",
+  "founded": 1979,
+  "dissolved": null,
+  "logo": {
+    "src": "images/makers/magnum-research/logo.webp",
+    "alt": "The words MAGNUM RESEARCH in bold capitals, with a stylised eagle's head and wing above the first word, in black on a white ground.",
+    "caption": "Magnum Research's wordmark, as shown on the maker's own website, here in black.",
+    "width": 387,
+    "height": 84,
+    "credit": {
+      "sourceUrl": "https://www.magnumresearch.com/",
+      "licenseType": "trademark-nominative-use",
+      "licenseNote": "The mark itself is its owner's trademark, reproduced here to identify the manufacturer whose entry it appears on, which is nominative use."
+    }
+  },
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "compiled",
+  "references": [
+    {
+      "key": "wp-magnum-research",
+      "type": "wikipedia",
+      "title": "Magnum Research",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1391058381",
+      "lang": "en",
+      "revision": "1391058381",
+      "accessed": "2026-12-15",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

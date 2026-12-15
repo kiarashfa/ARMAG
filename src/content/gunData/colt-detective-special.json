@@ -1,0 +1,147 @@
+{
+  "id": "colt-detective-special",
+  "name": "Colt Detective Special",
+  "kind": "model",
+  "wikidataId": "Q1317755",
+  "makerRef": "colt",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [],
+  "lineage": {},
+  "type": "revolver",
+  "action": "revolver",
+  "operatingSystem": "manual",
+  "designedIn": "united-states",
+  "producedIn": [
+    "united-states"
+  ],
+  "introduced": 1927,
+  "productionYears": {
+    "start": 1927,
+    "end": 1996
+  },
+  "fireModes": [
+    "single-shot"
+  ],
+  "feedSystem": [
+    "cylinder"
+  ],
+  "roles": [
+    "concealed-carry",
+    "law-enforcement"
+  ],
+  "massEmpty": {
+    "value": 0.595,
+    "unit": "kg",
+    "status": "verified",
+    "source": "athlon-colt-ds",
+    "sourceUrl": "https://athlonoutdoors.com/article/colt-detective-special/",
+    "sourceNote": "Published as 21 ounces empty; 1 oz = 28.349523125 g exactly, so 595 g. The article's specification block lists a 3 inch barrel, while its text describes the 2 inch barrel as standard."
+  },
+  "length": {
+    "value": 171.45,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-colt-detective-special",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1381566495",
+    "sourceNote": "The Wikipedia infobox gives 6 3/4 in for the 2 inch barrel, with no citation for that figure. Converted at 1 in = 25.4 mm exactly."
+  },
+  "barrelLength": {
+    "value": 50.8,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-colt-detective-special",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1381566495",
+    "sourceNote": "The Wikipedia text gives 2 in as the standard barrel, with no citation for that figure. Converted at 1 in = 25.4 mm exactly."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "38-special",
+      "capacity": {
+        "value": 6,
+        "unit": "",
+        "status": "verified",
+        "source": "athlon-colt-ds",
+        "sourceUrl": "https://athlonoutdoors.com/article/colt-detective-special/",
+        "sourceNote": "The article's specification block gives a capacity of 6 rounds."
+      },
+      "primary": true
+    },
+    {
+      "cartridgeRef": "38-s-w",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "The Second Series was offered in .38 Colt New Police, the name Colt gave this cartridge, but the sources give no cylinder capacity for that chambering."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "32-s-w-long",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "The Second Series was offered in .32 Colt New Police, the name Colt gave this cartridge, but the sources give no cylinder capacity for that chambering."
+      },
+      "primary": false
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/colt-detective-special/hero.webp",
+      "alt": "A blued snub-nosed revolver with black chequered composite grips and a silver Colt medallion, lying on a pale cloth. The barrel is marked with the model name and .38 Special.",
+      "caption": "A Colt Detective Special with composite grips, photographed on a plain ground.",
+      "width": 1600,
+      "height": 1139,
+      "credit": {
+        "author": "Jan Hrdonka",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Colt_Detective-JH01.jpg",
+        "title": "File:Colt Detective-JH01.jpg",
+        "licenseType": "public-domain"
+      }
+    },
+    {
+      "src": "images/guns/colt-detective-special/second-series.webp",
+      "alt": "A dark blued snub-nosed revolver with wooden chequered grips and a Colt medallion, on a white ground.",
+      "caption": "A Colt Detective Special with wooden grips, of the style the Second Series used, photographed on a white ground.",
+      "width": 600,
+      "height": 400,
+      "credit": {
+        "author": "Stephen Z",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flickr_-_~Steve_Z~_-_Colt_Detective_Special_1960_(1).jpg",
+        "title": "File:Flickr - ~Steve Z~ - Colt Detective Special 1960 (1).jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-colt-detective-special",
+      "type": "wikipedia",
+      "title": "Colt Detective Special",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1381566495",
+      "lang": "en",
+      "revision": "1381566495",
+      "accessed": "2026-12-15",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "athlon-colt-ds",
+      "type": "web",
+      "title": "Colt Detective Special: Looking Back at a Classic Wheelgun",
+      "publisher": "Athlon Outdoors",
+      "url": "https://athlonoutdoors.com/article/colt-detective-special/",
+      "lang": "en",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

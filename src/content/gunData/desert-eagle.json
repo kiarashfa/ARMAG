@@ -1,0 +1,154 @@
+{
+  "id": "desert-eagle",
+  "name": "Desert Eagle",
+  "kind": "model",
+  "wikidataId": "Q217278",
+  "makerRef": "magnum-research",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [],
+  "lineage": {},
+  "type": "pistol",
+  "action": "self-loading",
+  "operatingSystem": "gas-operated",
+  "designedIn": "united-states",
+  "producedIn": [
+    "united-states",
+    "israel"
+  ],
+  "introduced": 1983,
+  "fireModes": [
+    "semi"
+  ],
+  "feedSystem": [
+    "detachable-box"
+  ],
+  "roles": [],
+  "length": {
+    "value": 273,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-desert-eagle",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1391053595",
+    "sourceNote": "From the Wikipedia infobox, which gives 10.75 inches for the Mark XIX with a 6 inch barrel. The 10 inch barrel adds length and is not recorded here."
+  },
+  "barrelLength": {
+    "value": 152,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-desert-eagle",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1391053595",
+    "sourceNote": "The 6 inch barrel, which the article gives as the most popular length. A 10 inch barrel is also offered and is not recorded here."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "50-action-express",
+      "capacity": {
+        "value": 7,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-desert-eagle",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1391053595",
+        "sourceNote": "From the Wikipedia article's text, which gives seven rounds for the .50 Action Express. The infobox gives eight rounds for the same chambering, and the text figure is recorded here."
+      },
+      "primary": true
+    },
+    {
+      "cartridgeRef": "44-magnum",
+      "capacity": {
+        "value": 8,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-desert-eagle",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1391053595",
+        "sourceNote": "From the Wikipedia article's text, which gives eight rounds for the .44 Magnum."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "357-magnum",
+      "capacity": {
+        "value": 9,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-desert-eagle",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1391053595",
+        "sourceNote": "From the Wikipedia article's text, which gives nine rounds for the .357 Magnum."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "429-desert-eagle",
+      "capacity": {
+        "value": 7,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-desert-eagle",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1391053595",
+        "sourceNote": "From the Wikipedia article's feed list, which gives 7 rounds for the .429 DE."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "440-cor-bon",
+      "capacity": {
+        "value": 7,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-desert-eagle",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1391053595",
+        "sourceNote": "From the Wikipedia article's feed list, which gives 7 rounds for the .440 Cor-Bon."
+      },
+      "primary": false
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/desert-eagle/hero.webp",
+      "alt": "A chrome-finished pistol with a long slide, a ribbed rear slide section, a black textured grip and a fixed sight, shown on a white ground with IMI markings on the slide.",
+      "caption": "A chrome-finished Desert Eagle bearing the Israel Military Industries marking and the words Made in Israel on the slide.",
+      "width": 1600,
+      "height": 974,
+      "credit": {
+        "author": "Rama",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Desert-Eagle-p1030134.jpg",
+        "title": "File:Desert-Eagle-p1030134.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "src": "images/guns/desert-eagle/open-breech.webp",
+      "alt": "A black pistol with a long slide and a black grip lies in a foam-lined case, with a loose magazine and a brass cartridge beside it and a hex key in the foam.",
+      "caption": "A Desert Eagle in a foam-lined case, with a loose magazine and a cartridge laid beside it.",
+      "width": 1200,
+      "height": 900,
+      "credit": {
+        "author": "Hoggan",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:DE_culasse_ouverte.jpg",
+        "title": "File:DE culasse ouverte.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "compiled",
+  "references": [
+    {
+      "key": "wp-desert-eagle",
+      "type": "wikipedia",
+      "title": "Desert Eagle",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1391053595",
+      "lang": "en",
+      "revision": "1391053595",
+      "accessed": "2026-12-15",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

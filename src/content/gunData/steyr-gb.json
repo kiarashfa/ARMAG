@@ -1,0 +1,113 @@
+{
+  "id": "steyr-gb",
+  "name": "Steyr GB",
+  "kind": "model",
+  "wikidataId": "Q1604455",
+  "makerRef": "steyr-arms",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [],
+  "lineage": {},
+  "type": "pistol",
+  "action": "self-loading",
+  "operatingSystem": "blowback-delayed-gas",
+  "designedIn": "austria",
+  "producedIn": [
+    "austria"
+  ],
+  "introduced": 1981,
+  "productionYears": {
+    "start": 1981,
+    "end": 1988
+  },
+  "fireModes": [
+    "semi"
+  ],
+  "feedSystem": [
+    "detachable-box"
+  ],
+  "roles": [
+    "duty-sidearm"
+  ],
+  "massEmpty": {
+    "value": 0.845,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-steyr-gb",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1379978564",
+    "sourceNote": "The Wikipedia infobox gives 845 g unloaded, with no citation for that figure."
+  },
+  "length": {
+    "value": 216,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-steyr-gb",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1379978564",
+    "sourceNote": "The Wikipedia infobox gives 216 mm, with no citation for that figure."
+  },
+  "barrelLength": {
+    "value": 136,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-steyr-gb",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1379978564",
+    "sourceNote": "The Wikipedia infobox gives a 136 mm barrel, with no citation for that figure."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "9x19mm-parabellum",
+      "capacity": {
+        "value": 18,
+        "unit": "",
+        "status": "verified",
+        "source": "fw-steyr-gb",
+        "sourceUrl": "https://www.forgottenweapons.com/steyr-gb/",
+        "sourceNote": "The Forgotten Weapons article gives an 18-round magazine capacity."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/steyr-gb/hero.webp",
+      "alt": "A dark steel pistol with a stippled grip lying in a green foam case beside its magazine, two cleaning brushes and a cleaning rod.",
+      "caption": "A Steyr GB in its case, with a magazine, cleaning brushes and a cleaning rod, from a photograph on Wikimedia Commons.",
+      "width": 720,
+      "height": 540,
+      "credit": {
+        "author": "Grzegorz Wiśniewolski/PK-U \"Parabellum\" Sp. z o.o.",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Steyr_GB_(parabellum_pl).jpg",
+        "title": "File:Steyr GB (parabellum pl).jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-steyr-gb",
+      "type": "wikipedia",
+      "title": "Steyr GB",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1379978564",
+      "lang": "en",
+      "revision": "1379978564",
+      "accessed": "2026-12-15",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "fw-steyr-gb",
+      "type": "web",
+      "title": "Steyr GB",
+      "publisher": "Forgotten Weapons",
+      "url": "https://www.forgottenweapons.com/steyr-gb/",
+      "lang": "en",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

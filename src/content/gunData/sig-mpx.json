@@ -1,0 +1,177 @@
+{
+  "id": "sig-mpx",
+  "name": "SIG MPX",
+  "kind": "model",
+  "wikidataId": "Q17904966",
+  "makerRef": "sig-sauer-ag",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [],
+  "lineage": {},
+  "type": "submachine-gun",
+  "action": "self-loading",
+  "operatingSystem": "gas-short-stroke",
+  "designedIn": "united-states",
+  "producedIn": [
+    "united-states"
+  ],
+  "introduced": 2015,
+  "productionYears": {
+    "start": 2015,
+    "end": null
+  },
+  "fireModes": [
+    "semi",
+    "automatic"
+  ],
+  "feedSystem": [
+    "detachable-box"
+  ],
+  "roles": [
+    "personal-defence",
+    "law-enforcement"
+  ],
+  "massEmpty": {
+    "value": 2.54,
+    "unit": "kg",
+    "status": "verified",
+    "source": "sig-le-catalog-2024",
+    "sourceUrl": "https://www.sigsauer.com/media/sigsauer/resources/2024_LE_CATALOG_DEL.pdf",
+    "sourceNote": "Published as 5.6 lb without the magazine; 1 lb = 0.45359237 kg exactly, so 2.540 kg."
+  },
+  "length": {
+    "value": 660.4,
+    "unit": "mm",
+    "status": "verified",
+    "source": "sig-le-catalog-2024",
+    "sourceUrl": "https://www.sigsauer.com/media/sigsauer/resources/2024_LE_CATALOG_DEL.pdf",
+    "sourceNote": "Published as 26 in for the 8.0 inch barrel model; 1 in = 25.4 mm exactly. The catalogue does not say which stock position this is."
+  },
+  "barrelLength": {
+    "value": 203.2,
+    "unit": "mm",
+    "status": "verified",
+    "source": "sig-le-catalog-2024",
+    "sourceUrl": "https://www.sigsauer.com/media/sigsauer/resources/2024_LE_CATALOG_DEL.pdf",
+    "sourceNote": "Published as an 8.0 in barrel; 1 in = 25.4 mm exactly."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "9x19mm-parabellum",
+      "capacity": {
+        "value": 30,
+        "unit": "",
+        "status": "verified",
+        "source": "sig-le-catalog-2024",
+        "sourceUrl": "https://www.sigsauer.com/media/sigsauer/resources/2024_LE_CATALOG_DEL.pdf",
+        "sourceNote": "The manufacturer lists a 30 round magazine for the 8.0 inch barrel model."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [
+    {
+      "id": "mpx-k",
+      "name": "MPX K",
+      "summary": "The compact version, with a 4.5 inch barrel and a telescoping stock. The manufacturer lists a 35 round magazine for it.",
+      "overrides": {
+        "barrelLength": {
+          "value": 114.3,
+          "unit": "mm",
+          "status": "verified",
+          "source": "sig-le-catalog-2024",
+          "sourceUrl": "https://www.sigsauer.com/media/sigsauer/resources/2024_LE_CATALOG_DEL.pdf",
+          "sourceNote": "Published as a 4.5 in barrel; 1 in = 25.4 mm exactly."
+        },
+        "length": {
+          "value": 558.8,
+          "unit": "mm",
+          "status": "verified",
+          "source": "sig-le-catalog-2024",
+          "sourceUrl": "https://www.sigsauer.com/media/sigsauer/resources/2024_LE_CATALOG_DEL.pdf",
+          "sourceNote": "Published as 22 in overall length for the 4.5 inch barrel model; 1 in = 25.4 mm exactly. The catalogue does not say which stock position this is."
+        },
+        "massEmpty": {
+          "value": 2.359,
+          "unit": "kg",
+          "status": "verified",
+          "source": "sig-le-catalog-2024",
+          "sourceUrl": "https://www.sigsauer.com/media/sigsauer/resources/2024_LE_CATALOG_DEL.pdf",
+          "sourceNote": "Published as 5.2 lb without the magazine; 1 lb = 0.45359237 kg exactly, so 2.359 kg."
+        },
+        "chamberings": [
+          {
+            "cartridgeRef": "9x19mm-parabellum",
+            "capacity": {
+              "value": 35,
+              "unit": "",
+              "status": "verified",
+              "source": "sig-le-catalog-2024",
+              "sourceUrl": "https://www.sigsauer.com/media/sigsauer/resources/2024_LE_CATALOG_DEL.pdf",
+              "sourceNote": "The manufacturer lists a 35 round magazine for the 4.5 inch barrel model."
+            },
+            "primary": true
+          }
+        ]
+      },
+      "configurations": []
+    }
+  ],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/sig-mpx/hero.webp",
+      "alt": "A black SIG MPX on a retail display board, with a red dot sight, a slotted handguard, a shrouded barrel and a pistol brace at the rear.",
+      "caption": "An MPX on a shop display board, fitted with a pistol brace and a barrel shroud rather than the stock of the submachine gun described here. The board advertises 9mm, .357 SIG and .40 calibres.",
+      "width": 1600,
+      "height": 1200,
+      "credit": {
+        "author": "gar2chan",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:SIG%CC%A0MPX.jpg",
+        "title": "File:SIG̠MPX.jpg",
+        "licenseType": "cc-by",
+        "licenseVersion": "2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+      }
+    },
+    {
+      "src": "images/guns/sig-mpx/marine-operator.webp",
+      "alt": "A man in black tactical gear and a helmet with night-vision mount aims a short black carbine with a red dot sight and a black magazine, in front of a blurred crowd.",
+      "caption": "A Republic of China Marine Corps special service operator with a SIG MPX at a National Day ceremony in 2019.",
+      "width": 1200,
+      "height": 800,
+      "credit": {
+        "author": "總統府",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:10.10_總統出席「中華民國中樞暨各界慶祝108年國慶大會」(48874882432).jpg",
+        "title": "File:10.10 總統出席「中華民國中樞暨各界慶祝108年國慶大會」(48874882432).jpg",
+        "licenseType": "cc-by",
+        "licenseVersion": "2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-sig-mpx",
+      "type": "wikipedia",
+      "title": "SIG MPX",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1380405817",
+      "lang": "en",
+      "revision": "1380405817",
+      "accessed": "2026-12-15",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "sig-le-catalog-2024",
+      "type": "manufacturer-spec",
+      "title": "2024 Law Enforcement Catalog",
+      "publisher": "SIG Sauer",
+      "url": "https://www.sigsauer.com/media/sigsauer/resources/2024_LE_CATALOG_DEL.pdf",
+      "lang": "en",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

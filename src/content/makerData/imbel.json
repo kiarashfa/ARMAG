@@ -1,0 +1,35 @@
+{
+  "id": "imbel",
+  "name": "IMBEL",
+  "wikidataId": "Q1660051",
+  "country": "brazil",
+  "founded": 1934,
+  "dissolved": null,
+  "logo": {
+    "src": "images/makers/imbel/logo.webp",
+    "alt": "The lower-case letters imbel in black, set inside a black outline of a toothed gear wheel, with a registered-trademark sign beside the top right of the lettering, on a white ground.",
+    "caption": "IMBEL's logo, a black gear-wheel mark with the name in lower-case letters.",
+    "width": 960,
+    "height": 720,
+    "credit": {
+      "sourceUrl": "https://en.wikipedia.org/wiki/IMBEL",
+      "licenseType": "trademark-nominative-use",
+      "licenseNote": "The mark itself is its owner's trademark, reproduced here to identify the manufacturer whose entry it appears on, which is nominative use."
+    }
+  },
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "compiled",
+  "references": [
+    {
+      "key": "wp-imbel",
+      "type": "wikipedia",
+      "title": "IMBEL",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1390748508",
+      "lang": "en",
+      "revision": "1390748508",
+      "accessed": "2026-12-15",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

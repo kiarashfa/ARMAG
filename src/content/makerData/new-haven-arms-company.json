@@ -1,0 +1,20 @@
+{
+  "id": "new-haven-arms-company",
+  "name": "New Haven Arms Company",
+  "country": "united-states",
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "compiled",
+  "references": [
+    {
+      "key": "wp-u-s-repeating-arms-company",
+      "type": "wikipedia",
+      "title": "U.S. Repeating Arms Company",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1390449802",
+      "lang": "en",
+      "revision": "1390449802",
+      "accessed": "2026-12-15",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "id": "475-wildey-magnum",
+  "name": ".475 Wildey Magnum",
+  "wikidataId": "Q4545381",
+  "aliases": [],
+  "introduced": 1984,
+  "standard": "none",
+  "caseType": "rebated-rim",
+  "caseShape": "straight",
+  "caseLength": {
+    "value": 30.43,
+    "unit": "mm",
+    "status": "estimated",
+    "sourceNote": "Converted from 1.198 in, via the Wikipedia infobox. No C.I.P. or SAAMI dimensional drawing has been located for this cartridge."
+  },
+  "overallLength": {
+    "value": 40.13,
+    "unit": "mm",
+    "status": "estimated",
+    "sourceNote": "Converted from 1.580 in, via the Wikipedia infobox."
+  },
+  "bulletDiameter": {
+    "value": 12.07,
+    "unit": "mm",
+    "status": "estimated",
+    "sourceNote": "Converted from .475 in, via the Wikipedia infobox."
+  },
+  "neckDiameter": {
+    "value": 12.52,
+    "unit": "mm",
+    "status": "estimated",
+    "sourceNote": "Converted from .493 in, via the Wikipedia infobox."
+  },
+  "rimDiameter": {
+    "value": 12.01,
+    "unit": "mm",
+    "status": "estimated",
+    "sourceNote": "Converted from .473 in, via the Wikipedia infobox."
+  },
+  "baseDiameter": {
+    "value": 12.73,
+    "unit": "mm",
+    "status": "estimated",
+    "sourceNote": "Converted from .501 in, via the Wikipedia infobox."
+  },
+  "loads": [
+    {
+      "id": "250gr-sp",
+      "name": "250 gr soft point",
+      "bulletMass": {
+        "value": 16.2,
+        "unit": "g",
+        "status": "estimated",
+        "sourceNote": "250 gr, converted from the grain weight in the Wikipedia infobox. The infobox gives a velocity but no test barrel for this load, so no velocity is recorded."
+      },
+      "bulletType": "SP"
+    },
+    {
+      "id": "300gr-sp",
+      "name": "300 gr soft point",
+      "bulletMass": {
+        "value": 19.44,
+        "unit": "g",
+        "status": "estimated",
+        "sourceNote": "300 gr, converted from the grain weight in the Wikipedia infobox. The infobox gives a velocity but no test barrel for this load, so no velocity is recorded."
+      },
+      "bulletType": "SP"
+    }
+  ],
+  "images": [
+    {
+      "src": "images/cartridges/475-wildey-magnum/hero.webp",
+      "alt": "Four brass cartridges standing in a row on a white ground: the first with a flat grey lead tip, the second and third with round copper-jacketed bullets, and the fourth with a broader copper bullet with a blunter tip.",
+      "caption": "Four Wildey-family cartridges in a row. The photograph is not labelled, and the .475 Wildey Magnum is the rightmost of the four in the order the source caption gives.",
+      "width": 1600,
+      "height": 1200,
+      "credit": {
+        "author": "Drake00",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wildey_Cartridges.JPG",
+        "title": "File:Wildey Cartridges.JPG",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "compiled",
+  "references": [
+    {
+      "key": "wp-475-wildey-magnum",
+      "type": "wikipedia",
+      "title": ".475 Wildey Magnum",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1302420987",
+      "lang": "en",
+      "revision": "1302420987",
+      "license": "CC BY-SA 4.0",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

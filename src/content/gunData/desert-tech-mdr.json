@@ -1,0 +1,158 @@
+{
+  "id": "desert-tech-mdr",
+  "name": "Desert Tech MDR",
+  "kind": "model",
+  "wikidataId": "Q67935435",
+  "makerRef": "desert-tech",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [],
+  "lineage": {},
+  "type": "rifle",
+  "action": "self-loading",
+  "operatingSystem": "gas-short-stroke",
+  "designedIn": "united-states",
+  "producedIn": [
+    "united-states"
+  ],
+  "introduced": 2014,
+  "fireModes": [
+    "semi"
+  ],
+  "feedSystem": [
+    "detachable-box"
+  ],
+  "roles": [],
+  "length": {
+    "value": 698,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-desert-tech-mdr",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1378207345",
+    "sourceNote": "From the Wikipedia infobox, for the forward-ejecting version with the 16 inch barrel. The infobox gives 800 mm for the 20 inch barrel. No maker specification sheet could be read for this entry."
+  },
+  "barrelLength": {
+    "value": 410,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-desert-tech-mdr",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1378207345",
+    "sourceNote": "From the Wikipedia infobox, which gives 410 mm for the 16 inch barrel. The same infobox gives 510 mm for the 20 inch barrel."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "5-56x45mm-nato",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "The sources give 10, 20 and 30 round box magazines for the family without saying which count goes with which chambering."
+      },
+      "primary": true
+    },
+    {
+      "cartridgeRef": "223-remington",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "The sources give 10, 20 and 30 round box magazines for the family without saying which count goes with which chambering."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "300-aac-blackout",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "The sources give 10, 20 and 30 round box magazines for the family without saying which count goes with which chambering."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "308-winchester",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "The sources give 10, 20 and 30 round box magazines for the family without saying which count goes with which chambering."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "6-5mm-creedmoor",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "The sources give 10, 20 and 30 round box magazines for the family without saying which count goes with which chambering."
+      },
+      "primary": false
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/desert-tech-mdr/hero.webp",
+      "alt": "A tan bullpup rifle with a black scope mounted on a rail along the top, a bipod folded under a long handguard, and a black magazine in the grip, on a white background.",
+      "caption": "A tan MDRX in 7.62×51mm NATO with a 20 inch barrel, bipod and 3-15x scope. It is a later MDRX configuration, not the original MDR.",
+      "width": 1600,
+      "height": 533,
+      "credit": {
+        "author": "FrozenIceman01",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Compliant_MDRX_in_7.62_with_20\"_Barrel_and_3-15x_Scope.jpg",
+        "title": "File:Compliant MDRX in 7.62 with 20\" Barrel and 3-15x Scope.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "src": "images/guns/desert-tech-mdr/conversion-kit.webp",
+      "alt": "A black barrel with a flash hider, a bolt head, a magazine insert, a magazine and a long plastic ejector chute laid out on a white ground.",
+      "caption": "The MDRX 5.56/.223 forward-eject conversion kit, laid out with its barrel, bolt head, magazine insert, ejector chute and magazine catch.",
+      "width": 1200,
+      "height": 278,
+      "credit": {
+        "author": "FrozenIceman01",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Desert_Tech_Forward_Eject_MDRX_5.56_Conversion_Kit.jpg",
+        "title": "File:Desert Tech Forward Eject MDRX 5.56 Conversion Kit.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "src": "images/guns/desert-tech-mdr/charging-handle.webp",
+      "alt": "A close view of a tan rifle receiver with a row of rectangular ejection slots and a black lever in the foreground, in a dim room.",
+      "caption": "The charging handle of a 2023 MDRX, in the foreground, with the receiver's side slots above it.",
+      "width": 1200,
+      "height": 1192,
+      "credit": {
+        "author": "FrozenIceman01",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:PXL_20230222_070441925.jpg",
+        "title": "File:PXL 20230222 070441925.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "compiled",
+  "references": [
+    {
+      "key": "wp-desert-tech-mdr",
+      "type": "wikipedia",
+      "title": "Desert Tech MDR",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1378207345",
+      "lang": "en",
+      "revision": "1378207345",
+      "accessed": "2026-12-15",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

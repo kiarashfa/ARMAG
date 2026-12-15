@@ -1,0 +1,149 @@
+{
+  "id": "imbel-ia2",
+  "name": "IMBEL IA2",
+  "kind": "model",
+  "wikidataId": "Q14807505",
+  "makerRef": "imbel",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [],
+  "lineage": {},
+  "type": "rifle",
+  "action": "self-loading",
+  "operatingSystem": "gas-operated",
+  "designedIn": "brazil",
+  "producedIn": [
+    "brazil"
+  ],
+  "introduced": 2012,
+  "fireModes": [
+    "semi",
+    "automatic"
+  ],
+  "feedSystem": [
+    "detachable-box"
+  ],
+  "roles": [
+    "service-rifle",
+    "assault-rifle"
+  ],
+  "massEmpty": {
+    "value": 3.38,
+    "unit": "kg",
+    "status": "verified",
+    "source": "mf-imbel-ia2",
+    "sourceUrl": "https://modernfirearms.net/en/assault-rifles/brazil-assault-rifles/imbel-ia2-5-56-eng/",
+    "sourceNote": "The weight empty in the specification table of Modern Firearms' page on the 5.56 version, which is a reference site rather than the maker."
+  },
+  "length": {
+    "value": 850,
+    "unit": "mm",
+    "status": "verified",
+    "source": "mf-imbel-ia2",
+    "sourceUrl": "https://modernfirearms.net/en/assault-rifles/brazil-assault-rifles/imbel-ia2-5-56-eng/",
+    "sourceNote": "The overall length with the stock extended, in the same specification table. The table gives 600 mm with the stock folded, which is not recorded here."
+  },
+  "barrelLength": {
+    "value": 330,
+    "unit": "mm",
+    "status": "verified",
+    "source": "mf-imbel-ia2",
+    "sourceUrl": "https://modernfirearms.net/en/assault-rifles/brazil-assault-rifles/imbel-ia2-5-56-eng/",
+    "sourceNote": "The barrel length in the same specification table, for the 5.56 version."
+  },
+  "cyclicRate": {
+    "value": 750,
+    "unit": "rpm",
+    "status": "verified",
+    "source": "mf-imbel-ia2",
+    "sourceUrl": "https://modernfirearms.net/en/assault-rifles/brazil-assault-rifles/imbel-ia2-5-56-eng/",
+    "sourceNote": "The cyclic rate of fire in the same specification table, for the 5.56 version."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "5-56x45mm-nato",
+      "capacity": {
+        "value": 30,
+        "unit": "",
+        "status": "verified",
+        "source": "mf-imbel-ia2",
+        "sourceUrl": "https://modernfirearms.net/en/assault-rifles/brazil-assault-rifles/imbel-ia2-5-56-eng/",
+        "sourceNote": "The magazine capacity in the same specification table, for the 5.56 version."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/imbel-ia2/hero.webp",
+      "alt": "A black polymer-stocked assault rifle with a short handguard, a pistol grip and a black magazine, lying on a pale ground with its sling hanging beside it.",
+      "caption": "An IMBEL IA2 5.56 rifle with its magazine in place and its sling attached.",
+      "width": 500,
+      "height": 281,
+      "credit": {
+        "author": "Matheus Daisy",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ia2_ctt.jpg",
+        "title": "File:Ia2 ctt.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "src": "images/guns/imbel-ia2/caatinga-soldier.webp",
+      "alt": "A soldier with green face paint and a tan and orange uniform kneels among cacti, aiming a dark rifle with a red-dot sight and a rail along its top.",
+      "caption": "A Brazilian Army soldier in caatinga scrub aims a rifle of the IA2 5.56 type, with a red-dot sight.",
+      "width": 1200,
+      "height": 800,
+      "credit": {
+        "author": "Exército Brasileiro",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Combatente_da_Caatinga_(26427359250).jpg",
+        "title": "File:Combatente da Caatinga (26427359250).jpg",
+        "licenseType": "cc-by",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+      }
+    },
+    {
+      "src": "images/guns/imbel-ia2/jungle-soldier.webp",
+      "alt": "A soldier in camouflage with face paint and a boonie hat stands among tree trunks in forest, aiming a dark rifle with a sight on its top rail and a black sling.",
+      "caption": "A Brazilian Army jungle soldier aims a rifle of the IA2 type, fitted with a sight, in forest.",
+      "width": 1200,
+      "height": 800,
+      "credit": {
+        "author": "Exército Brasileiro",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Guereiro_de_Selva_(26673363406).jpg",
+        "title": "File:Guereiro de Selva (26673363406).jpg",
+        "licenseType": "cc-by",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "compiled",
+  "references": [
+    {
+      "key": "wp-imbel-ia2",
+      "type": "wikipedia",
+      "title": "IMBEL IA2",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1390827887",
+      "lang": "en",
+      "revision": "1390827887",
+      "accessed": "2026-12-15",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "mf-imbel-ia2",
+      "type": "web",
+      "title": "IMBEL IA2 5.56 assault rifle",
+      "publisher": "Modern Firearms",
+      "url": "https://modernfirearms.net/en/assault-rifles/brazil-assault-rifles/imbel-ia2-5-56-eng/",
+      "lang": "en",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

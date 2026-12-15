@@ -1,0 +1,126 @@
+{
+  "id": "41-long-colt",
+  "name": ".41 Long Colt",
+  "wikidataId": "Q4545340",
+  "aliases": [
+    {
+      "name": "9.8×28mmR",
+      "kind": "metric"
+    }
+  ],
+  "introduced": 1877,
+  "standard": "cip",
+  "caseType": "rimmed",
+  "caseShape": "straight",
+  "bulletDiameter": {
+    "value": 9.86,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-41-long-colt",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-iv/tabivcal-en-page68.pdf",
+    "sourceNote": "C.I.P. G1, maximum bullet diameter."
+  },
+  "caseLength": {
+    "value": 28.7,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-41-long-colt",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-iv/tabivcal-en-page68.pdf",
+    "sourceNote": "C.I.P. L3, maximum case length."
+  },
+  "overallLength": {
+    "value": 36.19,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-41-long-colt",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-iv/tabivcal-en-page68.pdf",
+    "sourceNote": "C.I.P. L6, maximum cartridge overall length."
+  },
+  "rimDiameter": {
+    "value": 11.18,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-41-long-colt",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-iv/tabivcal-en-page68.pdf",
+    "sourceNote": "C.I.P. R1."
+  },
+  "baseDiameter": {
+    "value": 10.43,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-41-long-colt",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-iv/tabivcal-en-page68.pdf",
+    "sourceNote": "C.I.P. P1."
+  },
+  "neckDiameter": {
+    "value": 10.39,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-41-long-colt",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-iv/tabivcal-en-page68.pdf",
+    "sourceNote": "C.I.P. H2."
+  },
+  "maxPressure": {
+    "value": 90,
+    "unit": "MPa",
+    "status": "verified",
+    "source": "cip-41-long-colt",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-iv/tabivcal-en-page68.pdf",
+    "sourceNote": "C.I.P. Pmax 900 bar; 1 bar = 0.1 MPa exactly."
+  },
+  "pressureStandard": "cip",
+  "loads": [
+    {
+      "id": "lead-200gr",
+      "name": "200 gr lead",
+      "bulletType": "Lead",
+      "bulletMass": {
+        "value": 12.96,
+        "unit": "g",
+        "status": "estimated",
+        "source": "wp-41-long-colt",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1351092817",
+        "sourceNote": "From the Wikipedia article, which gives 200-grain bullets for the original loadings, converted here. No velocity is recorded for this load, because the article gives none with a barrel length."
+      }
+    }
+  ],
+  "images": [
+    {
+      "src": "images/cartridges/41-long-colt/hero.webp",
+      "alt": "Two brass cartridges with blunt lead bullets stand side by side on a white ground, the right one with a grooved band around its bullet, and a view of a third cartridge's base with its centre primer lies to the right.",
+      "caption": "Two .41 Long Colt cartridges with lead bullets, one with a grooved band around the bullet, and the base of a third showing its centre primer.",
+      "width": 790,
+      "height": 650,
+      "credit": {
+        "author": "Undefined",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:41_Long_Colt_metallic.png",
+        "title": "File:41 Long Colt metallic.png",
+        "licenseType": "public-domain"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "cip-41-long-colt",
+      "type": "standards-body",
+      "title": "C.I.P. TDCC datasheet: 41 Long Colt",
+      "publisher": "Commission Internationale Permanente pour l’Épreuve des Armes à Feu Portatives",
+      "url": "https://bobp.cip-bobp.org/uploads/tdcc/tab-iv/tabivcal-en-page68.pdf",
+      "revision": "2000-06-07",
+      "accessed": "2026-12-15"
+    },
+    {
+      "key": "wp-41-long-colt",
+      "type": "wikipedia",
+      "title": ".41 Long Colt",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1351092817",
+      "lang": "en",
+      "revision": "1351092817",
+      "accessed": "2026-12-15",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

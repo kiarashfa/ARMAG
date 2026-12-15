@@ -1,0 +1,124 @@
+{
+  "id": "steyr-ssg-69",
+  "name": "Steyr SSG 69",
+  "kind": "model",
+  "wikidataId": "Q876160",
+  "makerRef": "steyr-arms",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [],
+  "lineage": {},
+  "type": "rifle",
+  "action": "bolt",
+  "operatingSystem": "manual",
+  "designedIn": "austria",
+  "producedIn": [
+    "austria"
+  ],
+  "introduced": 1969,
+  "fireModes": [
+    "single-shot"
+  ],
+  "feedSystem": [
+    "rotary"
+  ],
+  "roles": [
+    "sniper"
+  ],
+  "massEmpty": {
+    "value": 3.9,
+    "unit": "kg",
+    "status": "verified",
+    "source": "mf-steyr-ssg-69",
+    "sourceUrl": "https://modernfirearms.net/en/sniper-rifles/standart-caliber-rifles/austria-standart-caliber-rifles/steyr-ssg-69-eng/",
+    "sourceNote": "The weight empty for the original military version, in the specification list of Modern Firearms' page on the rifle, which is a reference site rather than the maker. The page gives 4.6 kg with a telescope, which is not recorded here."
+  },
+  "length": {
+    "value": 1140,
+    "unit": "mm",
+    "status": "verified",
+    "source": "mf-steyr-ssg-69",
+    "sourceUrl": "https://modernfirearms.net/en/sniper-rifles/standart-caliber-rifles/austria-standart-caliber-rifles/steyr-ssg-69-eng/",
+    "sourceNote": "The length in the same specification list, for the original military version."
+  },
+  "barrelLength": {
+    "value": 650,
+    "unit": "mm",
+    "status": "verified",
+    "source": "mf-steyr-ssg-69",
+    "sourceUrl": "https://modernfirearms.net/en/sniper-rifles/standart-caliber-rifles/austria-standart-caliber-rifles/steyr-ssg-69-eng/",
+    "sourceNote": "The barrel length in the same specification list, for the original military version. The page gives 406 mm for the short police version."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "7-62x51mm-nato",
+      "capacity": {
+        "value": 5,
+        "unit": "",
+        "status": "verified",
+        "source": "mf-steyr-ssg-69",
+        "sourceUrl": "https://modernfirearms.net/en/sniper-rifles/standart-caliber-rifles/austria-standart-caliber-rifles/steyr-ssg-69-eng/",
+        "sourceNote": "The 5 round rotary magazine in the same specification list. A 10 round box magazine was offered as an accessory and is not recorded here."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/steyr-ssg-69/hero.webp",
+      "alt": "A bolt-action rifle with an olive-green synthetic stock, a telescopic sight in a mount on top of the receiver and a worn leather sling, lying on a scratched wooden table.",
+      "caption": "An SSG 69 with a telescopic sight and an olive-green synthetic stock, photographed on a wooden table.",
+      "width": 1600,
+      "height": 717,
+      "credit": {
+        "author": "Sigfried Arnold Suit",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Steyr_SSG69.jpg",
+        "title": "File:Steyr SSG69.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "src": "images/guns/steyr-ssg-69/bolt-and-parts.webp",
+      "alt": "Four bolt and action parts laid out on a wooden table: a long cylindrical bolt body, a coiled spring on a rod, a bolt head with a handle, and a small striker housing.",
+      "caption": "The bolt of an SSG 69 and its parts, laid out for cleaning or inspection on a wooden table.",
+      "width": 823,
+      "height": 818,
+      "credit": {
+        "author": "Sigfried Arnold Suit",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Steyr_ssg_69_verschluss.jpg",
+        "title": "File:Steyr ssg 69 verschluss.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "compiled",
+  "references": [
+    {
+      "key": "wp-steyr-ssg-69",
+      "type": "wikipedia",
+      "title": "Steyr SSG 69",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1386453906",
+      "lang": "en",
+      "revision": "1386453906",
+      "accessed": "2026-12-15",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "mf-steyr-ssg-69",
+      "type": "web",
+      "title": "Steyr-Mannlicher SSG 69 sniper rifle",
+      "publisher": "Modern Firearms",
+      "url": "https://modernfirearms.net/en/sniper-rifles/standart-caliber-rifles/austria-standart-caliber-rifles/steyr-ssg-69-eng/",
+      "lang": "en",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

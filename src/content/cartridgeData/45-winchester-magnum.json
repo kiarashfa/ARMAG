@@ -1,0 +1,123 @@
+{
+  "id": "45-winchester-magnum",
+  "name": ".45 Winchester Magnum",
+  "wikidataId": "Q4545370",
+  "aliases": [],
+  "introduced": 1979,
+  "standard": "none",
+  "caseType": "rimless",
+  "caseShape": "straight",
+  "caseLength": {
+    "value": 30.43,
+    "unit": "mm",
+    "status": "estimated",
+    "sourceNote": "Converted from 1.198 in, via the Wikipedia infobox. No C.I.P. or SAAMI dimensional drawing has been located for this cartridge."
+  },
+  "overallLength": {
+    "value": 40.01,
+    "unit": "mm",
+    "status": "estimated",
+    "sourceNote": "Converted from 1.575 in, via the Wikipedia infobox."
+  },
+  "bulletDiameter": {
+    "value": 11.48,
+    "unit": "mm",
+    "status": "estimated",
+    "sourceNote": "Converted from .452 in, via the Wikipedia infobox."
+  },
+  "neckDiameter": {
+    "value": 12.01,
+    "unit": "mm",
+    "status": "estimated",
+    "sourceNote": "Converted from .473 in, via the Wikipedia infobox."
+  },
+  "rimDiameter": {
+    "value": 12.19,
+    "unit": "mm",
+    "status": "estimated",
+    "sourceNote": "Converted from .480 in, via the Wikipedia infobox."
+  },
+  "baseDiameter": {
+    "value": 12.09,
+    "unit": "mm",
+    "status": "estimated",
+    "sourceNote": "Converted from .476 in, via the Wikipedia infobox."
+  },
+  "maxPressure": {
+    "value": 286.13,
+    "unit": "MPa",
+    "status": "estimated",
+    "sourceNote": "Converted from 41,500 psi, the figure the Wikipedia infobox gives under the SAAMI method. The article text gives a different unit (copper units of pressure), which is not converted."
+  },
+  "pressureStandard": "saami",
+  "loads": [
+    {
+      "id": "230gr-jhp",
+      "name": "230 gr JHP",
+      "manufacturer": "Underwood",
+      "bulletMass": {
+        "value": 14.9,
+        "unit": "g",
+        "status": "estimated",
+        "sourceNote": "230 gr, converted from the grain weight in the Wikipedia infobox. The infobox gives a velocity but no test barrel, so no velocity is recorded."
+      },
+      "bulletType": "JHP"
+    },
+    {
+      "id": "255gr-hc-fn",
+      "name": "255 gr HC FN",
+      "manufacturer": "Buffalo Bore",
+      "bulletMass": {
+        "value": 16.52,
+        "unit": "g",
+        "status": "estimated",
+        "sourceNote": "255 gr, converted from the grain weight in the Wikipedia infobox. The infobox gives a velocity but no test barrel, so no velocity is recorded."
+      },
+      "bulletType": "HC FN"
+    },
+    {
+      "id": "260gr-power-point",
+      "name": "260 gr Power-Point",
+      "manufacturer": "Winchester",
+      "bulletMass": {
+        "value": 16.85,
+        "unit": "g",
+        "status": "estimated",
+        "sourceNote": "260 gr, converted from the grain weight in the Wikipedia infobox. The infobox gives a velocity but no test barrel, so no velocity is recorded."
+      },
+      "bulletType": "Power-Point"
+    }
+  ],
+  "images": [
+    {
+      "src": "images/cartridges/45-winchester-magnum/hero.webp",
+      "alt": "A row of four cartridges on a white ground, all with straight-sided brass cases: the second from the left has a round-nosed copper-jacketed bullet with a crimp groove, and the others have flat or blunt bullets of differing shapes.",
+      "caption": "The .45 Winchester Magnum is the second cartridge from the left in this row of Wildey-family rounds, as the photograph caption identifies it; the row includes the .475 Wildey Magnum.",
+      "width": 1600,
+      "height": 1200,
+      "credit": {
+        "author": "Drake00",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wildey_Cartridges.JPG",
+        "title": "File:Wildey Cartridges.JPG",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "compiled",
+  "references": [
+    {
+      "key": "wp-45-winchester-magnum",
+      "type": "wikipedia",
+      "title": ".45 Winchester Magnum",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1350257119",
+      "lang": "en",
+      "revision": "1350257119",
+      "license": "CC BY-SA 4.0",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

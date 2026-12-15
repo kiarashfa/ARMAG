@@ -1,0 +1,123 @@
+{
+  "id": "heckler-koch-mg4",
+  "name": "Heckler & Koch MG4",
+  "kind": "model",
+  "wikidataId": "Q1066363",
+  "makerRef": "heckler-koch",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [],
+  "lineage": {},
+  "type": "machine-gun",
+  "action": "self-loading",
+  "operatingSystem": "gas-operated",
+  "designedIn": "germany",
+  "producedIn": [
+    "germany"
+  ],
+  "introduced": 2005,
+  "fireModes": [
+    "automatic"
+  ],
+  "feedSystem": [
+    "belt"
+  ],
+  "roles": [],
+  "length": {
+    "value": 1030,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-heckler-koch-mg4",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1386454957",
+    "sourceNote": "From the Wikipedia infobox, for the MG4 with its stock extended. The infobox gives 830 mm with the stock folded."
+  },
+  "barrelLength": {
+    "value": 450,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-heckler-koch-mg4",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1386454957",
+    "sourceNote": "From the Wikipedia infobox, which gives 450 mm as the part length of the MG4."
+  },
+  "cyclicRate": {
+    "value": 890,
+    "unit": "rpm",
+    "status": "estimated",
+    "source": "wp-heckler-koch-mg4",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1386454957",
+    "sourceNote": "The midpoint of the 890 rounds a minute, plus or minus 60, that the infobox gives. The published figure is a range of about 830 to 950, so the midpoint is recorded."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "5-56x45mm-nato",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "The sources describe the belt feed but give no belt length in rounds for this machine gun."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/heckler-koch-mg4/hero.webp",
+      "alt": "A black light machine gun with a folding bipod, a carry handle over the receiver and a telescopic sight on a rail, on a camouflaged table at a display, with a printed German information card in front.",
+      "caption": "An MG4 on a camouflaged table at a German Army display, with a German information card giving its calibre as 5.56×45mm.",
+      "width": 1600,
+      "height": 1200,
+      "credit": {
+        "author": "KrisfromGermany",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:MG4.jpg",
+        "title": "File:MG4.jpg",
+        "licenseType": "public-domain"
+      }
+    },
+    {
+      "src": "images/guns/heckler-koch-mg4/paskal-parade.webp",
+      "alt": "A soldier in camouflage and a dark-green face-paint pattern, with a red beret, holds a black light machine gun in a crowd at a public parade.",
+      "caption": "A PASKAL machine gunner with an MG4-KE at Malaysia's National Day parade in Kuala Lumpur.",
+      "width": 900,
+      "height": 1200,
+      "credit": {
+        "author": "Rizuan",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Navy_PASKAL_machinegunner_with_HK_MG4-KE_during_57th_NDP.JPG",
+        "title": "File:Navy PASKAL machinegunner with HK MG4-KE during 57th NDP.JPG",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "src": "images/guns/heckler-koch-mg4/estonia-live-fire.webp",
+      "alt": "A soldier lies on stony ground at dusk, firing a light machine gun on a bipod, with a bright muzzle flash and a second soldier crouched behind him.",
+      "caption": "A member of the Estonian Defence Forces fires a light machine gun on a bipod at dusk during a close air support live-fire exercise.",
+      "width": 1200,
+      "height": 641,
+      "credit": {
+        "author": "Combined Joint Task Force, Operation Inherent Resolve",
+        "sourceUrl": "https://www.dvidshub.net/image/9135452",
+        "title": "Estonian Defence Forces Conduct Close Air Support Live Fire Exercise",
+        "licenseType": "public-domain",
+        "licenseNote": "Work of the United States Government, uncopyrighted under 17 U.S.C. §105. DVIDS states no separate licence per asset."
+      }
+    }
+  ],
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "compiled",
+  "references": [
+    {
+      "key": "wp-heckler-koch-mg4",
+      "type": "wikipedia",
+      "title": "Heckler & Koch MG4",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1386454957",
+      "lang": "en",
+      "revision": "1386454957",
+      "accessed": "2026-12-15",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

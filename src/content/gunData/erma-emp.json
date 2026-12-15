@@ -1,0 +1,106 @@
+{
+  "id": "erma-emp",
+  "name": "Erma EMP",
+  "kind": "model",
+  "wikidataId": "Q787405",
+  "makerRef": "erma-werke",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [],
+  "lineage": {},
+  "type": "submachine-gun",
+  "action": "self-loading",
+  "operatingSystem": "blowback-simple",
+  "designedIn": "germany",
+  "producedIn": [
+    "germany",
+    "spain"
+  ],
+  "introduced": 1932,
+  "productionYears": {
+    "start": 1931,
+    "end": 1938
+  },
+  "fireModes": [
+    "semi",
+    "automatic"
+  ],
+  "feedSystem": [
+    "detachable-box"
+  ],
+  "roles": [
+    "personal-defence"
+  ],
+  "massEmpty": {
+    "value": 4,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-erma-emp",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1381927898",
+    "sourceNote": "The Wikipedia infobox gives 4 kg, with no citation for that figure."
+  },
+  "length": {
+    "value": 950,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-erma-emp",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1381927898",
+    "sourceNote": "The Wikipedia infobox gives 95 cm, with no citation for that figure and no stock position stated."
+  },
+  "cyclicRate": {
+    "value": 550,
+    "unit": "rpm",
+    "status": "estimated",
+    "source": "wp-erma-emp",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1381927898",
+    "sourceNote": "The Wikipedia infobox gives a rate of 550 rpm, with no citation for that figure."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "9x19mm-parabellum",
+      "capacity": {
+        "value": 32,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-erma-emp",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1381927898",
+        "sourceNote": "The Wikipedia infobox gives a 32-round magazine, with no citation for that figure."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/erma-emp/hero.webp",
+      "alt": "A submachine gun with a wooden stock and a wooden foregrip beneath a perforated metal jacket, with a magazine housing below the receiver, shown on a plain white ground.",
+      "caption": "An EMP specimen from the Warsaw Uprising Museum, shown on a plain white ground.",
+      "width": 1600,
+      "height": 1067,
+      "credit": {
+        "author": "Adrian Grycuk",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mauser_ERMA_Muzeum_Powstania_Warszawskiego_2014-white.jpg",
+        "title": "File:Mauser ERMA Muzeum Powstania Warszawskiego 2014-white.jpg",
+        "licenseType": "cc-by",
+        "licenseVersion": "3.0 PL",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0/pl/deed.en"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-erma-emp",
+      "type": "wikipedia",
+      "title": "Erma EMP",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1381927898",
+      "lang": "en",
+      "revision": "1381927898",
+      "accessed": "2026-12-15",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,174 @@
+{
+  "id": "450-bushmaster",
+  "name": ".450 Bushmaster",
+  "wikidataId": "Q4545356",
+  "aliases": [
+    {
+      "name": "11.48×43mmRB",
+      "kind": "metric"
+    }
+  ],
+  "designedBy": "Tim LeGendre",
+  "introduced": 2009,
+  "standard": "none",
+  "caseType": "rebated-rim",
+  "caseShape": "straight",
+  "caseLength": {
+    "value": 43.18,
+    "unit": "mm",
+    "status": "estimated",
+    "sourceNote": "Converted from 1.700 in, via the Wikipedia infobox and article text. No C.I.P. or SAAMI dimensional drawing has been located for this cartridge."
+  },
+  "overallLength": {
+    "value": 57.4,
+    "unit": "mm",
+    "status": "estimated",
+    "sourceNote": "Converted from 2.260 in, via the Wikipedia infobox and article text."
+  },
+  "bulletDiameter": {
+    "value": 11.48,
+    "unit": "mm",
+    "status": "estimated",
+    "sourceNote": "Converted from .452 in, via the Wikipedia infobox."
+  },
+  "neckDiameter": {
+    "value": 12.19,
+    "unit": "mm",
+    "status": "estimated",
+    "sourceNote": "Converted from .480 in, via the Wikipedia infobox."
+  },
+  "rimDiameter": {
+    "value": 12.01,
+    "unit": "mm",
+    "status": "estimated",
+    "sourceNote": "Converted from .473 in, via the Wikipedia infobox."
+  },
+  "baseDiameter": {
+    "value": 12.7,
+    "unit": "mm",
+    "status": "estimated",
+    "sourceNote": "Converted from .500 in, via the Wikipedia infobox."
+  },
+  "maxPressure": {
+    "value": 265.45,
+    "unit": "MPa",
+    "status": "estimated",
+    "sourceNote": "Converted from a published 38,500 psi SAAMI maximum, via the Wikipedia infobox."
+  },
+  "pressureStandard": "saami",
+  "loads": [
+    {
+      "id": "250gr-sst",
+      "name": "250 gr SST",
+      "bulletMass": {
+        "value": 16.2,
+        "unit": "g",
+        "status": "estimated",
+        "sourceNote": "250 gr, converted from the grain weight in the Wikipedia infobox."
+      },
+      "bulletType": "SST",
+      "velocityByBarrel": [
+        {
+          "barrelLength": {
+            "value": 508,
+            "unit": "mm",
+            "status": "estimated",
+            "sourceNote": "The infobox gives a 20 inch test barrel for its three loads, converted from inches."
+          },
+          "velocity": {
+            "value": 675,
+            "unit": "m/s",
+            "status": "estimated",
+            "sourceNote": "Published in m/s in the Wikipedia infobox, which cites Lynx Defense for its ballistics."
+          }
+        }
+      ]
+    },
+    {
+      "id": "260gr-accutip",
+      "name": "260 gr AccuTip",
+      "bulletMass": {
+        "value": 16.85,
+        "unit": "g",
+        "status": "estimated",
+        "sourceNote": "260 gr, converted from the grain weight in the Wikipedia infobox."
+      },
+      "bulletType": "AccuTip",
+      "velocityByBarrel": [
+        {
+          "barrelLength": {
+            "value": 508,
+            "unit": "mm",
+            "status": "estimated",
+            "sourceNote": "The infobox gives a 20 inch test barrel for its three loads, converted from inches."
+          },
+          "velocity": {
+            "value": 665,
+            "unit": "m/s",
+            "status": "estimated",
+            "sourceNote": "Published in m/s in the Wikipedia infobox, which cites Lynx Defense for its ballistics."
+          }
+        }
+      ]
+    },
+    {
+      "id": "250gr-ftx-black",
+      "name": "250 gr FTX Black",
+      "bulletMass": {
+        "value": 16.2,
+        "unit": "g",
+        "status": "estimated",
+        "sourceNote": "250 gr, converted from the grain weight in the Wikipedia infobox."
+      },
+      "bulletType": "FTX",
+      "velocityByBarrel": [
+        {
+          "barrelLength": {
+            "value": 508,
+            "unit": "mm",
+            "status": "estimated",
+            "sourceNote": "The infobox gives a 20 inch test barrel for its three loads, converted from inches."
+          },
+          "velocity": {
+            "value": 671,
+            "unit": "m/s",
+            "status": "estimated",
+            "sourceNote": "Published in m/s in the Wikipedia infobox, which cites Lynx Defense for its ballistics."
+          }
+        }
+      ]
+    }
+  ],
+  "images": [
+    {
+      "src": "images/cartridges/450-bushmaster/hero.webp",
+      "alt": "Two rifle cartridges standing side by side on a sandy ground: on the left a brass .450 Bushmaster, straight-sided, with a copper-jacketed bullet and a red polymer tip; on the right a nickel-plated .223 Remington, shorter and bottlenecked, with a dark-tipped bullet.",
+      "caption": "The .450 Bushmaster (left) beside a .223 Remington for comparison.",
+      "width": 805,
+      "height": 1200,
+      "credit": {
+        "author": "Hellbus",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:450_BM_+_223.jpg",
+        "title": "File:450 BM + 223.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "compiled",
+  "references": [
+    {
+      "key": "wp-450-bushmaster",
+      "type": "wikipedia",
+      "title": ".450 Bushmaster",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1343875578",
+      "lang": "en",
+      "revision": "1343875578",
+      "license": "CC BY-SA 4.0",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

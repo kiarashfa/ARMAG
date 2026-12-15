@@ -1,0 +1,108 @@
+{
+  "id": "mp-443-grach",
+  "name": "MP-443 Grach",
+  "kind": "model",
+  "wikidataId": "Q1151929",
+  "makerRef": "izhevsk-mechanical-plant",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [],
+  "lineage": {},
+  "type": "pistol",
+  "action": "self-loading",
+  "operatingSystem": "short-recoil",
+  "designedIn": "russia",
+  "producedIn": [
+    "russia"
+  ],
+  "introduced": 2003,
+  "fireModes": [
+    "semi"
+  ],
+  "feedSystem": [
+    "detachable-box"
+  ],
+  "roles": [
+    "duty-sidearm",
+    "law-enforcement"
+  ],
+  "length": {
+    "value": 198,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-mp-443-grach",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1378617043",
+    "sourceNote": "From the Wikipedia infobox, which gives an overall length of 198 mm for the MP-443 Grach."
+  },
+  "barrelLength": {
+    "value": 112.5,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-mp-443-grach",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1378617043",
+    "sourceNote": "From the Wikipedia infobox, which gives 112.5 mm as the part length of the MP-443 Grach."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "9x19mm-parabellum",
+      "capacity": {
+        "value": 17,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-mp-443-grach",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1378617043",
+        "sourceNote": "The standard 17 round magazine, from the Wikipedia article's text and infobox. Magazines for 18 rounds were produced after 2004 and are not recorded here."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/mp-443-grach/hero.webp",
+      "alt": "A black polymer-framed pistol with a grooved slide and a stippled grip with a badge, lying on a wooden floor, with the slide marking and the trigger in view.",
+      "caption": "An MP-443 Grach lying on a wooden floor, with its slide marking and trigger in view.",
+      "width": 1600,
+      "height": 1067,
+      "credit": {
+        "author": "Vitaly V. Kuzmin",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:9-%D0%BC%D0%BC_%D0%BF%D0%B8%D1%81%D1%82%D0%BE%D0%BB%D0%B5%D1%82_%D0%AF%D1%80%D1%8B%D0%B3%D0%B8%D0%BD%D0%B0_%D0%9F%D0%AF_-_70-%D0%BB%D0%B5%D1%82%D0%B8%D1%8E_%D0%BF%D0%BE%D0%B1%D0%B5%D0%B4%D1%8B_%D0%B2_%D0%A1%D1%82%D0%B0%D0%BB%D0%B8%D0%BD%D0%B3%D1%80%D0%B0%D0%B4%D1%81%D0%BA%D0%BE%D0%B9_%D0%B1%D0%B8%D1%82%D0%B2%D0%B5_%D0%BD%D0%B0_%D1%82%D0%B5%D1%80%D1%80%D0%B8%D1%82%D0%BE%D1%80%D0%B8%D0%B8_%D0%A4%D0%93%D0%A3%D0%9F_%22%D0%A6%D0%9D%D0%98%D0%98%D0%A2%D0%9E%D0%A7%D0%9C%D0%90%D0%A8%22_01.jpg",
+        "title": "File:9-мм пистолет Ярыгина ПЯ - 70-летию победы в Сталинградской битве на территории ФГУП \"ЦНИИТОЧМАШ\" 01.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "src": "images/guns/mp-443-grach/brigade-table.webp",
+      "alt": "A black pistol with a serrated slide and a textured grip lies on a light wooden table, with a second pistol and a magazine at the top edge of the picture.",
+      "caption": "An MP-443 Grach on a table, photographed at the 27th Motor Rifle Brigade, the unit named in the file's title.",
+      "width": 1200,
+      "height": 800,
+      "credit": {
+        "author": "Vitaly V. Kuzmin",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:27th_Independent_Sevastopol_Guards_Motor_Rifle_Brigade_(181-6).jpg",
+        "title": "File:27th Independent Sevastopol Guards Motor Rifle Brigade (181-6).jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "compiled",
+  "references": [
+    {
+      "key": "wp-mp-443-grach",
+      "type": "wikipedia",
+      "title": "MP-443 Grach",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1378617043",
+      "lang": "en",
+      "revision": "1378617043",
+      "accessed": "2026-12-15",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "wildey",
+  "name": "Wildey",
+  "country": "united-states",
+  "dissolved": null,
+  "logo": {
+    "src": "images/makers/wildey/logo.webp",
+    "alt": "The word WILDEY in bold gold capitals with a bevelled finish, the letter W overlaid by a small circular emblem, on a white ground.",
+    "caption": "The Wildey wordmark, as it appears on the Wikipedia article for the pistol.",
+    "width": 386,
+    "height": 99,
+    "credit": {
+      "sourceUrl": "https://en.wikipedia.org/wiki/Wildey",
+      "licenseType": "trademark-nominative-use",
+      "licenseNote": "The mark itself is its owner's trademark, reproduced here to identify the manufacturer whose entry it appears on, which is nominative use."
+    }
+  },
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "compiled",
+  "references": [
+    {
+      "key": "wp-wildey",
+      "type": "wikipedia",
+      "title": "Wildey",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1390584220",
+      "lang": "en",
+      "revision": "1390584220",
+      "accessed": "2026-12-15",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -8,6 +8,7 @@
     { "id": "fixed-box", "label": "Fixed box magazine" },
     { "id": "tube", "label": "Tubular magazine" },
     { "id": "drum", "label": "Drum magazine" },
+    { "id": "helical", "label": "Helical magazine" },
     { "id": "belt", "label": "Belt" },
     { "id": "rotary", "label": "Rotary magazine" },
     { "id": "cylinder", "label": "Cylinder" },

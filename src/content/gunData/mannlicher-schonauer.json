@@ -1,0 +1,128 @@
+{
+  "id": "mannlicher-schonauer",
+  "name": "Mannlicher–Schönauer",
+  "kind": "model",
+  "wikidataId": "Q1890789",
+  "makerRef": "steyr-arms",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [],
+  "lineage": {},
+  "type": "rifle",
+  "action": "bolt",
+  "operatingSystem": "manual",
+  "designedIn": "austria",
+  "producedIn": [
+    "austria",
+    "italy"
+  ],
+  "introduced": 1903,
+  "fireModes": [
+    "single-shot"
+  ],
+  "feedSystem": [
+    "stripper",
+    "rotary"
+  ],
+  "roles": [
+    "service-rifle"
+  ],
+  "length": {
+    "value": 1226,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-mannlicher-schonauer",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1364942645",
+    "sourceNote": "From the Wikipedia infobox, for the Y1903/14 rifle. The infobox gives 1025 mm for the carbine of the same model."
+  },
+  "barrelLength": {
+    "value": 725,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-mannlicher-schonauer",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1364942645",
+    "sourceNote": "From the Wikipedia infobox, which gives 725 mm as the part length of the Y1903/14 rifle. The carbine's 525 mm is not recorded here."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "6-5x54mm-mannlicher-schonauer",
+      "capacity": {
+        "value": 5,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-mannlicher-schonauer",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1364942645",
+        "sourceNote": "From the Wikipedia infobox, which gives a 5 round stripper clip for the integral rotary magazine."
+      },
+      "primary": true
+    },
+    {
+      "cartridgeRef": "9-5x57mm-mannlicher-schonauer",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "No capacity is given for this calibre. The Wikipedia infobox gives one feed capacity for the rifle as a whole, not one per calibre."
+      },
+      "primary": false
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/mannlicher-schonauer/hero.webp",
+      "alt": "A bolt-action rifle with a dark wooden stock, a full-length forend with a long groove, and a small rear sight near the receiver, shown horizontally on a white ground.",
+      "caption": "A Y1903/14 rifle, the Greek contract model with a full handguard, photographed in a museum.",
+      "width": 1600,
+      "height": 333,
+      "credit": {
+        "author": "Deadjune1 at English Wikipedia",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mannlicher_schoennauer_1903-14.jpg",
+        "title": "File:Mannlicher schoennauer 1903-14.jpg",
+        "licenseType": "public-domain"
+      }
+    },
+    {
+      "src": "images/guns/mannlicher-schonauer/in-service.webp",
+      "alt": "A man in a dark fur-collared coat and a fez-style cap stands in a studio backdrop holding a bolt-action carbine upright beside him, with a cartridge belt across his chest.",
+      "caption": "The IMARO voivode Milan Gyurlukov in a studio portrait, holding a Mannlicher–Schönauer carbine.",
+      "width": 655,
+      "height": 1200,
+      "credit": {
+        "author": "Unknown author",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Milan_Gyurlukov.JPG",
+        "title": "File:Milan Gyurlukov.JPG",
+        "licenseType": "public-domain"
+      }
+    },
+    {
+      "src": "images/guns/mannlicher-schonauer/field-strip.webp",
+      "alt": "A bolt-action rifle field-stripped on a blue ground, with its wooden stock, the barrel and action in the upper half, and the bolt and magazine parts laid out beside them.",
+      "caption": "A Mannlicher–Schönauer field-stripped, with the stock, action, bolt and magazine parts separated.",
+      "width": 638,
+      "height": 204,
+      "credit": {
+        "author": "Mani001Obi",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mannlicher_Sch%C3%B6nauer_field_strip.jpg",
+        "title": "File:Mannlicher Schönauer field strip.jpg",
+        "licenseType": "public-domain"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "compiled",
+  "references": [
+    {
+      "key": "wp-mannlicher-schonauer",
+      "type": "wikipedia",
+      "title": "Mannlicher–Schönauer",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1364942645",
+      "lang": "en",
+      "revision": "1364942645",
+      "accessed": "2026-12-15",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

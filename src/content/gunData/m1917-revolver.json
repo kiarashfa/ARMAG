@@ -1,0 +1,118 @@
+{
+  "id": "m1917-revolver",
+  "name": "M1917 revolver",
+  "kind": "model",
+  "wikidataId": "Q743496",
+  "makerRef": null,
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [],
+  "lineage": {},
+  "type": "revolver",
+  "action": "revolver",
+  "operatingSystem": "manual",
+  "designedIn": "united-states",
+  "producedIn": [
+    "united-states"
+  ],
+  "introduced": 1917,
+  "fireModes": [
+    "single-shot"
+  ],
+  "feedSystem": [
+    "cylinder"
+  ],
+  "roles": [
+    "duty-sidearm",
+    "law-enforcement"
+  ],
+  "length": {
+    "value": 274.32,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-m1917-revolver",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1391119315",
+    "sourceNote": "From the Wikipedia infobox, which gives an overall length of 10.8 inches, converted here. The infobox does not say which stock configuration this is."
+  },
+  "barrelLength": {
+    "value": 139.7,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-m1917-revolver",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1391119315",
+    "sourceNote": "From the Wikipedia infobox, which gives 5.5 inches for the barrel, converted here. The article text does not state a barrel length."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "45-acp",
+      "capacity": {
+        "value": 6,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-m1917-revolver",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1391119315",
+        "sourceNote": "From the Wikipedia infobox, which gives a six-round cylinder."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/m1917-revolver/hero.webp",
+      "alt": "A blued six-shot revolver with a swing-out cylinder, a long barrel with a blade front sight and a walnut grip, shown on a black ground.",
+      "caption": "A Colt-made M1917, marked COLT D.A. 45 on the barrel, issued by the US Army to Charles Hamilton Houston in January 1918. The photograph is of the Colt version, not the Smith & Wesson.",
+      "width": 1600,
+      "height": 1143,
+      "credit": {
+        "author": "NMAAHC",
+        "sourceUrl": "https://nmaahc.si.edu/object/nmaahc_2018.59.3",
+        "title": "M1917 Revolver issued by US Army during WWI to Charles H. Houston",
+        "licenseType": "cc0",
+        "licenseNote": "Smithsonian Open Access, released CC0 by the NMAAHC. Museum identifier: 2018.59.3."
+      }
+    },
+    {
+      "src": "images/guns/m1917-revolver/moon-clip.webp",
+      "alt": "A grey photograph of a revolver with a long barrel and a walnut grip, lying beside a full moon clip holding six cartridges.",
+      "caption": "A Smith & Wesson M1917 beside a full moon clip loaded with six .45 ACP cartridges. The moon clip is how the rimless cartridges were held for extraction.",
+      "width": 1200,
+      "height": 711,
+      "credit": {
+        "author": "U.S. Army Ordnance Department",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Smith_&_Wesson_Model_1917_revolver.jpg",
+        "title": "File:Smith & Wesson Model 1917 revolver.jpg",
+        "licenseType": "public-domain"
+      }
+    },
+    {
+      "src": "images/guns/m1917-revolver/auto-rim.webp",
+      "alt": "A Smith & Wesson revolver with a lanyard ring, lying on weathered wood beside a box of cartridges, a few loose rounds and a coiled lanyard.",
+      "caption": "A Smith & Wesson M1917 with a box of .45 cartridges, loose rounds and a lanyard, arranged on weathered wood.",
+      "width": 640,
+      "height": 480,
+      "credit": {
+        "author": "Mcumpston ( talk )Mike Cumpston",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:M1917_revolver.jpg",
+        "title": "File:M1917 revolver.jpg",
+        "licenseType": "public-domain"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-m1917-revolver",
+      "type": "wikipedia",
+      "title": "M1917 revolver",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1391119315",
+      "lang": "en",
+      "revision": "1391119315",
+      "accessed": "2026-12-15",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

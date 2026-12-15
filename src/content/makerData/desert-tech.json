@@ -1,0 +1,37 @@
+{
+  "id": "desert-tech",
+  "name": "Desert Tech",
+  "wikidataId": "Q54953414",
+  "country": "united-states",
+  "founded": 2007,
+  "dissolved": null,
+  "logo": {
+    "src": "images/makers/desert-tech/logo.webp",
+    "alt": "A blue oval emblem of two stacked H-shaped bars above the words DESERTTECH in grey and blue capitals, with TOMORROWS WEAPONS beneath on a white ground.",
+    "caption": "Desert Tech's wordmark, with its tagline.",
+    "width": 400,
+    "height": 190,
+    "credit": {
+      "author": "Desert Tech",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Desert_Tech_logo_with_tagline_from_website.png",
+      "title": "File:Desert Tech logo with tagline from website.png",
+      "licenseType": "trademark-nominative-use",
+      "licenseNote": "The source records the file as Public domain. The mark itself is its owner's trademark, reproduced here to identify the manufacturer whose entry it appears on, which is nominative use."
+    }
+  },
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "compiled",
+  "references": [
+    {
+      "key": "wp-desert-tech",
+      "type": "wikipedia",
+      "title": "Desert Tech",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1390962517",
+      "lang": "en",
+      "revision": "1390962517",
+      "accessed": "2026-12-15",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

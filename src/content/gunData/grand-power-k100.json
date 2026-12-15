@@ -1,0 +1,128 @@
+{
+  "id": "grand-power-k100",
+  "name": "Grand Power K100",
+  "kind": "model",
+  "wikidataId": "Q620364",
+  "makerRef": "grand-power",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [],
+  "lineage": {},
+  "type": "pistol",
+  "action": "self-loading",
+  "operatingSystem": "short-recoil",
+  "designedIn": "slovakia",
+  "producedIn": [
+    "slovakia"
+  ],
+  "introduced": 2002,
+  "productionYears": {
+    "start": 2002,
+    "end": null
+  },
+  "fireModes": [
+    "semi"
+  ],
+  "feedSystem": [
+    "detachable-box"
+  ],
+  "roles": [
+    "personal-defence"
+  ],
+  "massEmpty": {
+    "value": 0.74,
+    "unit": "kg",
+    "status": "verified",
+    "source": "gp-k100",
+    "sourceUrl": "https://grandpower.eu/products/product-categories/pistols/9x19-luger/k100/",
+    "sourceNote": "The manufacturer's K100 page gives 740 g without the magazine, and 820 g with an empty magazine."
+  },
+  "length": {
+    "value": 202.5,
+    "unit": "mm",
+    "status": "verified",
+    "source": "gp-k100",
+    "sourceUrl": "https://grandpower.eu/products/product-categories/pistols/9x19-luger/k100/",
+    "sourceNote": "The manufacturer's K100 page gives an overall length of 202,5 mm."
+  },
+  "barrelLength": {
+    "value": 108,
+    "unit": "mm",
+    "status": "verified",
+    "source": "gp-k100",
+    "sourceUrl": "https://grandpower.eu/products/product-categories/pistols/9x19-luger/k100/",
+    "sourceNote": "The manufacturer's K100 page gives a 108 mm barrel."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "9x19mm-parabellum",
+      "capacity": {
+        "value": 15,
+        "unit": "",
+        "status": "verified",
+        "source": "gp-k100",
+        "sourceUrl": "https://grandpower.eu/products/product-categories/pistols/9x19-luger/k100/",
+        "sourceNote": "The manufacturer's K100 page gives a standard magazine capacity of 15."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/grand-power-k100/hero.webp",
+      "alt": "A black polymer-framed pistol in side view on a white ground, with a short slide, a fixed rear sight and a Grand Power K100 marking on the slide.",
+      "caption": "A Grand Power K100 Mark 6, photographed on a plain ground.",
+      "width": 553,
+      "height": 362,
+      "credit": {
+        "author": "Grand Power Ltd., Slovakia",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:GP_K100_MARK6.jpg",
+        "title": "File:GP K100 MARK6.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "1.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/1.0"
+      }
+    },
+    {
+      "src": "images/guns/grand-power-k100/a-series.webp",
+      "alt": "A black polymer-framed pistol seen from the left and above, with a 9mm Luger marking on the slide and a long textured grip.",
+      "caption": "A Grand Power K100 in 9mm Luger, photographed at an angle on a plain ground.",
+      "width": 1200,
+      "height": 679,
+      "credit": {
+        "author": "Grand Power Ltd., Slovakia",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:GP_K100_A_series.jpg",
+        "title": "File:GP K100 A series.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "1.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/1.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-grand-power-k100",
+      "type": "wikipedia",
+      "title": "Grand Power K100",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1390536263",
+      "lang": "en",
+      "revision": "1390536263",
+      "accessed": "2026-12-15",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "gp-k100",
+      "type": "manufacturer-spec",
+      "title": "K100",
+      "publisher": "Grand Power",
+      "url": "https://grandpower.eu/products/product-categories/pistols/9x19-luger/k100/",
+      "lang": "en",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

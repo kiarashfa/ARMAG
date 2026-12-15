@@ -1,0 +1,171 @@
+{
+  "id": "tanfoglio-t95",
+  "name": "Tanfoglio T95",
+  "kind": "model",
+  "wikidataId": "Q763038",
+  "makerRef": "tanfoglio",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [],
+  "lineage": {},
+  "type": "pistol",
+  "action": "self-loading",
+  "operatingSystem": "short-recoil",
+  "designedIn": "italy",
+  "producedIn": [
+    "italy"
+  ],
+  "introduced": 1997,
+  "productionYears": {
+    "start": 1997,
+    "end": null
+  },
+  "fireModes": [
+    "semi"
+  ],
+  "feedSystem": [
+    "detachable-box"
+  ],
+  "roles": [
+    "personal-defence"
+  ],
+  "massEmpty": {
+    "value": null,
+    "unit": "kg",
+    "status": "conflicting-sources",
+    "sourceNote": "Wikipedia's infobox gives 1150 g for the Combat, and Modern Firearms gives 930 to 1000 g unloaded across the series, depending on calibre. The two are not reconciled here.",
+    "source": "wp-tanfoglio-t95",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1346740389"
+  },
+  "length": {
+    "value": 210,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-tanfoglio-t95",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1346740389",
+    "sourceNote": "The Wikipedia infobox gives 210 mm for the Combat, with no citation for that figure. Modern Firearms gives 205 mm for the series without naming a model."
+  },
+  "barrelLength": {
+    "value": 113,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-tanfoglio-t95",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1346740389",
+    "sourceNote": "The Wikipedia infobox gives 113 mm for the Combat, with no citation for that figure. Modern Firearms gives 115 mm for the series without naming a model."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "9x19mm-parabellum",
+      "capacity": {
+        "value": 16,
+        "unit": "",
+        "status": "verified",
+        "source": "mf-tanfoglio-t95",
+        "sourceUrl": "https://modernfirearms.net/?p=6926",
+        "sourceNote": "Modern Firearms gives 16 rounds for the 9mm chambering across the series."
+      },
+      "primary": true
+    },
+    {
+      "cartridgeRef": "9x21mm",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "The sources name this chambering but give no capacity specific to it."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "38-super",
+      "capacity": {
+        "value": 17,
+        "unit": "",
+        "status": "verified",
+        "source": "mf-tanfoglio-t95",
+        "sourceUrl": "https://modernfirearms.net/?p=6926",
+        "sourceNote": "Modern Firearms gives 17 rounds for the .38 Super chambering across the series."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "40-sw",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "conflicting-sources",
+        "sourceNote": "Modern Firearms gives 12 rounds for the .40 S&W chambering, and Wikipedia's table gives 14 rounds for the Combat in that chambering. The two are not reconciled here.",
+        "source": "mf-tanfoglio-t95",
+        "sourceUrl": "https://modernfirearms.net/?p=6926"
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "10mm-auto",
+      "capacity": {
+        "value": 11,
+        "unit": "",
+        "status": "verified",
+        "source": "mf-tanfoglio-t95",
+        "sourceUrl": "https://modernfirearms.net/?p=6926",
+        "sourceNote": "Modern Firearms gives 11 rounds for the 10mm Auto chambering across the series."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "45-acp",
+      "capacity": {
+        "value": 10,
+        "unit": "",
+        "status": "verified",
+        "source": "mf-tanfoglio-t95",
+        "sourceUrl": "https://modernfirearms.net/?p=6926",
+        "sourceNote": "Modern Firearms gives 10 rounds for the .45 ACP chambering across the series."
+      },
+      "primary": false
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/tanfoglio-t95/hero.webp",
+      "alt": "A dark steel pistol with a rubber grip and a lever on the frame above the grip, lying on a pale wooden surface. The slide is marked FT MADE IN ITALY.",
+      "caption": "A Tanfoglio T95 Combat in 9mm, with an aftermarket grip, photographed on a wooden table.",
+      "width": 800,
+      "height": 557,
+      "credit": {
+        "author": "Ken",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tanfoglio_Combat.JPG",
+        "title": "File:Tanfoglio Combat.JPG",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-tanfoglio-t95",
+      "type": "wikipedia",
+      "title": "Tanfoglio T95",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1346740389",
+      "lang": "en",
+      "revision": "1346740389",
+      "accessed": "2026-12-15",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "mf-tanfoglio-t95",
+      "type": "web",
+      "title": "Tanfoglio T95",
+      "publisher": "Modern Firearms",
+      "url": "https://modernfirearms.net/?p=6926",
+      "lang": "en",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

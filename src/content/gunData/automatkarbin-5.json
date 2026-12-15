@@ -1,0 +1,212 @@
+{
+  "id": "automatkarbin-5",
+  "name": "Automatkarbin 5",
+  "kind": "model",
+  "wikidataId": "Q413518",
+  "makerRef": "carl-gustafs-stads-gevarsfaktori",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    {
+      "name": "Ak 5",
+      "kind": "military",
+      "market": "SE"
+    }
+  ],
+  "lineage": {
+    "licensedProductionOf": "fn-fnc"
+  },
+  "type": "rifle",
+  "action": "self-loading",
+  "operatingSystem": "gas-operated",
+  "designedIn": "sweden",
+  "fireModes": [
+    "semi",
+    "automatic"
+  ],
+  "feedSystem": [
+    "detachable-box"
+  ],
+  "roles": [
+    "service-rifle",
+    "assault-rifle"
+  ],
+  "producedIn": [
+    "sweden"
+  ],
+  "introduced": 1986,
+  "massEmpty": {
+    "value": 3.9,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-automatkarbin-5",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1391259482",
+    "sourceNote": "The infobox figure for the Ak 5 empty. It does not say whether a magazine is included."
+  },
+  "length": {
+    "value": 1010,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-automatkarbin-5",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1391259482",
+    "sourceNote": "The infobox figure with the stock extended. No manufacturer or Swedish Armed Forces figure was found."
+  },
+  "lengthFolded": {
+    "value": 750,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-automatkarbin-5",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1391259482",
+    "sourceNote": "The infobox figure with the stock folded. No manufacturer or Swedish Armed Forces figure was found."
+  },
+  "barrelLength": {
+    "value": 450,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-automatkarbin-5",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1391259482",
+    "sourceNote": "The infobox figure for the Ak 5 and its 5B. The 5C's shorter barrel is recorded on that variant."
+  },
+  "sightRadius": {
+    "value": 513,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-automatkarbin-5",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1391259482",
+    "sourceNote": "The infobox figure for the standard rifle. No manufacturer figure was found."
+  },
+  "cyclicRate": {
+    "value": 675,
+    "unit": "rpm",
+    "status": "estimated",
+    "source": "wp-automatkarbin-5",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1391259482",
+    "sourceNote": "The midpoint of the 650 to 700 rounds per minute range given for the Ak 5 family. Only the range is published."
+  },
+  "effectiveRange": {
+    "value": 400,
+    "unit": "m",
+    "status": "estimated",
+    "source": "wp-automatkarbin-5",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1391259482",
+    "sourceNote": "The Swedish Armed Forces' estimate of the maximum practical distance for the rifle with its fixed iron sights. It is a practical limit set by the service, not a measured effective range."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "5-56x45mm-nato",
+      "capacity": {
+        "value": 30,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-automatkarbin-5",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1391259482",
+        "sourceNote": "The 30-round steel magazine the infobox gives for the rifle."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [
+    {
+      "id": "ak5b",
+      "name": "Ak 5B",
+      "summary": "The designated marksman version. The iron sights are removed and the rifle has fittings for a 4x25.5 SUSAT telescopic sight and a cheek pad on the stock. About 5,200 were made, and it is no longer in service.",
+      "overrides": {
+        "massEmpty": {
+          "value": 4.8,
+          "unit": "kg",
+          "status": "estimated",
+          "source": "wp-automatkarbin-5",
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1391259482",
+          "sourceNote": "The article's text gives 4.8 kg for the 5B without a magazine, and the infobox agrees."
+        }
+      },
+      "configurations": []
+    },
+    {
+      "id": "ak5c",
+      "name": "Ak 5C",
+      "summary": "The modernised rifle, modified by Saab Bofors Dynamics under a contract signed in 2005, with deliveries from 2006. The barrel is shortened, MIL-STD-1913 rails are fitted to the handguard, the iron sights and original bolt catch are discarded, and a red dot sight is the standard optic. It is now the standard-issue rifle.",
+      "overrides": {
+        "barrelLength": {
+          "value": 350,
+          "unit": "mm",
+          "status": "estimated",
+          "source": "wp-automatkarbin-5",
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1391259482",
+          "sourceNote": "The article's text and infobox both give 350 mm for the 5C's barrel."
+        }
+      },
+      "configurations": []
+    },
+    {
+      "id": "ak5d",
+      "name": "Ak 5D",
+      "summary": "A carbine with a shortened barrel and handguard, fitted with the MIL-STD-1913 rail system for mounting sights.",
+      "overrides": {},
+      "configurations": []
+    }
+  ],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/automatkarbin-5/hero.webp",
+      "alt": "A green Ak 5 rifle with a leather sling, a slotted muzzle device, a rear aperture sight and a 30-round magazine in place, shown on a pale background",
+      "caption": "An early production Ak 5 in the Swedish Army Museum, recorded as made by the Carl Gustafs stads gevärsfaktori in June 1986.",
+      "width": 1600,
+      "height": 900,
+      "credit": {
+        "author": "Swedish Army Museum",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ak_5_early_production_example,_AM.009994,_03.jpg",
+        "title": "File:Ak 5 early production example, AM.009994, 03.jpg",
+        "licenseType": "cc-by",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+      }
+    },
+    {
+      "src": "images/guns/automatkarbin-5/iron-sights-winter.webp",
+      "alt": "A gloved hand holds a rifle in snow at sunset, with the rear aperture sight and front post in the foreground and a line of pine trees on the horizon",
+      "caption": "The rear aperture sight and front post of an Ak 5 in winter use, in the subarctic conditions the rifle was adapted for.",
+      "width": 800,
+      "height": 600,
+      "credit": {
+        "author": "jsandb",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Iron_sights_of_Ak_5.jpg",
+        "title": "File:Iron sights of Ak 5.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+      }
+    },
+    {
+      "src": "images/guns/automatkarbin-5/cleaning.webp",
+      "alt": "Two soldiers in green overalls sit at a table in a tiled room, cleaning rifles, with the parts of several rifles and cloths laid out around them",
+      "caption": "Soldiers cleaning their Ak 5 rifles, with the parts laid out on the table.",
+      "width": 800,
+      "height": 600,
+      "credit": {
+        "author": "jsandb",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cleaning_Ak_5.jpg",
+        "title": "File:Cleaning Ak 5.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-automatkarbin-5",
+      "type": "wikipedia",
+      "title": "Automatkarbin 5",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1391259482",
+      "lang": "en",
+      "revision": "1391259482",
+      "accessed": "2026-12-15",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

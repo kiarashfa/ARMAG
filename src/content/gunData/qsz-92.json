@@ -1,0 +1,141 @@
+{
+  "id": "qsz-92",
+  "name": "QSZ-92",
+  "kind": "model",
+  "wikidataId": "Q2732110",
+  "makerRef": "norinco",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    {
+      "name": "Type 92",
+      "kind": "military",
+      "market": "CN"
+    }
+  ],
+  "lineage": {},
+  "type": "pistol",
+  "action": "self-loading",
+  "operatingSystem": "short-recoil",
+  "designedIn": "china",
+  "producedIn": [
+    "china"
+  ],
+  "introduced": 1998,
+  "productionYears": {
+    "start": 1998,
+    "end": null
+  },
+  "fireModes": [
+    "semi"
+  ],
+  "feedSystem": [
+    "detachable-box"
+  ],
+  "roles": [
+    "duty-sidearm",
+    "law-enforcement"
+  ],
+  "massEmpty": {
+    "value": 0.76,
+    "unit": "kg",
+    "status": "verified",
+    "source": "ws-qsz-92",
+    "sourceUrl": "https://old.weaponsystems.net/weaponsystem/AA01%20-%20QSZ-92.html",
+    "sourceNote": "The reference sheet gives 0.76 kg for both the 5.8 and 9mm versions, and Modern Firearms gives 760 g empty."
+  },
+  "length": {
+    "value": 190,
+    "unit": "mm",
+    "status": "verified",
+    "source": "ws-qsz-92",
+    "sourceUrl": "https://old.weaponsystems.net/weaponsystem/AA01%20-%20QSZ-92.html",
+    "sourceNote": "The reference sheet gives a length of 190 mm for both versions. Modern Firearms gives 188 mm for the 5.8 version and 190 mm for the 9mm version."
+  },
+  "barrelLength": {
+    "value": 111,
+    "unit": "mm",
+    "status": "verified",
+    "source": "ws-qsz-92",
+    "sourceUrl": "https://old.weaponsystems.net/weaponsystem/AA01%20-%20QSZ-92.html",
+    "sourceNote": "The reference sheet gives a barrel length of 111 mm for both versions. Modern Firearms gives 115 mm for the 5.8 version and 111 mm for the 9mm version."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "5-8x21mm",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "conflicting-sources",
+        "source": "mf-qsz-92",
+        "sourceUrl": "https://modernfirearms.net/?p=6706",
+        "sourceNote": "Modern Firearms and Wikipedia give 20 rounds for the 5.8 version, and the reference sheet gives 15 rounds for both versions. The two are not reconciled here."
+      },
+      "primary": true
+    },
+    {
+      "cartridgeRef": "9x19mm-parabellum",
+      "capacity": {
+        "value": 15,
+        "unit": "",
+        "status": "verified",
+        "source": "ws-qsz-92",
+        "sourceUrl": "https://old.weaponsystems.net/weaponsystem/AA01%20-%20QSZ-92.html",
+        "sourceNote": "The reference sheet gives a 15 round magazine for the 9mm version. Modern Firearms gives 10 or 15 rounds for the 9mm export versions together."
+      },
+      "primary": false
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/qsz-92/hero.webp",
+      "alt": "A black semi-automatic pistol in side view on a grey ground, with a red dot on the rear of the slide and a textured grip.",
+      "caption": "A QSZ-92 pistol in the 5.8mm chambering, with the designation marked on the slide, photographed on a plain ground.",
+      "width": 1600,
+      "height": 1200,
+      "credit": {
+        "author": "Tyg728",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:QSZ92_-_5.8mm_Pistol_20170919.jpg",
+        "title": "File:QSZ92 - 5.8mm Pistol 20170919.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-qsz-92",
+      "type": "wikipedia",
+      "title": "QSZ-92",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1389302133",
+      "lang": "en",
+      "revision": "1389302133",
+      "accessed": "2026-12-15",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "ws-qsz-92",
+      "type": "web",
+      "title": "QSZ92",
+      "publisher": "Weaponsystems.net",
+      "url": "https://old.weaponsystems.net/weaponsystem/AA01%20-%20QSZ-92.html",
+      "lang": "en",
+      "accessed": "2026-12-15"
+    },
+    {
+      "key": "mf-qsz-92",
+      "type": "web",
+      "title": "Type 92 / QSZ-92",
+      "publisher": "Modern Firearms",
+      "url": "https://modernfirearms.net/?p=6706",
+      "lang": "en",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

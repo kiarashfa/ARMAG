@@ -1,0 +1,110 @@
+{
+  "id": "wildey",
+  "name": "Wildey",
+  "kind": "model",
+  "wikidataId": "Q15614793",
+  "makerRef": "wildey",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [],
+  "lineage": {},
+  "type": "pistol",
+  "action": "self-loading",
+  "operatingSystem": "gas-operated",
+  "designedIn": "united-states",
+  "producedIn": [
+    "united-states"
+  ],
+  "introduced": 1980,
+  "fireModes": [
+    "semi"
+  ],
+  "feedSystem": [
+    "detachable-box"
+  ],
+  "roles": [],
+  "chamberings": [
+    {
+      "cartridgeRef": "45-winchester-magnum",
+      "capacity": {
+        "value": 7.5,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-wildey",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1390584220",
+        "sourceNote": "The infobox gives a 7 or 8 round detachable box magazine for the pistol. The range is recorded at its midpoint, not as either end, and it is the same for every chambering."
+      },
+      "primary": true
+    },
+    {
+      "cartridgeRef": "475-wildey-magnum",
+      "capacity": {
+        "value": 7.5,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-wildey",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1390584220",
+        "sourceNote": "The infobox gives a 7 or 8 round detachable box magazine for the pistol. The range is recorded at its midpoint, not as either end, and it is the same for every chambering."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "44-amp",
+      "capacity": {
+        "value": 7.5,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-wildey",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1390584220",
+        "sourceNote": "The infobox gives a 7 or 8 round detachable box magazine for the pistol. The range is recorded at its midpoint, not as either end, and it is the same for every chambering."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "9mm-winchester-magnum",
+      "capacity": {
+        "value": 7.5,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-wildey",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1390584220",
+        "sourceNote": "The infobox gives a 7 or 8 round detachable box magazine for the pistol. The range is recorded at its midpoint, not as either end, and it is the same for every chambering."
+      },
+      "primary": false
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/wildey/hero.webp",
+      "alt": "Two views of one stainless steel pistol on a white ground, one above the other: a double-action pistol with a long ribbed barrel with slots along its top, a finned slide, and wooden chequered grips.",
+      "caption": "Two views of a stainless Wildey pistol with a long, slotted barrel and wooden grips. The photograph's description on Wikimedia Commons names it as a .475 Wildey Magnum pistol.",
+      "width": 1600,
+      "height": 1600,
+      "credit": {
+        "author": "Rama",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wildey_IMG_6827-8.jpg",
+        "title": "File:Wildey IMG 6827-8.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/fr/deed.en"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "compiled",
+  "references": [
+    {
+      "key": "wp-wildey",
+      "type": "wikipedia",
+      "title": "Wildey",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1390584220",
+      "lang": "en",
+      "revision": "1390584220",
+      "accessed": "2026-12-15",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}
