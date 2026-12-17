@@ -61,6 +61,23 @@
     "type-89-machine-gun": "Two unrelated Imperial Japanese Army aircraft machine guns under one article; aircraft-mounted, so outside the scope boundary.",
     "winchester-rifle": "The article is the whole series, already covered by the authored models.",
     "xm214-microgun": "Externally powered rotary gun that never reached series production — the M134 ruling.",
-    "xm29-oicw": "A cancelled developmental weapon; never series-produced."
+    "xm29-oicw": "A cancelled developmental weapon; never series-produced.",
+    "mitrailleuse-d-avion-browning-f-n-calibre-13-2-mm": "An aircraft-mounted gun, not carried by a person; outside the one-or-two-person boundary.",
+    "mg-15": "An aircraft-mounted gun, not carried by a person; outside the one-or-two-person boundary.",
+    "mg-131-machine-gun": "An aircraft-mounted gun, not carried by a person; outside the one-or-two-person boundary.",
+    "breda-safat-machine-gun": "An aircraft-mounted gun, not carried by a person; outside the one-or-two-person boundary.",
+    "fokker-leimberger": "An aircraft-mounted gun, not carried by a person; outside the one-or-two-person boundary.",
+    "ho-103-machine-gun": "An aircraft-mounted gun, not carried by a person; outside the one-or-two-person boundary.",
+    "gryazev-shipunov-gsh-23": "An aircraft autocannon; not carried by a person.",
+    "gau-19": "Externally powered multi-barrel gun mounted on vehicles and aircraft. Fails the carry test, the same ruling as the M134 Minigun.",
+    "yasin-rpg": "A rocket-propelled grenade launcher, not a firearm that fires cartridges; the rocket-launcher exclusion.",
+    "colt-walker": "A percussion (cap-and-ball) revolver: loaded with loose powder and ball, not a cartridge, so it has no chambering to author. The muzzleloader exclusion.",
+    "colt-paterson": "A percussion (cap-and-ball) revolver: loaded with loose powder and ball, not a cartridge, so it has no chambering to author. The muzzleloader exclusion.",
+    "colt-1851-navy-revolver": "A percussion (cap-and-ball) revolver: loaded with loose powder and ball, not a cartridge, so it has no chambering to author. The muzzleloader exclusion.",
+    "colt-army-model-1860": "A percussion (cap-and-ball) revolver: loaded with loose powder and ball, not a cartridge, so it has no chambering to author. The muzzleloader exclusion.",
+    "colt-pocket-percussion-revolvers": "A percussion (cap-and-ball) revolver: loaded with loose powder and ball, not a cartridge, so it has no chambering to author. The muzzleloader exclusion.",
+    "colt-dragoon-revolver": "A percussion (cap-and-ball) revolver: loaded with loose powder and ball, not a cartridge, so it has no chambering to author. The muzzleloader exclusion.",
+    "tranter-revolver": "A percussion (cap-and-ball) revolver: loaded with loose powder and ball, not a cartridge, so it has no chambering to author. The muzzleloader exclusion. Requeue only if a cartridge-era Tranter is sourceable as its own model.",
+    "lorenz-rifle": "A muzzle-loading percussion rifle: no cartridge, so no chambering to author. The muzzleloader exclusion."
   }
 }

@@ -1,0 +1,112 @@
+{
+  "id": "colt-woodsman",
+  "name": "Colt Woodsman",
+  "kind": "model",
+  "wikidataId": "Q1256704",
+  "makerRef": "colt",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [],
+  "lineage": {},
+  "type": "pistol",
+  "action": "self-loading",
+  "operatingSystem": "blowback-simple",
+  "designedIn": "united-states",
+  "producedIn": [
+    "united-states"
+  ],
+  "introduced": 1915,
+  "productionYears": {
+    "start": 1915,
+    "end": 1977
+  },
+  "fireModes": [
+    "semi"
+  ],
+  "feedSystem": [
+    "detachable-box"
+  ],
+  "roles": [
+    "target"
+  ],
+  "massEmpty": {
+    "value": 0.85,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-colt-woodsman",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388037913",
+    "sourceNote": "The Wikipedia infobox gives an approximate weight of 30 oz, with no statement of whether the magazine is included."
+  },
+  "barrelLength": {
+    "value": 152.4,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-colt-woodsman",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388037913",
+    "sourceNote": "The Wikipedia article gives a six-inch barrel for the Target model, the base model of the series, with no citation for that figure."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "22-long-rifle",
+      "capacity": {
+        "value": 10,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-colt-woodsman",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388037913",
+        "sourceNote": "The Wikipedia infobox gives a 10-round box magazine, with no citation for that figure."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [
+    {
+      "id": "colt-woodsman-sport",
+      "name": "Woodsman Sport",
+      "summary": "The field version of the Woodsman, designed in 1933 for hiking and camping, with a 4.5 in barrel in place of the Target model's six inches.",
+      "overrides": {
+        "barrelLength": {
+          "value": 114.3,
+          "unit": "mm",
+          "status": "estimated",
+          "source": "wp-colt-woodsman",
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388037913",
+          "sourceNote": "The Wikipedia article gives a 4.5-inch barrel for the Sport model, with no citation for that figure."
+        }
+      }
+    }
+  ],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/colt-woodsman/hero.webp",
+      "alt": "A blued .22 pistol with a long slender barrel, chequered dark grips and a slide marked Colt Automatic, Cal .22 Long Rifle, lying beside its detached magazine on a white ground.",
+      "caption": "An early first-series Colt Woodsman in .22 Long Rifle, shown with its magazine beside it.",
+      "width": 1600,
+      "height": 800,
+      "credit": {
+        "author": "Bardbom",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Colt_Woodsman_-_First_Series.jpg",
+        "title": "File:Colt Woodsman - First Series.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-16",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-colt-woodsman",
+      "type": "wikipedia",
+      "title": "Colt Woodsman",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1388037913",
+      "lang": "en",
+      "revision": "1388037913",
+      "accessed": "2026-12-16",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

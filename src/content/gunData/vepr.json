@@ -1,0 +1,108 @@
+{
+  "id": "vepr",
+  "name": "Vepr",
+  "kind": "model",
+  "nativeName": "Вепрь",
+  "wikidataId": "Q968780",
+  "makerRef": null,
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    { "name": "Вепрь", "kind": "native", "note": "Ukrainian for wild boar, the name the rifle carries" },
+    { "name": "Vepr-1", "kind": "military", "note": "The designation carried by the rifle in the photograph on this page" }
+  ],
+  "lineage": {
+    "derivedFrom": "ak-74"
+  },
+  "type": "rifle",
+  "action": "self-loading",
+  "operatingSystem": "gas-operated",
+  "designedIn": "ukraine",
+  "producedIn": ["ukraine"],
+  "fireModes": ["semi", "automatic"],
+  "feedSystem": ["detachable-box"],
+  "roles": ["assault-rifle"],
+  "introduced": 2003,
+  "massEmpty": {
+    "value": 3.45,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "radio-svoboda-vepr",
+    "sourceNote": "The weight given in a 2003 Radio Svoboda report on the rifle, cited by Wikipedia; the report does not say whether a magazine is fitted"
+  },
+  "length": {
+    "value": 702,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "radio-svoboda-vepr",
+    "sourceNote": "The overall length given in the same 2003 Radio Svoboda report"
+  },
+  "barrelLength": {
+    "value": 415,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "radio-svoboda-vepr",
+    "sourceNote": "The barrel length given in the same 2003 Radio Svoboda report"
+  },
+  "cyclicRate": {
+    "value": 625,
+    "unit": "rpm",
+    "status": "estimated",
+    "sourceNote": "The midpoint of the 600 to 650 rounds per minute that Wikipedia gives, in a section it marks as unsourced; the range is recorded as one midpoint"
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "5-45x39mm",
+      "capacity": {
+        "value": 30,
+        "unit": "",
+        "status": "estimated",
+        "sourceNote": "Wikipedia's infobox gives a 30-round detachable box magazine, citing a 2016 specialist article"
+      },
+      "primary": true
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/vepr/hero.webp",
+      "alt": "A dark bullpup rifle on a white ground, with its magazine behind a brown pistol grip, a square buttstock at the rear, a telescopic optic on a mount above the receiver and a muzzle device at the front",
+      "caption": "A Vepr-1 bullpup with a telescopic optic on a side mount and a muzzle device, photographed on a plain white ground.",
+      "width": 1600,
+      "height": 754,
+      "credit": {
+        "author": "Commons user 60менге",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%92%D0%B5%D0%BF%D1%80%D1%8C-1.jpg",
+        "title": "File:Вепрь-1.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-16",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-vepr",
+      "type": "wikipedia",
+      "title": "Vepr",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1390591295",
+      "lang": "en",
+      "revision": "1390591295",
+      "accessed": "2026-12-16",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "radio-svoboda-vepr",
+      "type": "web",
+      "title": "Director of the Scientific Centre for Precision Engineering Oleksandr Selyukov demonstrated the first Ukrainian Vepr assault rifle at a press conference in Kyiv",
+      "publisher": "Radio Svoboda",
+      "url": "https://www.radiosvoboda.org/a/907054.html",
+      "lang": "uk",
+      "accessed": "2026-12-16"
+    }
+  ]
+}

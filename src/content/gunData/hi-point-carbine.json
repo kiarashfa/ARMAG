@@ -1,0 +1,142 @@
+{
+  "id": "hi-point-carbine",
+  "name": "Hi-Point carbine",
+  "kind": "model",
+  "wikidataId": "Q4040637",
+  "makerRef": "hi-point-firearms",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [],
+  "lineage": {},
+  "type": "carbine",
+  "action": "self-loading",
+  "operatingSystem": "blowback-simple",
+  "designedIn": "united-states",
+  "producedIn": ["united-states"],
+  "introduced": 1994,
+  "productionYears": { "start": 1994, "end": null },
+  "fireModes": ["semi"],
+  "feedSystem": ["detachable-box"],
+  "roles": [],
+  "massEmpty": {
+    "value": 2.6082,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-hi-point-carbine",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1374791607",
+    "sourceNote": "the 995 figure of 5.75 lb from the Wikipedia infobox, which does not say whether a magazine is included and gives no citation for it"
+  },
+  "length": {
+    "value": null,
+    "unit": "mm",
+    "status": "conflicting-sources",
+    "source": "wp-hi-point-carbine",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1374791607",
+    "sourceNote": "Hi-Point's Spanish-language brochure gives an overall length of 34 inches for the 995 and 4595 black carbines, while the Wikipedia infobox gives 32.5 inches (825.5 mm); the two do not agree, so none is recorded"
+  },
+  "barrelLength": {
+    "value": null,
+    "unit": "mm",
+    "status": "conflicting-sources",
+    "source": "wp-hi-point-carbine",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1374791607",
+    "sourceNote": "Hi-Point's Spanish-language brochure gives a 19.5-inch barrel for the 995 and 4595 black carbines, while the Wikipedia infobox gives 16.5 inches for the 995 and 17.5 inches for the 4095; the sources do not agree, so none is recorded"
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "9x19mm-parabellum",
+      "capacity": {
+        "value": 10,
+        "unit": "",
+        "status": "verified",
+        "source": "hi-point-brochure-es",
+        "sourceUrl": "https://www.hi-pointfirearms.com/hi-point-resources/spanish-bro.pdf",
+        "sourceNote": "the ten-round magazine listed for the 995 carbine in the maker's catalogue; a fifteen- and a twenty-round magazine are also listed by Wikipedia as aftermarket items"
+      },
+      "primary": true
+    },
+    {
+      "cartridgeRef": "380-acp",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "the 3895 model is listed for .380 ACP, but no magazine capacity is given for it"
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "10mm-auto",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "the 1095 model is listed for 10mm Auto, but no magazine capacity is given for it"
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "40-sw",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "the 4095 model is listed for .40 S&W, but no magazine capacity is given for it"
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "45-acp",
+      "capacity": {
+        "value": 9,
+        "unit": "",
+        "status": "verified",
+        "source": "hi-point-brochure-es",
+        "sourceUrl": "https://www.hi-pointfirearms.com/hi-point-resources/spanish-bro.pdf",
+        "sourceNote": "the nine-round magazine listed for the 4595TS carbine in the maker's catalogue"
+      },
+      "primary": false
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/hi-point-carbine/hero.webp",
+      "alt": "A black Hi-Point carbine with a hooded front sight, a polymer stock folded out to the rear and a pistol grip, lying on a grey carpet",
+      "caption": "A Hi-Point carbine photographed on a grey carpet. The photograph does not show the calibre, so the model cannot be confirmed from it.",
+      "width": 598,
+      "height": 180,
+      "credit": {
+        "author": "Ophicvs at English Wikipedia",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hp995carbine.jpg",
+        "title": "File:Hp995carbine.jpg",
+        "licenseType": "public-domain"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-16",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-hi-point-carbine",
+      "type": "wikipedia",
+      "title": "Hi-Point carbine",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1374791607",
+      "lang": "en",
+      "revision": "1374791607",
+      "accessed": "2026-12-16",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "hi-point-brochure-es",
+      "type": "manufacturer-spec",
+      "title": "Hi-Point carabinas y armas de mano (catalogue, Spanish)",
+      "publisher": "Hi-Point Firearms",
+      "url": "https://www.hi-pointfirearms.com/hi-point-resources/spanish-bro.pdf",
+      "lang": "es",
+      "accessed": "2026-12-16"
+    }
+  ]
+}

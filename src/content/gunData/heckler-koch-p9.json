@@ -1,0 +1,127 @@
+{
+  "id": "heckler-koch-p9",
+  "name": "Heckler & Koch P9",
+  "kind": "model",
+  "wikidataId": "Q2317131",
+  "makerRef": "heckler-koch",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    {
+      "name": "HK P9",
+      "kind": "commercial",
+      "market": "DE"
+    },
+    {
+      "name": "P9S",
+      "kind": "military",
+      "market": "DE"
+    }
+  ],
+  "lineage": {},
+  "type": "pistol",
+  "action": "self-loading",
+  "operatingSystem": "blowback-delayed-roller",
+  "designedIn": "germany",
+  "producedIn": [
+    "germany"
+  ],
+  "introduced": 1969,
+  "productionYears": {
+    "start": 1969,
+    "end": 1995
+  },
+  "fireModes": [
+    "semi"
+  ],
+  "feedSystem": [
+    "detachable-box"
+  ],
+  "roles": [
+    "law-enforcement"
+  ],
+  "massEmpty": {
+    "value": 0.88,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-heckler-koch-p9",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388109310",
+    "sourceNote": "The Wikipedia infobox gives 880 g empty for the .45 ACP model, with no statement of whether the magazine is included."
+  },
+  "length": {
+    "value": 192,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-heckler-koch-p9",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388109310",
+    "sourceNote": "The Wikipedia infobox gives 19.2 cm (7.5 in), with no citation for that figure."
+  },
+  "barrelLength": {
+    "value": 102,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-heckler-koch-p9",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388109310",
+    "sourceNote": "The Wikipedia infobox gives 10.2 cm (4 in), with no citation for that figure."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "9x19mm-parabellum",
+      "capacity": {
+        "value": 9,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-heckler-koch-p9",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388109310",
+        "sourceNote": "The Wikipedia infobox gives a 9-round single-column magazine for the 9 mm, with no citation for that figure."
+      },
+      "primary": true
+    },
+    {
+      "cartridgeRef": "45-acp",
+      "capacity": {
+        "value": 7,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-heckler-koch-p9",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388109310",
+        "sourceNote": "The Wikipedia infobox gives a 7-round single-column magazine for the .45 ACP, with no citation for that figure."
+      },
+      "primary": false
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/heckler-koch-p9/hero.webp",
+      "alt": "A black semi-automatic pistol with a stippled grip, shown from the left side beside a detached magazine and loose cartridges on a pale concrete ground.",
+      "caption": "A Heckler & Koch P9S in 9 mm Parabellum, shown with its magazine and loose cartridges.",
+      "width": 1600,
+      "height": 1200,
+      "credit": {
+        "author": "Rizuan (talk)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:HK_P9S_PDRM.jpg",
+        "title": "File:HK P9S PDRM.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-16",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-heckler-koch-p9",
+      "type": "wikipedia",
+      "title": "Heckler & Koch P9",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1388109310",
+      "lang": "en",
+      "revision": "1388109310",
+      "accessed": "2026-12-16",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

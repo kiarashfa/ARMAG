@@ -1,0 +1,115 @@
+{
+  "id": "zastava-m93-black-arrow",
+  "name": "Zastava M93 Black Arrow",
+  "kind": "model",
+  "wikidataId": "Q148265",
+  "makerRef": "zastava-arms",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    { "name": "M93 Black Arrow", "kind": "commercial", "note": "The name the rifle is sold and exhibited under" },
+    { "name": "M93 Crna strela", "kind": "native", "note": "The Serbian name, Црна стрела in Cyrillic, meaning Black Arrow" }
+  ],
+  "lineage": {
+    "derivedFrom": "mauser-98"
+  },
+  "type": "rifle",
+  "action": "bolt",
+  "operatingSystem": "manual",
+  "designedIn": "serbia",
+  "producedIn": ["serbia"],
+  "fireModes": ["single-shot"],
+  "feedSystem": ["detachable-box"],
+  "roles": ["sniper"],
+  "introduced": 1998,
+  "productionYears": { "start": 1998, "end": null },
+  "massEmpty": {
+    "value": 16,
+    "unit": "kg",
+    "status": "estimated",
+    "sourceNote": "Wikipedia infobox weight of 16 kg, uncited on Wikipedia itself and not tied to a configuration; whether a scope or magazine is included is not stated"
+  },
+  "length": {
+    "value": 1670,
+    "unit": "mm",
+    "status": "estimated",
+    "sourceNote": "Wikipedia infobox figure, uncited on Wikipedia itself"
+  },
+  "barrelLength": {
+    "value": 1000,
+    "unit": "mm",
+    "status": "estimated",
+    "sourceNote": "Wikipedia infobox 'part_length' figure, uncited on Wikipedia itself"
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "12-7-x-108-mm",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "Wikipedia lists both five- and ten-round detachable box magazines, so no single capacity is recorded"
+      },
+      "primary": true
+    },
+    {
+      "cartridgeRef": "50-bmg",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "The same five- or ten-round magazines are listed for the .50 BMG chambering, so no single capacity is recorded"
+      },
+      "primary": false
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/zastava-m93-black-arrow/hero.webp",
+      "alt": "A black anti-materiel rifle with a telescopic sight and a bipod, standing on a display stand at an exhibition beside a blue plate that reads BLACK ARROW",
+      "caption": "An M93 Black Arrow on an exhibition stand, with its telescopic sight and bipod, beside the name plate of the display.",
+      "width": 1600,
+      "height": 877,
+      "credit": {
+        "author": "Marko M",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sniper_Zastava_M93.jpg",
+        "title": "File:Sniper Zastava M93.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    },
+    {
+      "src": "images/guns/zastava-m93-black-arrow/exhibit-with-rounds.webp",
+      "alt": "A long-barrelled black rifle with a telescopic sight and a bipod lies on a pale cloth, with five cartridges laid out in front of it",
+      "caption": "An M93 Black Arrow on a pale cloth, with five cartridges laid out in front of it.",
+      "width": 600,
+      "height": 262,
+      "credit": {
+        "author": "The original uploader was Kukar at English Wikipedia.",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:ZastavaM93BLACKARROW.jpg",
+        "title": "File:ZastavaM93BLACKARROW.jpg",
+        "licenseType": "cc-by",
+        "licenseVersion": "2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.5"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-16",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-zastava-m93-black-arrow",
+      "type": "wikipedia",
+      "title": "Zastava M93 Black Arrow",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1348069207",
+      "lang": "en",
+      "revision": "1348069207",
+      "accessed": "2026-12-16",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

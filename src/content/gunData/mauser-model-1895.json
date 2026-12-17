@@ -1,0 +1,128 @@
+{
+  "id": "mauser-model-1895",
+  "name": "Mauser Model 1895",
+  "kind": "model",
+  "wikidataId": "Q25221498",
+  "makerRef": "mauser",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    { "name": "Fusil Mauser Chileno Modelo 1895", "kind": "military", "market": "CL", "note": "The Chilean army's name for the rifle" },
+    { "name": "Boer Model", "kind": "nickname", "note": "A name for the Model 1895 supplied to the two Boer republics" }
+  ],
+  "lineage": {},
+  "type": "rifle",
+  "action": "bolt",
+  "operatingSystem": "manual",
+  "designedIn": "germany",
+  "producedIn": ["germany"],
+  "fireModes": ["single-shot"],
+  "feedSystem": ["stripper"],
+  "roles": ["service-rifle"],
+  "introduced": 1895,
+  "productionYears": { "start": 1895, "end": 1915 },
+  "massEmpty": {
+    "value": 3.9,
+    "unit": "kg",
+    "status": "estimated",
+    "sourceNote": "Wikipedia infobox weight of 3.9 kg, uncited on Wikipedia itself and not tied to a configuration; whether a magazine is fitted is not stated"
+  },
+  "length": {
+    "value": 1220,
+    "unit": "mm",
+    "status": "estimated",
+    "sourceNote": "Wikipedia infobox figure for the rifle configuration, uncited on Wikipedia itself"
+  },
+  "barrelLength": {
+    "value": 740,
+    "unit": "mm",
+    "status": "estimated",
+    "sourceNote": "Wikipedia infobox figure for the rifle configuration, uncited on Wikipedia itself"
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "7x57mm-mauser",
+      "capacity": {
+        "value": 5,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-mauser-model-1895",
+        "sourceNote": "Wikipedia gives a capacity of five cartridges in a flush-mounted staggered box magazine, citing a bolt-action rifle reference book; estimated rather than verified because the figure comes from a book"
+      },
+      "primary": true
+    }
+  ],
+  "variants": [
+    {
+      "id": "model-1895-short-rifle",
+      "name": "Model 1895 Short Rifle",
+      "summary": "Also called the mosqueton: a slightly longer version of the carbine, with sling swivels on the left side of the barrel band and stock and a bent bolt handle.",
+      "overrides": {
+        "length": {
+          "value": 1046,
+          "unit": "mm",
+          "status": "estimated",
+          "sourceNote": "Wikipedia gives an overall length of 41.2 inches, converted to millimetres; the source is a reference book cited in the article"
+        },
+        "barrelLength": {
+          "value": 540,
+          "unit": "mm",
+          "status": "estimated",
+          "sourceNote": "Wikipedia gives a 21.25-inch barrel, converted to millimetres; the source is a reference book cited in the article"
+        }
+      },
+      "configurations": []
+    },
+    {
+      "id": "model-1895-carbine",
+      "name": "Model 1895 Carbine",
+      "summary": "The Carabina Mauser Chilena Modelo 1895, a shortened form designed mainly for cavalry and artillery, with sling swivels on the left side of the barrel band.",
+      "overrides": {
+        "length": {
+          "value": 947,
+          "unit": "mm",
+          "status": "estimated",
+          "sourceNote": "Wikipedia gives an overall length of 37.3 inches, converted to millimetres; the source is a reference book cited in the article"
+        },
+        "barrelLength": {
+          "value": 465,
+          "unit": "mm",
+          "status": "estimated",
+          "sourceNote": "Wikipedia gives an 18.3-inch barrel, converted to millimetres; the source is a reference book cited in the article"
+        }
+      },
+      "configurations": []
+    }
+  ],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/mauser-model-1895/hero.webp",
+      "alt": "A bolt-action rifle with a long wooden stock and fore-end, a bolt with a rounded handle and a barrel with a front sight, shown in side profile on a pale ground",
+      "caption": "A Mauser Model 1895 in the collection of the Auckland Museum, shown in side profile with the bolt closed.",
+      "width": 1600,
+      "height": 452,
+      "credit": {
+        "author": "DWM",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rifle,_bolt_action_(AM_1930.61-17).jpg",
+        "title": "File:Rifle, bolt action (AM 1930.61-17).jpg",
+        "licenseType": "cc-by"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-16",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-mauser-model-1895",
+      "type": "wikipedia",
+      "title": "Mauser Model 1895",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1389882799",
+      "lang": "en",
+      "revision": "1389882799",
+      "accessed": "2026-12-16",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

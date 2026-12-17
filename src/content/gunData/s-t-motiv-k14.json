@@ -1,0 +1,122 @@
+{
+  "id": "s-t-motiv-k14",
+  "name": "S&T Motiv K14",
+  "kind": "model",
+  "wikidataId": "Q4549288",
+  "makerRef": "snt-motiv",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [],
+  "lineage": {},
+  "type": "rifle",
+  "action": "bolt",
+  "operatingSystem": "manual",
+  "designedIn": "south-korea",
+  "producedIn": ["south-korea"],
+  "introduced": 2012,
+  "productionYears": { "start": 2012, "end": null },
+  "fireModes": ["single-shot"],
+  "feedSystem": ["detachable-box"],
+  "roles": ["sniper"],
+  "massEmpty": {
+    "value": 5.5,
+    "unit": "kg",
+    "status": "verified",
+    "source": "defensemirror-k14",
+    "sourceUrl": "https://www.defensemirror.com/news/35727/South_Korean_Army_Deploys_All_New_Sniper_Rifle",
+    "sourceNote": "published as 5.5 kg without the sight and magazine; the same article gives 7.0 kg with them"
+  },
+  "length": {
+    "value": 1150,
+    "unit": "mm",
+    "status": "verified",
+    "source": "defensemirror-k14",
+    "sourceUrl": "https://www.defensemirror.com/news/35727/South_Korean_Army_Deploys_All_New_Sniper_Rifle",
+    "sourceNote": "overall length as published in the Defense Mirror article"
+  },
+  "barrelLength": {
+    "value": 609.6,
+    "unit": "mm",
+    "status": "verified",
+    "source": "defensemirror-k14",
+    "sourceUrl": "https://www.defensemirror.com/news/35727/South_Korean_Army_Deploys_All_New_Sniper_Rifle",
+    "sourceNote": "barrel length as published in the Defense Mirror article, given as 24 inches"
+  },
+  "effectiveRange": {
+    "value": 800,
+    "unit": "m",
+    "status": "estimated",
+    "source": "wp-s-t-motiv-k14",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1389348363",
+    "sourceNote": "stated in the Wikipedia article, which cites trade press for it; no manufacturer or military test figure was found"
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "308-winchester",
+      "capacity": {
+        "value": 5,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-s-t-motiv-k14",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1389348363",
+        "sourceNote": "the standard five-round magazine, from the Wikipedia article; a ten-round magazine is listed there as optional"
+      },
+      "primary": true
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/s-t-motiv-k14/hero.webp",
+      "alt": "A black bolt-action sniper rifle with a polymer thumbhole stock, a bipod, a rail handguard, a fluted barrel with a slotted muzzle device and a large telescopic sight with a lens cover, standing on a white plinth against a white backdrop",
+      "caption": "An S&T Motiv K14 shown on a plain ground with a large telescopic sight and a bipod. The photograph does not identify the optic fitted.",
+      "width": 1200,
+      "height": 796,
+      "credit": {
+        "author": "War Memorial of Korea Open Archives",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:K14_bolt-action_sniper_rifle.jpg",
+        "title": "File:K14 bolt-action sniper rifle.jpg",
+        "licenseType": "ogl",
+        "licenseUrl": "http://www.kogl.or.kr/info/licenseType1.do"
+      }
+    },
+    {
+      "src": "images/guns/s-t-motiv-k14/in-use.webp",
+      "alt": "A Republic of Korea Marine lying prone on a sandy firing point and firing a bolt-action rifle with a telescopic sight, while a second Marine with headphones spots from behind him under a green hillside",
+      "caption": "A Republic of Korea Marine fires an S&T Motiv K14 during a bilateral sniper range with U.S. Marines in August 2023, as part of Korea Marine Exercise Program 23.3.",
+      "width": 1200,
+      "height": 771,
+      "credit": {
+        "author": "Sgt. Jennifer Andrade",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:KMEP_23.3_U.S._Marines,_ROK_Marines_conduct_Bilateral_Sniper_Range_-_4_of_6.jpg",
+        "title": "File:KMEP 23.3 U.S. Marines, ROK Marines conduct Bilateral Sniper Range - 4 of 6.jpg",
+        "licenseType": "public-domain"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-16",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-s-t-motiv-k14",
+      "type": "wikipedia",
+      "title": "S&T Motiv K14",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1389348363",
+      "lang": "en",
+      "revision": "1389348363",
+      "accessed": "2026-12-16",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "defensemirror-k14",
+      "type": "web",
+      "title": "South Korean Army Deploys All New Sniper Rifle",
+      "publisher": "Defense Mirror",
+      "url": "https://www.defensemirror.com/news/35727/South_Korean_Army_Deploys_All_New_Sniper_Rifle",
+      "lang": "en",
+      "accessed": "2026-12-16"
+    }
+  ]
+}

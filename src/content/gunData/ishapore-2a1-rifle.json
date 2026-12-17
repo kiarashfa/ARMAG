@@ -1,0 +1,131 @@
+{
+  "id": "ishapore-2a1-rifle",
+  "name": "Ishapore 2A1 rifle",
+  "kind": "model",
+  "wikidataId": "Q13569423",
+  "makerRef": "ordnance-factories-board",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    {
+      "name": "Rifle 7.62mm 2A/2A1",
+      "kind": "military",
+      "note": "The official designation of the rifle, under which the 2A and the 2A1 were both issued."
+    }
+  ],
+  "lineage": {
+    "derivedFrom": "lee-enfield"
+  },
+  "type": "rifle",
+  "action": "bolt",
+  "operatingSystem": "manual",
+  "designedIn": "india",
+  "producedIn": ["india"],
+  "introduced": 1963,
+  "productionYears": { "start": 1962, "end": 1974 },
+  "fireModes": ["single-shot"],
+  "feedSystem": ["detachable-box", "stripper"],
+  "roles": ["service-rifle"],
+  "massEmpty": {
+    "value": 4.7,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-ishapore-2a1-rifle",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388315273",
+    "sourceNote": "unloaded weight of 10.4 lb, from the Wikipedia infobox, which gives no citation for it"
+  },
+  "length": {
+    "value": 1130,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-ishapore-2a1-rifle",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388315273",
+    "sourceNote": "overall length of 44.5 inches, from the Wikipedia infobox, which gives no citation for it"
+  },
+  "barrelLength": {
+    "value": 635,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-ishapore-2a1-rifle",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388315273",
+    "sourceNote": "a 25-inch barrel, from the Wikipedia infobox, which gives no citation for it"
+  },
+  "productionTotal": {
+    "value": 250000,
+    "unit": "",
+    "status": "verified",
+    "source": "ava-india-small-arms",
+    "sourceUrl": "https://www.files.ethz.ch/isn/176291/IAVA-IB4-small-arms-of-indian-state.pdf",
+    "sourceNote": "about 250,000 made before production ceased in the mid-1970s, attributed in the report to Ian Skennerton's history of the Lee-Enfield; the same report notes that other sources put deliveries to Indian security agencies at about 500,000"
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "7-62x51mm-nato",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "the Wikipedia infobox gives a 10- or 12-round magazine, so no single capacity is recorded"
+      },
+      "primary": true
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/ishapore-2a1-rifle/hero.webp",
+      "alt": "A bolt-action rifle with a dark wooden stock, a blued steel receiver, a rear sight on the barrel and a box magazine projecting below the action, lying on a carpet with a sling attached",
+      "caption": "An Ishapore 2A1 rifle lying on a carpet, with its sling attached and its box magazine in place.",
+      "width": 1600,
+      "height": 320,
+      "credit": {
+        "author": "Spfla",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ishapore_2A1.jpg",
+        "title": "File:Ishapore 2A1.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    },
+    {
+      "src": "images/guns/ishapore-2a1-rifle/display.webp",
+      "alt": "A dark wooden bolt-action rifle with a rear sight on a red-backed display board in a museum case, with a brass plate beneath it giving its designation and details in English",
+      "caption": "A rifle labelled 7.62mm 2A Ishapore in a museum case in Bangladesh, with a plate naming its year of manufacture and its use in the 1971 Bangladesh Liberation War. The plate names the rifle as the 2A rather than the 2A1.",
+      "width": 1200,
+      "height": 675,
+      "credit": {
+        "author": "Aashaa",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rifle_7.62MM_2A_ISHAPORE_1971_Bangladesh_Liberation_War_Arms.jpg",
+        "title": "File:Rifle 7.62MM 2A ISHAPORE 1971 Bangladesh Liberation War Arms.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-16",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-ishapore-2a1-rifle",
+      "type": "wikipedia",
+      "title": "Ishapore 2A1 rifle",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1388315273",
+      "lang": "en",
+      "revision": "1388315273",
+      "accessed": "2026-12-16",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "ava-india-small-arms",
+      "type": "web",
+      "title": "Small arms of the Indian state",
+      "publisher": "India Armed Violence Assessment",
+      "url": "https://www.files.ethz.ch/isn/176291/IAVA-IB4-small-arms-of-indian-state.pdf",
+      "lang": "en",
+      "accessed": "2026-12-16"
+    }
+  ]
+}

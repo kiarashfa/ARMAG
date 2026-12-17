@@ -1,0 +1,145 @@
+{
+  "id": "winchester-model-1912",
+  "name": "Winchester Model 1912",
+  "kind": "model",
+  "wikidataId": "Q2986951",
+  "makerRef": "winchester-repeating-arms",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    {
+      "name": "Model 12",
+      "kind": "nickname",
+      "note": "The name the gun took in 1919, when the Model 1912 designation was shortened."
+    }
+  ],
+  "lineage": {
+    "successorOf": "winchester-model-1897"
+  },
+  "type": "shotgun",
+  "action": "pump",
+  "operatingSystem": "manual",
+  "designedIn": "united-states",
+  "producedIn": [
+    "united-states"
+  ],
+  "introduced": 1912,
+  "productionYears": {
+    "start": 1912,
+    "end": 1964
+  },
+  "fireModes": [
+    "single-shot"
+  ],
+  "feedSystem": [
+    "tube"
+  ],
+  "roles": [],
+  "massEmpty": {
+    "value": null,
+    "unit": "kg",
+    "status": "placeholder",
+    "sourceNote": "No source read for this entry gives a weight for the gun."
+  },
+  "length": {
+    "value": null,
+    "unit": "mm",
+    "status": "placeholder",
+    "sourceNote": "No source read for this entry gives an overall length for the gun."
+  },
+  "barrelLength": {
+    "value": null,
+    "unit": "mm",
+    "status": "placeholder",
+    "sourceNote": "No source read for this entry gives a barrel length for the gun. The article notes only that the wartime trench version had a shorter barrel than the civilian one."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "12-gauge",
+      "capacity": {
+        "value": 6,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-winchester-model-1912",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1383469392",
+        "sourceNote": "The article says the magazine tube held six 2-3/4 inch 12 gauge shells. It also says a wooden plug could limit the tube to two, three or four, so this is the tube count without a plug."
+      },
+      "primary": true
+    },
+    {
+      "cartridgeRef": "16-gauge",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "No source read for this entry gives the magazine capacity for the 16-gauge version."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "20-gauge",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "No source read for this entry gives the magazine capacity for the 20-gauge version."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "28-gauge",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "No source read for this entry gives the magazine capacity for the 28-gauge version."
+      },
+      "primary": false
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/winchester-model-1912/hero.webp",
+      "alt": "A pump-action shotgun with a wooden stock and fore-end, a bright blued barrel and a pad fitted to the butt, lying on a tan ground.",
+      "caption": "A 12 gauge Winchester Model 12 pump shotgun made in 1948, with a later recoil pad fitted to the stock. It is not the trench version.",
+      "width": 598,
+      "height": 130,
+      "credit": {
+        "author": "Yaf at en.wikipedia",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Winchester_Model_1912.JPG",
+        "title": "File:Winchester Model 1912.JPG",
+        "licenseType": "public-domain"
+      }
+    },
+    {
+      "src": "images/guns/winchester-model-1912/trench-gun.webp",
+      "alt": "A black pump-action shotgun with a ribbed metal barrel shroud, a black stock and a web sling, photographed side on against a white background.",
+      "caption": "A Model 12 in the trench configuration, with a ribbed barrel shroud and a bayonet lug, reproduced from a United States Army technical manual of 1957.",
+      "width": 576,
+      "height": 151,
+      "credit": {
+        "author": "US gov",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Trench_Shotgun_win12_800.jpg",
+        "title": "File:Trench Shotgun win12 800.jpg",
+        "licenseType": "public-domain"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-17",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-winchester-model-1912",
+      "type": "wikipedia",
+      "title": "Winchester Model 1912",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1383469392",
+      "lang": "en",
+      "revision": "1383469392",
+      "accessed": "2026-12-17",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

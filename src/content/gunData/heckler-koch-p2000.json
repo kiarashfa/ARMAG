@@ -1,0 +1,124 @@
+{
+  "id": "heckler-koch-p2000",
+  "name": "Heckler & Koch P2000",
+  "kind": "model",
+  "wikidataId": "Q1242204",
+  "makerRef": "heckler-koch",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [],
+  "lineage": {
+    "derivedFrom": "heckler-koch-usp"
+  },
+  "type": "pistol",
+  "action": "self-loading",
+  "operatingSystem": "short-recoil",
+  "designedIn": "germany",
+  "producedIn": [
+    "germany"
+  ],
+  "introduced": 2001,
+  "fireModes": [
+    "semi"
+  ],
+  "feedSystem": [
+    "detachable-box"
+  ],
+  "roles": [
+    "law-enforcement"
+  ],
+  "massEmpty": {
+    "value": 0.62,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-heckler-koch-p2000",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1359929911",
+    "sourceNote": "The Wikipedia infobox gives 620 g for the full-size P2000 with no statement of whether the magazine is included."
+  },
+  "length": {
+    "value": 173,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-heckler-koch-p2000",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1359929911",
+    "sourceNote": "The Wikipedia infobox gives an overall length of 173 mm for the full-size P2000, with no citation for that figure."
+  },
+  "barrelLength": {
+    "value": 93,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-heckler-koch-p2000",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1359929911",
+    "sourceNote": "The Wikipedia infobox gives 93 mm for the full-size P2000, with no citation for that figure."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "9x19mm-parabellum",
+      "capacity": {
+        "value": 13,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-heckler-koch-p2000",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1359929911",
+        "sourceNote": "The Wikipedia infobox lists 10 or 13 rounds for the 9 mm full-size pistol; the larger magazine is given here."
+      },
+      "primary": true
+    },
+    {
+      "cartridgeRef": "40-sw",
+      "capacity": {
+        "value": 12,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-heckler-koch-p2000",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1359929911",
+        "sourceNote": "The Wikipedia infobox lists 10 or 12 rounds for the .40 S&W full-size pistol; the larger magazine is given here."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "357-sig",
+      "capacity": {
+        "value": 12,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-heckler-koch-p2000",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1359929911",
+        "sourceNote": "The Wikipedia infobox lists 10 or 12 rounds for the .357 SIG full-size pistol; the larger magazine is given here."
+      },
+      "primary": false
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/heckler-koch-p2000/hero.webp",
+      "alt": "A black polymer semi-automatic pistol with a stippled grip and a slide marked P2000 and .40 S&W, shown from the left side beside two cartridges on a white ground.",
+      "caption": "A Heckler & Koch P2000 in .40 S&W, shown from the left side with two cartridges.",
+      "width": 1600,
+      "height": 1137,
+      "credit": {
+        "author": "ChronoSphere at English Wikipedia",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hkp2000.jpg",
+        "title": "File:Hkp2000.jpg",
+        "licenseType": "public-domain"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-16",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-heckler-koch-p2000",
+      "type": "wikipedia",
+      "title": "Heckler & Koch P2000",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1359929911",
+      "lang": "en",
+      "revision": "1359929911",
+      "accessed": "2026-12-16",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

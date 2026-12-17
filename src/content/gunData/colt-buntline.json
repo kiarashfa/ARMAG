@@ -1,0 +1,90 @@
+{
+  "id": "colt-buntline",
+  "name": "Colt Buntline",
+  "kind": "model",
+  "wikidataId": "Q3683758",
+  "makerRef": "colt",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    {
+      "name": "Buntline Special",
+      "kind": "commercial",
+      "market": "US"
+    }
+  ],
+  "lineage": {
+    "derivedFrom": "colt-single-action-army"
+  },
+  "type": "revolver",
+  "action": "revolver",
+  "operatingSystem": "manual",
+  "designedIn": "united-states",
+  "producedIn": [
+    "united-states"
+  ],
+  "introduced": 1957,
+  "productionYears": {
+    "start": 1957,
+    "end": 1992
+  },
+  "fireModes": [
+    "single-shot"
+  ],
+  "feedSystem": [
+    "cylinder"
+  ],
+  "roles": [],
+  "barrelLength": {
+    "value": 304.8,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-colt-buntline",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1389250757",
+    "sourceNote": "The Wikipedia infobox gives a 12 in barrel from a published value guide, not from a factory specification."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "45-colt",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "No source on this page states the cylinder capacity of the long-barrelled version."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/colt-buntline/hero.webp",
+      "alt": "A long-barrelled single-action revolver with a blued barrel of about twelve inches, a case-coloured frame, and a dark walnut grip, shown from its right side on a plain tan ground.",
+      "caption": "A 12-inch-barrelled single-action revolver of the type called a Buntline. This photograph shows an Uberti-made replica, not a Colt.",
+      "width": 1600,
+      "height": 554,
+      "credit": {
+        "author": "Ricce",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Buntline.jpg",
+        "title": "File:Buntline.jpg",
+        "licenseType": "public-domain"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-16",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-colt-buntline",
+      "type": "wikipedia",
+      "title": "Colt Buntline",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1389250757",
+      "lang": "en",
+      "revision": "1389250757",
+      "accessed": "2026-12-16",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

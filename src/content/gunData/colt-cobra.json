@@ -1,0 +1,178 @@
+{
+  "id": "colt-cobra",
+  "name": "Colt Cobra",
+  "kind": "model",
+  "wikidataId": "Q2630747",
+  "makerRef": "colt",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [],
+  "lineage": {
+    "derivedFrom": "colt-detective-special"
+  },
+  "type": "revolver",
+  "action": "revolver",
+  "operatingSystem": "manual",
+  "designedIn": "united-states",
+  "producedIn": [
+    "united-states"
+  ],
+  "introduced": 1950,
+  "productionYears": {
+    "start": 1950,
+    "end": 1981
+  },
+  "fireModes": [
+    "single-shot"
+  ],
+  "feedSystem": [
+    "cylinder"
+  ],
+  "roles": [],
+  "massEmpty": {
+    "value": 0.425,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-colt-cobra",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1382794015",
+    "sourceNote": "The Wikipedia infobox gives 15 oz for the first series, with no statement of whether the cylinder is loaded."
+  },
+  "length": {
+    "value": 171.45,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-colt-cobra",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1382794015",
+    "sourceNote": "The Wikipedia infobox gives 6.75 in for the first series, with no barrel length stated against it."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "38-special",
+      "capacity": {
+        "value": 6,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-colt-cobra",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1382794015",
+        "sourceNote": "The Wikipedia infobox gives a 6-round cylinder, with no citation for that figure."
+      },
+      "primary": true
+    },
+    {
+      "cartridgeRef": "32-s-w-long",
+      "capacity": {
+        "value": 6,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-colt-cobra",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1382794015",
+        "sourceNote": "The Wikipedia infobox gives a 6-round cylinder, with no citation for that figure."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "22-long-rifle",
+      "capacity": {
+        "value": 6,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-colt-cobra",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1382794015",
+        "sourceNote": "The Wikipedia infobox gives a 6-round cylinder, with no citation for that figure."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "38-s-w",
+      "capacity": {
+        "value": 6,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-colt-cobra",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1382794015",
+        "sourceNote": "The Wikipedia infobox gives a 6-round cylinder, with no citation for that figure."
+      },
+      "primary": false
+    }
+  ],
+  "variants": [
+    {
+      "id": "colt-cobra-2017",
+      "name": "Cobra, third series (2017)",
+      "summary": "The 2017 re-release, with a steel frame in place of the aluminum alloy one, a 2 in barrel and a single chambering in .38 Special.",
+      "overrides": {
+        "massEmpty": {
+          "value": 0.709,
+          "unit": "kg",
+          "status": "estimated",
+          "source": "wp-colt-cobra",
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1382794015",
+          "sourceNote": "The Wikipedia article gives an unloaded weight of 25 oz for the 2017 model, and the infobox gives the same figure."
+        },
+        "length": {
+          "value": 182.88,
+          "unit": "mm",
+          "status": "estimated",
+          "source": "wp-colt-cobra",
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1382794015",
+          "sourceNote": "The Wikipedia infobox gives 7.2 in for the 2017 model, with no citation for that figure."
+        },
+        "barrelLength": {
+          "value": 50.8,
+          "unit": "mm",
+          "status": "estimated",
+          "source": "wp-colt-cobra",
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1382794015",
+          "sourceNote": "The Wikipedia article gives a 2 in barrel for the 2017 model, with no citation for that figure."
+        },
+        "chamberings": [
+          {
+            "cartridgeRef": "38-special",
+            "capacity": {
+              "value": 6,
+              "unit": "",
+              "status": "estimated",
+              "source": "wp-colt-cobra",
+              "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1382794015",
+              "sourceNote": "The Wikipedia article describes a six-shot cylinder for the 2017 model, with no citation for that figure."
+            },
+            "primary": true
+          }
+        ]
+      }
+    }
+  ],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/colt-cobra/hero.webp",
+      "alt": "A stainless steel double-action revolver with a black rubber grip and a fibre-optic front sight, shown from the right side on a red ground.",
+      "caption": "A 2017 steel-framed Colt Cobra in .38 Special, shown from the right side. It is the re-release, not the first-series aluminum-framed gun.",
+      "width": 1600,
+      "height": 1371,
+      "credit": {
+        "author": "Sf46",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Colt_Cobra-edit.jpg",
+        "title": "File:Colt Cobra-edit.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-16",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-colt-cobra",
+      "type": "wikipedia",
+      "title": "Colt Cobra",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1382794015",
+      "lang": "en",
+      "revision": "1382794015",
+      "accessed": "2026-12-16",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

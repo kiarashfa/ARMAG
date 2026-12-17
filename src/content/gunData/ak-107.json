@@ -1,0 +1,140 @@
+{
+  "id": "ak-107",
+  "name": "AK-107",
+  "kind": "model",
+  "wikidataId": "Q294041",
+  "makerRef": "izhmash",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [],
+  "lineage": {},
+  "type": "rifle",
+  "action": "self-loading",
+  "operatingSystem": "gas-operated",
+  "designedIn": "russia",
+  "producedIn": ["russia"],
+  "introduced": 1994,
+  "productionYears": { "start": 1994, "end": null },
+  "fireModes": ["semi", "automatic", "burst"],
+  "feedSystem": ["detachable-box"],
+  "roles": ["assault-rifle"],
+  "massEmpty": {
+    "value": 3.8,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-ak-107",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1361768818",
+    "sourceNote": "from the Wikipedia infobox, which gives no citation for it and does not say whether a magazine is included"
+  },
+  "length": {
+    "value": 943,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-ak-107",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1361768818",
+    "sourceNote": "stock extended, from the Wikipedia infobox, which gives no citation for it"
+  },
+  "lengthFolded": {
+    "value": 700,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-ak-107",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1361768818",
+    "sourceNote": "stock folded, from the Wikipedia infobox, which gives no citation for it"
+  },
+  "barrelLength": {
+    "value": 415,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-ak-107",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1361768818",
+    "sourceNote": "from the Wikipedia infobox, which gives no citation for it"
+  },
+  "cyclicRate": {
+    "value": 850,
+    "unit": "rpm",
+    "status": "estimated",
+    "source": "wp-ak-107",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1361768818",
+    "sourceNote": "the 5.45mm rifle's rate from the Wikipedia infobox, which gives no citation for it; the 5.56mm version is listed at 900 rounds per minute"
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "5-45x39mm",
+      "capacity": {
+        "value": 30,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-ak-107",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1361768818",
+        "sourceNote": "a 30-round detachable box magazine, from the Wikipedia infobox, which also lists 60-round AK-200-compatible casket magazines"
+      },
+      "primary": true
+    }
+  ],
+  "variants": [
+    {
+      "id": "ak-108",
+      "name": "AK-108",
+      "summary": "The 5.56mm NATO version of the AK-107, with the same balanced operating system and a higher listed rate of fire.",
+      "overrides": {
+        "chamberings": [
+          {
+            "cartridgeRef": "5-56x45mm-nato",
+            "capacity": {
+              "value": 30,
+              "unit": "",
+              "status": "estimated",
+              "source": "wp-ak-107",
+              "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1361768818",
+              "sourceNote": "a 30-round detachable box magazine, from the Wikipedia infobox, which gives no citation for it"
+            },
+            "primary": true
+          }
+        ],
+        "cyclicRate": {
+          "value": 900,
+          "unit": "rpm",
+          "status": "estimated",
+          "source": "wp-ak-107",
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1361768818",
+          "sourceNote": "the 5.56mm version's rate from the Wikipedia infobox, which gives no citation for it"
+        }
+      },
+      "configurations": []
+    }
+  ],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/ak-107/hero.webp",
+      "alt": "A man in an olive overcoat shooting a black AK-pattern rifle with a muzzle device at a snowy outdoor range, while a man in camouflage and headphones watches beside him, with green target boards behind",
+      "caption": "A demonstration firing at a range in winter, of the rifle the file title gives as the AK-107. The photograph does not show the calibre or the magazine.",
+      "width": 1200,
+      "height": 800,
+      "credit": {
+        "author": "Vitaly V. Kuzmin",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Автомат_Калашникова_со_сбалансированной_автоматикой_АК-107_-_ЦНИИТОЧМАШ_02.jpg",
+        "title": "File:Автомат Калашникова со сбалансированной автоматикой АК-107 - ЦНИИТОЧМАШ 02.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-16",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-ak-107",
+      "type": "wikipedia",
+      "title": "AK-107",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1361768818",
+      "lang": "en",
+      "revision": "1361768818",
+      "accessed": "2026-12-16",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

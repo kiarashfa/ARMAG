@@ -1,0 +1,109 @@
+{
+  "id": "volkssturmgewehr",
+  "name": "Volkssturmgewehr",
+  "kind": "model",
+  "nativeName": "Volkssturmgewehr",
+  "wikidataId": "Q15853131",
+  "makerRef": null,
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    { "name": "People's Storm Rifle", "kind": "export", "note": "The English translation of the German name" },
+    { "name": "MP 507", "kind": "military", "note": "The first designation of the Gustloff rifle, before the MP 508 variant with a semi-pistol-grip stock" },
+    { "name": "VG 1-5", "kind": "military", "note": "The designation the Gustloff rifle carries among the VG 1 to VG 5 designs" }
+  ],
+  "lineage": {},
+  "type": "rifle",
+  "action": "self-loading",
+  "operatingSystem": "blowback-delayed-gas",
+  "designedIn": "germany",
+  "producedIn": ["germany"],
+  "fireModes": ["semi"],
+  "feedSystem": ["detachable-box"],
+  "roles": ["service-rifle"],
+  "introduced": 1945,
+  "productionYears": { "start": 1945, "end": 1945 },
+  "massEmpty": {
+    "value": 4.6,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-volkssturmgewehr",
+    "sourceNote": "Wikipedia gives 4.6 kg, citing a Russian-language reference site on the VG 1-5; the figure is for the Gustloff rifle and the site was not read directly"
+  },
+  "length": {
+    "value": 885,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-volkssturmgewehr",
+    "sourceNote": "Wikipedia gives 885 mm for the Gustloff rifle, citing the same Russian-language reference site; not read directly"
+  },
+  "barrelLength": {
+    "value": 378,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-volkssturmgewehr",
+    "sourceNote": "Wikipedia's 'part length' figure for the Gustloff rifle, citing the same Russian-language reference site; not read directly"
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "7-92x33mm-kurz",
+      "capacity": {
+        "value": 30,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-volkssturmgewehr",
+        "sourceNote": "Wikipedia says the Gustloff rifle used the same detachable 30-round box magazine as the StG 44"
+      },
+      "primary": true
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/volkssturmgewehr/hero.webp",
+      "alt": "A grey-black rifle with a long casing around the barrel, a two-part wooden stock and a khaki sling, lying on a grey carpet",
+      "caption": "A Gustloff Volkssturmgewehr, with its barrel casing, two-part wooden stock and sling.",
+      "width": 1600,
+      "height": 440,
+      "credit": {
+        "author": "Hmaag",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Volkssturm_Gewehr_VG_1-5.JPG",
+        "title": "File:Volkssturm Gewehr VG 1-5.JPG",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    },
+    {
+      "src": "images/guns/volkssturmgewehr/walther-vg1.webp",
+      "alt": "A close view of a wooden stock and a steel detachable box magazine on a rifle against a dark ground",
+      "caption": "A detail of a Walther VG 1, a different design from the Gustloff rifle, showing its detachable box magazine.",
+      "width": 1200,
+      "height": 239,
+      "credit": {
+        "author": "Geni",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Volkssturm_gewehr_vg_1_royal_armouries.JPG",
+        "title": "File:Volkssturm gewehr vg 1 royal armouries.JPG",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-16",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-volkssturmgewehr",
+      "type": "wikipedia",
+      "title": "Volkssturmgewehr",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1376097713",
+      "lang": "en",
+      "revision": "1376097713",
+      "accessed": "2026-12-16",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

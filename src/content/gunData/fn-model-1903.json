@@ -1,0 +1,134 @@
+{
+  "id": "fn-model-1903",
+  "name": "FN Model 1903",
+  "kind": "model",
+  "wikidataId": "Q644344",
+  "makerRef": "fn-herstal",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    {
+      "name": "Browning Modèle de Guerre",
+      "kind": "commercial",
+      "market": "BE",
+      "note": "The name FN first sold the pistol under, meaning Browning War Model."
+    },
+    {
+      "name": "Browning Grand Modèle",
+      "kind": "commercial",
+      "market": "BE",
+      "note": "The second name FN used for the pistol, meaning Browning Large Model."
+    }
+  ],
+  "lineage": {
+    "derivedFrom": "colt-model-1903-pocket-hammerless"
+  },
+  "type": "pistol",
+  "action": "self-loading",
+  "operatingSystem": "blowback-simple",
+  "designedIn": "belgium",
+  "producedIn": [
+    "belgium"
+  ],
+  "introduced": 1903,
+  "productionYears": {
+    "start": 1903,
+    "end": 1914
+  },
+  "fireModes": [
+    "semi"
+  ],
+  "feedSystem": [
+    "detachable-box"
+  ],
+  "roles": [
+    "duty-sidearm"
+  ],
+  "massEmpty": {
+    "value": 0.93,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-fn-model-1903",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1361936196",
+    "sourceNote": "The Wikipedia infobox gives 32.8 oz unloaded, without saying whether the magazine is included."
+  },
+  "length": {
+    "value": 205,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-fn-model-1903",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1361936196",
+    "sourceNote": "The Wikipedia infobox gives 8.07 in, with no citation for that figure."
+  },
+  "barrelLength": {
+    "value": 127,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-fn-model-1903",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1361936196",
+    "sourceNote": "The Wikipedia infobox gives 5 in, with no citation for that figure."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "9mm-browning-long",
+      "capacity": {
+        "value": 7,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-fn-model-1903",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1361936196",
+        "sourceNote": "The Wikipedia infobox gives a 7-round box magazine for the 9 mm pistol, with no citation for that figure."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/fn-model-1903/hero.webp",
+      "alt": "A blued semi-automatic pistol with an FN monogram on the chequered grip panel and a lanyard ring at the butt, shown from the left side on a tan ground.",
+      "caption": "An FN Model 1903 in the collection of the Swedish Army Museum, shown from the left side.",
+      "width": 1200,
+      "height": 771,
+      "credit": {
+        "author": "Swedish Army Museum",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:FN_Model_1903_002.jpg",
+        "title": "File:FN Model 1903 002.jpg",
+        "licenseType": "cc-by",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+      }
+    },
+    {
+      "src": "images/guns/fn-model-1903/husqvarna-m1907.webp",
+      "alt": "A blued semi-automatic pistol on a pale ground, with the Husqvarna name stamped on the slide and an FN-pattern monogram on the chequered grip panel.",
+      "caption": "A Husqvarna m/1907, the Swedish licence-built copy of the FN Model 1903, shown from the left side. It is not an FN-made pistol.",
+      "width": 1004,
+      "height": 618,
+      "credit": {
+        "author": "Swedish Air Force Museum",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Husqvarna_m1907_003.jpg",
+        "title": "File:Husqvarna m1907 003.jpg",
+        "licenseType": "cc-by",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-16",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-fn-model-1903",
+      "type": "wikipedia",
+      "title": "FN Model 1903",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1361936196",
+      "lang": "en",
+      "revision": "1361936196",
+      "accessed": "2026-12-16",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

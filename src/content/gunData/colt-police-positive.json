@@ -1,0 +1,157 @@
+{
+  "id": "colt-police-positive",
+  "name": "Colt Police Positive",
+  "kind": "model",
+  "wikidataId": "Q5149422",
+  "makerRef": "colt",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [],
+  "lineage": {},
+  "type": "revolver",
+  "action": "revolver",
+  "operatingSystem": "manual",
+  "designedIn": "united-states",
+  "producedIn": [
+    "united-states"
+  ],
+  "introduced": 1907,
+  "productionYears": {
+    "start": 1907,
+    "end": 1947
+  },
+  "fireModes": [
+    "single-shot"
+  ],
+  "feedSystem": [
+    "cylinder"
+  ],
+  "roles": [
+    "duty-sidearm",
+    "law-enforcement"
+  ],
+  "massEmpty": {
+    "value": null,
+    "unit": "kg",
+    "status": "placeholder",
+    "sourceNote": "No weight is given for the revolver in the sources read for this entry."
+  },
+  "length": {
+    "value": null,
+    "unit": "mm",
+    "status": "placeholder",
+    "sourceNote": "No overall length is given for the revolver in the sources read for this entry, and the length depends on the barrel fitted."
+  },
+  "barrelLength": {
+    "value": null,
+    "unit": "mm",
+    "status": "placeholder",
+    "sourceNote": "The sources give barrels of 2.5, 4, 5 and 6 inches, and no single barrel length is recorded."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "38-special",
+      "capacity": {
+        "value": 6,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-colt-police-positive",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1372618636",
+        "sourceNote": "The Wikipedia infobox gives a six round cylinder for the revolver, with no citation, and does not tie it to a calibre."
+      },
+      "primary": true
+    },
+    {
+      "cartridgeRef": "38-s-w",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "The six round cylinder is given for the revolver as a whole, but no figure is recorded for this chambering on its own."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "32-s-w-long",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "The six round cylinder is given for the revolver as a whole, but no figure is recorded for this chambering on its own."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "32-long-colt",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "The six round cylinder is given for the revolver as a whole, but no figure is recorded for this chambering on its own."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "32-20-winchester",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "The six round cylinder is given for the revolver as a whole, but no figure is recorded for this chambering on its own."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "22-long-rifle",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "The six round cylinder is given for the revolver as a whole, but no figure is recorded for this chambering on its own."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "22-wrf",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "The six round cylinder is given for the revolver as a whole, but no figure is recorded for this chambering on its own."
+      },
+      "primary": false
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/colt-police-positive/hero.webp",
+      "alt": "A blued revolver with a long, six inch barrel, a six round cylinder, a hammer and a dark checkered wooden grip with a Colt medallion, photographed side on against a white ground.",
+      "caption": "A blued Police Positive with a six inch barrel, chambered for the .32 Colt New Police, which is the .32 S&W Long round.",
+      "width": 1600,
+      "height": 781,
+      "credit": {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Colt.png",
+        "licenseType": "cc-by-sa",
+        "author": "Dake",
+        "title": "File:Colt.png"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-17",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-colt-police-positive",
+      "type": "wikipedia",
+      "title": "Colt Police Positive",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1372618636",
+      "lang": "en",
+      "revision": "1372618636",
+      "accessed": "2026-12-17",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,190 @@
+{
+  "id": "zastava-m21",
+  "name": "Zastava M21",
+  "kind": "model",
+  "wikidataId": "Q148248",
+  "makerRef": "zastava-arms",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [],
+  "lineage": {},
+  "type": "rifle",
+  "action": "self-loading",
+  "operatingSystem": "gas-long-stroke",
+  "designedIn": "serbia",
+  "producedIn": ["serbia"],
+  "fireModes": [],
+  "feedSystem": ["detachable-box"],
+  "roles": ["assault-rifle"],
+  "introduced": 2004,
+  "productionYears": { "start": 2004, "end": null },
+  "massEmpty": {
+    "value": 4.15,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-zastava-m21",
+    "sourceNote": "Wikipedia infobox weight for the M21 A, uncited there and not tied to a magazine condition"
+  },
+  "length": {
+    "value": 1000,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-zastava-m21",
+    "sourceNote": "Wikipedia infobox overall length for the M21 A with the stock extended, uncited there"
+  },
+  "lengthFolded": {
+    "value": 750,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-zastava-m21",
+    "sourceNote": "Wikipedia infobox overall length for the M21 A with the stock folded, uncited there"
+  },
+  "barrelLength": {
+    "value": 460,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-zastava-m21",
+    "sourceNote": "Wikipedia infobox part length for the M21 A, uncited there"
+  },
+  "cyclicRate": {
+    "value": 680,
+    "unit": "rpm",
+    "status": "estimated",
+    "source": "wp-zastava-m21",
+    "sourceNote": "Wikipedia infobox figure of 680 rounds per minute, uncited there; the article does not say whether it is cyclic or practical"
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "5-56x45mm-nato",
+      "capacity": {
+        "value": 30,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-zastava-m21",
+        "sourceNote": "Wikipedia infobox, which gives a 30-round detachable box magazine"
+      },
+      "primary": true
+    }
+  ],
+  "variants": [
+    {
+      "id": "m21-s",
+      "name": "M21 S",
+      "summary": "A compact short-barrelled rifle in the same pattern as the M21 A, with a shorter barrel and a shorter folding stock.",
+      "overrides": {
+        "massEmpty": {
+          "value": 4.07,
+          "unit": "kg",
+          "status": "estimated",
+          "source": "wp-zastava-m21",
+          "sourceNote": "Wikipedia infobox weight for the M21 S, uncited there"
+        },
+        "length": {
+          "value": 915,
+          "unit": "mm",
+          "status": "estimated",
+          "source": "wp-zastava-m21",
+          "sourceNote": "Wikipedia infobox overall length for the M21 S with the stock extended, uncited there"
+        },
+        "lengthFolded": {
+          "value": 666,
+          "unit": "mm",
+          "status": "estimated",
+          "source": "wp-zastava-m21",
+          "sourceNote": "Wikipedia infobox overall length for the M21 S with the stock folded, uncited there"
+        },
+        "barrelLength": {
+          "value": 375,
+          "unit": "mm",
+          "status": "estimated",
+          "source": "wp-zastava-m21",
+          "sourceNote": "Wikipedia infobox part length for the M21 S, uncited there"
+        }
+      },
+      "configurations": []
+    },
+    {
+      "id": "m21-c",
+      "name": "M21 C",
+      "summary": "A carbine in the same pattern as the M21 A, with the shortest barrel and stock of the three.",
+      "overrides": {
+        "massEmpty": {
+          "value": 3.91,
+          "unit": "kg",
+          "status": "estimated",
+          "source": "wp-zastava-m21",
+          "sourceNote": "Wikipedia infobox weight for the M21 C, uncited there"
+        },
+        "length": {
+          "value": 815,
+          "unit": "mm",
+          "status": "estimated",
+          "source": "wp-zastava-m21",
+          "sourceNote": "Wikipedia infobox overall length for the M21 C with the stock extended, uncited there"
+        },
+        "lengthFolded": {
+          "value": 570,
+          "unit": "mm",
+          "status": "estimated",
+          "source": "wp-zastava-m21",
+          "sourceNote": "Wikipedia infobox overall length for the M21 C with the stock folded, uncited there"
+        },
+        "barrelLength": {
+          "value": 290,
+          "unit": "mm",
+          "status": "estimated",
+          "source": "wp-zastava-m21",
+          "sourceNote": "Wikipedia infobox part length for the M21 C, uncited there"
+        }
+      },
+      "configurations": []
+    }
+  ],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/zastava-m21/hero.webp",
+      "alt": "A black assault rifle with a top rail carrying an optical sight, a black box magazine and a dark stock, shown on a pale background",
+      "caption": "A Zastava M21 with a rail-mounted optical sight, shown on a pale background.",
+      "width": 1600,
+      "height": 839,
+      "credit": {
+        "author": "Marko M",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zastava_M-21.jpg",
+        "title": "File:Zastava M-21.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    },
+    {
+      "src": "images/guns/zastava-m21/cameroonian-marine.webp",
+      "alt": "A soldier in camouflage and a helmet crouches on wet grass and fires an assault rifle at paper targets on a tropical range, with palm trees behind him",
+      "caption": "A Cameroonian Marine fires a rifle at paper targets on a range; the caption of the US military photograph names the rifle as a Zastava M-21.",
+      "width": 1200,
+      "height": 675,
+      "credit": {
+        "author": "Cpl. Jodson Graves",
+        "sourceUrl": "https://www.dvidshub.net/image/3649352",
+        "title": "A Cameroonian Marine fires a Zastava M-21 during a range",
+        "licenseType": "public-domain",
+        "licenseNote": "Work of the United States Government, uncopyrighted under 17 U.S.C. §105. DVIDS states no separate licence per asset."
+      }
+    }
+  ],
+  "lastVerified": "2026-12-16",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-zastava-m21",
+      "type": "wikipedia",
+      "title": "Zastava M21",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1388361110",
+      "lang": "en",
+      "revision": "1388361110",
+      "accessed": "2026-12-16",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

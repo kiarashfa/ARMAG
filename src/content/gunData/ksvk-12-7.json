@@ -1,0 +1,126 @@
+{
+  "id": "ksvk-12-7",
+  "name": "KSVK 12.7",
+  "kind": "model",
+  "nativeName": "Крупнокалиберная Снайперская Винтовка Ковровская",
+  "wikidataId": "Q2379253",
+  "makerRef": "degtyarev-plant",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    { "name": "Kovrov", "kind": "nickname", "note": "From the Russian name, which places the rifle at Kovrov, where the Degtyarev plant builds it" },
+    { "name": "Degtyarev sniper rifle", "kind": "commercial", "note": "The English name by which the rifle is also known" },
+    { "name": "ASVK", "kind": "military", "note": "The army version, adopted by the Russian Ministry of Defence in 2013 as part of the 6S8 Kord sniper complex" },
+    { "name": "6S8 Kord", "kind": "military", "note": "The Russian army designation of the sniper complex built around the ASVK" }
+  ],
+  "lineage": {},
+  "type": "rifle",
+  "action": "bolt",
+  "operatingSystem": "manual",
+  "designedIn": "russia",
+  "producedIn": ["russia"],
+  "fireModes": ["single-shot"],
+  "feedSystem": ["detachable-box"],
+  "roles": ["sniper"],
+  "introduced": 1997,
+  "productionYears": { "start": 1997, "end": null },
+  "massEmpty": {
+    "value": 12,
+    "unit": "kg",
+    "status": "estimated",
+    "sourceNote": "Wikipedia infobox figure of 12 kg without a scope, uncited on Wikipedia itself"
+  },
+  "length": {
+    "value": 1420,
+    "unit": "mm",
+    "status": "estimated",
+    "sourceNote": "Wikipedia infobox figure, uncited on Wikipedia itself"
+  },
+  "barrelLength": {
+    "value": 1000,
+    "unit": "mm",
+    "status": "estimated",
+    "sourceNote": "Wikipedia infobox 'part_length' figure, uncited on Wikipedia itself"
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "12-7-x-108-mm",
+      "capacity": {
+        "value": 5,
+        "unit": "",
+        "status": "estimated",
+        "sourceNote": "Wikipedia infobox, which gives a 5-round detachable box magazine"
+      },
+      "primary": true
+    }
+  ],
+  "variants": [
+    {
+      "id": "asvk",
+      "name": "ASVK",
+      "productionYears": { "start": 2013, "end": null },
+      "summary": "The army version, adopted by the Russian Ministry of Defence in June 2013 as the 6S8 Kord sniper complex and used by the Syrian Arab Army during the Syrian Civil War.",
+      "overrides": {},
+      "configurations": []
+    },
+    {
+      "id": "asvk-m-kord-m",
+      "name": "ASVK-M Kord-M",
+      "productionYears": { "start": 2018, "end": null },
+      "summary": "An upgraded version with polymer furniture and more recent optics, shown in the image on this page.",
+      "overrides": {},
+      "configurations": []
+    },
+    {
+      "id": "sbt12m1",
+      "name": "SBT12M1",
+      "summary": "A Vietnamese design based on the KSVK with modifications to suit local conditions, fitted with a Vietnamese-made 10x optical sight and made at the Z111 and Z199 factories.",
+      "overrides": {},
+      "configurations": []
+    }
+  ],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/ksvk-12-7/hero.webp",
+      "alt": "A black heavy rifle with a long barrel, a telescopic sight on a rail above the receiver and a folding bipod, shown from the side on a plain white ground",
+      "caption": "A KSVK 12.7 anti-materiel rifle shown from the side on a plain white ground, with its bipod deployed.",
+      "width": 1600,
+      "height": 672,
+      "credit": {
+        "author": "Оружейная ПРАВДА (russianguns.ru)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:KSVK1.jpg",
+        "title": "File:KSVK1.jpg",
+        "licenseType": "cc-by-sa"
+      }
+    },
+    {
+      "src": "images/guns/ksvk-12-7/asvk-m-kord-m.webp",
+      "alt": "A black bolt-action rifle with polymer furniture, a telescopic sight with a sunshade on a mount, a folding bipod and a long fluted barrel, lying on a camouflage cloth on a display table beside a handheld thermal device",
+      "caption": "An ASVK-M Kord-M, the 2018 upgraded version with polymer furniture and newer optics, on a display table at an open day.",
+      "width": 1200,
+      "height": 800,
+      "credit": {
+        "author": "Vitaly V. Kuzmin",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:ASVK_Kord-M_6V7M_-_4thTankDivisionOpenDay17p2-28.jpg",
+        "title": "File:ASVK Kord-M 6V7M - 4thTankDivisionOpenDay17p2-28.jpg",
+        "licenseType": "cc-by-sa"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-16",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-ksvk-12-7",
+      "type": "wikipedia",
+      "title": "KSVK 12.7",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1391584425",
+      "lang": "en",
+      "revision": "1391584425",
+      "accessed": "2026-12-16",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

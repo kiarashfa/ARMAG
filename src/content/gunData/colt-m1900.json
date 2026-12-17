@@ -1,0 +1,98 @@
+{
+  "id": "colt-m1900",
+  "name": "Colt M1900",
+  "kind": "model",
+  "wikidataId": "Q1112102",
+  "makerRef": "colt",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [],
+  "lineage": {},
+  "type": "pistol",
+  "action": "self-loading",
+  "operatingSystem": "short-recoil",
+  "designedIn": "united-states",
+  "producedIn": [
+    "united-states"
+  ],
+  "introduced": 1900,
+  "fireModes": [
+    "semi"
+  ],
+  "feedSystem": [
+    "detachable-box"
+  ],
+  "roles": [],
+  "massEmpty": {
+    "value": 0.992,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-colt-m1900",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1367631782",
+    "sourceNote": "The Wikipedia infobox gives a weight of 35 oz with no statement of whether the magazine is included."
+  },
+  "length": {
+    "value": 226,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-colt-m1900",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1367631782",
+    "sourceNote": "The Wikipedia infobox gives an overall length of 8.9 in, with no citation for that figure."
+  },
+  "barrelLength": {
+    "value": 152.4,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-colt-m1900",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1367631782",
+    "sourceNote": "The Wikipedia infobox gives a 6 in barrel, citing a mirror of an encyclopedia entry that is no longer live."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "38-acp",
+      "capacity": {
+        "value": 7,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-colt-m1900",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1367631782",
+        "sourceNote": "The Wikipedia infobox gives a 7-round box magazine with no citation for that figure."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/colt-m1900/hero.webp",
+      "alt": "A blued steel semi-automatic pistol with dark chequered walnut grips, shown from its right side on a grey ground beside a measuring scale. The slide carries the Browning's Patent and Hartford inscriptions.",
+      "caption": "A Colt Model 1900 in .38 ACP, shown from the right side. The slide inscription names Browning's patent and the Hartford works.",
+      "width": 1600,
+      "height": 1062,
+      "credit": {
+        "author": "Naval History & Heritage Command from Washington, DC, USA",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pistol,_Colt,_US,_M1900_(10193159136).jpg",
+        "title": "File:Pistol, Colt, US, M1900 (10193159136).jpg",
+        "licenseType": "cc-by",
+        "licenseVersion": "2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-16",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-colt-m1900",
+      "type": "wikipedia",
+      "title": "Colt M1900",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1367631782",
+      "lang": "en",
+      "revision": "1367631782",
+      "accessed": "2026-12-16",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "id": "fb-p-64",
+  "name": "FB P-64",
+  "kind": "model",
+  "wikidataId": "Q7117935",
+  "makerRef": "fb-lucznik-radom",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    {
+      "name": "CZAK",
+      "kind": "nickname",
+      "market": "PL"
+    }
+  ],
+  "lineage": {},
+  "type": "pistol",
+  "action": "self-loading",
+  "operatingSystem": "blowback-simple",
+  "designedIn": "poland",
+  "producedIn": [
+    "poland"
+  ],
+  "introduced": 1965,
+  "productionYears": {
+    "start": 1965,
+    "end": 1977
+  },
+  "fireModes": [
+    "semi"
+  ],
+  "feedSystem": [
+    "detachable-box"
+  ],
+  "roles": [
+    "duty-sidearm"
+  ],
+  "massEmpty": {
+    "value": 0.62,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-fb-p-64",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1357283066",
+    "sourceNote": "The Wikipedia infobox gives 620 g, with no statement of whether the magazine is included."
+  },
+  "length": {
+    "value": 160,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-fb-p-64",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1357283066",
+    "sourceNote": "The Wikipedia infobox gives 160 mm, with no citation for that figure."
+  },
+  "barrelLength": {
+    "value": 84.6,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-fb-p-64",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1357283066",
+    "sourceNote": "The Wikipedia infobox gives 84.6 mm, with no citation for that figure."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "9x18mm-makarov",
+      "capacity": {
+        "value": 6,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-fb-p-64",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1357283066",
+        "sourceNote": "The Wikipedia infobox gives a 6-round detachable box magazine, and the article describes the same single-stack 6-round magazine."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/fb-p-64/hero.webp",
+      "alt": "A glossy black semi-automatic pistol with a chequered grip panel, shown from the left side on a white ground. The slide carries a 1969 date.",
+      "caption": "A P-64 made in 1969, shown from the left side. It is in the Swedish Army Museum collection.",
+      "width": 1600,
+      "height": 1180,
+      "credit": {
+        "author": "Swedish Army Museum",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:P-64_CZAK_General_Synnergren_1969_AM.069571_(8)_(cropped).jpg",
+        "title": "File:P-64 CZAK General Synnergren 1969 AM.069571 (8) (cropped).jpg",
+        "licenseType": "cc-by",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-16",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-fb-p-64",
+      "type": "wikipedia",
+      "title": "P-64",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1357283066",
+      "lang": "en",
+      "revision": "1357283066",
+      "accessed": "2026-12-16",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

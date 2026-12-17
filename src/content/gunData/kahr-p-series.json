@@ -1,0 +1,196 @@
+{
+  "id": "kahr-p-series",
+  "name": "Kahr P series",
+  "kind": "model",
+  "wikidataId": "Q6347145",
+  "makerRef": "kahr-arms",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [],
+  "lineage": {},
+  "type": "pistol",
+  "action": "self-loading",
+  "operatingSystem": "short-recoil",
+  "designedIn": "united-states",
+  "producedIn": [
+    "united-states"
+  ],
+  "introduced": 1999,
+  "productionYears": {
+    "start": 1999,
+    "end": null
+  },
+  "fireModes": [
+    "semi"
+  ],
+  "feedSystem": [
+    "detachable-box"
+  ],
+  "roles": [
+    "concealed-carry",
+    "law-enforcement"
+  ],
+  "massEmpty": {
+    "value": 0.425,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-kahr-p-series",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1383178649",
+    "sourceNote": "The Wikipedia infobox gives 15 oz for the P9, with no statement of whether the magazine is included."
+  },
+  "length": {
+    "value": 147.3,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-kahr-p-series",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1383178649",
+    "sourceNote": "The Wikipedia infobox gives 5.8 in for the P9, with no citation for that figure."
+  },
+  "barrelLength": {
+    "value": 90.6,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-kahr-p-series",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1383178649",
+    "sourceNote": "The Wikipedia infobox gives 3.565 in for the P9, with no citation for that figure."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "9x19mm-parabellum",
+      "capacity": {
+        "value": 7,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-kahr-p-series",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1383178649",
+        "sourceNote": "The Wikipedia infobox gives 7+1 rounds for the 9 mm pistol, with no citation for that figure; the magazine count is given here."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [
+    {
+      "id": "kahr-p40",
+      "name": "P40",
+      "summary": "The .40 S&W chambering of the series, slightly longer and heavier than the P9, with a six-round magazine.",
+      "overrides": {
+        "massEmpty": {
+          "value": 0.476,
+          "unit": "kg",
+          "status": "estimated",
+          "source": "wp-kahr-p-series",
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1383178649",
+          "sourceNote": "The Wikipedia infobox gives 16.8 oz for the P40, with no statement of whether the magazine is included."
+        },
+        "length": {
+          "value": 154.9,
+          "unit": "mm",
+          "status": "estimated",
+          "source": "wp-kahr-p-series",
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1383178649",
+          "sourceNote": "The Wikipedia infobox gives 6.1 in for the P40, with no citation for that figure."
+        },
+        "barrelLength": {
+          "value": 91.4,
+          "unit": "mm",
+          "status": "estimated",
+          "source": "wp-kahr-p-series",
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1383178649",
+          "sourceNote": "The Wikipedia infobox gives 3.6 in for the P40, with no citation for that figure."
+        },
+        "chamberings": [
+          {
+            "cartridgeRef": "40-sw",
+            "capacity": {
+              "value": 6,
+              "status": "estimated",
+              "source": "wp-kahr-p-series",
+              "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1383178649",
+              "sourceNote": "The Wikipedia infobox gives 6+1 rounds for the .40 S&W P40, with no citation for that figure; the magazine count is given here.",
+              "unit": ""
+            },
+            "primary": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "kahr-p45",
+      "name": "P45",
+      "summary": "The .45 ACP chambering of the series, the heaviest of the three, with a six-round magazine.",
+      "overrides": {
+        "massEmpty": {
+          "value": 0.524,
+          "unit": "kg",
+          "status": "estimated",
+          "source": "wp-kahr-p-series",
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1383178649",
+          "sourceNote": "The Wikipedia infobox gives 18.5 oz for the P45, with no statement of whether the magazine is included."
+        },
+        "length": {
+          "value": 154.2,
+          "unit": "mm",
+          "status": "estimated",
+          "source": "wp-kahr-p-series",
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1383178649",
+          "sourceNote": "The Wikipedia infobox gives 6.07 in for the P45, with no citation for that figure."
+        },
+        "barrelLength": {
+          "value": 89.9,
+          "unit": "mm",
+          "status": "estimated",
+          "source": "wp-kahr-p-series",
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1383178649",
+          "sourceNote": "The Wikipedia infobox gives 3.54 in for the P45, with no citation for that figure."
+        },
+        "chamberings": [
+          {
+            "cartridgeRef": "45-acp",
+            "capacity": {
+              "value": 6,
+              "unit": "",
+              "status": "estimated",
+              "source": "wp-kahr-p-series",
+              "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1383178649",
+              "sourceNote": "The Wikipedia infobox gives 6+1 rounds for the .45 ACP P45, with no citation for that figure; the magazine count is given here."
+            },
+            "primary": true
+          }
+        ]
+      }
+    }
+  ],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/kahr-p-series/hero.webp",
+      "alt": "A stainless-slided pistol with a black polymer frame and grip, shown from the left side beside its stainless magazine on a textured tan cloth.",
+      "caption": "A Kahr P45 in .45 ACP, one of the variants on this page, shown from the left side beside its magazine.",
+      "width": 1600,
+      "height": 1382,
+      "credit": {
+        "author": "Jag7720",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kahr-arms_p45_mag_round-left.JPG",
+        "title": "File:Kahr-arms p45 mag round-left.JPG",
+        "licenseType": "cc-by",
+        "licenseVersion": "3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-16",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-kahr-p-series",
+      "type": "wikipedia",
+      "title": "Kahr P series",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1383178649",
+      "lang": "en",
+      "revision": "1383178649",
+      "accessed": "2026-12-16",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

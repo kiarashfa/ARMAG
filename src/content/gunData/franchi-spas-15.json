@@ -1,0 +1,122 @@
+{
+  "id": "franchi-spas-15",
+  "name": "Franchi SPAS-15",
+  "kind": "model",
+  "wikidataId": "Q2461245",
+  "makerRef": "franchi",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [],
+  "lineage": {},
+  "type": "shotgun",
+  "action": "pump",
+  "operatingSystem": "gas-operated",
+  "designedIn": "italy",
+  "producedIn": [
+    "italy"
+  ],
+  "introduced": 1986,
+  "productionYears": {
+    "start": 1986,
+    "end": 2005
+  },
+  "fireModes": [
+    "single-shot",
+    "semi"
+  ],
+  "feedSystem": [
+    "detachable-box"
+  ],
+  "roles": [
+    "law-enforcement"
+  ],
+  "massEmpty": {
+    "value": 3.9,
+    "unit": "kg",
+    "status": "verified",
+    "source": "mf-spas-15",
+    "sourceUrl": "https://modernfirearms.net/en/shotguns/italy-shotguns/franchi-spas-15-eng/",
+    "sourceNote": "Published as 3.9 kg empty, less magazine."
+  },
+  "length": {
+    "value": 1000,
+    "unit": "mm",
+    "status": "verified",
+    "source": "mf-spas-15",
+    "sourceUrl": "https://modernfirearms.net/en/shotguns/italy-shotguns/franchi-spas-15-eng/",
+    "sourceNote": "The overall length with the stock extended."
+  },
+  "lengthFolded": {
+    "value": 750,
+    "unit": "mm",
+    "status": "verified",
+    "source": "mf-spas-15",
+    "sourceUrl": "https://modernfirearms.net/en/shotguns/italy-shotguns/franchi-spas-15-eng/",
+    "sourceNote": "The overall length with the butt folded."
+  },
+  "barrelLength": {
+    "value": 450,
+    "unit": "mm",
+    "status": "verified",
+    "source": "mf-spas-15",
+    "sourceUrl": "https://modernfirearms.net/en/shotguns/italy-shotguns/franchi-spas-15-eng/",
+    "sourceNote": "The barrel length in the same specification block."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "12-gauge",
+      "capacity": {
+        "value": 6,
+        "unit": "",
+        "status": "verified",
+        "source": "mf-spas-15",
+        "sourceUrl": "https://modernfirearms.net/en/shotguns/italy-shotguns/franchi-spas-15-eng/",
+        "sourceNote": "The 6-round detachable box magazine. The Wikipedia infobox also lists a 3-round box, which is not recorded here."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/franchi-spas-15/hero.webp",
+      "alt": "A grey-toned side view of a SPAS-15 shotgun on a white ground, with a carrying handle over the receiver, a pistol grip, a detachable box magazine below the action and a ribbed fore-end.",
+      "caption": "A SPAS-15 in side profile with its detachable box magazine. The image is small, and the photograph does not settle which stock position is shown.",
+      "width": 447,
+      "height": 148,
+      "credit": {
+        "author": "italian army",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:SPAS15.jpg",
+        "title": "File:SPAS15.jpg",
+        "licenseType": "cc-by",
+        "licenseVersion": "2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.5"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-16",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-franchi-spas-15",
+      "type": "wikipedia",
+      "title": "Franchi SPAS-15",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1374004517",
+      "lang": "en",
+      "revision": "1374004517",
+      "accessed": "2026-12-16",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "mf-spas-15",
+      "type": "web",
+      "title": "Modern Firearms: Franchi SPAS-15",
+      "author": "Maxim Popenker",
+      "publisher": "Modern Firearms",
+      "url": "https://modernfirearms.net/en/shotguns/italy-shotguns/franchi-spas-15-eng/",
+      "accessed": "2026-12-16"
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "id": "dreyse-m1907",
+  "name": "Dreyse M1907",
+  "kind": "model",
+  "wikidataId": "Q5307366",
+  "makerRef": "rheinmetall",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    {
+      "name": "Dreyse Model 1907",
+      "kind": "commercial",
+      "market": "DE"
+    }
+  ],
+  "lineage": {},
+  "type": "pistol",
+  "action": "self-loading",
+  "operatingSystem": "blowback-simple",
+  "designedIn": "germany",
+  "producedIn": [
+    "germany"
+  ],
+  "introduced": 1907,
+  "productionYears": {
+    "start": 1907,
+    "end": 1915
+  },
+  "fireModes": [
+    "semi"
+  ],
+  "feedSystem": [
+    "detachable-box"
+  ],
+  "roles": [],
+  "massEmpty": {
+    "value": 0.71,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-dreyse-m1907",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1385880863",
+    "sourceNote": "The Wikipedia infobox gives 710 g, with no statement of whether the magazine is included."
+  },
+  "length": {
+    "value": 160,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-dreyse-m1907",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1385880863",
+    "sourceNote": "The Wikipedia infobox gives 160 mm, with no citation for that figure."
+  },
+  "barrelLength": {
+    "value": 92,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-dreyse-m1907",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1385880863",
+    "sourceNote": "The Wikipedia infobox gives 92 mm, with no citation for that figure."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "32-acp",
+      "capacity": {
+        "value": 7,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-dreyse-m1907",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1385880863",
+        "sourceNote": "The Wikipedia infobox gives a 7-round detachable single-stack magazine, with no citation for that figure."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/dreyse-m1907/hero.webp",
+      "alt": "A blued semi-automatic pistol with a chequered grip and a cover plate marked Dreyse and Rheinische Metallwaaren- und Maschinenfabrik, Abt. Sömmerda, lying on a brown leather holster on a speckled ground.",
+      "caption": "A Dreyse M1907 with its Sömmerda works marking on the cover plate, lying on a leather holster.",
+      "width": 1600,
+      "height": 1567,
+      "credit": {
+        "author": "Spencerpklein at en.wikipedia",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dreyse_m1907.JPG",
+        "title": "File:Dreyse m1907.JPG",
+        "licenseType": "cc-by",
+        "licenseVersion": "3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-16",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-dreyse-m1907",
+      "type": "wikipedia",
+      "title": "Dreyse Model 1907",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1385880863",
+      "lang": "en",
+      "revision": "1385880863",
+      "accessed": "2026-12-16",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "id": "beretta-m1934",
+  "name": "Beretta M1934",
+  "kind": "model",
+  "wikidataId": "Q819147",
+  "makerRef": "beretta",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    {
+      "name": "Beretta Model 1934",
+      "kind": "commercial",
+      "market": "IT"
+    },
+    {
+      "name": "Modello 1934",
+      "kind": "military",
+      "market": "IT"
+    }
+  ],
+  "lineage": {},
+  "type": "pistol",
+  "action": "self-loading",
+  "operatingSystem": "blowback-simple",
+  "designedIn": "italy",
+  "producedIn": [
+    "italy"
+  ],
+  "introduced": 1934,
+  "productionYears": {
+    "start": 1934,
+    "end": 1991
+  },
+  "fireModes": [
+    "semi"
+  ],
+  "feedSystem": [
+    "detachable-box"
+  ],
+  "roles": [
+    "duty-sidearm"
+  ],
+  "massEmpty": {
+    "value": 0.697,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-beretta-m1934",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1387191564",
+    "sourceNote": "The Wikipedia infobox gives 0.697 kg empty, with the loaded weight given separately as 0.763 kg."
+  },
+  "length": {
+    "value": 152,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-beretta-m1934",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1387191564",
+    "sourceNote": "The Wikipedia infobox gives 15.2 cm, with no citation for that figure."
+  },
+  "barrelLength": {
+    "value": 89,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-beretta-m1934",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1387191564",
+    "sourceNote": "The Wikipedia infobox gives 8.9 cm, with no citation for that figure."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "380-acp",
+      "capacity": {
+        "value": 7,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-beretta-m1934",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1387191564",
+        "sourceNote": "The Wikipedia infobox gives a 7-round detachable box magazine, with no citation for that figure."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/beretta-m1934/hero.webp",
+      "alt": "A blued semi-automatic pistol with a grooved slide and a grip panel bearing the PB monogram, shown in profile on a pale ground.",
+      "caption": "A Beretta Model 1934 in 9 mm Corto, the .380 ACP cartridge, shown in profile. The slide is stamped with the Gardone Val Trompia works.",
+      "width": 1600,
+      "height": 1227,
+      "credit": {
+        "author": "Askild Antonsen",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Beretta_34_(6825664724).jpg",
+        "title": "File:Beretta 34 (6825664724).jpg",
+        "licenseType": "cc-by",
+        "licenseVersion": "2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-16",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-beretta-m1934",
+      "type": "wikipedia",
+      "title": "Beretta M1934",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1387191564",
+      "lang": "en",
+      "revision": "1387191564",
+      "accessed": "2026-12-16",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

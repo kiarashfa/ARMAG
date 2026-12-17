@@ -1,0 +1,149 @@
+{
+  "id": "walther-p5",
+  "name": "Walther P5",
+  "kind": "model",
+  "wikidataId": "Q1851972",
+  "makerRef": "carl-walther",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [],
+  "lineage": {
+    "derivedFrom": "walther-p38"
+  },
+  "type": "pistol",
+  "action": "self-loading",
+  "operatingSystem": "short-recoil",
+  "designedIn": "germany",
+  "producedIn": [
+    "germany"
+  ],
+  "introduced": 1977,
+  "productionYears": {
+    "start": 1977,
+    "end": 1998
+  },
+  "fireModes": [
+    "semi"
+  ],
+  "feedSystem": [
+    "detachable-box"
+  ],
+  "roles": [
+    "duty-sidearm"
+  ],
+  "massEmpty": {
+    "value": 0.795,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-walther-p5",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1366365233",
+    "sourceNote": "The Wikipedia infobox gives 0.795 kg for the standard P5, with no statement of whether the magazine is included."
+  },
+  "length": {
+    "value": 180,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-walther-p5",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1366365233",
+    "sourceNote": "The Wikipedia infobox gives 180 mm for the standard P5, with no citation for that figure."
+  },
+  "barrelLength": {
+    "value": 90,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-walther-p5",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1366365233",
+    "sourceNote": "The Wikipedia infobox gives 90 mm for the standard P5, with no citation for that figure."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "9x19mm-parabellum",
+      "capacity": {
+        "value": 8,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-walther-p5",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1366365233",
+        "sourceNote": "The Wikipedia infobox gives an 8-round detachable magazine, with no citation for that figure."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [
+    {
+      "id": "walther-p5-compact",
+      "name": "P5 Compact",
+      "summary": "A shorter version of the P5, with a barrel about 11 mm shorter and a lighter weight, which the British Army adopted as the L102A1 in the 1980s.",
+      "overrides": {
+        "massEmpty": {
+          "value": 0.75,
+          "unit": "kg",
+          "status": "estimated",
+          "source": "wp-walther-p5",
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1366365233",
+          "sourceNote": "The Wikipedia infobox gives 0.750 kg for the P5 Compact, with no statement of whether the magazine is included."
+        },
+        "length": {
+          "value": 170,
+          "unit": "mm",
+          "status": "estimated",
+          "source": "wp-walther-p5",
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1366365233",
+          "sourceNote": "The Wikipedia infobox gives 170 mm for the P5 Compact, with no citation for that figure."
+        },
+        "barrelLength": {
+          "value": 79,
+          "unit": "mm",
+          "status": "estimated",
+          "source": "wp-walther-p5",
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1366365233",
+          "sourceNote": "The Wikipedia infobox gives 79 mm for the P5 Compact, with no citation for that figure."
+        }
+      }
+    }
+  ],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/walther-p5/hero.webp",
+      "alt": "A blued semi-automatic pistol with a long barrel and walnut grip panels, shown in three-quarter view on a dark wooden surface.",
+      "caption": "A Walther P5 in the full-length form, shown in three-quarter view.",
+      "width": 1600,
+      "height": 1067,
+      "credit": {
+        "author": "lifesizepotato from San Antonio, TX",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Walther_P5_Lang_(18636894980).jpg",
+        "title": "File:Walther P5 Lang (18636894980).jpg",
+        "licenseType": "cc0"
+      }
+    },
+    {
+      "src": "images/guns/walther-p5/compact.webp",
+      "alt": "A two-tone semi-automatic pistol with a blued slide and a polished side panel marked Walther P5 Compact, with walnut grip panels on a dark grey ground.",
+      "caption": "A Walther P5 Compact, shown in three-quarter view with its two-tone slide.",
+      "width": 1200,
+      "height": 800,
+      "credit": {
+        "author": "lifesizepotato from San Antonio, TX",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Walther_P5_Compact_(20931674426).jpg",
+        "title": "File:Walther P5 Compact (20931674426).jpg",
+        "licenseType": "cc0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-16",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-walther-p5",
+      "type": "wikipedia",
+      "title": "Walther P5",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1366365233",
+      "lang": "en",
+      "revision": "1366365233",
+      "accessed": "2026-12-16",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

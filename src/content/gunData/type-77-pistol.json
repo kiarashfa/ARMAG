@@ -1,0 +1,89 @@
+{
+  "id": "type-77-pistol",
+  "name": "Type 77 pistol",
+  "kind": "model",
+  "wikidataId": "Q7860785",
+  "makerRef": "norinco",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [],
+  "lineage": {},
+  "type": "pistol",
+  "action": "self-loading",
+  "operatingSystem": "blowback-delayed-gas",
+  "designedIn": "china",
+  "producedIn": [
+    "china"
+  ],
+  "introduced": 1981,
+  "productionYears": {
+    "start": 1981,
+    "end": null
+  },
+  "fireModes": [
+    "semi"
+  ],
+  "feedSystem": [
+    "detachable-box"
+  ],
+  "roles": [
+    "duty-sidearm",
+    "law-enforcement"
+  ],
+  "massEmpty": {
+    "value": 0.5,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-type-77-pistol",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1390491019",
+    "sourceNote": "The Wikipedia infobox gives 500 g for the Type 77 with no citation, and does not say whether a magazine is included."
+  },
+  "length": {
+    "value": 148,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-type-77-pistol",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1390491019",
+    "sourceNote": "The Wikipedia infobox gives 148 mm for the Type 77 with no citation."
+  },
+  "barrelLength": {
+    "value": 86.5,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-type-77-pistol",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1390491019",
+    "sourceNote": "The Wikipedia infobox gives 86.5 mm for the Type 77 with no citation."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "7-62x17mm-type-64",
+      "capacity": {
+        "value": 7,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-type-77-pistol",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1390491019",
+        "sourceNote": "The Wikipedia infobox gives a seven round box magazine for the Type 77 with no citation."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [],
+  "lastVerified": "2026-12-17",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-type-77-pistol",
+      "type": "wikipedia",
+      "title": "Type 77 pistol",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1390491019",
+      "lang": "en",
+      "revision": "1390491019",
+      "accessed": "2026-12-17",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,180 @@
+{
+  "id": "steyr-scout",
+  "name": "Steyr Scout",
+  "kind": "model",
+  "wikidataId": "Q696603",
+  "makerRef": "steyr-arms",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    {
+      "name": "Mannlicher Scout",
+      "kind": "commercial",
+      "note": "The name the rifle is given in the maker's own operating manual."
+    }
+  ],
+  "lineage": {},
+  "type": "rifle",
+  "action": "bolt",
+  "operatingSystem": "manual",
+  "designedIn": "austria",
+  "producedIn": ["austria"],
+  "introduced": 1999,
+  "productionYears": { "start": 1997, "end": null },
+  "fireModes": ["single-shot"],
+  "feedSystem": ["detachable-box"],
+  "roles": [],
+  "massEmpty": {
+    "value": 3.0,
+    "unit": "kg",
+    "status": "verified",
+    "source": "steyr-scout-manual",
+    "sourceUrl": "https://steyr-arms.us/wp-content/uploads/2023/06/BA-MANNLICHER-UL-SC-EL-EU-06-eng-de-1-BA-02642-1.pdf",
+    "sourceNote": "the total weight without scope that the maker's manual gives for the Mannlicher Scout, which the manual says varies with the calibre"
+  },
+  "length": {
+    "value": 980,
+    "unit": "mm",
+    "status": "verified",
+    "source": "steyr-scout-manual",
+    "sourceUrl": "https://steyr-arms.us/wp-content/uploads/2023/06/BA-MANNLICHER-UL-SC-EL-EU-06-eng-de-1-BA-02642-1.pdf",
+    "sourceNote": "overall length of the Mannlicher Scout as the maker's manual gives it, 38.6 inches"
+  },
+  "barrelLength": {
+    "value": 485,
+    "unit": "mm",
+    "status": "verified",
+    "source": "steyr-scout-manual",
+    "sourceUrl": "https://steyr-arms.us/wp-content/uploads/2023/06/BA-MANNLICHER-UL-SC-EL-EU-06-eng-de-1-BA-02642-1.pdf",
+    "sourceNote": "barrel length of the Mannlicher Scout as the maker's manual gives it, 19 inches"
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "308-winchester",
+      "capacity": {
+        "value": 5,
+        "unit": "",
+        "status": "verified",
+        "source": "steyr-arms-us-scout",
+        "sourceUrl": "https://steyr-arms.us/steyr-scout/",
+        "sourceNote": "a five-round polymer detachable box magazine, with a ten-round adaptor kit offered as an option; the maker's page gives one figure for the rifle"
+      },
+      "primary": true
+    },
+    {
+      "cartridgeRef": "223-remington",
+      "capacity": {
+        "value": 5,
+        "unit": "",
+        "status": "verified",
+        "source": "steyr-arms-us-scout",
+        "sourceUrl": "https://steyr-arms.us/steyr-scout/",
+        "sourceNote": "a five-round polymer detachable box magazine, with a ten-round adaptor kit offered as an option; the maker's page gives one figure for the rifle"
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "243-winchester",
+      "capacity": {
+        "value": 5,
+        "unit": "",
+        "status": "verified",
+        "source": "steyr-arms-us-scout",
+        "sourceUrl": "https://steyr-arms.us/steyr-scout/",
+        "sourceNote": "a five-round polymer detachable box magazine, with a ten-round adaptor kit offered as an option; the maker's page gives one figure for the rifle"
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "7mm-08-remington",
+      "capacity": {
+        "value": 5,
+        "unit": "",
+        "status": "verified",
+        "source": "steyr-arms-us-scout",
+        "sourceUrl": "https://steyr-arms.us/steyr-scout/",
+        "sourceNote": "a five-round polymer detachable box magazine, with a ten-round adaptor kit offered as an option; the maker's page gives one figure for the rifle"
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "6-5mm-creedmoor",
+      "capacity": {
+        "value": 5,
+        "unit": "",
+        "status": "verified",
+        "source": "steyr-arms-us-scout",
+        "sourceUrl": "https://steyr-arms.us/steyr-scout/",
+        "sourceNote": "a five-round polymer detachable box magazine, with a ten-round adaptor kit offered as an option; the maker's page gives one figure for the rifle"
+      },
+      "primary": false
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/steyr-scout/hero.webp",
+      "alt": "A black bolt-action rifle with a polymer stock and a fluted barrel in side profile against a pale grey background, with the top of the receiver showing a rail",
+      "caption": "A Steyr Scout in side profile, shown in the maker's own product photograph. The photograph does not show the calibre.",
+      "width": 700,
+      "height": 117,
+      "credit": {
+        "author": "Steyr Mannlicher",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Steyr-Scout.jpg",
+        "title": "File:Steyr-Scout.jpg",
+        "licenseType": "cc-by",
+        "licenseVersion": "2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+      }
+    },
+    {
+      "src": "images/guns/steyr-scout/elite-variant.webp",
+      "alt": "A black bolt-action sniper rifle with a scope and a polymer stock, with a five-round magazine inserted, shown on a white ground",
+      "caption": "The Steyr Elite, a separate sniper model with a heavier barrel and a Picatinny rail, shown with its five-round magazine inserted. It is not the Scout.",
+      "width": 1000,
+      "height": 286,
+      "credit": {
+        "author": "Steyr Mannlicher",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Steyr_Elite.jpg",
+        "title": "File:Steyr Elite.jpg",
+        "licenseType": "cc-by",
+        "licenseVersion": "2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-16",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-steyr-scout",
+      "type": "wikipedia",
+      "title": "Steyr Scout",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1368535901",
+      "lang": "en",
+      "revision": "1368535901",
+      "accessed": "2026-12-16",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "steyr-scout-manual",
+      "type": "manufacturer-spec",
+      "title": "Mannlicher Ultra Light, Scout and Elite operating manual",
+      "publisher": "Steyr Arms",
+      "url": "https://steyr-arms.us/wp-content/uploads/2023/06/BA-MANNLICHER-UL-SC-EL-EU-06-eng-de-1-BA-02642-1.pdf",
+      "lang": "en",
+      "accessed": "2026-12-16"
+    },
+    {
+      "key": "steyr-arms-us-scout",
+      "type": "manufacturer-spec",
+      "title": "Steyr Scout",
+      "publisher": "Steyr Arms US",
+      "url": "https://steyr-arms.us/steyr-scout/",
+      "lang": "en",
+      "accessed": "2026-12-16"
+    }
+  ]
+}

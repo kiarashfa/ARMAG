@@ -1,0 +1,130 @@
+{
+  "id": "fb-tantal",
+  "name": "FB Tantal",
+  "kind": "model",
+  "nativeName": "Karabinek wzór 1988",
+  "wikidataId": "Q1091542",
+  "makerRef": "fb-lucznik-radom",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    { "name": "Tantal", "kind": "commercial", "note": "The name the rifle is known by, after its Polish designation of 1988" },
+    { "name": "Kbk wz. 88 Tantal", "kind": "military", "note": "The Polish army designation of the carbine model of 1988" }
+  ],
+  "lineage": {
+    "derivedFrom": "akm"
+  },
+  "type": "rifle",
+  "action": "self-loading",
+  "operatingSystem": "gas-operated",
+  "designedIn": "poland",
+  "producedIn": ["poland"],
+  "fireModes": ["automatic", "semi", "burst"],
+  "feedSystem": ["detachable-box"],
+  "roles": ["assault-rifle"],
+  "introduced": 1989,
+  "productionYears": { "start": 1989, "end": 1994 },
+  "massEmpty": {
+    "value": 3.69,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-fb-tantal",
+    "sourceNote": "Wikipedia infobox weight of 3.69 kg, uncited there and not tied to a magazine condition"
+  },
+  "length": {
+    "value": 943,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-fb-tantal",
+    "sourceNote": "Wikipedia infobox overall length with the stock extended, uncited there"
+  },
+  "lengthFolded": {
+    "value": 748,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-fb-tantal",
+    "sourceNote": "Wikipedia infobox overall length with the wire stock folded, uncited there"
+  },
+  "barrelLength": {
+    "value": 432,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-fb-tantal",
+    "sourceNote": "Wikipedia infobox 'part length' figure, uncited there"
+  },
+  "cyclicRate": {
+    "value": 700,
+    "unit": "rpm",
+    "status": "estimated",
+    "source": "wp-fb-tantal",
+    "sourceNote": "Wikipedia infobox figure of 700 rounds per minute, uncited there; it is not stated whether it is a cyclic or a practical rate"
+  },
+  "riflingTwist": {
+    "value": 200,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-fb-tantal",
+    "sourceNote": "A twist of one turn in 200 mm, from the Polish encyclopedia of modern firearms that Wikipedia cites; the article does not give the figure with a measurement"
+  },
+  "twistDirection": "right",
+  "riflingGrooves": 4,
+  "chamberings": [
+    {
+      "cartridgeRef": "5-45x39mm",
+      "capacity": {
+        "value": 30,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-fb-tantal",
+        "sourceNote": "Wikipedia infobox, which gives a 30-round detachable box magazine"
+      },
+      "primary": true
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/fb-tantal/hero.webp",
+      "alt": "A black assault rifle with a side-folding wire stock extended, a black polymer handguard and a long curved magazine, lying on a grey concrete ground",
+      "caption": "A Tantal with its side-folding wire stock extended, black polymer handguard and 30-round magazine, on a concrete ground.",
+      "width": 1200,
+      "height": 382,
+      "credit": {
+        "author": "Artur Wagner/Remigiusz Wilk (REMOV)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tantal_REMOV.jpg",
+        "title": "File:Tantal REMOV.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "2.5"
+      }
+    },
+    {
+      "src": "images/guns/fb-tantal/soldiers-training.webp",
+      "alt": "Three soldiers in woodland camouflage and helmets stand close together in a training exercise, the nearest one leaning forward with a rifle held at the shoulder",
+      "caption": "Polish soldiers on a civil-disturbance training course, armed with Tantal rifles.",
+      "width": 825,
+      "height": 1200,
+      "credit": {
+        "author": "PFC E. J. Young",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:DM-SD-02-00525.jpg",
+        "title": "File:DM-SD-02-00525.jpg",
+        "licenseType": "public-domain"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-16",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-fb-tantal",
+      "type": "wikipedia",
+      "title": "FB Tantal",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1317344767",
+      "lang": "en",
+      "revision": "1317344767",
+      "accessed": "2026-12-16",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

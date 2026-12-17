@@ -1,0 +1,127 @@
+{
+  "id": "zastava-m84",
+  "name": "Zastava M84",
+  "kind": "model",
+  "wikidataId": "Q11306930",
+  "makerRef": "zastava-arms",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [],
+  "lineage": {},
+  "type": "machine-gun",
+  "action": "self-loading",
+  "operatingSystem": "gas-operated",
+  "designedIn": "serbia",
+  "producedIn": [
+    "serbia"
+  ],
+  "introduced": 1985,
+  "productionYears": {
+    "start": 1984,
+    "end": null
+  },
+  "fireModes": [
+    "automatic"
+  ],
+  "feedSystem": [
+    "belt"
+  ],
+  "roles": [
+    "general-purpose"
+  ],
+  "massEmpty": {
+    "value": 8.8,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-zastava-m84",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1379995925",
+    "sourceNote": "From the Wikipedia infobox, which gives 8.8 kg without saying whether a belt is included."
+  },
+  "length": {
+    "value": 1175,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-zastava-m84",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1379995925",
+    "sourceNote": "From the Wikipedia infobox, which gives an overall length of 1,175 mm without a citation there."
+  },
+  "barrelLength": {
+    "value": 658,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-zastava-m84",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1379995925",
+    "sourceNote": "From the Wikipedia infobox, which gives a part length of 658 mm, without a citation there."
+  },
+  "cyclicRate": {
+    "value": 750,
+    "unit": "rpm",
+    "status": "estimated",
+    "source": "wp-zastava-m84",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1379995925",
+    "sourceNote": "The midpoint of a published range of 700 to 800 rounds per minute, from the Wikipedia infobox. The range is not a single rate."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "7-62x54mmr",
+      "capacity": {
+        "value": 250,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-zastava-m84",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1379995925",
+        "sourceNote": "From the Wikipedia infobox, which gives belts of 100 and 250 rounds. The 250-round belt is recorded here."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/zastava-m84/hero.webp",
+      "alt": "A black machine gun with a wooden butt and a carry handle on top, fitted to a three-legged tripod with a green ammunition box beneath the receiver, on a white ground.",
+      "caption": "A Zastava M84 on its tripod with a green ammunition box, photographed against a plain white ground.",
+      "width": 1600,
+      "height": 1030,
+      "credit": {
+        "author": "Srđan Popović",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zastava_M84_machine_gun.jpg",
+        "title": "File:Zastava M84 machine gun.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "src": "images/guns/zastava-m84/camouflage.webp",
+      "alt": "A black machine gun on a tripod with a black ammunition box on its side, placed beside a mannequin in camouflage uniform against a camouflage net.",
+      "caption": "A Zastava M84 on its tripod with an ammunition box, displayed beside a mannequin in camouflage uniform.",
+      "width": 1200,
+      "height": 737,
+      "credit": {
+        "author": "Srđan Popović",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:M84_1_mg.jpg",
+        "title": "File:M84 1 mg.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-17",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-zastava-m84",
+      "type": "wikipedia",
+      "title": "Zastava M84",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1379995925",
+      "lang": "en",
+      "revision": "1379995925",
+      "accessed": "2026-12-16",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

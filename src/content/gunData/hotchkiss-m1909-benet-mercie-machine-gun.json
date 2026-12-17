@@ -1,0 +1,146 @@
+{
+  "id": "hotchkiss-m1909-benet-mercie-machine-gun",
+  "name": "Hotchkiss M1909 Benét–Mercié machine gun",
+  "kind": "model",
+  "wikidataId": "Q1376129",
+  "makerRef": "hotchkiss-et-cie",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [],
+  "lineage": {},
+  "type": "machine-gun",
+  "action": "self-loading",
+  "operatingSystem": "gas-operated",
+  "designedIn": "france",
+  "producedIn": [
+    "france",
+    "united-kingdom",
+    "united-states"
+  ],
+  "introduced": 1909,
+  "productionYears": {
+    "start": 1909,
+    "end": 1918
+  },
+  "fireModes": [
+    "automatic"
+  ],
+  "feedSystem": [
+    "stripper",
+    "belt"
+  ],
+  "roles": [],
+  "massEmpty": {
+    "value": 12,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-hotchkiss-m1909-benet-mercie-machine-gun",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1384350761",
+    "sourceNote": "From the Wikipedia infobox and text, which give 12 kg without saying whether the magazine or the tripod is included."
+  },
+  "length": {
+    "value": 1230,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-hotchkiss-m1909-benet-mercie-machine-gun",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1384350761",
+    "sourceNote": "From the Wikipedia infobox, which gives 1.23 m and cites a 2010 American Rifleman article for it. That article is not linked here."
+  },
+  "barrelLength": {
+    "value": 640,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-hotchkiss-m1909-benet-mercie-machine-gun",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1384350761",
+    "sourceNote": "From the Wikipedia infobox, which gives a part length of 64 cm and cites the same American Rifleman article. It is not stated to be the barrel alone."
+  },
+  "cyclicRate": {
+    "value": 500,
+    "unit": "rpm",
+    "status": "estimated",
+    "source": "wp-hotchkiss-m1909-benet-mercie-machine-gun",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1384350761",
+    "sourceNote": "The midpoint of a published range of 400 to 600 rounds per minute from a 2010 American Rifleman article. The range is not a single rate."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "8x50mmr-lebel",
+      "capacity": {
+        "value": 30,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-hotchkiss-m1909-benet-mercie-machine-gun",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1384350761",
+        "sourceNote": "From the Wikipedia article, which says early models were fed by a 30-round feed strip. Later strip and belt feeds are not recorded."
+      },
+      "primary": true
+    },
+    {
+      "cartridgeRef": "303-british",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "No feed capacity is given for the British Mark I in the sources used here."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "30-06-springfield",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "No feed capacity is given for the US Benét–Mercié in the sources used here."
+      },
+      "primary": false
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/hotchkiss-m1909-benet-mercie-machine-gun/hero.webp",
+      "alt": "A dark steel light machine gun on a small three-legged tripod, with a finned barrel jacket, a feed strip of cartridges on top and a wooden butt, against a white ground.",
+      "caption": "A Hotchkiss Mark I, the .303 British version, on its small tripod with a feed strip fitted and the wooden stock.",
+      "width": 1600,
+      "height": 600,
+      "credit": {
+        "author": "Unknown author",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hotchkiss_Mk._I.jpg",
+        "title": "File:Hotchkiss Mk. I.jpg",
+        "licenseType": "cc-by",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+      }
+    },
+    {
+      "src": "images/guns/hotchkiss-m1909-benet-mercie-machine-gun/in-service.webp",
+      "alt": "A black and white photograph of three turbaned soldiers behind a sandbag parapet, one of them firing a machine gun on a bipod over the sandbags toward an open field.",
+      "caption": "A Benét–Mercié machine gun section of the 2nd Rajput Light Infantry in action in Flanders during the winter of 1914 to 1915.",
+      "width": 1200,
+      "height": 799,
+      "credit": {
+        "author": "Indian Army photograph",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:IndianArmyMGCrewFlanders1914-15(1).jpg",
+        "title": "File:IndianArmyMGCrewFlanders1914-15(1).jpg",
+        "licenseType": "public-domain"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-16",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-hotchkiss-m1909-benet-mercie-machine-gun",
+      "type": "wikipedia",
+      "title": "Hotchkiss M1909 Benét–Mercié machine gun",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1384350761",
+      "lang": "en",
+      "revision": "1384350761",
+      "accessed": "2026-12-16",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "military-police-systems",
+  "name": "Military Police Systems, Inc.",
+  "country": "united-states",
+  "lastVerified": "2026-12-16",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-atchisson-aa-12",
+      "type": "wikipedia",
+      "title": "Atchisson AA-12",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1391662063",
+      "lang": "en",
+      "revision": "1391662063",
+      "accessed": "2026-12-16",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "id": "taurus-pt24-7",
+  "name": "Taurus PT24/7",
+  "kind": "model",
+  "wikidataId": "Q7688932",
+  "makerRef": "taurus-armas",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [],
+  "lineage": {},
+  "type": "pistol",
+  "action": "self-loading",
+  "operatingSystem": "short-recoil",
+  "designedIn": "brazil",
+  "producedIn": [
+    "brazil"
+  ],
+  "introduced": 2004,
+  "productionYears": {
+    "start": 2004,
+    "end": 2017
+  },
+  "fireModes": [
+    "semi"
+  ],
+  "feedSystem": [
+    "detachable-box"
+  ],
+  "roles": [
+    "concealed-carry",
+    "law-enforcement"
+  ],
+  "barrelLength": {
+    "value": 106.68,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-taurus-pt24-7",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1331733539",
+    "sourceNote": "The Wikipedia infobox gives a 4.2 in barrel for the Standard model, with no citation for that figure."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "9x19mm-parabellum",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "The magazine capacity depends on the model and the calibre, and no source gives it for this chambering alone."
+      },
+      "primary": true
+    },
+    {
+      "cartridgeRef": "40-sw",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "The magazine capacity depends on the model and the calibre, and no source gives it for this chambering alone."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "45-acp",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "The magazine capacity depends on the model and the calibre, and no source gives it for this chambering alone."
+      },
+      "primary": false
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/taurus-pt24-7/hero.webp",
+      "alt": "A black polymer-framed pistol with a blued slide marked PT 24/7 and Forjas Taurus, shown in profile above a museum label on a white ground.",
+      "caption": "A Taurus PT-24/7 in 9 mm Parabellum with a blued slide, shown in profile in a museum display.",
+      "width": 1600,
+      "height": 1163,
+      "credit": {
+        "author": "Rama",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Taurus-PT24-p1030114.jpg",
+        "title": "File:Taurus-PT24-p1030114.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/fr/deed.en"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-16",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-taurus-pt24-7",
+      "type": "wikipedia",
+      "title": "Taurus PT24/7",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1331733539",
+      "lang": "en",
+      "revision": "1331733539",
+      "accessed": "2026-12-16",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

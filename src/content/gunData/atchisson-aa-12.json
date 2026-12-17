@@ -1,0 +1,129 @@
+{
+  "id": "atchisson-aa-12",
+  "name": "Atchisson AA-12",
+  "kind": "model",
+  "wikidataId": "Q753977",
+  "makerRef": "military-police-systems",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [],
+  "lineage": {},
+  "type": "shotgun",
+  "action": "self-loading",
+  "operatingSystem": "gas-operated",
+  "designedIn": "united-states",
+  "producedIn": [
+    "united-states"
+  ],
+  "introduced": 2005,
+  "fireModes": [
+    "automatic"
+  ],
+  "feedSystem": [
+    "detachable-box",
+    "drum"
+  ],
+  "roles": [],
+  "massEmpty": {
+    "value": 4.76,
+    "unit": "kg",
+    "status": "verified",
+    "source": "gr-aa-12",
+    "sourceUrl": "https://world.guns.ru/shotgun/usa/atchisson-aa-12-e.html",
+    "sourceNote": "Published as 4.76 kg less magazine, in the column for the gas-operated gun."
+  },
+  "length": {
+    "value": 966,
+    "unit": "mm",
+    "status": "verified",
+    "source": "gr-aa-12",
+    "sourceUrl": "https://world.guns.ru/shotgun/usa/atchisson-aa-12-e.html",
+    "sourceNote": "Published for the gas-operated gun, in the column beside the 1972 blowback prototype's 991 mm."
+  },
+  "barrelLength": {
+    "value": 457,
+    "unit": "mm",
+    "status": "verified",
+    "source": "gr-aa-12",
+    "sourceUrl": "https://world.guns.ru/shotgun/usa/atchisson-aa-12-e.html",
+    "sourceNote": "The same 457 mm barrel is given for the 1972 prototype and the gas-operated gun."
+  },
+  "cyclicRate": {
+    "value": 300,
+    "unit": "rpm",
+    "status": "estimated",
+    "source": "wp-atchisson-aa-12",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1391662063",
+    "sourceNote": "The Wikipedia article gives a rate of around 300 rounds per minute, with no range and no citation to a table. The other sourced reference gives no rate for the gas-operated gun."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "12-gauge",
+      "capacity": {
+        "value": 8,
+        "unit": "",
+        "status": "verified",
+        "source": "gr-aa-12",
+        "sourceUrl": "https://world.guns.ru/shotgun/usa/atchisson-aa-12-e.html",
+        "sourceNote": "The 8-round box magazine. A 20-round drum magazine is also offered, and is not counted here."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/atchisson-aa-12/hero.webp",
+      "alt": "A greyscale side view of a black shotgun with a long open receiver, a pistol grip and trigger guard, and a box magazine hanging below the receiver on a plain pale ground.",
+      "caption": "The AA-12 in side profile, with its 8-round box magazine below the receiver.",
+      "width": 1000,
+      "height": 436,
+      "credit": {
+        "author": "Mulhollant",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:AA-12.jpg",
+        "title": "File:AA-12.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    },
+    {
+      "src": "images/guns/atchisson-aa-12/in-use.webp",
+      "alt": "A soldier in camouflage fires a black AA-12 from the shoulder with a transparent drum magazine below the receiver, and a spent red shotshell is in the air above the gun.",
+      "caption": "A soldier firing the AA-12 with its 20-round drum magazine. A spent shell is ejected above the receiver.",
+      "width": 600,
+      "height": 492,
+      "credit": {
+        "author": "US Army",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_soldier_shoots_a_AA-12.jpg",
+        "title": "File:A soldier shoots a AA-12.jpg",
+        "licenseType": "public-domain"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-16",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-atchisson-aa-12",
+      "type": "wikipedia",
+      "title": "Atchisson AA-12",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1391662063",
+      "lang": "en",
+      "revision": "1391662063",
+      "accessed": "2026-12-16",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "gr-aa-12",
+      "type": "web",
+      "title": "Modern Firearms: Atchisson AA-12",
+      "author": "Maxim Popenker",
+      "publisher": "Modern Firearms",
+      "url": "https://world.guns.ru/shotgun/usa/atchisson-aa-12-e.html",
+      "accessed": "2026-12-16"
+    }
+  ]
+}

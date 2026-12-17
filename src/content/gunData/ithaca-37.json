@@ -1,0 +1,126 @@
+{
+  "id": "ithaca-37",
+  "name": "Ithaca 37",
+  "kind": "model",
+  "wikidataId": "Q1675292",
+  "makerRef": "ithaca-gun-company",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [],
+  "lineage": {},
+  "type": "shotgun",
+  "action": "pump",
+  "operatingSystem": "manual",
+  "designedIn": "united-states",
+  "producedIn": [
+    "united-states",
+    "argentina"
+  ],
+  "introduced": 1937,
+  "productionYears": {
+    "start": 1937,
+    "end": null
+  },
+  "fireModes": [
+    "single-shot"
+  ],
+  "feedSystem": [
+    "tube"
+  ],
+  "roles": [
+    "law-enforcement",
+    "personal-defence"
+  ],
+  "massEmpty": {
+    "value": null,
+    "unit": "kg",
+    "status": "placeholder",
+    "sourceNote": "The Wikipedia infobox gives the weight as varying, and no source read for this entry gives one figure for the family, which spans barrel lengths from 13 to 30 inches."
+  },
+  "length": {
+    "value": null,
+    "unit": "mm",
+    "status": "placeholder",
+    "sourceNote": "The Wikipedia infobox gives an overall length range of 29.9 to 39.6 inches, which depends on the barrel and stock fitted, so no single figure is recorded."
+  },
+  "barrelLength": {
+    "value": null,
+    "unit": "mm",
+    "status": "placeholder",
+    "sourceNote": "The Wikipedia infobox gives a barrel range of 13 to 30 inches, which depends on the version, so no single figure is recorded."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "12-gauge",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "The Wikipedia infobox gives a 4, 5 or 7 round tubular magazine across the riot, standard and extended versions, without tying a count to a gauge, so no single figure is recorded."
+      },
+      "primary": true
+    },
+    {
+      "cartridgeRef": "16-gauge",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "No source read for this entry gives the magazine capacity for the 16-gauge version."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "20-gauge",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "No source read for this entry gives the magazine capacity for the 20-gauge version."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "28-gauge",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "No source read for this entry gives the magazine capacity for the 28-gauge version."
+      },
+      "primary": false
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/ithaca-37/hero.webp",
+      "alt": "A pump-action shotgun with a parkerized dark olive finish, a black pistol grip in place of a conventional stock, a ribbed black fore-end and a plain barrel with a bead at the muzzle, lying on grey carpet with an olive web sling attached.",
+      "caption": "An Ithaca Model 37 in the riot configuration, with a pistol grip and a parkerized finish, photographed on a plain ground. It is not the standard sporting version with a wooden stock.",
+      "width": 1600,
+      "height": 962,
+      "credit": {
+        "author": "Rooster",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ithaca_37.jpg",
+        "title": "File:Ithaca 37.jpg",
+        "licenseType": "public-domain"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-17",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-ithaca-37",
+      "type": "wikipedia",
+      "title": "Ithaca 37",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1387414424",
+      "lang": "en",
+      "revision": "1387414424",
+      "accessed": "2026-12-17",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

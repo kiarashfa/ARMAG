@@ -1,0 +1,120 @@
+{
+  "id": "fn-model-1910",
+  "name": "FN Model 1910",
+  "kind": "model",
+  "wikidataId": "Q1348993",
+  "makerRef": "fn-herstal",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    {
+      "name": "Browning model 1910",
+      "kind": "commercial",
+      "market": "US"
+    }
+  ],
+  "lineage": {},
+  "type": "pistol",
+  "action": "self-loading",
+  "operatingSystem": "blowback-simple",
+  "designedIn": "belgium",
+  "producedIn": [
+    "belgium"
+  ],
+  "introduced": 1910,
+  "productionYears": {
+    "start": 1910,
+    "end": 1983
+  },
+  "fireModes": [
+    "semi"
+  ],
+  "feedSystem": [
+    "detachable-box"
+  ],
+  "roles": [],
+  "massEmpty": {
+    "value": 0.59,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-fn-model-1910",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388098812",
+    "sourceNote": "The Wikipedia infobox gives about 590 g for the Model 1910, with no statement of whether the magazine is included."
+  },
+  "length": {
+    "value": 153,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-fn-model-1910",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388098812",
+    "sourceNote": "The Wikipedia infobox gives 153 mm for the Model 1910, with no citation for that figure."
+  },
+  "barrelLength": {
+    "value": 80,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-fn-model-1910",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388098812",
+    "sourceNote": "The Wikipedia infobox gives 80 mm for the Model 1910, with no citation for that figure."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "380-acp",
+      "capacity": {
+        "value": 6,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-fn-model-1910",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388098812",
+        "sourceNote": "The Wikipedia infobox gives a 6-round detachable box magazine for the .380 ACP Model 1910, with no citation for that figure."
+      },
+      "primary": true
+    },
+    {
+      "cartridgeRef": "32-acp",
+      "capacity": {
+        "value": 7,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-fn-model-1910",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388098812",
+        "sourceNote": "The Wikipedia infobox gives a 7-round detachable box magazine for the .32 ACP Model 1910, with no citation for that figure."
+      },
+      "primary": false
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/fn-model-1910/hero.webp",
+      "alt": "A nickel-grey semi-automatic pistol with a chequered black grip carrying an FN monogram, shown in profile on a white ground. The slide has a stamped calibre marking.",
+      "caption": "An FN Model 1910 shown in profile, with its calibre stamped on the slide.",
+      "width": 1600,
+      "height": 1069,
+      "credit": {
+        "author": "Rama",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Browning_FN_1910_img_1630.jpg",
+        "title": "File:Browning FN 1910 img 1630.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/fr/deed.en"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-16",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-fn-model-1910",
+      "type": "wikipedia",
+      "title": "FN Model 1910",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1388098812",
+      "lang": "en",
+      "revision": "1388098812",
+      "accessed": "2026-12-16",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "id": "colt-trooper",
+  "name": "Colt Trooper",
+  "kind": "model",
+  "wikidataId": "Q5149431",
+  "makerRef": "colt",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    {
+      "name": "Colt Trooper 68820",
+      "kind": "commercial",
+      "market": "US"
+    }
+  ],
+  "lineage": {},
+  "type": "revolver",
+  "action": "revolver",
+  "operatingSystem": "manual",
+  "designedIn": "united-states",
+  "producedIn": [
+    "united-states"
+  ],
+  "introduced": 1953,
+  "productionYears": {
+    "start": 1953,
+    "end": 1985
+  },
+  "fireModes": [
+    "single-shot"
+  ],
+  "feedSystem": [
+    "cylinder"
+  ],
+  "roles": [
+    "law-enforcement"
+  ],
+  "chamberings": [
+    {
+      "cartridgeRef": "38-special",
+      "capacity": {
+        "value": 6,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-colt-trooper",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1391347067",
+        "sourceNote": "The Wikipedia infobox gives a six-round cylinder, with no citation for that figure."
+      },
+      "primary": true
+    },
+    {
+      "cartridgeRef": "357-magnum",
+      "capacity": {
+        "value": 6,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-colt-trooper",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1391347067",
+        "sourceNote": "The Wikipedia infobox gives a six-round cylinder, with no citation for that figure."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "22-long-rifle",
+      "capacity": {
+        "value": 6,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-colt-trooper",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1391347067",
+        "sourceNote": "The Wikipedia infobox gives a six-round cylinder, with no citation for that figure."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "22-winchester-magnum-rimfire",
+      "capacity": {
+        "value": 6,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-colt-trooper",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1391347067",
+        "sourceNote": "The Wikipedia infobox gives a six-round cylinder, with no citation for that figure."
+      },
+      "primary": false
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/colt-trooper/hero.webp",
+      "alt": "A blued revolver with a ribbed, shrouded barrel and reddish laminated wooden grips, lying on a wooden table beside a brown leather holster.",
+      "caption": "A Colt Trooper Mk III with custom rosewood grips, shown in profile.",
+      "width": 1600,
+      "height": 1200,
+      "credit": {
+        "author": "Hoss789 (talk) (Uploads)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Colt_Trooper_Mk3.jpg",
+        "title": "File:Colt Trooper Mk3.jpg",
+        "licenseType": "cc0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-16",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-colt-trooper",
+      "type": "wikipedia",
+      "title": "Colt Trooper",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1391347067",
+      "lang": "en",
+      "revision": "1391347067",
+      "accessed": "2026-12-16",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

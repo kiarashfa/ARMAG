@@ -1,0 +1,121 @@
+{
+  "id": "fb-pm-63",
+  "name": "FB PM-63",
+  "kind": "model",
+  "wikidataId": "Q117156",
+  "makerRef": "fb-lucznik-radom",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [],
+  "lineage": {},
+  "type": "submachine-gun",
+  "action": "self-loading",
+  "operatingSystem": "blowback-simple",
+  "designedIn": "poland",
+  "producedIn": [
+    "poland"
+  ],
+  "introduced": 1965,
+  "productionYears": {
+    "start": 1965,
+    "end": 1977
+  },
+  "fireModes": [
+    "semi",
+    "automatic"
+  ],
+  "feedSystem": [
+    "detachable-box"
+  ],
+  "roles": [
+    "personal-defence"
+  ],
+  "massEmpty": {
+    "value": 1.6,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-fb-pm-63",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1391747024",
+    "sourceNote": "From the Wikipedia infobox, which gives 1.6 kg without saying whether the magazine is included."
+  },
+  "length": {
+    "value": 583,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-fb-pm-63",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1391747024",
+    "sourceNote": "From the Wikipedia infobox, which gives 583 mm with the stock extended. With the stock folded it is 333 mm."
+  },
+  "barrelLength": {
+    "value": 152,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-fb-pm-63",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1391747024",
+    "sourceNote": "From the Wikipedia infobox, which gives a part length of 152 mm, without a citation there."
+  },
+  "sightRadius": {
+    "value": 153,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-fb-pm-63",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1391747024",
+    "sourceNote": "From the Wikipedia infobox, which gives a sight radius of 153 mm, without a citation there."
+  },
+  "sightGraduation": {
+    "value": 150,
+    "unit": "m",
+    "status": "estimated",
+    "source": "wp-fb-pm-63",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1391747024",
+    "sourceNote": "The top of the two notches on the flip rear sight, which the article gives as settings for 75 and 150 metres."
+  },
+  "cyclicRate": {
+    "value": 650,
+    "unit": "rpm",
+    "status": "estimated",
+    "source": "wp-fb-pm-63",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1391747024",
+    "sourceNote": "From the Wikipedia infobox and text, which give 650 rounds per minute after the rate-reducing device, from a natural frequency of about 840."
+  },
+  "productionTotal": {
+    "value": 80000,
+    "unit": "",
+    "status": "estimated",
+    "source": "wp-fb-pm-63",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1391747024",
+    "sourceNote": "The approximate figure of 80,000 that the Wikipedia infobox gives, without a citation there."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "9x18mm-makarov",
+      "capacity": {
+        "value": 25,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-fb-pm-63",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1391747024",
+        "sourceNote": "From the Wikipedia article, which gives a long 25-round magazine. A short 15-round magazine was also supplied, and its figure is not recorded here."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [],
+  "lastVerified": "2026-12-17",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-fb-pm-63",
+      "type": "wikipedia",
+      "title": "FB PM-63",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1391747024",
+      "lang": "en",
+      "revision": "1391747024",
+      "accessed": "2026-12-16",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

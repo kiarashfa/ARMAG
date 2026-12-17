@@ -1,0 +1,24 @@
+{
+  "id": "kimber",
+  "name": "Kimber Manufacturing",
+  "wikidataId": "Q1741620",
+  "country": "united-states",
+  "founded": 1979,
+  "dissolved": null,
+  "website": "https://www.kimberamerica.com/",
+  "lastVerified": "2026-12-16",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-kimber-manufacturing",
+      "type": "wikipedia",
+      "title": "Kimber Manufacturing",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1390451026",
+      "lang": "en",
+      "revision": "1390451026",
+      "accessed": "2026-12-16",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

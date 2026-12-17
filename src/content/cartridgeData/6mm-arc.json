@@ -1,0 +1,225 @@
+{
+  "id": "6mm-arc",
+  "name": "6mm ARC",
+  "wikidataId": "Q97626763",
+  "aliases": [
+    {
+      "name": "6mm Advanced Rifle Cartridge",
+      "kind": "nickname",
+      "note": "The name SAAMI's dimensional drawing gives the cartridge."
+    }
+  ],
+  "introduced": 2020,
+  "standard": "saami",
+  "caseType": "rimless",
+  "caseShape": "bottleneck",
+  "caseLength": {
+    "value": 37.85,
+    "unit": "mm",
+    "status": "verified",
+    "source": "saami-z299-4",
+    "sourceUrl": "https://saami.org/wp-content/uploads/2026/04/SAAMI-Z299.4-CFR-2025-Centerfire-Rifle-Approved-2-10-2025-2026-04-27.pdf",
+    "sourceNote": "Case length on SAAMI's 6mm Advanced Rifle Cartridge drawing, 1.490 in with a tolerance of 0.020 in."
+  },
+  "overallLength": {
+    "value": 57.4,
+    "unit": "mm",
+    "status": "verified",
+    "source": "saami-z299-4",
+    "sourceUrl": "https://saami.org/wp-content/uploads/2026/04/SAAMI-Z299.4-CFR-2025-Centerfire-Rifle-Approved-2-10-2025-2026-04-27.pdf",
+    "sourceNote": "Maximum overall length on SAAMI's 6mm Advanced Rifle Cartridge drawing, 2.260 in. The drawing also gives a minimum of 2.135 in, which is not recorded here."
+  },
+  "bulletDiameter": {
+    "value": 6.18,
+    "unit": "mm",
+    "status": "verified",
+    "source": "saami-z299-4",
+    "sourceUrl": "https://saami.org/wp-content/uploads/2026/04/SAAMI-Z299.4-CFR-2025-Centerfire-Rifle-Approved-2-10-2025-2026-04-27.pdf",
+    "sourceNote": "Bullet diameter on SAAMI's 6mm Advanced Rifle Cartridge drawing, 0.2433 in with a tolerance of minus 0.0030 in."
+  },
+  "rimDiameter": {
+    "value": 11.2,
+    "unit": "mm",
+    "status": "verified",
+    "source": "saami-z299-4",
+    "sourceUrl": "https://saami.org/wp-content/uploads/2026/04/SAAMI-Z299.4-CFR-2025-Centerfire-Rifle-Approved-2-10-2025-2026-04-27.pdf",
+    "sourceNote": "Rim diameter on SAAMI's 6mm Advanced Rifle Cartridge drawing, 0.441 in with a tolerance of minus 0.010 in."
+  },
+  "maxPressure": {
+    "value": 358.5,
+    "unit": "MPa",
+    "status": "estimated",
+    "source": "wp-6mm-arc",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1380368001",
+    "sourceNote": "The figure is SAAMI's maximum average pressure of 52,000 psi as the Wikipedia article gives it, converted to megapascals. The article cites a SAAMI public introduction for it, which could not be read directly, so it is recorded as an estimate."
+  },
+  "pressureStandard": "saami",
+  "loads": [
+    {
+      "id": "hornady-103-gr-eld-x-precision-hunter",
+      "name": "Precision Hunter 103 gr ELD-X",
+      "manufacturer": "Hornady",
+      "bulletType": "ELD-X",
+      "bulletMass": {
+        "value": 6.674,
+        "unit": "g",
+        "status": "verified",
+        "source": "hornady-6mm-arc-103",
+        "sourceUrl": "https://www.hornady.com/ammunition/rifle/6mm-arc-103-gr-eld-x-precision-hunter",
+        "sourceNote": "103 gr as published, converted to grams."
+      },
+      "velocityByBarrel": [
+        {
+          "barrelLength": {
+            "value": 609.6,
+            "unit": "mm",
+            "status": "verified",
+            "source": "hornady-6mm-arc-103",
+            "sourceUrl": "https://www.hornady.com/ammunition/rifle/6mm-arc-103-gr-eld-x-precision-hunter",
+            "sourceNote": "The 24 in test barrel printed on the manufacturer's ballistics table for this load."
+          },
+          "velocity": {
+            "value": 853.4,
+            "unit": "m/s",
+            "status": "verified",
+            "source": "hornady-6mm-arc-103",
+            "sourceUrl": "https://www.hornady.com/ammunition/rifle/6mm-arc-103-gr-eld-x-precision-hunter",
+            "sourceNote": "2800 fps as published, converted to metres per second."
+          }
+        }
+      ]
+    },
+    {
+      "id": "hornady-105-gr-bthp-black",
+      "name": "BTHP Black 105 gr",
+      "manufacturer": "Hornady",
+      "bulletType": "BTHP",
+      "bulletMass": {
+        "value": 6.804,
+        "unit": "g",
+        "status": "verified",
+        "source": "hornady-6mm-arc-105",
+        "sourceUrl": "https://www.hornady.com/ammunition/rifle/6mm-arc-105-gr-bthp-hornady-black",
+        "sourceNote": "105 gr as published, converted to grams."
+      },
+      "velocityByBarrel": [
+        {
+          "barrelLength": {
+            "value": 609.6,
+            "unit": "mm",
+            "status": "verified",
+            "source": "hornady-6mm-arc-105",
+            "sourceUrl": "https://www.hornady.com/ammunition/rifle/6mm-arc-105-gr-bthp-hornady-black",
+            "sourceNote": "The 24 in test barrel printed on the manufacturer's ballistics table for this load."
+          },
+          "velocity": {
+            "value": 838.2,
+            "unit": "m/s",
+            "status": "verified",
+            "source": "hornady-6mm-arc-105",
+            "sourceUrl": "https://www.hornady.com/ammunition/rifle/6mm-arc-105-gr-bthp-hornady-black",
+            "sourceNote": "2750 fps as published, converted to metres per second."
+          }
+        }
+      ]
+    },
+    {
+      "id": "hornady-108-gr-eld-match",
+      "name": "ELD Match 108 gr",
+      "manufacturer": "Hornady",
+      "bulletType": "ELD Match",
+      "bulletMass": {
+        "value": 6.998,
+        "unit": "g",
+        "status": "verified",
+        "source": "hornady-6mm-arc-108",
+        "sourceUrl": "https://www.hornady.com/ammunition/rifle/6mm-arc-108-gr-eld-match",
+        "sourceNote": "108 gr as published, converted to grams."
+      },
+      "velocityByBarrel": [
+        {
+          "barrelLength": {
+            "value": 609.6,
+            "unit": "mm",
+            "status": "verified",
+            "source": "hornady-6mm-arc-108",
+            "sourceUrl": "https://www.hornady.com/ammunition/rifle/6mm-arc-108-gr-eld-match",
+            "sourceNote": "The 24 in test barrel printed on the manufacturer's ballistics table for this load."
+          },
+          "velocity": {
+            "value": 838.2,
+            "unit": "m/s",
+            "status": "verified",
+            "source": "hornady-6mm-arc-108",
+            "sourceUrl": "https://www.hornady.com/ammunition/rifle/6mm-arc-108-gr-eld-match",
+            "sourceNote": "2750 fps as published, converted to metres per second."
+          }
+        }
+      ]
+    }
+  ],
+  "images": [
+    {
+      "src": "images/cartridges/6mm-arc/hero.webp",
+      "alt": "Four rifle cartridges standing upright in a row on a grey ground, from left to right a .308 Winchester, a 6mm ARC, a 300 AAC Blackout and a .223 Remington, with the 6mm ARC second from left and a red tip on its bullet.",
+      "caption": "A 6mm ARC beside .308 Winchester, 300 AAC Blackout and .223 Remington cartridges for scale. The photograph shows the cartridges only, with no rifle.",
+      "width": 831,
+      "height": 1037,
+      "credit": {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rifle_cartridges_(l._to_r.)_.308_Win,_6mm_ARC,_300_AAC,_.223_Rem.jpg",
+        "licenseType": "cc-by-sa",
+        "author": "John F. Masinter",
+        "title": "File:Rifle cartridges (l. to r.) .308 Win, 6mm ARC, 300 AAC, .223 Rem.jpg"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-17",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "saami-z299-4",
+      "type": "standards-body",
+      "title": "ANSI/SAAMI Z299.4, Centerfire Rifle Cartridges and Chambers",
+      "publisher": "SAAMI",
+      "url": "https://saami.org/wp-content/uploads/2026/04/SAAMI-Z299.4-CFR-2025-Centerfire-Rifle-Approved-2-10-2025-2026-04-27.pdf",
+      "revision": "Z299.4-2025, approved 2025-02-10, file dated 2026-04-27",
+      "accessed": "2026-12-17",
+      "note": "Section I, 6mm Advanced Rifle Cartridge drawing (issued 2020-01-20, revised 2021-11-17)."
+    },
+    {
+      "key": "hornady-6mm-arc-103",
+      "type": "manufacturer-spec",
+      "title": "6mm ARC 103 gr ELD-X Precision Hunter",
+      "publisher": "Hornady Manufacturing",
+      "url": "https://www.hornady.com/ammunition/rifle/6mm-arc-103-gr-eld-x-precision-hunter",
+      "accessed": "2026-12-17"
+    },
+    {
+      "key": "hornady-6mm-arc-105",
+      "type": "manufacturer-spec",
+      "title": "6mm ARC 105 gr BTHP Hornady BLACK",
+      "publisher": "Hornady Manufacturing",
+      "url": "https://www.hornady.com/ammunition/rifle/6mm-arc-105-gr-bthp-hornady-black",
+      "accessed": "2026-12-17"
+    },
+    {
+      "key": "hornady-6mm-arc-108",
+      "type": "manufacturer-spec",
+      "title": "6mm ARC 108 gr ELD Match",
+      "publisher": "Hornady Manufacturing",
+      "url": "https://www.hornady.com/ammunition/rifle/6mm-arc-108-gr-eld-match",
+      "accessed": "2026-12-17"
+    },
+    {
+      "key": "wp-6mm-arc",
+      "type": "wikipedia",
+      "title": "6mm ARC",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1380368001",
+      "lang": "en",
+      "revision": "1380368001",
+      "accessed": "2026-12-17",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "id": "zastava-cz99",
+  "name": "Zastava CZ99",
+  "kind": "model",
+  "wikidataId": "Q148238",
+  "makerRef": "zastava-arms",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    {
+      "name": "CZ 99",
+      "kind": "commercial",
+      "market": "YU"
+    }
+  ],
+  "lineage": {},
+  "type": "pistol",
+  "action": "self-loading",
+  "operatingSystem": "short-recoil",
+  "designedIn": "yugoslavia",
+  "producedIn": [
+    "yugoslavia"
+  ],
+  "introduced": 1990,
+  "productionYears": {
+    "start": 1990,
+    "end": null
+  },
+  "fireModes": [
+    "semi"
+  ],
+  "feedSystem": [
+    "detachable-box"
+  ],
+  "roles": [],
+  "massEmpty": {
+    "value": 0.97,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-zastava-cz99",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1368141177",
+    "sourceNote": "The Wikipedia infobox gives 970 g with no statement of whether the magazine is included."
+  },
+  "length": {
+    "value": 190,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-zastava-cz99",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1368141177",
+    "sourceNote": "The Wikipedia infobox gives an overall length of 190 mm, with no citation for that figure."
+  },
+  "barrelLength": {
+    "value": 108,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-zastava-cz99",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1368141177",
+    "sourceNote": "The Wikipedia infobox gives a barrel of 108 mm, with no citation for that figure."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "9x19mm-parabellum",
+      "capacity": {
+        "value": 15,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-zastava-cz99",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1368141177",
+        "sourceNote": "The Wikipedia infobox gives a 10- or 15-round magazine, and the article says the 9 mm pistol has a 15-round magazine; the larger figure is given here."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [
+    {
+      "id": "zastava-cz99-40sw",
+      "name": "CZ99 in .40 S&W",
+      "summary": "The .40 S&W chambering of the CZ99, made mainly for foreign importers, with a ten-round magazine.",
+      "overrides": {
+        "chamberings": [
+          {
+            "cartridgeRef": "40-sw",
+            "capacity": {
+              "value": 10,
+              "unit": "",
+              "status": "estimated",
+              "source": "wp-zastava-cz99",
+              "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1368141177",
+              "sourceNote": "The Wikipedia article gives ten-round magazines for the .40 S&W variant, with no citation for that figure."
+            },
+            "primary": true
+          }
+        ]
+      }
+    }
+  ],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/zastava-cz99/hero.webp",
+      "alt": "A blued semi-automatic pistol with an engraved slide and frame, gold-coloured inlays, a gold trigger and carved wooden grip panels, lying on a light wooden table.",
+      "caption": "A presentation CZ99 with an engraved and gold-inlaid finish and carved wooden grips. It is not a standard service pistol.",
+      "width": 1600,
+      "height": 1200,
+      "credit": {
+        "author": "Laslovarga",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zastava_CZ99.JPG",
+        "title": "File:Zastava CZ99.JPG",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-16",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-zastava-cz99",
+      "type": "wikipedia",
+      "title": "Zastava CZ99",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1368141177",
+      "lang": "en",
+      "revision": "1368141177",
+      "accessed": "2026-12-16",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

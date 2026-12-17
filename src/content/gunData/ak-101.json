@@ -1,0 +1,146 @@
+{
+  "id": "ak-101",
+  "name": "AK-101",
+  "kind": "model",
+  "wikidataId": "Q294028",
+  "makerRef": "izhmash",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [],
+  "lineage": {},
+  "type": "rifle",
+  "action": "self-loading",
+  "operatingSystem": "gas-long-stroke",
+  "designedIn": "russia",
+  "producedIn": [
+    "russia"
+  ],
+  "introduced": 1995,
+  "productionYears": {
+    "start": 1995,
+    "end": null
+  },
+  "fireModes": [
+    "semi",
+    "automatic"
+  ],
+  "feedSystem": [
+    "detachable-box"
+  ],
+  "roles": [
+    "assault-rifle",
+    "personal-defence"
+  ],
+  "massEmpty": {
+    "value": null,
+    "unit": "kg",
+    "status": "conflicting-sources",
+    "source": "wp-ak-101",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1387414420",
+    "sourceNote": "The Wikipedia infobox gives 3.6 kg without magazine, and the Modern Firearms reference gives 3.4 kg empty. The two do not agree, so none is recorded."
+  },
+  "length": {
+    "value": 943,
+    "unit": "mm",
+    "status": "verified",
+    "source": "mf-ak-101",
+    "sourceUrl": "https://modernfirearms.net/en/assault-rifles/russia-assault-rifles/ak-101-eng/",
+    "sourceNote": "overall length with the stock extended, as the Modern Firearms reference gives it"
+  },
+  "lengthFolded": {
+    "value": 700,
+    "unit": "mm",
+    "status": "verified",
+    "source": "mf-ak-101",
+    "sourceUrl": "https://modernfirearms.net/en/assault-rifles/russia-assault-rifles/ak-101-eng/",
+    "sourceNote": "overall length with the stock folded, as the Modern Firearms reference gives it"
+  },
+  "barrelLength": {
+    "value": 415,
+    "unit": "mm",
+    "status": "verified",
+    "source": "mf-ak-101",
+    "sourceUrl": "https://modernfirearms.net/en/assault-rifles/russia-assault-rifles/ak-101-eng/",
+    "sourceNote": "barrel length as the Modern Firearms reference gives it"
+  },
+  "cyclicRate": {
+    "value": 600,
+    "unit": "rpm",
+    "status": "verified",
+    "source": "mf-ak-101",
+    "sourceUrl": "https://modernfirearms.net/en/assault-rifles/russia-assault-rifles/ak-101-eng/",
+    "sourceNote": "the rate of fire given as 600 rounds per minute by the Modern Firearms reference"
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "5-56x45mm-nato",
+      "capacity": {
+        "value": 30,
+        "unit": "",
+        "status": "verified",
+        "source": "mf-ak-101",
+        "sourceUrl": "https://modernfirearms.net/en/assault-rifles/russia-assault-rifles/ak-101-eng/",
+        "sourceNote": "a 30-round magazine, as the Modern Firearms reference gives it; the Wikipedia infobox also lists a 45-round magazine from the RPK-201, which is a different weapon"
+      },
+      "primary": true
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/ak-101/hero.webp",
+      "alt": "A black AK-pattern rifle with a dark polymer stock and a curved 30-round magazine, displayed in a glass case, with an M16 rifle on a plaque above it and a plaque below the rifle",
+      "caption": "An AK-101 in a glass case at the Hellenic War Museum in Athens. The plaque beneath it gives the calibre as 5.56×45mm NATO and the magazine as 30 rounds.",
+      "width": 1600,
+      "height": 900,
+      "credit": {
+        "author": "Tilemahos Efthimiadis from Athens, Greece",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Russian_assault_rifle_AK-101_(AUTOMAT_KALASHNIKOV)_with_cal._5,56x45_mm_NATO_and_30_round_magazine_(8668028219).jpg",
+        "title": "File:Russian assault rifle AK-101 (AUTOMAT KALASHNIKOV) with cal. 5,56x45 mm NATO and 30 round magazine (8668028219).jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+      }
+    },
+    {
+      "src": "images/guns/ak-101/exhibition.webp",
+      "alt": "A black AK-pattern rifle with a vertical foregrip and an extended stock on a wire display grid, with a white card beside it reading AK-101 and 5.56 caliber",
+      "caption": "An AK-101 with a vertical foregrip fitted, on a wire display at the Engineering Technologies 2012 exhibition in Russia. The card beside it gives the calibre as 5.56.",
+      "width": 1200,
+      "height": 800,
+      "credit": {
+        "author": "Mike1979 Russia",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:AK-101_assault_rifle_at_Engineering_Technologies_2012.jpg",
+        "title": "File:AK-101 assault rifle at Engineering Technologies 2012.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-16",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-ak-101",
+      "type": "wikipedia",
+      "title": "AK-101",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1387414420",
+      "lang": "en",
+      "revision": "1387414420",
+      "accessed": "2026-12-16",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "mf-ak-101",
+      "type": "web",
+      "title": "AK-101",
+      "publisher": "Modern Firearms",
+      "url": "https://modernfirearms.net/en/assault-rifles/russia-assault-rifles/ak-101-eng/",
+      "lang": "en",
+      "accessed": "2026-12-16"
+    }
+  ]
+}

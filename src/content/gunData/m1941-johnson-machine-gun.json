@@ -1,0 +1,130 @@
+{
+  "id": "m1941-johnson-machine-gun",
+  "name": "M1941 Johnson machine gun",
+  "kind": "model",
+  "wikidataId": "Q952256",
+  "makerRef": null,
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [],
+  "lineage": {},
+  "type": "machine-gun",
+  "action": "self-loading",
+  "operatingSystem": "short-recoil",
+  "designedIn": "united-states",
+  "producedIn": [
+    "united-states"
+  ],
+  "introduced": 1940,
+  "productionYears": {
+    "start": 1940,
+    "end": 1945
+  },
+  "fireModes": [
+    "semi",
+    "automatic"
+  ],
+  "feedSystem": [
+    "detachable-box"
+  ],
+  "roles": [],
+  "massEmpty": {
+    "value": 5.9,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-m1941-johnson-machine-gun",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1385406842",
+    "sourceNote": "From the Wikipedia infobox, which gives 13 lb (5.9 kg, rounded) without saying whether the magazine is included."
+  },
+  "length": {
+    "value": 1067,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-m1941-johnson-machine-gun",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1385406842",
+    "sourceNote": "From the Wikipedia infobox, which gives 42 inches (1,067 mm, rounded) without a citation there."
+  },
+  "barrelLength": {
+    "value": 559,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-m1941-johnson-machine-gun",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1385406842",
+    "sourceNote": "From the Wikipedia infobox, which gives a part length of 22 inches (559 mm, rounded) without a citation there."
+  },
+  "cyclicRate": {
+    "value": 525,
+    "unit": "rpm",
+    "status": "estimated",
+    "source": "wp-m1941-johnson-machine-gun",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1385406842",
+    "sourceNote": "The midpoint of a published range of 450 to 600 rounds per minute for the M1941, from the Wikipedia infobox. The range is not a single rate."
+  },
+  "productionTotal": {
+    "value": 9500,
+    "unit": "",
+    "status": "estimated",
+    "source": "wp-m1941-johnson-machine-gun",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1385406842",
+    "sourceNote": "The figure of 9,500 that the Wikipedia infobox gives, without a citation there."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "30-06-springfield",
+      "capacity": {
+        "value": 20,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-m1941-johnson-machine-gun",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1385406842",
+        "sourceNote": "From the Wikipedia article, which says company brochures list a 20-round magazine as standard. The infobox gives the same 20-round single-column box."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/m1941-johnson-machine-gun/hero.webp",
+      "alt": "A dark machine gun with a wooden stock and a folding bipod, lying on red velvet in a glass case beside a khaki uniform and a pack.",
+      "caption": "A Johnson M1941 machine gun with its wooden stock and bipod, displayed with a First Special Service Force uniform and pack.",
+      "width": 1600,
+      "height": 1067,
+      "credit": {
+        "author": "Gary Todd from Xinzheng, China",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Johnson_M1941_Light_Machine_Gun_(10470198633).jpg",
+        "title": "File:Johnson M1941 Light Machine Gun (10470198633).jpg",
+        "licenseType": "cc0"
+      }
+    },
+    {
+      "src": "images/guns/m1941-johnson-machine-gun/in-use.webp",
+      "alt": "A helmeted soldier lies in grass, firing a machine gun on a bipod, in a black and white photograph.",
+      "caption": "A US Marine Corps paramarine corporal firing a M1941 Johnson light machine gun in 1943.",
+      "width": 576,
+      "height": 438,
+      "credit": {
+        "author": "US Marine Corps",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Machine_gun_M1941_Johnson_3.jpg",
+        "title": "File:Machine gun M1941 Johnson 3.jpg",
+        "licenseType": "public-domain"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-17",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-m1941-johnson-machine-gun",
+      "type": "wikipedia",
+      "title": "M1941 Johnson machine gun",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1385406842",
+      "lang": "en",
+      "revision": "1385406842",
+      "accessed": "2026-12-16",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,156 @@
+{
+  "id": "keltec-rfb",
+  "name": "KelTec RFB",
+  "kind": "model",
+  "wikidataId": "Q6385409",
+  "makerRef": "kel-tec",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [],
+  "lineage": {},
+  "type": "rifle",
+  "action": "self-loading",
+  "operatingSystem": "gas-short-stroke",
+  "designedIn": "united-states",
+  "producedIn": ["united-states"],
+  "introduced": 2008,
+  "productionYears": { "start": 2008, "end": 2026 },
+  "fireModes": ["semi"],
+  "feedSystem": ["detachable-box"],
+  "roles": [],
+  "massEmpty": {
+    "value": 3.6741,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-keltec-rfb",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1386621565",
+    "sourceNote": "the carbine with its 18-inch barrel, from the Wikipedia infobox, which gives no citation and does not say whether a magazine is included"
+  },
+  "length": {
+    "value": 660.4,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-keltec-rfb",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1386621565",
+    "sourceNote": "overall length of the carbine, 26 inches, from the Wikipedia infobox, which gives no citation for it"
+  },
+  "barrelLength": {
+    "value": 457.2,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-keltec-rfb",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1386621565",
+    "sourceNote": "the 18-inch carbine barrel, from the Wikipedia infobox, which gives no citation for it"
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "7-62x51mm-nato",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "the source names 10- and 20-round metric FAL magazines, so no single capacity is recorded"
+      },
+      "primary": true
+    }
+  ],
+  "variants": [
+    {
+      "id": "rfb-sporter",
+      "name": "RFB Sporter",
+      "summary": "The 24-inch-barrelled version, also called the Hunter, which is longer and heavier than the carbine.",
+      "overrides": {
+        "massEmpty": {
+          "value": 3.9463,
+          "unit": "kg",
+          "status": "estimated",
+          "source": "wp-keltec-rfb",
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1386621565",
+          "sourceNote": "the 24-inch version, from the Wikipedia infobox, which gives no citation for it"
+        },
+        "length": {
+          "value": 812.8,
+          "unit": "mm",
+          "status": "estimated",
+          "source": "wp-keltec-rfb",
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1386621565",
+          "sourceNote": "overall length of the 24-inch version, 32 inches, from the Wikipedia infobox, which gives no citation for it"
+        },
+        "barrelLength": {
+          "value": 609.6,
+          "unit": "mm",
+          "status": "estimated",
+          "source": "wp-keltec-rfb",
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1386621565",
+          "sourceNote": "the 24-inch barrel, from the Wikipedia infobox, which gives no citation for it"
+        }
+      },
+      "configurations": []
+    },
+    {
+      "id": "rfb-target",
+      "name": "RFB Target",
+      "summary": "The heavy-barrelled target version, with a 32-inch barrel and a five-way adjustable trigger.",
+      "overrides": {
+        "massEmpty": {
+          "value": 5.1256,
+          "unit": "kg",
+          "status": "estimated",
+          "source": "wp-keltec-rfb",
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1386621565",
+          "sourceNote": "the 32-inch target version, from the Wikipedia infobox, which gives no citation for it"
+        },
+        "length": {
+          "value": 1016,
+          "unit": "mm",
+          "status": "estimated",
+          "source": "wp-keltec-rfb",
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1386621565",
+          "sourceNote": "overall length of the target version, 40 inches, from the Wikipedia infobox, which gives no citation for it"
+        },
+        "barrelLength": {
+          "value": 812.8,
+          "unit": "mm",
+          "status": "estimated",
+          "source": "wp-keltec-rfb",
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1386621565",
+          "sourceNote": "the 32-inch heavy-profile barrel, from the Wikipedia infobox, which gives no citation for it"
+        }
+      },
+      "configurations": []
+    }
+  ],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/keltec-rfb/hero.webp",
+      "alt": "A black bullpup rifle with a folding stock, a holographic sight on a rail above the action and a two-point sling, lying on a blue and red patterned blanket",
+      "caption": "A KelTec RFB fitted with a holographic sight and a two-point sling. The Commons description gives the calibre as .308, and the photograph does not show the barrel length.",
+      "width": 1600,
+      "height": 798,
+      "credit": {
+        "author": "Hijakk",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Keltecrfb.jpg",
+        "title": "File:Keltecrfb.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-16",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-keltec-rfb",
+      "type": "wikipedia",
+      "title": "KelTec RFB",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1386621565",
+      "lang": "en",
+      "revision": "1386621565",
+      "accessed": "2026-12-16",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

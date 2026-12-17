@@ -1,0 +1,130 @@
+{
+  "id": "dsr-precision-dsr-1",
+  "name": "DSR-Precision DSR-1",
+  "kind": "model",
+  "wikidataId": "Q1155741",
+  "makerRef": "dsr-precision",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [],
+  "lineage": {},
+  "type": "rifle",
+  "action": "bolt",
+  "operatingSystem": "manual",
+  "designedIn": "germany",
+  "producedIn": ["germany"],
+  "introduced": 2000,
+  "productionYears": { "start": 2000, "end": null },
+  "fireModes": ["single-shot"],
+  "feedSystem": ["detachable-box"],
+  "roles": ["sniper"],
+  "massEmpty": {
+    "value": 5.9,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-dsr-precision-dsr-1",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1358447471",
+    "sourceNote": "unloaded and without scope, from the Wikipedia infobox, which gives no citation for it"
+  },
+  "length": {
+    "value": 990,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-dsr-precision-dsr-1",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1358447471",
+    "sourceNote": "overall length, from the Wikipedia infobox, which gives no citation for it"
+  },
+  "barrelLength": {
+    "value": 650,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-dsr-precision-dsr-1",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1358447471",
+    "sourceNote": "barrel length, from the Wikipedia infobox, which gives no citation for it"
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "308-winchester",
+      "capacity": {
+        "value": 5,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-dsr-precision-dsr-1",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1358447471",
+        "sourceNote": "the five-round magazine given for the rifle in the Wikipedia infobox, which does not state it per chambering"
+      },
+      "primary": true
+    },
+    {
+      "cartridgeRef": "300-winchester-magnum",
+      "capacity": {
+        "value": 5,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-dsr-precision-dsr-1",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1358447471",
+        "sourceNote": "the five-round magazine given for the rifle in the Wikipedia infobox, which does not state it per chambering"
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "338-lapua-magnum",
+      "capacity": {
+        "value": 5,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-dsr-precision-dsr-1",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1358447471",
+        "sourceNote": "the five-round magazine given for the rifle in the Wikipedia infobox, which does not state it per chambering"
+      },
+      "primary": false
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/dsr-precision-dsr-1/hero.webp",
+      "alt": "A black bullpup bolt-action sniper rifle with a scope on a raised mount, a folding bipod, two box magazines behind and below the action and a muzzle brake, shown in side profile on a white ground",
+      "caption": "An AMP DSR-1 in .308 Winchester, shown in side profile with its scope, bipod and two magazine housings.",
+      "width": 1200,
+      "height": 470,
+      "credit": {
+        "author": "Koalorka at English Wikipedia",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:AMP_DSR-1_Koalorka.jpg",
+        "title": "File:AMP DSR-1 Koalorka.jpg",
+        "licenseType": "public-domain"
+      }
+    },
+    {
+      "src": "images/guns/dsr-precision-dsr-1/exhibition.webp",
+      "alt": "Three rifles laid on a navy display cloth at an exhibition: a plain polymer-stocked rifle at the top, a black bullpup rifle with a rail handguard and muzzle brake in the middle, and a long-barrelled bolt-action rifle at the bottom",
+      "caption": "A DSR-1 in .338 Lapua Magnum, the middle rifle, on a display at the ARMS and Hunting 2010 exhibition, as the file title gives it.",
+      "width": 1200,
+      "height": 755,
+      "credit": {
+        "author": "Vitaly V. Kuzmin",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:ARMS_&_Hunting_2010_exhibition_(331-18).jpg",
+        "title": "File:ARMS & Hunting 2010 exhibition (331-18).jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-16",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-dsr-precision-dsr-1",
+      "type": "wikipedia",
+      "title": "DSR-Precision DSR-1",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1358447471",
+      "lang": "en",
+      "revision": "1358447471",
+      "accessed": "2026-12-16",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

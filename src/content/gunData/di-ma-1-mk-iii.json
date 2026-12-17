@@ -1,0 +1,71 @@
+{
+  "id": "di-ma-1-mk-iii",
+  "name": "DI MA-1 Mk. III",
+  "kind": "model",
+  "wikidataId": "Q127220488",
+  "makerRef": "myanmar-directorate-of-defence-industries",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    { "name": "MA-1 Mk. III", "kind": "military", "note": "The rifle under its designation without the maker prefix, as the article names it; MA stands for Myanmar Army" }
+  ],
+  "lineage": {},
+  "type": "rifle",
+  "action": "self-loading",
+  "operatingSystem": "gas-short-stroke",
+  "designedIn": "myanmar",
+  "producedIn": ["myanmar"],
+  "fireModes": [],
+  "feedSystem": ["detachable-box"],
+  "roles": ["assault-rifle"],
+  "introduced": 2012,
+  "productionYears": { "start": 2012, "end": null },
+  "massEmpty": {
+    "value": 3.4,
+    "unit": "kg",
+    "status": "estimated",
+    "sourceNote": "Wikipedia's infobox gives 3.4 kg with no condition stated, so it is not known whether a magazine is fitted; recorded as estimated"
+  },
+  "length": {
+    "value": 740,
+    "unit": "mm",
+    "status": "estimated",
+    "sourceNote": "Wikipedia infobox figure, uncited on Wikipedia itself; the configuration (stock extended or folded) is not stated"
+  },
+  "cyclicRate": {
+    "value": 650,
+    "unit": "rpm",
+    "status": "estimated",
+    "sourceNote": "Wikipedia infobox figure of 650 rounds per minute, uncited on Wikipedia itself; the article does not say whether it is a cyclic or a practical rate"
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "5-56x45mm-nato",
+      "capacity": {
+        "value": 30,
+        "unit": "",
+        "status": "estimated",
+        "sourceNote": "Wikipedia infobox, which gives the feed as a 30-round magazine"
+      },
+      "primary": true
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [],
+  "lastVerified": "2026-12-16",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-di-ma-1-mk-iii",
+      "type": "wikipedia",
+      "title": "DI MA-1 Mk. III",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1364695739",
+      "lang": "en",
+      "revision": "1364695739",
+      "accessed": "2026-12-16",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

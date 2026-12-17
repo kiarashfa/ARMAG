@@ -1,0 +1,137 @@
+{
+  "id": "ppd-40",
+  "name": "PPD-40",
+  "kind": "model",
+  "wikidataId": "Q863494",
+  "makerRef": null,
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [],
+  "lineage": {},
+  "type": "submachine-gun",
+  "action": "self-loading",
+  "operatingSystem": "blowback-simple",
+  "designedIn": "soviet-union",
+  "producedIn": [
+    "soviet-union"
+  ],
+  "introduced": 1940,
+  "productionYears": {
+    "start": 1940,
+    "end": 1944
+  },
+  "fireModes": [
+    "semi",
+    "automatic"
+  ],
+  "feedSystem": [
+    "detachable-box",
+    "drum"
+  ],
+  "roles": [
+    "personal-defence"
+  ],
+  "massEmpty": {
+    "value": 3.2,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-ppd-40",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1359212136",
+    "sourceNote": "From the Wikipedia infobox, which gives 3.2 kg empty without saying whether the magazine is included."
+  },
+  "length": {
+    "value": 788,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-ppd-40",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1359212136",
+    "sourceNote": "From the Wikipedia infobox, which gives an overall length of 788 mm without a citation there."
+  },
+  "barrelLength": {
+    "value": 273,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-ppd-40",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1359212136",
+    "sourceNote": "From the Wikipedia infobox, which gives a part length of 273 mm, without a citation there."
+  },
+  "cyclicRate": {
+    "value": 900,
+    "unit": "rpm",
+    "status": "estimated",
+    "source": "wp-ppd-40",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1359212136",
+    "sourceNote": "The midpoint of a published range of 800 to 1,000 rounds per minute, from the Wikipedia infobox. The range is not a single rate."
+  },
+  "productionTotal": {
+    "value": 90000,
+    "unit": "",
+    "status": "estimated",
+    "source": "wp-ppd-40",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1359212136",
+    "sourceNote": "The approximate figure of 90,000 that the Wikipedia infobox gives for the PPD family, without a citation there."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "7-62x25mm-tokarev",
+      "capacity": {
+        "value": 25,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-ppd-40",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1359212136",
+        "sourceNote": "From the Wikipedia infobox, which gives a 25-round detachable box magazine. A 71-round drum magazine is also listed, and its figure is not recorded here."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/ppd-40/hero.webp",
+      "alt": "A wooden-stocked submachine gun with a finned barrel jacket and a large round drum magazine hanging below the receiver, on a stand in a glass case.",
+      "caption": "A PPD-40 with its drum magazine, on display at the Tula State Arms Museum.",
+      "width": 1600,
+      "height": 1067,
+      "credit": {
+        "author": "Vitaly V. Kuzmin",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:PPD-40_Degtyaryov_submachine_gun_in_Tula_State_Arms_Museum_-_2016_01.jpg",
+        "title": "File:PPD-40 Degtyaryov submachine gun in Tula State Arms Museum - 2016 01.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "src": "images/guns/ppd-40/variants.webp",
+      "alt": "Three wooden-stocked submachine guns drawn one above another on a white ground, labelled PPD-34, PPD-34/38 and PPD-40 from top to bottom.",
+      "caption": "Three PPD variants side by side, labelled PPD-34, PPD-34/38 and PPD-40, with the PPD-40 at the bottom.",
+      "width": 684,
+      "height": 648,
+      "credit": {
+        "author": "tớ",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ppd_34_38_40.JPG",
+        "title": "File:Ppd 34 38 40.JPG",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-17",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-ppd-40",
+      "type": "wikipedia",
+      "title": "PPD-40",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1359212136",
+      "lang": "en",
+      "revision": "1359212136",
+      "accessed": "2026-12-16",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

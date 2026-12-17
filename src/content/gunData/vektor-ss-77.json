@@ -1,0 +1,125 @@
+{
+  "id": "vektor-ss-77",
+  "name": "Vektor SS-77",
+  "kind": "model",
+  "wikidataId": "Q1561005",
+  "makerRef": "denel-land-systems",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [],
+  "lineage": {},
+  "type": "machine-gun",
+  "action": "self-loading",
+  "operatingSystem": "gas-operated",
+  "designedIn": "south-africa",
+  "producedIn": [
+    "south-africa"
+  ],
+  "introduced": 1986,
+  "productionYears": {
+    "start": 1986,
+    "end": null
+  },
+  "fireModes": [
+    "automatic"
+  ],
+  "feedSystem": [
+    "belt"
+  ],
+  "roles": [
+    "general-purpose"
+  ],
+  "massEmpty": {
+    "value": 9.6,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-vektor-ss-77",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1387685026",
+    "sourceNote": "From the Wikipedia infobox, which gives 9.6 kg for the SS-77 without saying whether a belt is included."
+  },
+  "length": {
+    "value": 1155,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-vektor-ss-77",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1387685026",
+    "sourceNote": "From the Wikipedia infobox, which gives 1,155 mm for the SS-77."
+  },
+  "barrelLength": {
+    "value": 550,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-vektor-ss-77",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1387685026",
+    "sourceNote": "From the Wikipedia infobox, which gives a part length of 550 mm for the SS-77."
+  },
+  "cyclicRate": {
+    "value": 750,
+    "unit": "rpm",
+    "status": "estimated",
+    "source": "wp-vektor-ss-77",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1387685026",
+    "sourceNote": "The midpoint of a published range of 600 to 900 rounds per minute, from the Wikipedia infobox. The range is not a single rate."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "7-62x51mm-nato",
+      "capacity": {
+        "value": 200,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-vektor-ss-77",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1387685026",
+        "sourceNote": "From the Wikipedia article, which names a 200-round waterproof rigid box for the belt. A 100-round nylon pouch is also named, and its figure is not recorded here."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/vektor-ss-77/hero.webp",
+      "alt": "A black belt-fed machine gun with a bipod and a plastic butt, its belt looped across a white display shelf inside a glass case at an exhibition.",
+      "caption": "A belt-fed machine gun on a bipod in a Saudi Arabian security exhibition case. The photograph does not show whether it is an SS-77 or a Mini-SS.",
+      "width": 1600,
+      "height": 1200,
+      "credit": {
+        "author": "Qrmoo3",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:24-_Saudi_Border_Guards_Machine_Gun_(My_Trip_To_Al-Jenadriyah_32).jpg",
+        "title": "File:24- Saudi Border Guards Machine Gun (My Trip To Al-Jenadriyah 32).jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "src": "images/guns/vektor-ss-77/in-service.webp",
+      "alt": "Two soldiers in camouflage walk away across grassland, the nearer one carrying a belt-fed machine gun across his body with a pouch on his back.",
+      "caption": "South African National Defence Force soldiers on the move with a belt-fed machine gun. The photograph does not show the model.",
+      "width": 1200,
+      "height": 800,
+      "credit": {
+        "author": "Cpl. Jad Sleiman, U.S. Marine Corps",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:South_African_National_Defence_Force_soldiers_on_their_way.jpg",
+        "title": "File:South African National Defence Force soldiers on their way.jpg",
+        "licenseType": "public-domain"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-17",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-vektor-ss-77",
+      "type": "wikipedia",
+      "title": "Vektor SS-77",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1387685026",
+      "lang": "en",
+      "revision": "1387685026",
+      "accessed": "2026-12-16",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

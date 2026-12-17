@@ -1,0 +1,125 @@
+{
+  "id": "heckler-koch-hk433",
+  "name": "Heckler & Koch HK433",
+  "kind": "model",
+  "wikidataId": "Q28649246",
+  "makerRef": "heckler-koch",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [],
+  "lineage": {},
+  "type": "rifle",
+  "action": "self-loading",
+  "operatingSystem": "gas-short-stroke",
+  "designedIn": "germany",
+  "producedIn": ["germany"],
+  "fireModes": ["semi", "automatic"],
+  "feedSystem": ["detachable-box"],
+  "roles": ["assault-rifle"],
+  "introduced": 2017,
+  "productionYears": { "start": 2024, "end": null },
+  "massEmpty": {
+    "value": 3.4,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-heckler-koch-hk433",
+    "sourceNote": "Wikipedia's configuration table gives 3,400 g for the 14.5-inch barrel; the maker's page gives no weight, so this is estimated and not verified"
+  },
+  "length": {
+    "value": 931,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-heckler-koch-hk433",
+    "sourceNote": "Wikipedia's configuration table gives 931 mm for the 14.5-inch barrel with the stock extended; the maker's page gives no dimensions"
+  },
+  "lengthFolded": {
+    "value": 634,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-heckler-koch-hk433",
+    "sourceNote": "Wikipedia's configuration table gives 634 mm for the 14.5-inch barrel with the stock folded"
+  },
+  "barrelLength": {
+    "value": 368,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-heckler-koch-hk433",
+    "sourceNote": "Wikipedia's configuration table gives 368 mm for the 14.5-inch barrel; the maker's page gives no barrel lengths"
+  },
+  "cyclicRate": {
+    "value": 850,
+    "unit": "rpm",
+    "status": "estimated",
+    "source": "wp-heckler-koch-hk433",
+    "sourceNote": "Wikipedia infobox figure of 850 rounds per minute, uncited there; the maker's page gives no rate of fire"
+  },
+  "triggerPull": {
+    "value": 30,
+    "unit": "N",
+    "status": "estimated",
+    "source": "hk-product-page",
+    "sourceNote": "The midpoint of the 25 to 35 N trigger pull printed on the maker's HK433 page, recorded as one figure because the schema cannot hold a range"
+  },
+  "riflingTwist": {
+    "value": 178,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-heckler-koch-hk433",
+    "sourceNote": "A 1-in-7-inch right-hand twist, from a 2017 Jane's report that Wikipedia cites; the maker's page gives the six grooves but not the twist length"
+  },
+  "twistDirection": "right",
+  "riflingGrooves": 6,
+  "chamberings": [
+    {
+      "cartridgeRef": "5-56x45mm-nato",
+      "capacity": {
+        "value": 30,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-heckler-koch-hk433",
+        "sourceNote": "Wikipedia's infobox gives a 30-round detachable STANAG magazine; the maker's page lists 10, 20 or 30 rounds"
+      },
+      "primary": true
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/heckler-koch-hk433/hero.webp",
+      "alt": "A soldier in multicam uniform and ear defenders lies behind a low concrete wall on a sunlit range, firing a tan modular rifle with a red-dot sight and a folding stock at a target out of frame",
+      "caption": "A Green Beret of the 7th Special Forces Group fires a tan HK433 with a red-dot sight on a range in Alicante, Spain, in 2023.",
+      "width": 1600,
+      "height": 1067,
+      "credit": {
+        "author": "Sgt. Mykaela Martin",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:U.S._Army_Special_Forces_Soldiers_work_with_Spanish_Special_Forces_and_local_Law_Enforcement(7796152).png",
+        "title": "File:U.S. Army Special Forces Soldiers work with Spanish Special Forces and local Law Enforcement(7796152).png",
+        "licenseType": "public-domain"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-16",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-heckler-koch-hk433",
+      "type": "wikipedia",
+      "title": "Heckler & Koch HK433",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1391651135",
+      "lang": "en",
+      "revision": "1391651135",
+      "accessed": "2026-12-16",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "hk-product-page",
+      "type": "web",
+      "title": "HK433 product overview",
+      "publisher": "Heckler & Koch",
+      "url": "https://www.heckler-koch.com/en/Products/Military%20and%20Law%20Enforcement/Assault%20rifles/HK433",
+      "accessed": "2026-12-16"
+    }
+  ]
+}

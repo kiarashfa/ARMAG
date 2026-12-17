@@ -1,0 +1,125 @@
+{
+  "id": "daewoo-precision-industries-usas-12",
+  "name": "Daewoo Precision Industries USAS-12",
+  "kind": "model",
+  "wikidataId": "Q1157121",
+  "makerRef": "snt-motiv",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [],
+  "lineage": {},
+  "type": "shotgun",
+  "action": "self-loading",
+  "operatingSystem": "gas-operated",
+  "designedIn": "south-korea",
+  "producedIn": [
+    "south-korea"
+  ],
+  "introduced": 1989,
+  "fireModes": [
+    "semi",
+    "automatic"
+  ],
+  "feedSystem": [
+    "detachable-box",
+    "drum"
+  ],
+  "roles": [],
+  "massEmpty": {
+    "value": 5.45,
+    "unit": "kg",
+    "status": "verified",
+    "source": "wsn-usas-12",
+    "sourceUrl": "https://weaponsystems.net/system/719-AA03%20-%20USAS-12",
+    "sourceNote": "Published as 5.45 kg empty, the same figure as the Wikipedia article. The Modern Firearms encyclopedia gives 5.5 kg empty."
+  },
+  "length": {
+    "value": 960,
+    "unit": "mm",
+    "status": "verified",
+    "source": "mf-usas-12",
+    "sourceUrl": "https://modernfirearms.net/en/shotguns/south-korea-shotguns/usas-12-eng/",
+    "sourceNote": "The overall length in the Modern Firearms specification block. The Weapon Systems page gives the same figure."
+  },
+  "barrelLength": {
+    "value": 460,
+    "unit": "mm",
+    "status": "verified",
+    "source": "mf-usas-12",
+    "sourceUrl": "https://modernfirearms.net/en/shotguns/south-korea-shotguns/usas-12-eng/",
+    "sourceNote": "The barrel length in the same specification block."
+  },
+  "cyclicRate": {
+    "value": null,
+    "unit": "rpm",
+    "status": "conflicting-sources",
+    "source": "wp-daewoo-precision-industries-usas-12",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1359626677",
+    "sourceNote": "Wikipedia's infobox gives 400 to 450 rounds per minute and Weapon Systems gives 360, so no single rate is recorded. The Modern Firearms encyclopedia gives no figure, only that the rate is low."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "12-gauge",
+      "capacity": {
+        "value": 10,
+        "unit": "",
+        "status": "verified",
+        "source": "mf-usas-12",
+        "sourceUrl": "https://modernfirearms.net/en/shotguns/south-korea-shotguns/usas-12-eng/",
+        "sourceNote": "The 10-round detachable box magazine. A 20-round drum magazine is also offered, and is not counted here."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/daewoo-precision-industries-usas-12/hero.webp",
+      "alt": "A USAS-12 in side profile on a white ground: a silver-grey receiver with a carrying handle on top, a black polymer stock and forend, a pistol grip, and a long detachable box magazine hanging below the receiver.",
+      "caption": "The USAS-12 in side profile, with its detachable box magazine below the receiver and the carrying handle on top.",
+      "width": 1200,
+      "height": 462,
+      "credit": {
+        "author": "The original uploader was Olegvolk at English Wikipedia .",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:USAS12shotgun4104.jpg",
+        "title": "File:USAS12shotgun4104.jpg",
+        "licenseType": "cc-by",
+        "licenseVersion": "2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.5"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-16",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-daewoo-precision-industries-usas-12",
+      "type": "wikipedia",
+      "title": "Daewoo Precision Industries USAS-12",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1359626677",
+      "lang": "en",
+      "revision": "1359626677",
+      "accessed": "2026-12-16",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "mf-usas-12",
+      "type": "web",
+      "title": "Modern Firearms: USAS-12",
+      "author": "Maxim Popenker",
+      "publisher": "Modern Firearms",
+      "url": "https://modernfirearms.net/en/shotguns/south-korea-shotguns/usas-12-eng/",
+      "accessed": "2026-12-16"
+    },
+    {
+      "key": "wsn-usas-12",
+      "type": "web",
+      "title": "Weapon Systems: AA03 USAS-12",
+      "publisher": "Weapon Systems",
+      "url": "https://weaponsystems.net/system/719-AA03%20-%20USAS-12",
+      "accessed": "2026-12-16"
+    }
+  ]
+}

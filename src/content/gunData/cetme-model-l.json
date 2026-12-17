@@ -1,0 +1,169 @@
+{
+  "id": "cetme-model-l",
+  "name": "CETME Model L",
+  "kind": "model",
+  "wikidataId": "Q2739107",
+  "makerRef": "cetme",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [],
+  "lineage": {},
+  "type": "rifle",
+  "action": "self-loading",
+  "operatingSystem": "blowback-delayed-roller",
+  "designedIn": "spain",
+  "producedIn": ["spain"],
+  "fireModes": ["semi", "automatic"],
+  "feedSystem": ["detachable-box"],
+  "roles": ["assault-rifle", "service-rifle"],
+  "introduced": 1987,
+  "productionYears": { "start": 1986, "end": 1991 },
+  "massEmpty": {
+    "value": 3.4,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-cetme-model-l",
+    "sourceNote": "Wikipedia infobox weight of 3.4 kg for the Model L, uncited there and not tied to a magazine condition"
+  },
+  "length": {
+    "value": 925,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-cetme-model-l",
+    "sourceNote": "Wikipedia infobox overall length for the Model L, uncited there"
+  },
+  "barrelLength": {
+    "value": 400,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-cetme-model-l",
+    "sourceNote": "Wikipedia infobox barrel length for the Model L, uncited there"
+  },
+  "sightRadius": {
+    "value": 440,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-cetme-model-l",
+    "sourceNote": "Wikipedia infobox sight radius, uncited there"
+  },
+  "riflingTwist": {
+    "value": 178,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-cetme-model-l",
+    "sourceNote": "A twist of one turn in 178 mm, stated in the article's text; the article cites no measurement for it"
+  },
+  "twistDirection": "right",
+  "riflingGrooves": 6,
+  "cyclicRate": {
+    "value": 675,
+    "unit": "rpm",
+    "status": "estimated",
+    "source": "wp-cetme-model-l",
+    "sourceNote": "The midpoint of Wikipedia's 600 to 750 rounds per minute for the Model L, which the schema cannot hold as a range"
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "5-56x45mm-nato",
+      "capacity": {
+        "value": 30,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-cetme-model-l",
+        "sourceNote": "Wikipedia says the rifle takes 30-round STANAG-pattern magazines; 12- and 20-round magazines are also listed, and 30 is recorded as the standard"
+      },
+      "primary": true
+    }
+  ],
+  "variants": [
+    {
+      "id": "model-lc",
+      "name": "Model LC",
+      "summary": "A late-1980s carbine with a short barrel and a collapsible metal shoulder stock, suited to officers, special forces and riot police. It cannot take a bayonet or rifle grenades.",
+      "overrides": {
+        "massEmpty": {
+          "value": 3.55,
+          "unit": "kg",
+          "status": "estimated",
+          "source": "wp-cetme-model-l",
+          "sourceNote": "Wikipedia infobox weight for the Model LC, uncited there"
+        },
+        "length": {
+          "value": 860,
+          "unit": "mm",
+          "status": "estimated",
+          "source": "wp-cetme-model-l",
+          "sourceNote": "Wikipedia infobox overall length with the stock extended, uncited there"
+        },
+        "lengthFolded": {
+          "value": 665,
+          "unit": "mm",
+          "status": "estimated",
+          "source": "wp-cetme-model-l",
+          "sourceNote": "Wikipedia infobox overall length with the stock collapsed, uncited there"
+        },
+        "barrelLength": {
+          "value": 320,
+          "unit": "mm",
+          "status": "estimated",
+          "source": "wp-cetme-model-l",
+          "sourceNote": "Wikipedia infobox barrel length for the Model LC, uncited there"
+        },
+        "cyclicRate": {
+          "value": 725,
+          "unit": "rpm",
+          "status": "estimated",
+          "source": "wp-cetme-model-l",
+          "sourceNote": "The midpoint of Wikipedia's 650 to 800 rounds per minute for the Model LC"
+        }
+      },
+      "configurations": []
+    }
+  ],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/cetme-model-l/hero.webp",
+      "alt": "A dark green assault rifle with a bayonet fitted and a three-pronged muzzle device, in a museum display case beside a Spanish flag, photographed at an angle through the glass",
+      "caption": "A CETME L with its bayonet fitted, in a Spanish museum display case, photographed through the glass.",
+      "width": 1600,
+      "height": 1200,
+      "credit": {
+        "author": "Gelpgim22 (Sergio Moises Panei Pitrau)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Armamento_-_Museo_de_Armas_de_la_Nación_22.JPG",
+        "title": "File:Armamento - Museo de Armas de la Nación 22.JPG",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "src": "images/guns/cetme-model-l/legionnaire.webp",
+      "alt": "A man in a light green Legion uniform and a green cap with a red tassel walks in a street with a dark assault rifle slung across his chest, its stock and plastic handguard visible",
+      "caption": "A Spanish Legion soldier on parade with a CETME L slung across his chest.",
+      "width": 1200,
+      "height": 900,
+      "credit": {
+        "author": "Not recorded on Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Legionario.JPG",
+        "title": "File:Legionario.JPG",
+        "licenseType": "public-domain"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-16",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-cetme-model-l",
+      "type": "wikipedia",
+      "title": "CETME Model L",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1390711319",
+      "lang": "en",
+      "revision": "1390711319",
+      "accessed": "2026-12-16",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

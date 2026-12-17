@@ -1,0 +1,35 @@
+{
+  "id": "lewis-machine-and-tool",
+  "name": "Lewis Machine & Tool Company",
+  "wikidataId": "Q6536834",
+  "country": "united-states",
+  "founded": 1980,
+  "dissolved": null,
+  "logo": {
+    "src": "images/makers/lewis-machine-and-tool/logo.webp",
+    "alt": "The LMT Defense wordmark: the letters LMT in large red capitals, with a red arc passing above them and the word DEFENSE in smaller red capitals beneath",
+    "caption": "The LMT Defense wordmark of Lewis Machine & Tool.",
+    "width": 500,
+    "height": 233,
+    "credit": {
+      "sourceUrl": "https://en.wikipedia.org/wiki/Lewis_Machine_%26_Tool_Company",
+      "licenseType": "trademark-nominative-use",
+      "licenseNote": "The mark itself is its owner's trademark, reproduced here to identify the manufacturer whose entry it appears on, which is nominative use."
+    }
+  },
+  "lastVerified": "2026-12-16",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-lewis-machine-and-tool",
+      "type": "wikipedia",
+      "title": "Lewis Machine & Tool Company",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1390851220",
+      "lang": "en",
+      "revision": "1390851220",
+      "accessed": "2026-12-16",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

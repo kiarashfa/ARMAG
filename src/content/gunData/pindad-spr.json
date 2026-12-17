@@ -1,0 +1,157 @@
+{
+  "id": "pindad-spr",
+  "name": "Pindad SPR",
+  "kind": "model",
+  "nativeName": "Senapan Penembak Runduk",
+  "wikidataId": "Q7194994",
+  "makerRef": "pindad",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    { "name": "Senapan Penembak Runduk", "kind": "native", "note": "Indonesian for \"sniper rifle\", the words the SPR abbreviates" }
+  ],
+  "lineage": {},
+  "type": "rifle",
+  "action": "bolt",
+  "operatingSystem": "manual",
+  "designedIn": "indonesia",
+  "producedIn": ["indonesia"],
+  "fireModes": ["single-shot"],
+  "feedSystem": ["detachable-box"],
+  "roles": ["sniper"],
+  "introduced": 2003,
+  "productionYears": { "start": 2010, "end": null },
+  "massEmpty": {
+    "value": 7.9,
+    "unit": "kg",
+    "status": "verified",
+    "source": "pindad-spr3-page",
+    "sourceUrl": "https://www.pindad.com/spr-3-cal-762-mm",
+    "sourceNote": "Pindad's own SPR-3 page gives 'Empty Weight' 7.9 kg; the page does not say whether a magazine is fitted"
+  },
+  "length": {
+    "value": 1230,
+    "unit": "mm",
+    "status": "verified",
+    "source": "pindad-spr3-page",
+    "sourceUrl": "https://www.pindad.com/spr-3-cal-762-mm",
+    "sourceNote": "Overall length as printed on Pindad's own SPR-3 page"
+  },
+  "barrelLength": {
+    "value": 660,
+    "unit": "mm",
+    "status": "verified",
+    "source": "pindad-spr3-page",
+    "sourceUrl": "https://www.pindad.com/spr-3-cal-762-mm",
+    "sourceNote": "Barrel length as printed on Pindad's own SPR-3 page"
+  },
+  "riflingTwist": {
+    "value": 304.8,
+    "unit": "mm",
+    "status": "verified",
+    "source": "pindad-spr3-page",
+    "sourceUrl": "https://www.pindad.com/spr-3-cal-762-mm",
+    "sourceNote": "Pindad's own SPR-3 page gives four grooves, right-hand, with a twist of one turn in 304.8 mm"
+  },
+  "twistDirection": "right",
+  "riflingGrooves": 4,
+  "effectiveRange": {
+    "value": 900,
+    "unit": "m",
+    "status": "verified",
+    "source": "pindad-spr3-page",
+    "sourceUrl": "https://www.pindad.com/spr-3-cal-762-mm",
+    "sourceNote": "Effective range as printed on Pindad's own SPR-3 page, with no conditions stated"
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "7-62x51mm-nato",
+      "capacity": {
+        "value": 10,
+        "unit": "",
+        "status": "verified",
+        "source": "pindad-spr3-page",
+        "sourceUrl": "https://www.pindad.com/spr-3-cal-762-mm",
+        "sourceNote": "Magazine capacity of 10 rounds as printed on Pindad's own SPR-3 page"
+      },
+      "primary": true
+    }
+  ],
+  "variants": [
+    {
+      "id": "spr-1",
+      "name": "SPR-1",
+      "productionYears": { "start": 2003, "end": null },
+      "summary": "The original pattern, single-shot with no magazine: one round is loaded at a time. Pressed into service in 2003, it was replaced in Indonesian service by the magazine-fed SPR-3.",
+      "overrides": {
+        "feedSystem": [],
+        "fireModes": ["single-shot"],
+        "chamberings": [
+          {
+            "cartridgeRef": "7-62x51mm-nato",
+            "capacity": {
+              "value": 1,
+              "unit": "",
+              "status": "estimated",
+              "sourceNote": "Wikipedia describes the SPR-1 as a single-shot rifle, with no magazine, so one round is recorded as its capacity"
+            },
+            "primary": true
+          }
+        ]
+      },
+      "configurations": []
+    }
+  ],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/pindad-spr/hero.webp",
+      "alt": "A black bolt-action sniper rifle seen from the right side on a plain white ground: a long barrel with a muzzle brake, an optical scope on a mount above the receiver, a folding bipod under the handguard, a box magazine ahead of the trigger guard and an adjustable skeleton stock with a monopod at the butt",
+      "caption": "A Pindad SPR-3 in 7.62×51mm NATO, the magazine-fed configuration this page describes, photographed by its manufacturer.",
+      "width": 1053,
+      "height": 481,
+      "credit": {
+        "author": "Publisher: www.kkip.go.id (Komite Kebijakan Industri Pertahanan, Defense Industry Policy Committee), with PT. Pindad",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pindad_SPR-3.jpg",
+        "title": "File:Pindad SPR-3.jpg",
+        "licenseType": "public-domain"
+      }
+    },
+    {
+      "src": "images/guns/pindad-spr/marines-live-fire.webp",
+      "alt": "Indonesian Marines lying prone and kneeling on a grassy slope, with bolt-action rifles fitted with optical scopes and bipods in the foreground; men in camouflage and bush hats stand and watch behind them under a blue sky",
+      "caption": "Indonesian Marines on a live-fire sniper exercise with US Marines at Karang Tekok, East Java, on 11 March 2008. The model of the rifles is not visible in the frame.",
+      "width": 1008,
+      "height": 675,
+      "credit": {
+        "author": "Lance Cpl. Tyler J. Hlavac",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:IPAM.jpg",
+        "title": "File:IPAM.jpg",
+        "licenseType": "public-domain"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-16",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-pindad-spr",
+      "type": "wikipedia",
+      "title": "Pindad SPR",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1376138052",
+      "lang": "en",
+      "revision": "1376138052",
+      "accessed": "2026-12-16",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "pindad-spr3-page",
+      "type": "web",
+      "title": "SPR-3 (Cal. 7.62 mm)",
+      "publisher": "PT Pindad (Persero)",
+      "url": "https://www.pindad.com/spr-3-cal-762-mm",
+      "accessed": "2026-12-16"
+    }
+  ]
+}

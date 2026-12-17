@@ -1,0 +1,126 @@
+{
+  "id": "walther-p88",
+  "name": "Walther P88",
+  "kind": "model",
+  "wikidataId": "Q918527",
+  "makerRef": "carl-walther",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [],
+  "lineage": {},
+  "type": "pistol",
+  "action": "self-loading",
+  "operatingSystem": "short-recoil",
+  "designedIn": "germany",
+  "producedIn": [
+    "germany"
+  ],
+  "introduced": 1988,
+  "productionYears": {
+    "start": 1986,
+    "end": 1996
+  },
+  "fireModes": [
+    "semi"
+  ],
+  "feedSystem": [
+    "detachable-box"
+  ],
+  "roles": [
+    "duty-sidearm"
+  ],
+  "massEmpty": {
+    "value": 0.895,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-walther-p88",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1310854083",
+    "sourceNote": "The Wikipedia infobox gives 895 g, with no statement of whether the magazine is included."
+  },
+  "length": {
+    "value": 187,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-walther-p88",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1310854083",
+    "sourceNote": "The Wikipedia infobox gives 187 mm for the P88, with no citation for that figure."
+  },
+  "barrelLength": {
+    "value": 102,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-walther-p88",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1310854083",
+    "sourceNote": "The Wikipedia infobox gives 102 mm for the P88, with no citation for that figure."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "9x19mm-parabellum",
+      "capacity": {
+        "value": 15,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-walther-p88",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1310854083",
+        "sourceNote": "The Wikipedia infobox gives a 15-round detachable box magazine, with no citation for that figure."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [
+    {
+      "id": "walther-p88-compact",
+      "name": "P88 Compact",
+      "summary": "A shorter version of the P88, made from 1992 to 2000, with a 97 mm barrel and an overall length of 181 mm.",
+      "overrides": {
+        "length": {
+          "value": 181,
+          "unit": "mm",
+          "status": "estimated",
+          "source": "wp-walther-p88",
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1310854083",
+          "sourceNote": "The Wikipedia infobox gives 181 mm for the P88 Compact, with no citation for that figure."
+        },
+        "barrelLength": {
+          "value": 97,
+          "unit": "mm",
+          "status": "estimated",
+          "source": "wp-walther-p88",
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1310854083",
+          "sourceNote": "The Wikipedia infobox gives 97 mm for the P88 Compact, with no citation for that figure."
+        }
+      }
+    }
+  ],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/walther-p88/hero.webp",
+      "alt": "A black semi-automatic pistol with a serrated slide marked Walther P88 and Made in Germany, a textured grip panel with wooden side plates, shown from the left side on a pale cloth.",
+      "caption": "A Walther P88 in 9 mm Parabellum, shown from the left side.",
+      "width": 1600,
+      "height": 1300,
+      "credit": {
+        "author": "Cebalrai",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Walther_P88.jpg",
+        "title": "File:Walther P88.jpg",
+        "licenseType": "public-domain"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-16",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-walther-p88",
+      "type": "wikipedia",
+      "title": "Walther P88",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1310854083",
+      "lang": "en",
+      "revision": "1310854083",
+      "accessed": "2026-12-16",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

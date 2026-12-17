@@ -1,0 +1,143 @@
+{
+  "id": "kahr-k-series",
+  "name": "Kahr K series",
+  "kind": "model",
+  "wikidataId": "Q6347144",
+  "makerRef": "kahr-arms",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [],
+  "lineage": {},
+  "type": "pistol",
+  "action": "self-loading",
+  "operatingSystem": "short-recoil",
+  "designedIn": "united-states",
+  "producedIn": [
+    "united-states"
+  ],
+  "introduced": 1995,
+  "productionYears": {
+    "start": 1996,
+    "end": null
+  },
+  "fireModes": [
+    "semi"
+  ],
+  "feedSystem": [
+    "detachable-box"
+  ],
+  "roles": [
+    "concealed-carry",
+    "law-enforcement"
+  ],
+  "massEmpty": {
+    "value": 0.655,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-kahr-k-series",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1386282428",
+    "sourceNote": "The Wikipedia infobox gives 23.1 oz for the K9, with no statement of whether the magazine is included."
+  },
+  "length": {
+    "value": 152.4,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-kahr-k-series",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1386282428",
+    "sourceNote": "The Wikipedia infobox gives 6 in for the K9, with no citation for that figure."
+  },
+  "barrelLength": {
+    "value": 88.9,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-kahr-k-series",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1386282428",
+    "sourceNote": "The Wikipedia infobox gives 3.5 in for the K9, with no citation for that figure."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "9x19mm-parabellum",
+      "capacity": {
+        "value": 7,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-kahr-k-series",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1386282428",
+        "sourceNote": "The Wikipedia infobox gives 7+1 rounds for the 9 mm K9, with no citation for that figure; the magazine count is given here."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [
+    {
+      "id": "kahr-k40",
+      "name": "K40",
+      "summary": "The .40 S&W chambering of the K series, slightly longer and heavier than the K9, with a six-round magazine.",
+      "overrides": {
+        "massEmpty": {
+          "value": 0.683,
+          "unit": "kg",
+          "status": "estimated",
+          "source": "wp-kahr-k-series",
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1386282428",
+          "sourceNote": "The Wikipedia infobox gives 24.1 oz for the K40, with no statement of whether the magazine is included."
+        },
+        "length": {
+          "value": 154.9,
+          "unit": "mm",
+          "status": "estimated",
+          "source": "wp-kahr-k-series",
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1386282428",
+          "sourceNote": "The Wikipedia infobox gives 6.1 in for the K40, with no citation for that figure."
+        },
+        "chamberings": [
+          {
+            "cartridgeRef": "40-sw",
+            "capacity": {
+              "value": 6,
+              "unit": "",
+              "status": "estimated",
+              "source": "wp-kahr-k-series",
+              "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1386282428",
+              "sourceNote": "The Wikipedia infobox gives 6+1 rounds for the .40 S&W K40, with no citation for that figure; the magazine count is given here."
+            },
+            "primary": true
+          }
+        ]
+      }
+    }
+  ],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/kahr-k-series/hero.webp",
+      "alt": "A dark steel semi-automatic pistol with a K9 marking on the slide and a grey ground, shown beside its detached magazine.",
+      "caption": "An early Kahr K9 in 9 mm Parabellum, shown with its magazine.",
+      "width": 1600,
+      "height": 1089,
+      "credit": {
+        "author": "~MDN~",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:KahrK91998early.jpg",
+        "title": "File:KahrK91998early.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-16",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-kahr-k-series",
+      "type": "wikipedia",
+      "title": "Kahr K series",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1386282428",
+      "lang": "en",
+      "revision": "1386282428",
+      "accessed": "2026-12-16",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

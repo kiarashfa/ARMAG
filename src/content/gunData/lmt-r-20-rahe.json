@@ -1,0 +1,155 @@
+{
+  "id": "lmt-r-20-rahe",
+  "name": "LMT R-20 Rahe",
+  "kind": "model",
+  "nativeName": "Rahe",
+  "wikidataId": "Q124296450",
+  "makerRef": "lewis-machine-and-tool",
+  "familyRef": "ar-15",
+  "alsoInFamilies": [],
+  "aliases": [
+    { "name": "Rahe", "kind": "native", "note": "The Estonian word for hail, the name the rifle carries in Estonian service" },
+    { "name": "R20", "kind": "military", "note": "The designation the Estonian Defence Forces use for the rifle" }
+  ],
+  "lineage": {},
+  "type": "rifle",
+  "action": "self-loading",
+  "operatingSystem": "gas-short-stroke",
+  "designedIn": "united-states",
+  "producedIn": ["united-states"],
+  "fireModes": ["semi", "automatic"],
+  "feedSystem": ["detachable-box"],
+  "roles": ["assault-rifle", "service-rifle"],
+  "introduced": 2020,
+  "productionYears": { "start": 2019, "end": null },
+  "massEmpty": {
+    "value": 3.32,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-lmt-r-20-rahe",
+    "sourceNote": "Wikipedia infobox weight for the standard R-20 with the 14.3-inch barrel, uncited there; the article does not say whether a magazine is fitted"
+  },
+  "length": {
+    "value": 891,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-lmt-r-20-rahe",
+    "sourceNote": "Wikipedia infobox overall length for the standard R-20 with the stock extended, uncited there"
+  },
+  "lengthFolded": {
+    "value": 808,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-lmt-r-20-rahe",
+    "sourceNote": "Wikipedia infobox overall length for the standard R-20 with the stock folded, uncited there"
+  },
+  "barrelLength": {
+    "value": 362,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-lmt-r-20-rahe",
+    "sourceNote": "The 14.3-inch standard barrel, converted to millimetres, from Wikipedia's text and infobox part length"
+  },
+  "cyclicRate": {
+    "value": 700,
+    "unit": "rpm",
+    "status": "estimated",
+    "source": "wp-lmt-r-20-rahe",
+    "sourceNote": "Wikipedia infobox figure of 700 rounds per minute, uncited there; the article does not say whether it is cyclic or practical"
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "5-56x45mm-nato",
+      "capacity": {
+        "value": 30,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-lmt-r-20-rahe",
+        "sourceNote": "Wikipedia infobox, which gives a 30-round detachable box magazine for the 5.56mm rifle"
+      },
+      "primary": true
+    }
+  ],
+  "variants": [
+    {
+      "id": "r-20-s",
+      "name": "R-20 S",
+      "summary": "A shortened version with a 310 mm barrel, designed for urban fighting and trench work and for headquarters troops.",
+      "overrides": {
+        "massEmpty": {
+          "value": 3.15,
+          "unit": "kg",
+          "status": "estimated",
+          "source": "wp-lmt-r-20-rahe",
+          "sourceNote": "Wikipedia infobox weight for the short configuration; the infobox lists three weights in the same order as three barrel lengths, and the short one is read from that order"
+        },
+        "length": {
+          "value": 814,
+          "unit": "mm",
+          "status": "estimated",
+          "source": "wp-lmt-r-20-rahe",
+          "sourceNote": "Wikipedia infobox overall length for the short configuration, read from the same order as the barrel lengths"
+        },
+        "lengthFolded": {
+          "value": 732,
+          "unit": "mm",
+          "status": "estimated",
+          "source": "wp-lmt-r-20-rahe",
+          "sourceNote": "Wikipedia infobox overall length for the short configuration with the stock folded, read from the same order"
+        },
+        "barrelLength": {
+          "value": 310,
+          "unit": "mm",
+          "status": "estimated",
+          "source": "wp-lmt-r-20-rahe",
+          "sourceNote": "The 310 mm barrel that Wikipedia gives for the R-20 S, in its text and infobox"
+        }
+      },
+      "configurations": []
+    }
+  ],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/lmt-r-20-rahe/hero.webp",
+      "alt": "A black assault rifle with a folding-style buttstock, a red-dot sight, an M-LOK handguard and a muzzle device with a red cap, carried across the body of a soldier in green camouflage",
+      "caption": "An LMT R20 Rahe with a red-dot sight and an M-LOK handguard, carried by an Estonian soldier in camouflage during a national exercise.",
+      "width": 1112,
+      "height": 382,
+      "credit": {
+        "author": "Karri Kaas for the Estonian Kaitseliit; cropped by User:Dvaderv2",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kevadtorm_2024_(53799616419)_(R20_Rahe_crop).jpg",
+        "title": "File:Kevadtorm 2024 (53799616419) (R20 Rahe crop).jpg",
+        "licenseType": "cc-by"
+      }
+    },
+    {
+      "src": "images/guns/lmt-r-20-rahe/defence-league-soldier.webp",
+      "alt": "A soldier in camouflage and a helmet aims a black rifle with a red-dot sight, the optic and the rifle's rail visible against foliage",
+      "caption": "A soldier of the Estonian Defence League with an R20 rifle during the Swift Response 23 exercise.",
+      "width": 1200,
+      "height": 800,
+      "credit": {
+        "author": "U.S. Army photo by Staff Sgt. Rodney Roldan",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Estonian_Defense_League_soldier_with_R20_rifle_during_Swift_Response_23.jpg",
+        "title": "File:Estonian Defense League soldier with R20 rifle during Swift Response 23.jpg",
+        "licenseType": "public-domain"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-16",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-lmt-r-20-rahe",
+      "type": "wikipedia",
+      "title": "LMT R-20 Rahe",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1383643787",
+      "lang": "en",
+      "revision": "1383643787",
+      "accessed": "2026-12-16",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

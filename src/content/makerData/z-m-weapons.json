@@ -1,0 +1,18 @@
+{
+  "id": "z-m-weapons",
+  "name": "Z-M Weapons",
+  "country": "united-states",
+  "lastVerified": "2026-12-16",
+  "reviewStatus": "compiled",
+  "references": [
+    {
+      "key": "zm-lr-300-page",
+      "type": "web",
+      "title": "Z-M Weapons - LR 300 Rifles",
+      "publisher": "Z-M Weapons",
+      "url": "https://web.archive.org/web/20090904151921/http://www.zmweapons.com/lr_rifles.htm",
+      "lang": "en",
+      "accessed": "2026-12-16"
+    }
+  ]
+}

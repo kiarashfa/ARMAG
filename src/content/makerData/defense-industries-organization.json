@@ -1,0 +1,36 @@
+{
+  "id": "defense-industries-organization",
+  "name": "Defense Industries Organization",
+  "nativeName": "سازمان صنایع دفاع جمهوری اسلامی ایران",
+  "wikidataId": "Q5711025",
+  "country": "iran",
+  "founded": 1981,
+  "dissolved": null,
+  "logo": {
+    "src": "images/makers/defense-industries-organization/logo.webp",
+    "alt": "The organisation's emblem: Persian-script letters in dark green set beside an orange rectangle, inside a white rounded square with a black border",
+    "caption": "The emblem of the Defense Industries Organization, its name in Persian script.",
+    "width": 250,
+    "height": 261,
+    "credit": {
+      "sourceUrl": "https://en.wikipedia.org/wiki/Defense_Industries_Organization",
+      "licenseType": "trademark-nominative-use",
+      "licenseNote": "The mark itself is its owner's trademark, reproduced here to identify the manufacturer whose entry it appears on, which is nominative use."
+    }
+  },
+  "lastVerified": "2026-12-16",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-defense-industries-organization",
+      "type": "wikipedia",
+      "title": "Defense Industries Organization",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1390613924",
+      "lang": "en",
+      "revision": "1390613924",
+      "accessed": "2026-12-16",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "id": "remington-r4",
+  "name": "Remington R4",
+  "kind": "model",
+  "wikidataId": "Q65788515",
+  "makerRef": "remington-arms",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [],
+  "lineage": {
+    "derivedFrom": "ar-15"
+  },
+  "type": "carbine",
+  "action": "self-loading",
+  "operatingSystem": "gas-operated",
+  "designedIn": "united-states",
+  "producedIn": ["united-states"],
+  "introduced": 2012,
+  "productionYears": { "start": 2012, "end": null },
+  "fireModes": [],
+  "feedSystem": ["detachable-box"],
+  "roles": ["assault-rifle"],
+  "chamberings": [
+    {
+      "cartridgeRef": "5-56x45mm-nato",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "the source names a STANAG magazine without a capacity, so none is recorded"
+      },
+      "primary": true
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/remington-r4/hero.webp",
+      "alt": "A black R4 carbine with a carry handle, a quad rail handguard and a collapsible buttstock, held on a display stand at an exhibition, with a man in a light shirt standing at the left",
+      "caption": "A Remington R4 carbine on a display stand at an arms exhibition in Manila in 2014. It has a carry handle and a quad-rail handguard.",
+      "width": 1600,
+      "height": 900,
+      "credit": {
+        "author": "RoyKabanlit",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Remington_R4_Rifle.JPG",
+        "title": "File:Remington R4 Rifle.JPG",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "src": "images/guns/remington-r4/receiver.webp",
+      "alt": "Close view of a black rifle's lower receiver, marked with the Remington Defense logo, the words AFP Property, the calibre 223 5.56 MM, the model R4, and Remington Arms, Ilion, N.Y., U.S.A., above the trigger guard",
+      "caption": "The lower receiver of an R4 issued to the Armed Forces of the Philippines, marked with the Remington Arms Ilion, N.Y. address and the model designation R4.",
+      "width": 1200,
+      "height": 675,
+      "credit": {
+        "author": "RoyKabanlit",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Philippine_Army_Remington_R4_Rifle.JPG",
+        "title": "File:Philippine Army Remington R4 Rifle.JPG",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-16",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-remington-r4",
+      "type": "wikipedia",
+      "title": "Remington R4",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1385941615",
+      "lang": "en",
+      "revision": "1385941615",
+      "accessed": "2026-12-16",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

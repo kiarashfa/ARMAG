@@ -1,0 +1,99 @@
+{
+  "id": "winchester-model-1907",
+  "name": "Winchester Model 1907",
+  "kind": "model",
+  "wikidataId": "Q8023834",
+  "makerRef": "winchester-repeating-arms",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    { "name": "Winchester Self-Loading rifle, Model 1907", "kind": "commercial", "note": "The maker's own name for the self-loading rifle series of which the 1907 is a member" }
+  ],
+  "lineage": {},
+  "type": "rifle",
+  "action": "self-loading",
+  "operatingSystem": "blowback-simple",
+  "designedIn": "united-states",
+  "producedIn": ["united-states"],
+  "fireModes": ["semi"],
+  "feedSystem": ["detachable-box"],
+  "roles": ["service-rifle"],
+  "introduced": 1907,
+  "productionYears": { "start": 1907, "end": 1957 },
+  "massEmpty": {
+    "value": 3.86,
+    "unit": "kg",
+    "status": "estimated",
+    "sourceNote": "The midpoint of Wikipedia's infobox range of 8 to 9 lb (3.6 to 4.1 kg). The infobox does not say whether a magazine is fitted, so this is recorded as the mass without qualification"
+  },
+  "length": {
+    "value": 1016,
+    "unit": "mm",
+    "status": "estimated",
+    "sourceNote": "Wikipedia infobox figure of 40 inches, converted to millimetres; uncited on Wikipedia itself"
+  },
+  "barrelLength": {
+    "value": 508,
+    "unit": "mm",
+    "status": "estimated",
+    "sourceNote": "Wikipedia infobox figure of 20 inches, converted to millimetres; uncited on Wikipedia itself"
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "351-winchester-self-loading",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "conflicting-sources",
+        "source": "wp-winchester-model-1907",
+        "sourceNote": "Wikipedia's text gives 5, 10 or 15 rounds for the detachable box magazine, and its infobox gives 5, 10 and 20 rounds; neither figure is preferred here"
+      },
+      "primary": true
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/winchester-model-1907/hero.webp",
+      "alt": "A Winchester Model 1907 rifle with a walnut stock and fore-end, lying on a dark cloth, with a loose coil spring laid on the cloth beside the magazine well",
+      "caption": "A Winchester Model 1907 self-loading rifle in the Smithsonian's collection, with a loose spring beside it.",
+      "width": 1600,
+      "height": 520,
+      "credit": {
+        "author": "The Smithsonian Institution",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Winchester_Model_1907_Semiauto_Rifle-NMAH-AHB2015q114762.jpg",
+        "title": "File:Winchester Model 1907 Semiauto Rifle-NMAH-AHB2015q114762.jpg",
+        "licenseType": "public-domain"
+      }
+    },
+    {
+      "src": "images/guns/winchester-model-1907/action-open.webp",
+      "alt": "A black-and-white line drawing of the rifle's action in section, with the action drawn open and the parts labelled in a plain sans-serif caption",
+      "caption": "A cutaway illustration of the Model 1907 action, with the action shown open, from Townsend Whelen's The American Rifle.",
+      "width": 1200,
+      "height": 344,
+      "credit": {
+        "author": "Townsend Whelen",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Winchester_Model_1907_SL_Semiauto_Rifle_action_view.jpg",
+        "title": "File:Winchester Model 1907 SL Semiauto Rifle action view.jpg",
+        "licenseType": "public-domain"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-16",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-winchester-model-1907",
+      "type": "wikipedia",
+      "title": "Winchester Model 1907",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1391062289",
+      "lang": "en",
+      "revision": "1391062289",
+      "accessed": "2026-12-16",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

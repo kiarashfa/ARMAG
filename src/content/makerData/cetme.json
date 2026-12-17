@@ -1,0 +1,23 @@
+{
+  "id": "cetme",
+  "name": "CETME",
+  "nativeName": "Centro de Estudios Técnicos de Materiales Especiales",
+  "wikidataId": "Q1780678",
+  "country": "spain",
+  "dissolved": null,
+  "lastVerified": "2026-12-16",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-cetme",
+      "type": "wikipedia",
+      "title": "CETME",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1390601297",
+      "lang": "en",
+      "revision": "1390601297",
+      "accessed": "2026-12-16",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

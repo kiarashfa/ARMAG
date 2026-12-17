@@ -1,0 +1,30 @@
+{
+  "id": "dsr-precision",
+  "name": "DSR-Precision GmbH",
+  "country": "germany",
+  "lastVerified": "2026-12-16",
+  "reviewStatus": "compiled",
+  "references": [
+    {
+      "key": "dsr-precision-site",
+      "type": "web",
+      "title": "DSR-Precision",
+      "publisher": "DSR-Precision GmbH",
+      "url": "https://www.dsr-precision.com/",
+      "lang": "en",
+      "accessed": "2026-12-16"
+    }
+  ],
+  "logo": {
+    "src": "images/makers/dsr-precision/logo.webp",
+    "alt": "The DSR-Precision mark: the letters DSR in large black outlined capitals, with a circular roundel reading precision beside them, on a white ground.",
+    "caption": "The DSR-Precision mark, as shown on the company's own website.",
+    "width": 317,
+    "height": 189,
+    "credit": {
+      "sourceUrl": "https://www.dsr-precision.com/",
+      "licenseType": "trademark-nominative-use",
+      "licenseNote": "The mark itself is its owner's trademark, reproduced here to identify the manufacturer whose entry it appears on, which is nominative use. Taken from the page recorded as the source."
+    }
+  }
+}

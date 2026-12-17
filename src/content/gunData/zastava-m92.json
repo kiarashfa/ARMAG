@@ -1,0 +1,130 @@
+{
+  "id": "zastava-m92",
+  "name": "Zastava M92",
+  "kind": "model",
+  "wikidataId": "Q2571184",
+  "makerRef": "zastava-arms",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [],
+  "lineage": {
+    "derivedFrom": "zastava-m70-assault-rifle"
+  },
+  "type": "carbine",
+  "action": "self-loading",
+  "operatingSystem": "gas-operated",
+  "designedIn": "serbia",
+  "producedIn": ["serbia"],
+  "introduced": 1992,
+  "productionYears": { "start": 1992, "end": null },
+  "fireModes": ["semi", "automatic"],
+  "feedSystem": ["detachable-box", "drum"],
+  "roles": [],
+  "massEmpty": {
+    "value": 3.57,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-zastava-m92",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388704208",
+    "sourceNote": "from the Wikipedia infobox, which gives no citation for it and does not say whether a magazine is included"
+  },
+  "length": {
+    "value": 795,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-zastava-m92",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388704208",
+    "sourceNote": "stock extended, from the Wikipedia infobox, which gives no citation for it"
+  },
+  "lengthFolded": {
+    "value": 550,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-zastava-m92",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388704208",
+    "sourceNote": "stock folded, from the Wikipedia infobox, which gives no citation for it"
+  },
+  "barrelLength": {
+    "value": 254,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-zastava-m92",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388704208",
+    "sourceNote": "a 10-inch barrel, from the Wikipedia infobox and text, which give no citation for it"
+  },
+  "cyclicRate": {
+    "value": 620,
+    "unit": "rpm",
+    "status": "estimated",
+    "source": "wp-zastava-m92",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388704208",
+    "sourceNote": "a single figure from the Wikipedia infobox, which gives no citation for it"
+  },
+  "effectiveRange": {
+    "value": 300,
+    "unit": "m",
+    "status": "estimated",
+    "source": "wp-zastava-m92",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388704208",
+    "sourceNote": "the midpoint of a published range of 200 to 400 metres, from the Wikipedia infobox, which gives no citation for it"
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "7-62x39mm",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "the source names box magazines of 5, 10, 30 and 40 rounds and drums of 75 and 100 rounds, without a single capacity for the rifle"
+      },
+      "primary": true
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/zastava-m92/hero.webp",
+      "alt": "A black carbine with a wooden handguard, a folded metal stock and a curved box magazine, on a display stand beside a clear plinth bearing a white plate, with a camouflaged soldier pictured on the banner behind",
+      "caption": "A Zastava M92 with its stock folded, on display at the Partner 2011 military fair. The plate in front of it gives the calibre as 7.62×39mm.",
+      "width": 1600,
+      "height": 644,
+      "credit": {
+        "author": "Srđan Popović",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:M92.jpg",
+        "title": "File:M92.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    },
+    {
+      "src": "images/guns/zastava-m92/with-m70b.webp",
+      "alt": "Two AK-pattern rifles laid on a camouflage cloth: an upper rifle with a full-length wooden stock and a scope, and a lower carbine with a short wooden handguard and a folded stock, with a muzzle device at the end of the barrel",
+      "caption": "A Zastava M70B and a Zastava M92 on a camouflage cloth, as the file title pairs them. The photograph does not label which rifle is which.",
+      "width": 1024,
+      "height": 539,
+      "credit": {
+        "author": "sr:User:Bonzo",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zastava_M70B_Bonzo.jpg",
+        "title": "File:Zastava M70B Bonzo.jpg",
+        "licenseType": "public-domain"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-16",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-zastava-m92",
+      "type": "wikipedia",
+      "title": "Zastava M92",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1388704208",
+      "lang": "en",
+      "revision": "1388704208",
+      "accessed": "2026-12-16",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

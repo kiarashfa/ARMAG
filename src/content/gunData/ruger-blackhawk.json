@@ -1,0 +1,207 @@
+{
+  "id": "ruger-blackhawk",
+  "name": "Ruger Blackhawk",
+  "kind": "model",
+  "wikidataId": "Q6586309",
+  "makerRef": "sturm-ruger",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    {
+      "name": "New Model Blackhawk",
+      "kind": "commercial",
+      "market": "US"
+    }
+  ],
+  "lineage": {},
+  "type": "revolver",
+  "action": "revolver",
+  "operatingSystem": "manual",
+  "designedIn": "united-states",
+  "producedIn": [
+    "united-states"
+  ],
+  "introduced": 1955,
+  "productionYears": {
+    "start": 1955,
+    "end": null
+  },
+  "fireModes": [
+    "single-shot"
+  ],
+  "feedSystem": [
+    "cylinder"
+  ],
+  "roles": [],
+  "chamberings": [
+    {
+      "cartridgeRef": "357-magnum",
+      "capacity": {
+        "value": 6,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-ruger-blackhawk",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1390464500",
+        "sourceNote": "The Wikipedia infobox gives a 6-round cylinder for the model, with no citation for that figure."
+      },
+      "primary": true
+    },
+    {
+      "cartridgeRef": "30-carbine",
+      "capacity": {
+        "value": 6,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-ruger-blackhawk",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1390464500",
+        "sourceNote": "The Wikipedia infobox gives a 6-round cylinder for the model, with no citation for that figure."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "41-remington-magnum",
+      "capacity": {
+        "value": 6,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-ruger-blackhawk",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1390464500",
+        "sourceNote": "The Wikipedia infobox gives a 6-round cylinder for the model, with no citation for that figure."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "44-special",
+      "capacity": {
+        "value": 6,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-ruger-blackhawk",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1390464500",
+        "sourceNote": "The Wikipedia infobox gives a 6-round cylinder for the model, with no citation for that figure."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "45-colt",
+      "capacity": {
+        "value": 6,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-ruger-blackhawk",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1390464500",
+        "sourceNote": "The Wikipedia infobox gives a 6-round cylinder for the model, with no citation for that figure."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "327-federal-magnum",
+      "capacity": {
+        "value": 8,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-ruger-blackhawk",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1390464500",
+        "sourceNote": "The Wikipedia article gives an 8-round cylinder for the stainless .327 Federal Magnum model, with no citation for that figure."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "45-acp",
+      "capacity": {
+        "value": 6,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-ruger-blackhawk",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1390464500",
+        "sourceNote": "The Wikipedia article describes a convertible cylinder for .45 ACP, with the six-round capacity taken from the infobox; no citation for that figure."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "10mm-auto",
+      "capacity": {
+        "value": 6,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-ruger-blackhawk",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1390464500",
+        "sourceNote": "The Wikipedia article describes a convertible cylinder for 10mm Auto, with the six-round capacity taken from the infobox; no citation for that figure."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "38-40-winchester",
+      "capacity": {
+        "value": 6,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-ruger-blackhawk",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1390464500",
+        "sourceNote": "The Wikipedia article describes a convertible cylinder for .38-40, with the six-round capacity taken from the infobox; no citation for that figure."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "9x19mm-parabellum",
+      "capacity": {
+        "value": 6,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-ruger-blackhawk",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1390464500",
+        "sourceNote": "The Wikipedia article describes a convertible cylinder for 9 mm Parabellum, with the six-round capacity taken from the infobox; no citation for that figure."
+      },
+      "primary": false
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/ruger-blackhawk/hero.webp",
+      "alt": "A blued single-action revolver with a long barrel and a walnut grip, lying on a wooden bench in grass. The barrel is marked Sturm Ruger and Company, Southport, Connecticut.",
+      "caption": "A Blackhawk convertible of 1969, with .357 Magnum and 9 mm cylinders, lying on a wooden bench.",
+      "width": 800,
+      "height": 600,
+      "credit": {
+        "author": "Mika Järvinen from Finland",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ruger_Blackhawk_Convertible.jpg",
+        "title": "File:Ruger Blackhawk Convertible.jpg",
+        "licenseType": "cc-by",
+        "licenseVersion": "2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+      }
+    },
+    {
+      "src": "images/guns/ruger-blackhawk/flat-top.webp",
+      "alt": "A blued single-action revolver with a long barrel, a flat-topped frame carrying its rear sight, and black chequered grips, on a weathered wooden plank.",
+      "caption": "A later flat-top Blackhawk in .44 Special, shown from the left side. The flat top is the style of the 1955 to 1962 models, and this example is a later one.",
+      "width": 1200,
+      "height": 800,
+      "credit": {
+        "author": "Everett Walker",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ruger_44_Special_Flat_Top_circa_2009.jpg",
+        "title": "File:Ruger 44 Special Flat Top circa 2009.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-16",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-ruger-blackhawk",
+      "type": "wikipedia",
+      "title": "Ruger Blackhawk",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1390464500",
+      "lang": "en",
+      "revision": "1390464500",
+      "accessed": "2026-12-16",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

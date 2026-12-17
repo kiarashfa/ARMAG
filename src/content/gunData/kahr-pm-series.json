@@ -1,0 +1,179 @@
+{
+  "id": "kahr-pm-series",
+  "name": "Kahr PM series",
+  "kind": "model",
+  "wikidataId": "Q15954701",
+  "makerRef": "kahr-arms",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [],
+  "lineage": {},
+  "type": "pistol",
+  "action": "self-loading",
+  "operatingSystem": "short-recoil",
+  "designedIn": "united-states",
+  "producedIn": [
+    "united-states"
+  ],
+  "introduced": 2004,
+  "productionYears": {
+    "start": 2004,
+    "end": null
+  },
+  "fireModes": [
+    "semi"
+  ],
+  "feedSystem": [
+    "detachable-box"
+  ],
+  "roles": [
+    "concealed-carry"
+  ],
+  "massEmpty": {
+    "value": 0.397,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-kahr-pm-series",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1311722281",
+    "sourceNote": "The Wikipedia infobox gives 14 oz for the PM9, citing the maker's product page as archived in 2012; that page was not read for this entry."
+  },
+  "length": {
+    "value": 137.7,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-kahr-pm-series",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1311722281",
+    "sourceNote": "The Wikipedia infobox gives 5.42 in for the PM9, citing the maker's archived product page; that page was not read for this entry."
+  },
+  "barrelLength": {
+    "value": 76.2,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-kahr-pm-series",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1311722281",
+    "sourceNote": "The Wikipedia infobox gives 3 in for the PM9, citing the maker's archived product page; that page was not read for this entry."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "9x19mm-parabellum",
+      "capacity": {
+        "value": 7,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-kahr-pm-series",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1311722281",
+        "sourceNote": "The Wikipedia infobox gives 6+1 and 7+1 rounds for the 9 mm PM9; the larger magazine is given here."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [
+    {
+      "id": "kahr-pm40",
+      "name": "PM40",
+      "summary": "The .40 S&W chambering of the series, with a slightly longer and heavier frame than the PM9 and a 5+1 or 6+1 magazine.",
+      "overrides": {
+        "massEmpty": {
+          "value": 0.448,
+          "unit": "kg",
+          "status": "estimated",
+          "source": "wp-kahr-pm-series",
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1311722281",
+          "sourceNote": "The Wikipedia infobox gives 15.8 oz for the PM40, citing the maker's archived product page; that page was not read for this entry."
+        },
+        "length": {
+          "value": 138.9,
+          "unit": "mm",
+          "status": "estimated",
+          "source": "wp-kahr-pm-series",
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1311722281",
+          "sourceNote": "The Wikipedia infobox gives 5.47 in for the PM40, citing the maker's archived product page; that page was not read for this entry."
+        },
+        "barrelLength": {
+          "value": 76.2,
+          "unit": "mm",
+          "status": "estimated",
+          "source": "wp-kahr-pm-series",
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1311722281",
+          "sourceNote": "The Wikipedia infobox gives 3 in for the PM40, citing the maker's archived product page; that page was not read for this entry."
+        },
+        "chamberings": [
+          {
+            "cartridgeRef": "40-sw",
+            "capacity": {
+              "value": 6,
+              "unit": "",
+              "status": "estimated",
+              "source": "wp-kahr-pm-series",
+              "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1311722281",
+              "sourceNote": "The Wikipedia infobox gives 5+1 and 6+1 rounds for the .40 S&W PM40; the larger magazine is given here."
+            },
+            "primary": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "kahr-pm45",
+      "name": "PM45",
+      "summary": "The .45 ACP chambering of the series, the largest of the three, with a 5+1 magazine and a wider pistol.",
+      "overrides": {
+        "massEmpty": {
+          "value": 0.49,
+          "unit": "kg",
+          "status": "estimated",
+          "source": "wp-kahr-pm-series",
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1311722281",
+          "sourceNote": "The Wikipedia infobox gives 17.3 oz for the PM45, citing the maker's archived product page; that page was not read for this entry."
+        },
+        "length": {
+          "value": 147.1,
+          "unit": "mm",
+          "status": "estimated",
+          "source": "wp-kahr-pm-series",
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1311722281",
+          "sourceNote": "The Wikipedia infobox gives 5.79 in for the PM45, citing the maker's archived product page; that page was not read for this entry."
+        },
+        "barrelLength": {
+          "value": 82.3,
+          "unit": "mm",
+          "status": "estimated",
+          "source": "wp-kahr-pm-series",
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1311722281",
+          "sourceNote": "The Wikipedia infobox gives 3.24 in for the PM45, citing the maker's archived product page; that page was not read for this entry."
+        },
+        "chamberings": [
+          {
+            "cartridgeRef": "45-acp",
+            "capacity": {
+              "value": 5,
+              "unit": "",
+              "status": "estimated",
+              "source": "wp-kahr-pm-series",
+              "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1311722281",
+              "sourceNote": "The Wikipedia infobox gives 5+1 rounds for the .45 ACP PM45, with no citation for that figure."
+            },
+            "primary": true
+          }
+        ]
+      }
+    }
+  ],
+  "fits": [],
+  "images": [],
+  "lastVerified": "2026-12-16",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-kahr-pm-series",
+      "type": "wikipedia",
+      "title": "Kahr PM series",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1311722281",
+      "lang": "en",
+      "revision": "1311722281",
+      "accessed": "2026-12-16",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

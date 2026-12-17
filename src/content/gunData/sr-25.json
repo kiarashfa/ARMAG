@@ -1,0 +1,162 @@
+{
+  "id": "sr-25",
+  "name": "SR-25",
+  "kind": "model",
+  "wikidataId": "Q1154523",
+  "makerRef": "knights-armament-company",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    { "name": "Stoner Rifle-25", "kind": "commercial", "note": "The expansion of the name, from the AR-10 and AR-15 numbers that it adds together" },
+    { "name": "Mk 11 MOD 0", "kind": "military", "note": "The military designation under which the United States Special Operations Command adopted the rifle in 2000" }
+  ],
+  "lineage": {
+    "derivedFrom": "armalite-ar-10"
+  },
+  "type": "rifle",
+  "action": "self-loading",
+  "operatingSystem": "gas-direct-impingement",
+  "designedIn": "united-states",
+  "producedIn": ["united-states"],
+  "fireModes": ["semi"],
+  "feedSystem": ["detachable-box"],
+  "roles": ["dmr", "sniper"],
+  "introduced": 1990,
+  "productionYears": { "start": 1990, "end": null },
+  "massEmpty": {
+    "value": 4.88,
+    "unit": "kg",
+    "status": "estimated",
+    "sourceNote": "Wikipedia infobox weight of 10.75 lb for the match rifle, converted to kilograms; the infobox does not say whether a magazine is fitted"
+  },
+  "length": {
+    "value": 1118,
+    "unit": "mm",
+    "status": "estimated",
+    "sourceNote": "Wikipedia infobox overall length, converted to millimetres; the infobox gives one length without a configuration"
+  },
+  "barrelLength": {
+    "value": 610,
+    "unit": "mm",
+    "status": "estimated",
+    "sourceNote": "Wikipedia infobox figure of 24 inches for the match rifle, converted to millimetres"
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "7-62x51mm-nato",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "Wikipedia lists both 10- and 20-round detachable box magazines for the rifle, so no single capacity is recorded for the base configuration"
+      },
+      "primary": true
+    }
+  ],
+  "variants": [
+    {
+      "id": "sr-25-enhanced-match-carbine",
+      "name": "SR-25 Enhanced Match Carbine",
+      "summary": "A carbine with a 16-inch barrel and a flash suppressor, very similar to the M110 Semi-Automatic Sniper System, with a length-adjustable fixed buttstock.",
+      "overrides": {
+        "massEmpty": {
+          "value": 3.4,
+          "unit": "kg",
+          "status": "estimated",
+          "sourceNote": "Wikipedia infobox weight of 7.5 lb for the carbine, converted to kilograms"
+        },
+        "barrelLength": {
+          "value": 406,
+          "unit": "mm",
+          "status": "estimated",
+          "sourceNote": "Wikipedia infobox figure of 16 inches for the carbine, converted to millimetres"
+        }
+      },
+      "configurations": []
+    },
+    {
+      "id": "mk-11-mod-0",
+      "name": "Mk 11 MOD 0",
+      "summary": "The United States Special Operations Command's adoption of the SR-25 in May 2000, with a 20-inch barrel that could fire M118 and M118LR rounds and a quick-detachable suppressor mount. It was replaced by the FN SSR Mk 20, a process completed by 2017.",
+      "overrides": {
+        "massEmpty": {
+          "value": 6.94,
+          "unit": "kg",
+          "status": "estimated",
+          "sourceNote": "Wikipedia gives an empty weight of 15.3 lb for the Mk 11 MOD 0, converted to kilograms"
+        },
+        "length": {
+          "value": 1153,
+          "unit": "mm",
+          "status": "estimated",
+          "sourceNote": "Wikipedia gives an overall length of 45.4 inches for the Mk 11 MOD 0, converted to millimetres"
+        },
+        "barrelLength": {
+          "value": 508,
+          "unit": "mm",
+          "status": "estimated",
+          "sourceNote": "Wikipedia gives a 20-inch barrel for the Mk 11 MOD 0, converted to millimetres"
+        },
+        "chamberings": [
+          {
+            "cartridgeRef": "7-62x51mm-nato",
+            "capacity": {
+              "value": 20,
+              "unit": "",
+              "status": "estimated",
+              "sourceNote": "Wikipedia describes the Mk 11 system as including 20-round box magazines"
+            },
+            "primary": true
+          }
+        ]
+      },
+      "configurations": []
+    }
+  ],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/sr-25/hero.webp",
+      "alt": "A black semi-automatic rifle with a long rail handguard, a telescopic sight, a detachable suppressor and a folding bipod, shown from the side on a plain white ground",
+      "caption": "An SR-25 with a riflescope, a bipod and a detachable suppressor, shown from the side.",
+      "width": 1250,
+      "height": 501,
+      "credit": {
+        "author": "Zachi Evenor and User:MathKnight",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:SR-25_pic02.jpg",
+        "title": "File:SR-25 pic02.jpg",
+        "licenseType": "cc-by",
+        "licenseVersion": "2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+      }
+    },
+    {
+      "src": "images/guns/sr-25/marine-in-training.webp",
+      "alt": "A man in woodland camouflage lies prone on grass, firing a black scoped rifle with a bipod, with a yellow target frame behind him and pine trees beyond",
+      "caption": "A US Marine fires a scoped SR-25 from the prone position on a range, with its bipod deployed.",
+      "width": 1200,
+      "height": 798,
+      "credit": {
+        "author": "(none recorded on Commons)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:USMC_SR-25_SAMR.jpg",
+        "title": "File:USMC SR-25 SAMR.jpg",
+        "licenseType": "public-domain"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-16",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-sr-25",
+      "type": "wikipedia",
+      "title": "SR-25",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1388811469",
+      "lang": "en",
+      "revision": "1388811469",
+      "accessed": "2026-12-16",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

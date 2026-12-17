@@ -1,0 +1,104 @@
+{
+  "id": "colt-delta-elite",
+  "name": "Colt Delta Elite",
+  "kind": "model",
+  "wikidataId": "Q1112004",
+  "makerRef": "colt",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [],
+  "lineage": {
+    "derivedFrom": "m1911-pistol"
+  },
+  "type": "pistol",
+  "action": "self-loading",
+  "operatingSystem": "short-recoil",
+  "designedIn": "united-states",
+  "producedIn": [
+    "united-states"
+  ],
+  "introduced": 1987,
+  "productionYears": {
+    "start": 1987,
+    "end": null
+  },
+  "fireModes": [
+    "semi"
+  ],
+  "feedSystem": [
+    "detachable-box"
+  ],
+  "roles": [],
+  "massEmpty": {
+    "value": 1.105,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-colt-delta-elite",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1363674415",
+    "sourceNote": "The Wikipedia infobox gives 1,105 g empty with the magazine in place."
+  },
+  "length": {
+    "value": 210,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-colt-delta-elite",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1363674415",
+    "sourceNote": "The Wikipedia infobox gives an overall length of 8.25 in, rounded there to 210 mm, with no citation for that figure."
+  },
+  "barrelLength": {
+    "value": 127,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-colt-delta-elite",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1363674415",
+    "sourceNote": "The Wikipedia infobox gives a barrel of 5.03 in, rounded there to 127 mm, with no citation for that figure."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "10mm-auto",
+      "capacity": {
+        "value": 8,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-colt-delta-elite",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1363674415",
+        "sourceNote": "The Wikipedia infobox gives an 8+1 detachable box magazine; the figure here is the magazine count, without the round in the chamber."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/colt-delta-elite/hero.webp",
+      "alt": "A stainless steel semi-automatic pistol with a black chequered grip carrying a red and black triangular badge, shown from the left side on a white ground. The slide is marked Colt Government Model 10mm Semi-Auto.",
+      "caption": "A stainless first-generation Colt Delta Elite, from the 1987 release, shown from the left side.",
+      "width": 1198,
+      "height": 755,
+      "credit": {
+        "author": "Jsumike",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:CDE1987.jpg",
+        "title": "File:CDE1987.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-16",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-colt-delta-elite",
+      "type": "wikipedia",
+      "title": "Colt Delta Elite",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1363674415",
+      "lang": "en",
+      "revision": "1363674415",
+      "accessed": "2026-12-16",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

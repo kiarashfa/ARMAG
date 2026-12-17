@@ -1,0 +1,37 @@
+{
+  "id": "fabricaciones-militares",
+  "name": "Fabricaciones Militares",
+  "wikidataId": "Q106776389",
+  "country": "argentina",
+  "founded": 1941,
+  "dissolved": null,
+  "lastVerified": "2026-12-17",
+  "reviewStatus": "compiled",
+  "references": [
+    {
+      "key": "wp-fabricaciones-militares",
+      "type": "wikipedia",
+      "title": "Fabricaciones Militares",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1390933138",
+      "lang": "en",
+      "revision": "1390933138",
+      "license": "CC BY-SA 4.0",
+      "accessed": "2026-12-16"
+    }
+  ],
+  "logo": {
+    "src": "images/makers/fabricaciones-militares/logo.webp",
+    "alt": "A blue roundel with the letters F and M in a bold monogram, inside two concentric blue rings, on a white ground.",
+    "caption": "The FM roundel of Fabricaciones Militares.",
+    "width": 284,
+    "height": 285,
+    "credit": {
+      "author": "Unknown author",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Logo_Fabricaciones_Militares_Sociedad_del_Estado.png",
+      "title": "File:Logo Fabricaciones Militares Sociedad del Estado.png",
+      "licenseType": "trademark-nominative-use",
+      "licenseNote": "The source records the file as CC0. The mark itself is its owner's trademark, reproduced here to identify the manufacturer whose entry it appears on, which is nominative use."
+    }
+  }
+}

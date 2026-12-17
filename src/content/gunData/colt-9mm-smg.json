@@ -1,0 +1,127 @@
+{
+  "id": "colt-9mm-smg",
+  "name": "Colt 9mm SMG",
+  "kind": "model",
+  "wikidataId": "Q1111998",
+  "makerRef": "colt",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    {
+      "name": "Colt Model 635",
+      "kind": "commercial",
+      "market": "US"
+    }
+  ],
+  "lineage": {},
+  "type": "submachine-gun",
+  "action": "self-loading",
+  "operatingSystem": "blowback-simple",
+  "designedIn": "united-states",
+  "producedIn": [
+    "united-states"
+  ],
+  "introduced": 1982,
+  "productionYears": {
+    "start": 1982,
+    "end": null
+  },
+  "fireModes": [
+    "semi",
+    "automatic"
+  ],
+  "feedSystem": [
+    "detachable-box"
+  ],
+  "roles": [
+    "personal-defence"
+  ],
+  "massEmpty": {
+    "value": 2.61,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-colt-9mm-smg",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1375928871",
+    "sourceNote": "From the Wikipedia infobox, which gives 2.61 kg without the magazine."
+  },
+  "length": {
+    "value": 730,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-colt-9mm-smg",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1375928871",
+    "sourceNote": "From the Wikipedia infobox, which gives 730 mm with the stock extended. With the stock retracted it is 650 mm."
+  },
+  "barrelLength": {
+    "value": 266.7,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-colt-9mm-smg",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1375928871",
+    "sourceNote": "From the Wikipedia article, which gives a 10.5 inch barrel on factory guns. The infobox gives the same figure as a part length."
+  },
+  "sightGraduation": {
+    "value": 100,
+    "unit": "m",
+    "status": "estimated",
+    "source": "wp-colt-9mm-smg",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1375928871",
+    "sourceNote": "The top setting of the A1 sights, which the Wikipedia article gives as 50 and 100 metres."
+  },
+  "cyclicRate": {
+    "value": 850,
+    "unit": "rpm",
+    "status": "estimated",
+    "source": "wp-colt-9mm-smg",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1375928871",
+    "sourceNote": "The midpoint of a published range of 700 to 1,000 rounds per minute, from the Wikipedia infobox. The range is not a single rate."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "9x19mm-parabellum",
+      "capacity": {
+        "value": 32,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-colt-9mm-smg",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1375928871",
+        "sourceNote": "From the Wikipedia infobox, which gives a 32-round detachable box magazine alongside a 20-round one. The 32-round figure is recorded here."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/colt-9mm-smg/hero.webp",
+      "alt": "A black submachine gun with an M16-style carry handle, a long plastic handguard and a folding stock extended, lying on a flagstone floor.",
+      "caption": "A Colt SMG 635, the most common model, with its stock extended and an M16-style upper receiver with a fixed carry handle.",
+      "width": 1600,
+      "height": 1200,
+      "credit": {
+        "author": "Quickload at English Wikipedia (Original text: Edmond HUET)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Colt_9mm_SMG_635_10.JPG",
+        "title": "File:Colt 9mm SMG 635 10.JPG",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-17",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-colt-9mm-smg",
+      "type": "wikipedia",
+      "title": "Colt 9mm SMG",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1375928871",
+      "lang": "en",
+      "revision": "1375928871",
+      "accessed": "2026-12-16",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

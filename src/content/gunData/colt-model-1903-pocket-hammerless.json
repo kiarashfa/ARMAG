@@ -1,0 +1,127 @@
+{
+  "id": "colt-model-1903-pocket-hammerless",
+  "name": "Colt Model 1903 Pocket Hammerless",
+  "kind": "model",
+  "wikidataId": "Q1112073",
+  "makerRef": "colt",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    {
+      "name": "Colt Pocket Hammerless",
+      "kind": "commercial",
+      "market": "US"
+    },
+    {
+      "name": "Model M",
+      "kind": "commercial",
+      "market": "US"
+    }
+  ],
+  "lineage": {},
+  "type": "pistol",
+  "action": "self-loading",
+  "operatingSystem": "blowback-simple",
+  "designedIn": "united-states",
+  "producedIn": [
+    "united-states"
+  ],
+  "introduced": 1903,
+  "productionYears": {
+    "start": 1903,
+    "end": 1945
+  },
+  "fireModes": [
+    "semi"
+  ],
+  "feedSystem": [
+    "detachable-box"
+  ],
+  "roles": [
+    "personal-defence"
+  ],
+  "massEmpty": {
+    "value": 0.68,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-colt-model-1903-pocket-hammerless",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1391176844",
+    "sourceNote": "The Wikipedia infobox gives a weight of 24 oz with no statement of whether the magazine is included."
+  },
+  "length": {
+    "value": 171.45,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-colt-model-1903-pocket-hammerless",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1391176844",
+    "sourceNote": "The Wikipedia infobox gives 6.75 in for the later Types II to V; the first type measured 7 in."
+  },
+  "barrelLength": {
+    "value": 95.25,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-colt-model-1903-pocket-hammerless",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1391176844",
+    "sourceNote": "The Wikipedia infobox gives 3.75 in for the later Types II to V; the first type had a 4 in barrel."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "32-acp",
+      "capacity": {
+        "value": 8,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-colt-model-1903-pocket-hammerless",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1391176844",
+        "sourceNote": "The Wikipedia infobox gives an 8-round detachable box magazine for the .32 ACP model, with no citation for that figure."
+      },
+      "primary": true
+    },
+    {
+      "cartridgeRef": "380-acp",
+      "capacity": {
+        "value": 7,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-colt-model-1903-pocket-hammerless",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1391176844",
+        "sourceNote": "The Wikipedia infobox gives a 7-round detachable box magazine for the .380 ACP Model 1908, with no citation for that figure."
+      },
+      "primary": false
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/colt-model-1903-pocket-hammerless/hero.webp",
+      "alt": "A blued steel pocket pistol with dark chequered wooden grip panels and a silver Colt roundel, shown from the left side on a white ground. The slide is marked Colt Automatic, calibre 32.",
+      "caption": "A Colt Model 1903 Pocket Hammerless in .32 ACP, shown from the left side.",
+      "width": 1600,
+      "height": 1067,
+      "credit": {
+        "author": "Rama",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Frederic_Laboureur_Colt_1903_Pocket_pistol-2013.19.1-IMG_7577-white.jpg",
+        "title": "File:Frederic Laboureur Colt 1903 Pocket pistol-2013.19.1-IMG 7577-white.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/fr/deed.en"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-16",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-colt-model-1903-pocket-hammerless",
+      "type": "wikipedia",
+      "title": "Colt Model 1903 Pocket Hammerless",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1391176844",
+      "lang": "en",
+      "revision": "1391176844",
+      "accessed": "2026-12-16",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

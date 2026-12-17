@@ -1,0 +1,122 @@
+{
+  "id": "winchester-model-1892",
+  "name": "Winchester Model 1892",
+  "kind": "model",
+  "wikidataId": "Q6324018",
+  "makerRef": "winchester-repeating-arms",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    { "name": "Model 92", "kind": "commercial", "note": "The short form the maker and collectors use for the rifle" }
+  ],
+  "lineage": {},
+  "type": "rifle",
+  "action": "lever",
+  "operatingSystem": "manual",
+  "designedIn": "united-states",
+  "producedIn": ["united-states"],
+  "fireModes": ["single-shot"],
+  "feedSystem": ["tube"],
+  "roles": ["hunting"],
+  "introduced": 1892,
+  "productionYears": { "start": 1892, "end": 1941 },
+  "chamberings": [
+    {
+      "cartridgeRef": "44-40-winchester",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "The infobox gives a feed of 9 to 14 rounds across the calibres, with no figure for each, so no capacity is recorded"
+      },
+      "primary": true
+    },
+    {
+      "cartridgeRef": "38-40-winchester",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "The infobox gives a feed of 9 to 14 rounds across the calibres, with no figure for each, so no capacity is recorded"
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "32-20-winchester",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "The infobox gives a feed of 9 to 14 rounds across the calibres, with no figure for each, so no capacity is recorded"
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "25-20-winchester",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "The infobox gives a feed of 9 to 14 rounds across the calibres, with no figure for each, so no capacity is recorded"
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "218-bee",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "The infobox gives a feed of 9 to 14 rounds across the calibres, with no figure for each, so no capacity is recorded"
+      },
+      "primary": false
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/winchester-model-1892/hero.webp",
+      "alt": "A lever-action rifle with a walnut stock and fore-end and a blued barrel and receiver, shown in side profile on a plain white ground",
+      "caption": "A Winchester Model 1892 short rifle, shown in side profile on a plain white ground.",
+      "width": 1600,
+      "height": 546,
+      "credit": {
+        "author": "Hmaag",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Winchester_92_short_rifle.jpg",
+        "title": "File:Winchester 92 short rifle.jpg",
+        "licenseType": "cc0"
+      }
+    },
+    {
+      "src": "images/guns/winchester-model-1892/mousqueton.webp",
+      "alt": "A lever-action carbine with a round barrel, a barrel band and a walnut stock, lying on a light wooden floor",
+      "caption": "A Winchester Model 1892 carbine with a round barrel and barrel band, photographed on a wooden floor.",
+      "width": 1200,
+      "height": 377,
+      "credit": {
+        "author": "Kounilig",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Winchester_1892_mousqueton.jpg",
+        "title": "File:Winchester 1892 mousqueton.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-16",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-winchester-model-1892",
+      "type": "wikipedia",
+      "title": "Winchester Model 1892",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1391062281",
+      "lang": "en",
+      "revision": "1391062281",
+      "accessed": "2026-12-16",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,161 @@
+{
+  "id": "steyr-ssg-08",
+  "name": "Steyr SSG 08",
+  "kind": "model",
+  "wikidataId": "Q4048892",
+  "makerRef": "steyr-arms",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [],
+  "lineage": {},
+  "type": "rifle",
+  "action": "bolt",
+  "operatingSystem": "manual",
+  "designedIn": "austria",
+  "producedIn": ["austria"],
+  "introduced": 2008,
+  "productionYears": { "start": 2008, "end": null },
+  "fireModes": ["single-shot"],
+  "feedSystem": ["detachable-box"],
+  "roles": ["sniper"],
+  "massEmpty": {
+    "value": 5.5,
+    "unit": "kg",
+    "status": "verified",
+    "source": "mf-steyr-ssg-08",
+    "sourceUrl": "https://modernfirearms.net/en/sniper-rifles/standart-caliber-rifles/austria-standart-caliber-rifles/steyr-ssg-08-eng/",
+    "sourceNote": "the 7.62×51mm NATO (.308 Win.) configuration, listed as empty without scope (12.1 lb)"
+  },
+  "length": {
+    "value": 1090,
+    "unit": "mm",
+    "status": "verified",
+    "source": "mf-steyr-ssg-08",
+    "sourceUrl": "https://modernfirearms.net/en/sniper-rifles/standart-caliber-rifles/austria-standart-caliber-rifles/steyr-ssg-08-eng/",
+    "sourceNote": "the .308 Win. configuration with the stock extended"
+  },
+  "lengthFolded": {
+    "value": 868,
+    "unit": "mm",
+    "status": "verified",
+    "source": "mf-steyr-ssg-08",
+    "sourceUrl": "https://modernfirearms.net/en/sniper-rifles/standart-caliber-rifles/austria-standart-caliber-rifles/steyr-ssg-08-eng/",
+    "sourceNote": "the .308 Win. configuration with the stock folded"
+  },
+  "barrelLength": {
+    "value": 508,
+    "unit": "mm",
+    "status": "verified",
+    "source": "mf-steyr-ssg-08",
+    "sourceUrl": "https://modernfirearms.net/en/sniper-rifles/standart-caliber-rifles/austria-standart-caliber-rifles/steyr-ssg-08-eng/",
+    "sourceNote": "the 20-inch barrel listed for the .308 Win. configuration"
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "308-winchester",
+      "capacity": {
+        "value": 10,
+        "unit": "",
+        "status": "verified",
+        "source": "mf-steyr-ssg-08",
+        "sourceUrl": "https://modernfirearms.net/en/sniper-rifles/standart-caliber-rifles/austria-standart-caliber-rifles/steyr-ssg-08-eng/",
+        "sourceNote": "a ten-round detachable box magazine for 7.62×51mm NATO"
+      },
+      "primary": true
+    },
+    {
+      "cartridgeRef": "243-winchester",
+      "capacity": {
+        "value": 10,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-steyr-ssg-08",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388192505",
+        "sourceNote": "a ten-round detachable box magazine, from the Wikipedia article, which gives no test or catalogue source for it"
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "300-winchester-magnum",
+      "capacity": {
+        "value": 8,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-steyr-ssg-08",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388192505",
+        "sourceNote": "an eight-round detachable box magazine, from the Wikipedia article, which gives no test or catalogue source for it"
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "338-lapua-magnum",
+      "capacity": {
+        "value": 6,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-steyr-ssg-08",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388192505",
+        "sourceNote": "a six-round detachable box magazine, from the Wikipedia article, which gives no test or catalogue source for it"
+      },
+      "primary": false
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/steyr-ssg-08/hero.webp",
+      "alt": "A camouflage-painted bolt-action sniper rifle with a scope, a rail-equipped aluminium stock and a folding bipod on a green mat in grass, with a black bag and a pouch beside it",
+      "caption": "A camouflage-painted Steyr SSG 08 on a mat, shown in .300 Winchester Magnum as its file title gives. The SSG 08 is also listed in .308 Winchester, the primary chambering on this page, and that calibre is not the one shown here.",
+      "width": 1600,
+      "height": 1033,
+      "credit": {
+        "author": "Vitaly V. Kuzmin",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Steyr_SSG_08_.300_Win.Mag_4thNovSniperCompetition05.jpg",
+        "title": "File:Steyr SSG 08 .300 Win.Mag 4thNovSniperCompetition05.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "src": "images/guns/steyr-ssg-08/firing.webp",
+      "alt": "Two men in camouflage lying prone behind a camouflage-painted bolt-action rifle with a scope, a muzzle device and a bipod, one of them firing with smoke rising from the muzzle",
+      "caption": "Two shooters prone behind a camouflage-painted SSG 08 at a sniper competition, one of them firing. The file title gives the chambering as .300 Winchester Magnum.",
+      "width": 1200,
+      "height": 776,
+      "credit": {
+        "author": "Vitaly V. Kuzmin",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Steyr_SSG_08_.300_Win.Mag_4thNovSniperCompetition02.jpg",
+        "title": "File:Steyr SSG 08 .300 Win.Mag 4thNovSniperCompetition02.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-16",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-steyr-ssg-08",
+      "type": "wikipedia",
+      "title": "Steyr SSG 08",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1388192505",
+      "lang": "en",
+      "revision": "1388192505",
+      "accessed": "2026-12-16",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "mf-steyr-ssg-08",
+      "type": "web",
+      "title": "Steyr SSG 08",
+      "publisher": "Modern Firearms",
+      "url": "https://modernfirearms.net/en/sniper-rifles/standart-caliber-rifles/austria-standart-caliber-rifles/steyr-ssg-08-eng/",
+      "lang": "en",
+      "accessed": "2026-12-16"
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "id": "type-99-light-machine-gun",
+  "name": "Type 99 light machine gun",
+  "kind": "model",
+  "wikidataId": "Q696792",
+  "makerRef": null,
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [],
+  "lineage": {},
+  "type": "machine-gun",
+  "action": "self-loading",
+  "operatingSystem": "gas-operated",
+  "designedIn": "japan",
+  "producedIn": [
+    "japan",
+    "manchukuo"
+  ],
+  "introduced": 1939,
+  "productionYears": {
+    "start": 1939,
+    "end": 1945
+  },
+  "fireModes": [
+    "automatic"
+  ],
+  "feedSystem": [
+    "detachable-box"
+  ],
+  "roles": [],
+  "massEmpty": {
+    "value": 10.4,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-type-99-light-machine-gun",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1373616743",
+    "sourceNote": "From the Wikipedia infobox, which gives 10.4 kg without saying whether the magazine is included."
+  },
+  "length": {
+    "value": 1181,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-type-99-light-machine-gun",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1373616743",
+    "sourceNote": "From the Wikipedia infobox, which gives an overall length of 1,181 mm without a citation there."
+  },
+  "barrelLength": {
+    "value": 550,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-type-99-light-machine-gun",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1373616743",
+    "sourceNote": "From the Wikipedia infobox, which gives a part length of 550 mm, without a citation there."
+  },
+  "sightGraduation": {
+    "value": 1500,
+    "unit": "m",
+    "status": "estimated",
+    "source": "wp-type-99-light-machine-gun",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1373616743",
+    "sourceNote": "The top graduation of the leaf rear sight, which the article gives as running from 200 to 1,500 metres, from a 1945 US handbook it cites."
+  },
+  "cyclicRate": {
+    "value": null,
+    "unit": "rpm",
+    "status": "conflicting-sources",
+    "source": "wp-type-99-light-machine-gun",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1373616743",
+    "sourceNote": "Wikipedia's infobox gives 550 rounds per minute from Japanese Army data and 800 rounds per minute from a 1944 US War Department handbook. The two published rates disagree, so no single figure is recorded."
+  },
+  "productionTotal": {
+    "value": 53000,
+    "unit": "",
+    "status": "estimated",
+    "source": "wp-type-99-light-machine-gun",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1373616743",
+    "sourceNote": "The total of about 53,000 that the article gives for production at Kokura, Nagoya and Mukden, from a Japanese weapons reference site it cites."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "7-7x58mm-arisaka",
+      "capacity": {
+        "value": 30,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-type-99-light-machine-gun",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1373616743",
+        "sourceNote": "From the Wikipedia article and infobox, which give a 30-round top-mounted curved detachable box magazine."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/type-99-light-machine-gun/hero.webp",
+      "alt": "A black light machine gun with a finned barrel, a box magazine on top and a wooden butt, pistol grip and bipod, lying on a white cloth on a speckled floor.",
+      "caption": "A Type 99 light machine gun at the New Brunswick Museum in Saint John, New Brunswick, with its top magazine, wooden butt and bipod.",
+      "width": 1600,
+      "height": 693,
+      "credit": {
+        "author": "Skaarup.HA",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Japanese_7.7-mm_Nambu_Type_99_Light_machine_gun,_New_Brunswick_Museum,_Saint_John,_New_Brunswick.JPG",
+        "title": "File:Japanese 7.7-mm Nambu Type 99 Light machine gun, New Brunswick Museum, Saint John, New Brunswick.JPG",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-16",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-type-99-light-machine-gun",
+      "type": "wikipedia",
+      "title": "Type 99 light machine gun",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1373616743",
+      "lang": "en",
+      "revision": "1373616743",
+      "accessed": "2026-12-16",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

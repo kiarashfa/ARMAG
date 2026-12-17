@@ -1,0 +1,36 @@
+{
+  "id": "kel-tec",
+  "name": "KelTec CNC Industries",
+  "wikidataId": "Q1398363",
+  "country": "united-states",
+  "founded": 1991,
+  "dissolved": null,
+  "website": "https://www.keltecweapons.com",
+  "lastVerified": "2026-12-16",
+  "reviewStatus": "compiled",
+  "references": [
+    {
+      "key": "wp-kel-tec",
+      "type": "wikipedia",
+      "title": "KelTec",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1390482864",
+      "lang": "en",
+      "revision": "1390482864",
+      "license": "CC BY-SA 4.0",
+      "accessed": "2026-12-16"
+    }
+  ],
+  "logo": {
+    "src": "images/makers/kel-tec/logo.webp",
+    "alt": "The KelTec mark: the letters KEL and TEC in bold blue italic capitals with black shadows, beside five red stripes and a red bar along the foot, on a white ground.",
+    "caption": "The KelTec mark, as used on the company's Wikipedia article.",
+    "width": 960,
+    "height": 476,
+    "credit": {
+      "sourceUrl": "https://en.wikipedia.org/wiki/KelTec",
+      "licenseType": "trademark-nominative-use",
+      "licenseNote": "The mark itself is its owner's trademark, reproduced here to identify the manufacturer whose entry it appears on, which is nominative use."
+    }
+  }
+}

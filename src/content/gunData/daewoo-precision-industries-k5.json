@@ -1,0 +1,123 @@
+{
+  "id": "daewoo-precision-industries-k5",
+  "name": "Daewoo Precision Industries K5",
+  "kind": "model",
+  "wikidataId": "Q494997",
+  "makerRef": "snt-motiv",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    {
+      "name": "DP51",
+      "kind": "commercial",
+      "market": "US"
+    }
+  ],
+  "lineage": {},
+  "type": "pistol",
+  "action": "self-loading",
+  "operatingSystem": "short-recoil",
+  "designedIn": "south-korea",
+  "producedIn": [
+    "south-korea"
+  ],
+  "introduced": 1989,
+  "productionYears": {
+    "start": 1989,
+    "end": null
+  },
+  "fireModes": [
+    "semi"
+  ],
+  "feedSystem": [
+    "detachable-box"
+  ],
+  "roles": [
+    "duty-sidearm"
+  ],
+  "massEmpty": {
+    "value": 0.751,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-daewoo-precision-industries-k5",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1389347670",
+    "sourceNote": "The Wikipedia infobox gives 751 g for the DP51 MKII, with no statement of whether the magazine is included. The figures on this page are all for the MKII."
+  },
+  "length": {
+    "value": 178,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-daewoo-precision-industries-k5",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1389347670",
+    "sourceNote": "The Wikipedia infobox gives 178 mm for the DP51 MKII, with no citation for that figure."
+  },
+  "barrelLength": {
+    "value": 104.14,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-daewoo-precision-industries-k5",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1389347670",
+    "sourceNote": "The Wikipedia infobox gives 104.14 mm for the DP51 MKII, with no citation for that figure."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "9x19mm-parabellum",
+      "capacity": {
+        "value": 15,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-daewoo-precision-industries-k5",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1389347670",
+        "sourceNote": "The Wikipedia infobox gives a 13- or 15-round magazine for the full-size DP51 MKII, with no citation for that figure; the larger magazine is given here."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/daewoo-precision-industries-k5/hero.webp",
+      "alt": "A black and grey semi-automatic pistol with a black chequered grip, its slide marked DAEWOO DP51 9MM PARA, shown in profile on a white ground.",
+      "caption": "A Daewoo DP51, the commercial version of the K5, in 9 mm Parabellum.",
+      "width": 1200,
+      "height": 797,
+      "credit": {
+        "author": "War Memorial of Korea Open Archives",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Daewoo_DP51_9_mm_PARA.jpg",
+        "title": "File:Daewoo DP51 9 mm PARA.jpg",
+        "licenseType": "ogl",
+        "licenseUrl": "http://www.kogl.or.kr/info/licenseType1.do"
+      }
+    },
+    {
+      "src": "images/guns/daewoo-precision-industries-k5/in-service.webp",
+      "alt": "Two Republic of Korea Marines in camouflage uniforms and helmets on a wooded hillside. One points into the distance while the other holds a black pistol forward.",
+      "caption": "Republic of Korea Marines firing or handling a Daewoo K5 pistol at an international sniper competition in South Korea.",
+      "width": 1200,
+      "height": 800,
+      "credit": {
+        "author": "Cpl. Joaquin Carlos Dela Torre",
+        "sourceUrl": "https://www.dvidshub.net/image/9752107/us-marines-participate-international-sniper-competition-zero-day",
+        "title": "U.S. Marines Participate in the International Sniper Competition: Zero Day",
+        "licenseType": "public-domain",
+        "licenseNote": "Work of the United States Government, uncopyrighted under 17 U.S.C. §105. DVIDS states no separate licence per asset."
+      }
+    }
+  ],
+  "lastVerified": "2026-12-16",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-daewoo-precision-industries-k5",
+      "type": "wikipedia",
+      "title": "Daewoo Precision Industries K5",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1389347670",
+      "lang": "en",
+      "revision": "1389347670",
+      "accessed": "2026-12-16",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

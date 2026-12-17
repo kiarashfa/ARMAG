@@ -1,0 +1,111 @@
+{
+  "id": "fr-f1",
+  "name": "FR F1",
+  "kind": "model",
+  "wikidataId": "Q995180",
+  "makerRef": "mas-saint-etienne",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [],
+  "lineage": {
+    "derivedFrom": "mas-36-rifle"
+  },
+  "type": "rifle",
+  "action": "bolt",
+  "operatingSystem": "manual",
+  "designedIn": "france",
+  "producedIn": ["france"],
+  "fireModes": ["single-shot"],
+  "feedSystem": ["detachable-box"],
+  "roles": ["sniper"],
+  "introduced": 1966,
+  "productionYears": { "start": 1966, "end": 1980 },
+  "massEmpty": {
+    "value": 5.2,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-fr-f1",
+    "sourceNote": "The weight Wikipedia gives from Jane's Infantry Weapons 1996, a printed book; the condition in which it is weighed is not stated"
+  },
+  "length": {
+    "value": 1138,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-fr-f1",
+    "sourceNote": "The overall length Wikipedia gives from Jane's Infantry Weapons 1996, a printed book"
+  },
+  "barrelLength": {
+    "value": null,
+    "unit": "mm",
+    "status": "conflicting-sources",
+    "source": "wp-fr-f1",
+    "sourceNote": "Wikipedia's text gives the free-floating barrel as 554 mm and its infobox gives 552 mm from Jane's Infantry Weapons 1996; neither figure is preferred here"
+  },
+  "riflingTwist": {
+    "value": 300,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-fr-f1",
+    "sourceNote": "Wikipedia's text describes a right-hand twist with a pitch of 300, read here as 300 mm; the article gives no measurement for it"
+  },
+  "twistDirection": "right",
+  "riflingGrooves": 4,
+  "chamberings": [
+    {
+      "cartridgeRef": "7-5x54mm-french",
+      "capacity": {
+        "value": 10,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-fr-f1",
+        "sourceNote": "Wikipedia gives the standard steel magazine as 10 rounds, citing Jane's Infantry Weapons 1996"
+      },
+      "primary": true
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/fr-f1/hero.webp",
+      "alt": "A bolt-action sniper rifle with a wooden stock and a telescopic sight on a mount above the receiver, lying on a flagstone ground with its bipod folded",
+      "caption": "An FR F1 with its telescopic sight fitted, on a flagstone ground.",
+      "width": 1024,
+      "height": 768,
+      "credit": {
+        "author": "Quickload at English Wikipedia",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:DCB_Shooting_FR_F1.jpg",
+        "title": "File:DCB Shooting FR F1.jpg",
+        "licenseType": "cc-by-sa"
+      }
+    },
+    {
+      "src": "images/guns/fr-f1/without-scope.webp",
+      "alt": "A bolt-action rifle with a light wooden stock, a black cheek pad on the comb and a long barrel with a muzzle device, lying on a flagstone ground without a telescopic sight",
+      "caption": "An FR F1 without its telescopic sight, showing the wooden stock, the cheek rest and the bolt.",
+      "width": 1024,
+      "height": 768,
+      "credit": {
+        "author": "Quickload at English Wikipedia",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:DCB_Shooting_FR_F1_No_scope.jpg",
+        "title": "File:DCB Shooting FR F1 No scope.jpg",
+        "licenseType": "cc-by-sa"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-16",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-fr-f1",
+      "type": "wikipedia",
+      "title": "FR F1",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1378837107",
+      "lang": "en",
+      "revision": "1378837107",
+      "accessed": "2026-12-16",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

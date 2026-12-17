@@ -1,0 +1,113 @@
+{
+  "id": "amd-65",
+  "name": "AMD-65",
+  "kind": "model",
+  "nativeName": "Automata Módosított Deszantfegyver 1965",
+  "wikidataId": "Q432906",
+  "makerRef": "fegyver-es-gepgyar",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    { "name": "Automata Módosított Deszantfegyver 1965", "kind": "native", "note": "Hungarian for Automatic Modified Paratrooper Weapon 1965, the name the designation abbreviates" }
+  ],
+  "lineage": {
+    "licensedProductionOf": "akm"
+  },
+  "type": "carbine",
+  "action": "self-loading",
+  "operatingSystem": "gas-operated",
+  "designedIn": "hungary",
+  "producedIn": ["hungary"],
+  "fireModes": ["semi", "automatic"],
+  "feedSystem": ["detachable-box"],
+  "roles": ["assault-rifle"],
+  "introduced": 1967,
+  "productionYears": { "start": 1965, "end": 1980 },
+  "massEmpty": {
+    "value": 3.2,
+    "unit": "kg",
+    "status": "estimated",
+    "sourceNote": "Wikipedia infobox figure of 3.2 kg empty, uncited on Wikipedia itself; a second figure of 3.8 kg in the same infobox is not described and is not used"
+  },
+  "length": {
+    "value": 847,
+    "unit": "mm",
+    "status": "estimated",
+    "sourceNote": "Wikipedia infobox figure with the stock extended, uncited on Wikipedia itself; the folded-stock length of 648 mm is recorded as the folded length"
+  },
+  "lengthFolded": {
+    "value": 648,
+    "unit": "mm",
+    "status": "estimated",
+    "sourceNote": "Wikipedia infobox figure with the stock folded, uncited on Wikipedia itself"
+  },
+  "barrelLength": {
+    "value": 317,
+    "unit": "mm",
+    "status": "estimated",
+    "sourceNote": "Wikipedia infobox part length figure, uncited on Wikipedia itself"
+  },
+  "cyclicRate": {
+    "value": 650,
+    "unit": "rpm",
+    "status": "estimated",
+    "sourceNote": "Wikipedia infobox figure of 650 rounds per minute, uncited on Wikipedia itself; the article does not say whether it is cyclic or practical"
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "7-62x39mm",
+      "capacity": {
+        "value": 30,
+        "unit": "",
+        "status": "estimated",
+        "sourceNote": "Wikipedia text: the 30-round magazine is the standard magazine in Hungarian service, and a 20-round variant also exists"
+      },
+      "primary": true
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/amd-65/hero.webp",
+      "alt": "A dark AK-pattern rifle with a bipod and a muzzle brake lies on gravel beside an open green ammunition crate holding magazines and cartridge boxes, with spent cases scattered on the ground",
+      "caption": "An AMD-65 with its bipod deployed on a Nevada range, beside an open ammunition crate.",
+      "width": 1360,
+      "height": 907,
+      "credit": {
+        "author": "Thornfield Hall",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:AMD-65_Postie.jpg",
+        "title": "File:AMD-65 Postie.jpg",
+        "licenseType": "cc-by-sa"
+      }
+    },
+    {
+      "src": "images/guns/amd-65/police-training.webp",
+      "alt": "A woman in a grey-blue police uniform, helmet and body armour aims a black AK-pattern rifle with a perforated handguard and a vertical foregrip on a dry, stony range",
+      "caption": "An Afghan policewoman practises marksmanship with an AK-pattern rifle during training at the Kabul Military Training Center in 2010; the photograph does not name the model.",
+      "width": 1200,
+      "height": 797,
+      "credit": {
+        "author": "NATO Training Mission-Afghanistan",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Afghan_Female_Police_Train_on_Weapons_(5037939235).jpg",
+        "title": "File:Afghan Female Police Train on Weapons (5037939235).jpg",
+        "licenseType": "public-domain"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-16",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-amd-65",
+      "type": "wikipedia",
+      "title": "AMD-65",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1389200864",
+      "lang": "en",
+      "revision": "1389200864",
+      "accessed": "2026-12-16",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

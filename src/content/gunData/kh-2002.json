@@ -1,0 +1,111 @@
+{
+  "id": "kh-2002",
+  "name": "KH-2002",
+  "kind": "model",
+  "nativeName": "خیبر",
+  "wikidataId": "Q1627794",
+  "makerRef": "defense-industries-organization",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    { "name": "Khaybar", "kind": "native", "note": "The Persian name of the rifle, transliterated Khayber in the source; the name the KH-2002 is usually known by in Iran" },
+    { "name": "Sama", "kind": "military", "note": "The 2009 improved model is named Sama in Persian" }
+  ],
+  "lineage": {
+    "derivedFrom": "norinco-cq"
+  },
+  "type": "rifle",
+  "action": "self-loading",
+  "operatingSystem": "gas-operated",
+  "designedIn": "iran",
+  "producedIn": ["iran"],
+  "fireModes": ["semi", "burst", "automatic"],
+  "feedSystem": ["detachable-box"],
+  "roles": ["assault-rifle"],
+  "introduced": 2004,
+  "productionYears": { "start": 2004, "end": 2012 },
+  "massEmpty": {
+    "value": 3.7,
+    "unit": "kg",
+    "status": "estimated",
+    "sourceNote": "Jane's Infantry Weapons 2010-2011, as cited on Wikipedia, gives 3.7 kg for the rifle with the long barrel and unloaded. It is a printed book, so the figure is estimated rather than verified"
+  },
+  "length": {
+    "value": 780,
+    "unit": "mm",
+    "status": "estimated",
+    "sourceNote": "Wikipedia infobox figure for the assault-rifle configuration, uncited on Wikipedia itself; the carbine and DMR configurations are given as shorter and are not recorded here"
+  },
+  "cyclicRate": {
+    "value": 825,
+    "unit": "rpm",
+    "status": "estimated",
+    "sourceNote": "The midpoint of Wikipedia's infobox range of 800 to 850 rounds per minute, cyclic; the range is recorded here as a single midpoint because the schema cannot hold a range"
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "5-56x45mm-nato",
+      "capacity": {
+        "value": 30,
+        "unit": "",
+        "status": "estimated",
+        "sourceNote": "Wikipedia's infobox gives its weight with an empty 30-round magazine, and the article says the rifle is typically fitted with 20- or 30-round STANAG magazines; 30 rounds is recorded as the standard capacity"
+      },
+      "primary": true
+    }
+  ],
+  "variants": [
+    {
+      "id": "kh-2002-sama",
+      "name": "Sama",
+      "productionYears": { "start": 2009, "end": null },
+      "summary": "The 2009 improved model. Picatinny rails were added to the handguard, the carrying handle was lengthened to take longer optics, the foregrip was extended and the bolt carrier was changed to suit the ejection port.",
+      "overrides": {},
+      "configurations": []
+    }
+  ],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/kh-2002/hero.webp",
+      "alt": "A black bullpup rifle resting on a table with a bayonet fixed under the muzzle, a folded bipod under the forend and a telescopic sight on the carrying handle; two men in suits sit behind it in a room with a display board",
+      "caption": "A KH-2002 on display at an event with an AK-pattern bayonet, a bipod and a telescopic sight on the carrying-handle mount.",
+      "width": 600,
+      "height": 418,
+      "credit": {
+        "author": "Photo taken by Ali Agharabie while working for FARS News Agency.",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:KH-2002_rifle_display.jpg",
+        "title": "File:KH-2002 rifle display.jpg",
+        "licenseType": "cc-by"
+      }
+    },
+    {
+      "src": "images/guns/kh-2002/officer-examines.webp",
+      "alt": "A man in a green military uniform and cap with rank insignia holds a black bullpup rifle up in front of him at an exhibition, with other visitors and an orange display panel behind him",
+      "caption": "An officer in uniform handles a KH-2002 at an exhibition.",
+      "width": 600,
+      "height": 398,
+      "credit": {
+        "author": "Photo taken by Hossein Fatami while working for FARS News Agency.",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:KH-2002_rifle_exhibit.jpg",
+        "title": "File:KH-2002 rifle exhibit.jpg",
+        "licenseType": "cc-by"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-16",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-kh-2002",
+      "type": "wikipedia",
+      "title": "KH-2002",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1377597488",
+      "lang": "en",
+      "revision": "1377597488",
+      "accessed": "2026-12-16",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,305 @@
+{
+  "id": "22-arc",
+  "name": ".22 ARC",
+  "wikidataId": "Q136440326",
+  "aliases": [
+    {
+      "name": "22 ARC",
+      "kind": "nickname",
+      "note": "The name without the leading point, as the SAAMI standard and the maker print it."
+    }
+  ],
+  "designedBy": "Hornady Manufacturing",
+  "introduced": 2024,
+  "standard": "saami",
+  "caseType": "rimless",
+  "caseShape": "bottleneck",
+  "caseLength": {
+    "value": 38.74,
+    "unit": "mm",
+    "status": "verified",
+    "source": "saami-z299-4",
+    "sourceUrl": "https://saami.org/wp-content/uploads/2026/04/SAAMI-Z299.4-CFR-2025-Centerfire-Rifle-Approved-2-10-2025-2026-04-27.pdf",
+    "sourceNote": "Case length on SAAMI's 22 Advanced Rifle Cartridge drawing, 1.525 in with a tolerance of 0.020 in."
+  },
+  "overallLength": {
+    "value": 57.4,
+    "unit": "mm",
+    "status": "verified",
+    "source": "saami-z299-4",
+    "sourceUrl": "https://saami.org/wp-content/uploads/2026/04/SAAMI-Z299.4-CFR-2025-Centerfire-Rifle-Approved-2-10-2025-2026-04-27.pdf",
+    "sourceNote": "Maximum overall length on SAAMI's 22 Advanced Rifle Cartridge drawing, 2.260 in. The drawing also gives a minimum of 2.060 in, which is not recorded here."
+  },
+  "bulletDiameter": {
+    "value": 5.7,
+    "unit": "mm",
+    "status": "verified",
+    "source": "saami-z299-4",
+    "sourceUrl": "https://saami.org/wp-content/uploads/2026/04/SAAMI-Z299.4-CFR-2025-Centerfire-Rifle-Approved-2-10-2025-2026-04-27.pdf",
+    "sourceNote": "Bullet diameter on SAAMI's 22 Advanced Rifle Cartridge drawing, 0.2244 in with a tolerance of minus 0.0030 in."
+  },
+  "rimDiameter": {
+    "value": 11.2,
+    "unit": "mm",
+    "status": "verified",
+    "source": "saami-z299-4",
+    "sourceUrl": "https://saami.org/wp-content/uploads/2026/04/SAAMI-Z299.4-CFR-2025-Centerfire-Rifle-Approved-2-10-2025-2026-04-27.pdf",
+    "sourceNote": "Rim diameter on SAAMI's 22 Advanced Rifle Cartridge drawing, 0.441 in with a tolerance of minus 0.010 in."
+  },
+  "maxPressure": {
+    "value": 358.5,
+    "unit": "MPa",
+    "status": "verified",
+    "source": "saami-announcement-22-arc",
+    "sourceUrl": "https://saami.org/?p=6245",
+    "sourceNote": "Maximum average pressure of 52,000 psi, as stated in SAAMI's announcement of the cartridge's acceptance, converted to megapascals."
+  },
+  "pressureStandard": "saami",
+  "loads": [
+    {
+      "id": "hornady-62-gr-eld-vt-v-match",
+      "name": "V-Match 62 gr ELD-VT",
+      "manufacturer": "Hornady",
+      "bulletType": "ELD-VT",
+      "bulletMass": {
+        "value": 4.018,
+        "unit": "g",
+        "status": "verified",
+        "source": "hornady-22-arc-62",
+        "sourceUrl": "https://www.hornady.com/ammunition/rifle/22-arc-62-gr-eld-vt-v-match",
+        "sourceNote": "62 gr as published, converted to grams."
+      },
+      "velocityByBarrel": [
+        {
+          "barrelLength": {
+            "value": 609.6,
+            "unit": "mm",
+            "status": "verified",
+            "source": "hornady-22-arc-62",
+            "sourceUrl": "https://www.hornady.com/ammunition/rifle/22-arc-62-gr-eld-vt-v-match",
+            "sourceNote": "The 24 in test barrel printed on the manufacturer's ballistics table for this load."
+          },
+          "velocity": {
+            "value": 1005.8,
+            "unit": "m/s",
+            "status": "verified",
+            "source": "hornady-22-arc-62",
+            "sourceUrl": "https://www.hornady.com/ammunition/rifle/22-arc-62-gr-eld-vt-v-match",
+            "sourceNote": "3300 fps as published, converted to metres per second."
+          }
+        }
+      ]
+    },
+    {
+      "id": "hornady-70-gr-cx-superformance",
+      "name": "Superformance 70 gr CX",
+      "manufacturer": "Hornady",
+      "bulletType": "CX",
+      "bulletMass": {
+        "value": 4.536,
+        "unit": "g",
+        "status": "verified",
+        "source": "hornady-22-arc-70",
+        "sourceUrl": "https://www.hornady.com/ammunition/rifle/22-arc-70-gr-cx-superformance",
+        "sourceNote": "70 gr as published, converted to grams."
+      },
+      "velocityByBarrel": [
+        {
+          "barrelLength": {
+            "value": 609.6,
+            "unit": "mm",
+            "status": "verified",
+            "source": "hornady-22-arc-70",
+            "sourceUrl": "https://www.hornady.com/ammunition/rifle/22-arc-70-gr-cx-superformance",
+            "sourceNote": "The 24 in test barrel printed on the manufacturer's ballistics table for this load."
+          },
+          "velocity": {
+            "value": 952.5,
+            "unit": "m/s",
+            "status": "verified",
+            "source": "hornady-22-arc-70",
+            "sourceUrl": "https://www.hornady.com/ammunition/rifle/22-arc-70-gr-cx-superformance",
+            "sourceNote": "3125 fps as published, converted to metres per second."
+          }
+        }
+      ]
+    },
+    {
+      "id": "hornady-75-gr-eld-match-black",
+      "name": "ELD Match Black 75 gr",
+      "manufacturer": "Hornady",
+      "bulletType": "ELD Match",
+      "bulletMass": {
+        "value": 4.86,
+        "unit": "g",
+        "status": "verified",
+        "source": "hornady-22-arc-75",
+        "sourceUrl": "https://www.hornady.com/ammunition/rifle/22-arc-75-gr-eld-match-hornady-black",
+        "sourceNote": "75 gr as published, converted to grams."
+      },
+      "velocityByBarrel": [
+        {
+          "barrelLength": {
+            "value": 609.6,
+            "unit": "mm",
+            "status": "verified",
+            "source": "hornady-22-arc-75",
+            "sourceUrl": "https://www.hornady.com/ammunition/rifle/22-arc-75-gr-eld-match-hornady-black",
+            "sourceNote": "The 24 in test barrel printed on the manufacturer's ballistics table for this load."
+          },
+          "velocity": {
+            "value": 937.3,
+            "unit": "m/s",
+            "status": "verified",
+            "source": "hornady-22-arc-75",
+            "sourceUrl": "https://www.hornady.com/ammunition/rifle/22-arc-75-gr-eld-match-hornady-black",
+            "sourceNote": "3075 fps as published, converted to metres per second."
+          }
+        }
+      ]
+    },
+    {
+      "id": "hornady-80-gr-eld-x-precision-hunter",
+      "name": "Precision Hunter 80 gr ELD-X",
+      "manufacturer": "Hornady",
+      "bulletType": "ELD-X",
+      "bulletMass": {
+        "value": 5.184,
+        "unit": "g",
+        "status": "verified",
+        "source": "hornady-22-arc-80",
+        "sourceUrl": "https://www.hornady.com/ammunition/rifle/22-arc-80-gr-eld-x-precision-hunter",
+        "sourceNote": "80 gr as published, converted to grams."
+      },
+      "velocityByBarrel": [
+        {
+          "barrelLength": {
+            "value": 609.6,
+            "unit": "mm",
+            "status": "verified",
+            "source": "hornady-22-arc-80",
+            "sourceUrl": "https://www.hornady.com/ammunition/rifle/22-arc-80-gr-eld-x-precision-hunter",
+            "sourceNote": "The 24 in test barrel printed on the manufacturer's ballistics table for this load."
+          },
+          "velocity": {
+            "value": 917.4,
+            "unit": "m/s",
+            "status": "verified",
+            "source": "hornady-22-arc-80",
+            "sourceUrl": "https://www.hornady.com/ammunition/rifle/22-arc-80-gr-eld-x-precision-hunter",
+            "sourceNote": "3010 fps as published, converted to metres per second."
+          }
+        }
+      ]
+    },
+    {
+      "id": "hornady-88-gr-eld-match",
+      "name": "ELD Match 88 gr",
+      "manufacturer": "Hornady",
+      "bulletType": "ELD Match",
+      "bulletMass": {
+        "value": 5.702,
+        "unit": "g",
+        "status": "verified",
+        "source": "hornady-22-arc-88",
+        "sourceUrl": "https://www.hornady.com/ammunition/rifle/22-arc-88-gr-eld-match",
+        "sourceNote": "88 gr as published, converted to grams."
+      },
+      "velocityByBarrel": [
+        {
+          "barrelLength": {
+            "value": 609.6,
+            "unit": "mm",
+            "status": "verified",
+            "source": "hornady-22-arc-88",
+            "sourceUrl": "https://www.hornady.com/ammunition/rifle/22-arc-88-gr-eld-match",
+            "sourceNote": "The 24 in test barrel printed on the manufacturer's ballistics table for this load."
+          },
+          "velocity": {
+            "value": 859.5,
+            "unit": "m/s",
+            "status": "verified",
+            "source": "hornady-22-arc-88",
+            "sourceUrl": "https://www.hornady.com/ammunition/rifle/22-arc-88-gr-eld-match",
+            "sourceNote": "2820 fps as published, converted to metres per second."
+          }
+        }
+      ]
+    }
+  ],
+  "images": [],
+  "lastVerified": "2026-12-17",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "saami-z299-4",
+      "type": "standards-body",
+      "title": "ANSI/SAAMI Z299.4, Centerfire Rifle Cartridges and Chambers",
+      "publisher": "SAAMI",
+      "url": "https://saami.org/wp-content/uploads/2026/04/SAAMI-Z299.4-CFR-2025-Centerfire-Rifle-Approved-2-10-2025-2026-04-27.pdf",
+      "revision": "Z299.4-2025, approved 2025-02-10, file dated 2026-04-27",
+      "accessed": "2026-12-17",
+      "note": "Section I, 22 Advanced Rifle Cartridge drawing (issued 2024-01-21); Section III, V&P test barrel drawing for the 22 ARC (24.000 in)."
+    },
+    {
+      "key": "saami-announcement-22-arc",
+      "type": "standards-body",
+      "title": "SAAMI announces acceptance of two new cartridges",
+      "publisher": "SAAMI",
+      "url": "https://saami.org/?p=6245",
+      "revision": "Posted 2024-02-07",
+      "accessed": "2026-12-17"
+    },
+    {
+      "key": "hornady-22-arc-62",
+      "type": "manufacturer-spec",
+      "title": "22 ARC 62 gr ELD-VT V-Match",
+      "publisher": "Hornady Manufacturing",
+      "url": "https://www.hornady.com/ammunition/rifle/22-arc-62-gr-eld-vt-v-match",
+      "accessed": "2026-12-17"
+    },
+    {
+      "key": "hornady-22-arc-70",
+      "type": "manufacturer-spec",
+      "title": "22 ARC 70 gr CX Superformance",
+      "publisher": "Hornady Manufacturing",
+      "url": "https://www.hornady.com/ammunition/rifle/22-arc-70-gr-cx-superformance",
+      "accessed": "2026-12-17"
+    },
+    {
+      "key": "hornady-22-arc-75",
+      "type": "manufacturer-spec",
+      "title": "22 ARC 75 gr ELD Match Hornady Black",
+      "publisher": "Hornady Manufacturing",
+      "url": "https://www.hornady.com/ammunition/rifle/22-arc-75-gr-eld-match-hornady-black",
+      "accessed": "2026-12-17"
+    },
+    {
+      "key": "hornady-22-arc-80",
+      "type": "manufacturer-spec",
+      "title": "22 ARC 80 gr ELD-X Precision Hunter",
+      "publisher": "Hornady Manufacturing",
+      "url": "https://www.hornady.com/ammunition/rifle/22-arc-80-gr-eld-x-precision-hunter",
+      "accessed": "2026-12-17"
+    },
+    {
+      "key": "hornady-22-arc-88",
+      "type": "manufacturer-spec",
+      "title": "22 ARC 88 gr ELD Match",
+      "publisher": "Hornady Manufacturing",
+      "url": "https://www.hornady.com/ammunition/rifle/22-arc-88-gr-eld-match",
+      "accessed": "2026-12-17"
+    },
+    {
+      "key": "wp-22-arc",
+      "type": "wikipedia",
+      "title": ".22 ARC",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1388955630",
+      "lang": "en",
+      "revision": "1388955630",
+      "accessed": "2026-12-17",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

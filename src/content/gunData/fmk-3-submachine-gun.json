@@ -1,0 +1,127 @@
+{
+  "id": "fmk-3-submachine-gun",
+  "name": "FMK-3 submachine gun",
+  "kind": "model",
+  "wikidataId": "Q2658139",
+  "makerRef": "fabricaciones-militares",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [],
+  "lineage": {},
+  "type": "submachine-gun",
+  "action": "self-loading",
+  "operatingSystem": "blowback-simple",
+  "designedIn": "argentina",
+  "producedIn": [
+    "argentina"
+  ],
+  "introduced": 1974,
+  "productionYears": {
+    "start": 1974,
+    "end": 1993
+  },
+  "fireModes": [
+    "semi",
+    "automatic"
+  ],
+  "feedSystem": [
+    "detachable-box"
+  ],
+  "roles": [
+    "personal-defence"
+  ],
+  "massEmpty": {
+    "value": 3.4,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-fmk-3-submachine-gun",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1389192658",
+    "sourceNote": "From the Wikipedia infobox, which gives 3.4 kg empty, without saying whether the magazine is included."
+  },
+  "length": {
+    "value": 693,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-fmk-3-submachine-gun",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1389192658",
+    "sourceNote": "From the Wikipedia infobox, which gives 693 mm with the stock extended. With the stock folded it is 523 mm."
+  },
+  "barrelLength": {
+    "value": 290,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-fmk-3-submachine-gun",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1389192658",
+    "sourceNote": "From the Wikipedia infobox, which gives a part length of 290 mm, without a citation there."
+  },
+  "sightGraduation": {
+    "value": 100,
+    "unit": "m",
+    "status": "estimated",
+    "source": "wp-fmk-3-submachine-gun",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1389192658",
+    "sourceNote": "The top position of the rear flip sight, which the Wikipedia article gives as 50 and 100 metres."
+  },
+  "cyclicRate": {
+    "value": 650,
+    "unit": "rpm",
+    "status": "estimated",
+    "source": "wp-fmk-3-submachine-gun",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1389192658",
+    "sourceNote": "From the Wikipedia infobox and article, which give 650 rounds per minute, without a citation there."
+  },
+  "productionTotal": {
+    "value": null,
+    "unit": "",
+    "status": "conflicting-sources",
+    "source": "wp-fmk-3-submachine-gun",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1389192658",
+    "sourceNote": "Wikipedia's infobox gives 85,000, citing a weapons reference site. Its text gives about 30,000 produced for the Argentine military by 1991. The two disagree, so no figure is recorded."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "9x19mm-parabellum",
+      "capacity": {
+        "value": 32,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-fmk-3-submachine-gun",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1389192658",
+        "sourceNote": "A 32-round detachable box magazine. Wikipedia's infobox gives 25, 32 and 40 rounds, and its text gives 20, 32 and 40, so the 32-round figure is the one both give."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/fmk-3-submachine-gun/hero.webp",
+      "alt": "A black submachine gun with a long barrel shroud and a pistol grip, photographed side-on against a white ground.",
+      "caption": "An FMK-3 submachine gun photographed against a plain white ground.",
+      "width": 800,
+      "height": 550,
+      "credit": {
+        "author": "Unknown author",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pa3dm-fmk3-mod2.jpg",
+        "title": "File:Pa3dm-fmk3-mod2.jpg",
+        "licenseType": "public-domain"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-17",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-fmk-3-submachine-gun",
+      "type": "wikipedia",
+      "title": "FMK-3 submachine gun",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1389192658",
+      "lang": "en",
+      "revision": "1389192658",
+      "accessed": "2026-12-16",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

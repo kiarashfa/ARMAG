@@ -1,0 +1,212 @@
+{
+  "id": "howa-1500",
+  "name": "Howa 1500",
+  "kind": "model",
+  "wikidataId": "Q4207374",
+  "makerRef": "howa",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [],
+  "lineage": {},
+  "type": "rifle",
+  "action": "bolt",
+  "operatingSystem": "manual",
+  "designedIn": "japan",
+  "producedIn": [
+    "japan"
+  ],
+  "introduced": 1979,
+  "productionYears": {
+    "start": 1979,
+    "end": null
+  },
+  "fireModes": [
+    "single-shot"
+  ],
+  "feedSystem": [
+    "fixed-box",
+    "detachable-box"
+  ],
+  "roles": [
+    "hunting",
+    "sniper"
+  ],
+  "massEmpty": {
+    "value": null,
+    "unit": "kg",
+    "status": "placeholder",
+    "sourceNote": "Weight depends on the stock and barrel fitted, and the sources read for this entry give a range of figures across the 1500's versions, so no single figure is recorded."
+  },
+  "length": {
+    "value": null,
+    "unit": "mm",
+    "status": "placeholder",
+    "sourceNote": "Overall length depends on the stock and barrel fitted, and the sources read for this entry give a range across the 1500's versions, so no single figure is recorded."
+  },
+  "barrelLength": {
+    "value": null,
+    "unit": "mm",
+    "status": "placeholder",
+    "sourceNote": "Barrel length depends on the version, and the sources read for this entry give a range across the 1500's versions, so no single figure is recorded."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "7-62x39mm",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "The Wikipedia infobox gives a 3 to 5 round internal magazine and a 5 or 10 round detachable box, varying by calibre, without tying a count to each chambering, so no figure is recorded."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "6-5mm-grendel",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "The Wikipedia infobox gives a 3 to 5 round internal magazine and a 5 or 10 round detachable box, varying by calibre, without tying a count to each chambering, so no figure is recorded."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "223-remington",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "The Wikipedia infobox gives a 3 to 5 round internal magazine and a 5 or 10 round detachable box, varying by calibre, without tying a count to each chambering, so no figure is recorded."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "22-250-remington",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "The Wikipedia infobox gives a 3 to 5 round internal magazine and a 5 or 10 round detachable box, varying by calibre, without tying a count to each chambering, so no figure is recorded."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "204-ruger",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "The Wikipedia infobox gives a 3 to 5 round internal magazine and a 5 or 10 round detachable box, varying by calibre, without tying a count to each chambering, so no figure is recorded."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "308-winchester",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "The Wikipedia infobox gives a 3 to 5 round internal magazine and a 5 or 10 round detachable box, varying by calibre, without tying a count to each chambering, so no figure is recorded."
+      },
+      "primary": true
+    },
+    {
+      "cartridgeRef": "6-5mm-creedmoor",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "The Wikipedia infobox gives a 3 to 5 round internal magazine and a 5 or 10 round detachable box, varying by calibre, without tying a count to each chambering, so no figure is recorded."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "6-5x55mm-swedish",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "The Wikipedia infobox gives a 3 to 5 round internal magazine and a 5 or 10 round detachable box, varying by calibre, without tying a count to each chambering, so no figure is recorded."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "270-winchester",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "The Wikipedia infobox gives a 3 to 5 round internal magazine and a 5 or 10 round detachable box, varying by calibre, without tying a count to each chambering, so no figure is recorded."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "30-06-springfield",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "The Wikipedia infobox gives a 3 to 5 round internal magazine and a 5 or 10 round detachable box, varying by calibre, without tying a count to each chambering, so no figure is recorded."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "300-winchester-magnum",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "The Wikipedia infobox gives a 3 to 5 round internal magazine and a 5 or 10 round detachable box, varying by calibre, without tying a count to each chambering, so no figure is recorded."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "338-winchester-magnum",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "The Wikipedia infobox gives a 3 to 5 round internal magazine and a 5 or 10 round detachable box, varying by calibre, without tying a count to each chambering, so no figure is recorded."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "7mm-remington-magnum",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "The Wikipedia infobox gives a 3 to 5 round internal magazine and a 5 or 10 round detachable box, varying by calibre, without tying a count to each chambering, so no figure is recorded."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "375-ruger",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "The Wikipedia infobox gives a 3 to 5 round internal magazine and a 5 or 10 round detachable box, varying by calibre, without tying a count to each chambering, so no figure is recorded."
+      },
+      "primary": false
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [],
+  "lastVerified": "2026-12-17",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-howa-1500",
+      "type": "wikipedia",
+      "title": "Howa 1500",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1376380695",
+      "lang": "en",
+      "revision": "1376380695",
+      "accessed": "2026-12-17",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

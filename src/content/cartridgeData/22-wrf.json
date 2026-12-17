@@ -1,0 +1,101 @@
+{
+  "id": "22-wrf",
+  "name": ".22 WRF",
+  "wikidataId": "Q3596389",
+  "aliases": [
+    {
+      "name": ".22 Winchester Rimfire",
+      "kind": "nickname",
+      "note": "The name the Wikipedia article gives the round."
+    }
+  ],
+  "introduced": 1890,
+  "standard": "none",
+  "caseType": "rimmed",
+  "caseShape": "straight",
+  "bulletDiameter": {
+    "value": 5.8,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-22-wrf",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1356290668",
+    "sourceNote": "The Wikipedia infobox gives 0.2285 in (5.80 mm), with no citation for that figure."
+  },
+  "neckDiameter": {
+    "value": 6.18,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-22-wrf",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1356290668",
+    "sourceNote": "The Wikipedia infobox gives 0.2435 in (6.18 mm), with no citation for that figure."
+  },
+  "baseDiameter": {
+    "value": 6.24,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-22-wrf",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1356290668",
+    "sourceNote": "The Wikipedia infobox gives 0.2455 in (6.24 mm), with no citation for that figure."
+  },
+  "rimDiameter": {
+    "value": 7.62,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-22-wrf",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1356290668",
+    "sourceNote": "The Wikipedia infobox gives 0.300 in (7.62 mm), with no citation for that figure."
+  },
+  "caseLength": {
+    "value": 24.51,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-22-wrf",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1356290668",
+    "sourceNote": "The Wikipedia infobox gives a case length of 0.965 in (24.5 mm), with no citation for that figure."
+  },
+  "overallLength": {
+    "value": 29.97,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-22-wrf",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1356290668",
+    "sourceNote": "The Wikipedia infobox gives an overall length of 1.180 in (29.97 mm), with no citation for that figure."
+  },
+  "maxPressure": {
+    "value": null,
+    "unit": "MPa",
+    "status": "placeholder",
+    "sourceNote": "The only pressure figure read for this round is an uncited infobox value that does not name the body which measured it, so no pressure is recorded."
+  },
+  "loads": [],
+  "images": [
+    {
+      "src": "images/cartridges/22-wrf/hero.webp",
+      "alt": "Two rimmed rifle cartridges standing on a wooden surface beside a steel ruler marked in inches and millimetres, a shorter cartridge on the left and a longer one on the right.",
+      "caption": "A .22 Special cartridge on the right, a name for this round, beside a .22 Long Rifle on the left, with a ruler for scale.",
+      "width": 1600,
+      "height": 1284,
+      "credit": {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:.22_Special,_with_.22_Long_Rifle_for_comparison..JPG",
+        "licenseType": "cc-by-sa",
+        "author": "Ultratone85",
+        "title": "File:.22 Special, with .22 Long Rifle for comparison..JPG"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-17",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-22-wrf",
+      "type": "wikipedia",
+      "title": ".22 Winchester Rimfire",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1356290668",
+      "lang": "en",
+      "revision": "1356290668",
+      "accessed": "2026-12-17",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

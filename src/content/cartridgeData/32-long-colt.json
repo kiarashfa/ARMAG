@@ -1,0 +1,101 @@
+{
+  "id": "32-long-colt",
+  "name": ".32 Long Colt",
+  "wikidataId": "Q4545268",
+  "aliases": [
+    {
+      "name": ".32 Colt",
+      "kind": "commercial",
+      "note": "The name a Wikipedia redirect gives the same round."
+    }
+  ],
+  "introduced": 1873,
+  "standard": "none",
+  "caseType": "rimmed",
+  "caseShape": "straight",
+  "bulletDiameter": {
+    "value": 7.92,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-32-long-colt",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1361037597",
+    "sourceNote": "The Wikipedia infobox gives a bullet diameter of 0.312 in (7.92 mm), which it sources to a 1972 book by Barnes and Amber, with no citation in the infobox itself."
+  },
+  "neckDiameter": {
+    "value": 7.95,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-32-long-colt",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1361037597",
+    "sourceNote": "The Wikipedia infobox gives a neck diameter of 0.313 in (7.95 mm), which it sources to a 1972 book by Barnes and Amber, with no citation in the infobox itself."
+  },
+  "baseDiameter": {
+    "value": 8.08,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-32-long-colt",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1361037597",
+    "sourceNote": "The Wikipedia infobox gives a base diameter of 0.318 in (8.08 mm), which it sources to a 1972 book by Barnes and Amber, with no citation in the infobox itself."
+  },
+  "rimDiameter": {
+    "value": 9.5,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-32-long-colt",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1361037597",
+    "sourceNote": "The Wikipedia infobox gives a rim diameter of 0.374 in (9.50 mm), which it sources to a 1972 book by Barnes and Amber, with no citation in the infobox itself."
+  },
+  "caseLength": {
+    "value": 23.37,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-32-long-colt",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1361037597",
+    "sourceNote": "The Wikipedia infobox gives a case length of 0.92 in (23.37 mm), which it sources to a 1972 book by Barnes and Amber, with no citation in the infobox itself."
+  },
+  "overallLength": {
+    "value": 32.0,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-32-long-colt",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1361037597",
+    "sourceNote": "The Wikipedia infobox gives an overall length of 1.26 in (32.00 mm), which it sources to a 1972 book by Barnes and Amber, with no citation in the infobox itself."
+  },
+  "maxPressure": {
+    "value": null,
+    "unit": "MPa",
+    "status": "placeholder",
+    "sourceNote": "No pressure for this round was found in the sources read, so none is recorded."
+  },
+  "loads": [],
+  "images": [
+    {
+      "src": "images/cartridges/32-long-colt/hero.webp",
+      "alt": "Two rimmed revolver cartridges standing side by side on a wooden surface against a grey background, the left one dark and the right one bright brass with a rounded bullet.",
+      "caption": "A .32 Long Colt on the left beside a .32 S&W Long on the right, for comparison. The photograph shows the cartridges only, with no revolver.",
+      "width": 1087,
+      "height": 1152,
+      "credit": {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:32coltand32long.jpg",
+        "licenseType": "cc-by-sa",
+        "author": "Burmiester",
+        "title": "File:32coltand32long.jpg"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-17",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-32-long-colt",
+      "type": "wikipedia",
+      "title": ".32 Long Colt",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1361037597",
+      "lang": "en",
+      "revision": "1361037597",
+      "accessed": "2026-12-17",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

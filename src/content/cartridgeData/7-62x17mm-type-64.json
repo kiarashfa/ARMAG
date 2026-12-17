@@ -1,0 +1,41 @@
+{
+  "id": "7-62x17mm-type-64",
+  "name": "7.62×17mm Type 64",
+  "standard": "none",
+  "caseType": "rimless",
+  "caseLength": {
+    "value": null,
+    "unit": "mm",
+    "status": "placeholder",
+    "sourceNote": "No published case length for this round was found."
+  },
+  "overallLength": {
+    "value": null,
+    "unit": "mm",
+    "status": "placeholder",
+    "sourceNote": "No published overall length for this round was found."
+  },
+  "bulletDiameter": {
+    "value": null,
+    "unit": "mm",
+    "status": "placeholder",
+    "sourceNote": "No published bullet diameter for this round was found in the sources read for this entry."
+  },
+  "loads": [],
+  "images": [],
+  "lastVerified": "2026-12-17",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-type-64-pistol",
+      "type": "wikipedia",
+      "title": "Type 64 pistol",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1389780620",
+      "lang": "en",
+      "revision": "1389780620",
+      "accessed": "2026-12-17",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "id": "type-100-submachine-gun",
+  "name": "Type 100 submachine gun",
+  "kind": "model",
+  "wikidataId": "Q1141411",
+  "makerRef": null,
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [],
+  "lineage": {},
+  "type": "submachine-gun",
+  "action": "self-loading",
+  "operatingSystem": "blowback-simple",
+  "designedIn": "japan",
+  "producedIn": [
+    "japan"
+  ],
+  "introduced": 1942,
+  "productionYears": {
+    "start": 1942,
+    "end": 1945
+  },
+  "fireModes": [],
+  "feedSystem": [
+    "detachable-box"
+  ],
+  "roles": [
+    "personal-defence"
+  ],
+  "massEmpty": {
+    "value": 3.7,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-type-100-submachine-gun",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1379151872",
+    "sourceNote": "From the Wikipedia infobox, which gives 3.7 kg empty for the 1942 model. The 1944 model is given as 3.8 kg empty."
+  },
+  "length": {
+    "value": 890,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-type-100-submachine-gun",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1379151872",
+    "sourceNote": "From the Wikipedia infobox, which gives 890 mm for the 1942 model. The 1944 model is given as 900 mm."
+  },
+  "barrelLength": {
+    "value": 228,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-type-100-submachine-gun",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1379151872",
+    "sourceNote": "From the Wikipedia infobox, which gives a part length of 228 mm for the 1942 model. The 1944 model is given as 230 mm."
+  },
+  "cyclicRate": {
+    "value": null,
+    "unit": "rpm",
+    "status": "placeholder",
+    "sourceNote": "The Wikipedia infobox gives 450 rounds per minute for the 1942 model and 800 for the 1944 model. The entry covers both, so no single figure is recorded."
+  },
+  "productionTotal": {
+    "value": null,
+    "unit": "",
+    "status": "conflicting-sources",
+    "source": "wp-type-100-submachine-gun",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1379151872",
+    "sourceNote": "David Miller's Fighting Men of World War II gives some 7,500 made in total. The Japanese historian Shigeo Sugawa estimates about 10,000, nearly 9,000 of them later models. The Wikipedia infobox gives 8,500 to 10,000. The sources disagree, so no figure is recorded."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "8x22mm-nambu",
+      "capacity": {
+        "value": 30,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-type-100-submachine-gun",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1379151872",
+        "sourceNote": "From the Wikipedia infobox, which gives a 30-round detachable curved box magazine."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/type-100-submachine-gun/hero.webp",
+      "alt": "A black and white photograph of Japanese submachine guns with wooden stocks: two lying one above the other at the top, and a third with a folded bipod below.",
+      "caption": "Three Type 100 submachine guns in a War Department photograph, with the first version, which has a bipod, at the bottom.",
+      "width": 713,
+      "height": 703,
+      "credit": {
+        "author": "War department",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Type_100_submachine_gun.jpg",
+        "title": "File:Type 100 submachine gun.jpg",
+        "licenseType": "public-domain"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-17",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-type-100-submachine-gun",
+      "type": "wikipedia",
+      "title": "Type 100 submachine gun",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1379151872",
+      "lang": "en",
+      "revision": "1379151872",
+      "accessed": "2026-12-16",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,145 @@
+{
+  "id": "pindad-g2",
+  "name": "Pindad G2",
+  "kind": "model",
+  "wikidataId": "Q15991020",
+  "makerRef": "pindad",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [],
+  "lineage": {},
+  "type": "pistol",
+  "action": "self-loading",
+  "operatingSystem": "short-recoil",
+  "designedIn": "indonesia",
+  "producedIn": [
+    "indonesia"
+  ],
+  "introduced": 2011,
+  "fireModes": [
+    "semi"
+  ],
+  "feedSystem": [
+    "detachable-box"
+  ],
+  "roles": [
+    "duty-sidearm"
+  ],
+  "massEmpty": {
+    "value": null,
+    "unit": "kg",
+    "status": "conflicting-sources",
+    "sourceNote": "The Wikipedia infobox gives 0.95 kg unloaded for the G2 series, while its variant text gives 0.90 kg for the G2 Combat. Neither figure is from a Pindad specification.",
+    "source": "wp-pindad-g2",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1368821080"
+  },
+  "length": {
+    "value": 200,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-pindad-g2",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1368821080",
+    "sourceNote": "The Wikipedia infobox gives 200 mm for the G2 Combat, with no citation for that figure."
+  },
+  "barrelLength": {
+    "value": 114,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-pindad-g2",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1368821080",
+    "sourceNote": "The Wikipedia infobox gives 114 mm for the G2 Combat, with no citation for that figure."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "9x19mm-parabellum",
+      "capacity": {
+        "value": 15,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-pindad-g2",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1368821080",
+        "sourceNote": "The Wikipedia infobox gives a 15-round magazine, with no citation for that figure."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [
+    {
+      "id": "g2-elite",
+      "name": "G2 Elite",
+      "summary": "A 127 mm barrelled version with an adjustable rear sight, intended for more accurate fire at longer ranges, and a slightly different rear part of the slide.",
+      "overrides": {
+        "length": {
+          "value": 221,
+          "unit": "mm",
+          "status": "estimated",
+          "source": "wp-pindad-g2",
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1368821080",
+          "sourceNote": "The Wikipedia infobox gives 221 mm for the G2 Elite, with no citation for that figure."
+        },
+        "barrelLength": {
+          "value": 127,
+          "unit": "mm",
+          "status": "estimated",
+          "source": "wp-pindad-g2",
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1368821080",
+          "sourceNote": "The Wikipedia infobox gives 127 mm for the G2 Elite, with no citation for that figure."
+        }
+      }
+    },
+    {
+      "id": "g2-premium",
+      "name": "G2 Premium",
+      "summary": "The latest model in the family, unveiled in 2016, with a 127 mm barrel and a frame-mounted Picatinny rail.",
+      "overrides": {
+        "length": {
+          "value": 222,
+          "unit": "mm",
+          "status": "estimated",
+          "source": "wp-pindad-g2",
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1368821080",
+          "sourceNote": "The Wikipedia infobox gives 222 mm for the G2 Premium, with no citation for that figure."
+        },
+        "barrelLength": {
+          "value": 127,
+          "unit": "mm",
+          "status": "estimated",
+          "source": "wp-pindad-g2",
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1368821080",
+          "sourceNote": "The Wikipedia infobox gives 127 mm for the G2 Premium, with no citation for that figure."
+        }
+      }
+    }
+  ],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/pindad-g2/hero.webp",
+      "alt": "A black semi-automatic pistol with diamond-pattern grip panels and a slide marked COMBAT and Pindad, Indonesia, shown from the left side on a white ground.",
+      "caption": "A Pindad G2 Combat in 9 mm, shown from the left side.",
+      "width": 1089,
+      "height": 794,
+      "credit": {
+        "author": "Komite Kebijakan Industri Pertahanan (KKIP)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pindad_G2_Combat.png",
+        "title": "File:Pindad G2 Combat.png",
+        "licenseType": "public-domain"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-16",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-pindad-g2",
+      "type": "wikipedia",
+      "title": "Pindad G2",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1368821080",
+      "lang": "en",
+      "revision": "1368821080",
+      "accessed": "2026-12-16",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

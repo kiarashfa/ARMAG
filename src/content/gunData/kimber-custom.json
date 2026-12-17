@@ -1,0 +1,140 @@
+{
+  "id": "kimber-custom",
+  "name": "Kimber Custom",
+  "kind": "model",
+  "wikidataId": "Q6409795",
+  "makerRef": "kimber",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [],
+  "lineage": {
+    "derivedFrom": "m1911-pistol"
+  },
+  "type": "pistol",
+  "action": "self-loading",
+  "operatingSystem": "short-recoil",
+  "designedIn": "united-states",
+  "producedIn": [
+    "united-states"
+  ],
+  "introduced": 1997,
+  "productionYears": {
+    "start": 1997,
+    "end": null
+  },
+  "fireModes": [
+    "semi"
+  ],
+  "feedSystem": [
+    "detachable-box"
+  ],
+  "roles": [],
+  "massEmpty": {
+    "value": 1.077,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-kimber-custom",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1364056775",
+    "sourceNote": "The Wikipedia infobox gives 38 oz (1,077 g), with no statement of whether the magazine is included."
+  },
+  "length": {
+    "value": 220.98,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-kimber-custom",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1364056775",
+    "sourceNote": "The Wikipedia infobox gives 8.7 in (220.98 mm), with no citation for that figure."
+  },
+  "barrelLength": {
+    "value": 127,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-kimber-custom",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1364056775",
+    "sourceNote": "The Wikipedia article gives a five-inch (127 mm) barrel, with no citation for that figure."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "45-acp",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "The magazine capacity is given as 7, 8 or 10 rounds across models and calibres, and no source ties a number to this chambering."
+      },
+      "primary": true
+    },
+    {
+      "cartridgeRef": "9x19mm-parabellum",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "The magazine capacity is given as 7, 8 or 10 rounds across models and calibres, and no source ties a number to this chambering."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "10mm-auto",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "The magazine capacity is given as 7, 8 or 10 rounds across models and calibres, and no source ties a number to this chambering."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "40-sw",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "The magazine capacity is given as 7, 8 or 10 rounds across models and calibres, and no source ties a number to this chambering."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "38-super",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "The magazine capacity is given as 7, 8 or 10 rounds across models and calibres, and no source ties a number to this chambering."
+      },
+      "primary": false
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/kimber-custom/hero.webp",
+      "alt": "A stainless-steel M1911-pattern pistol with black chequered grips and a stainless slide, shown from the left side on a wooden floor.",
+      "caption": "A stainless Kimber Custom with a five-inch barrel, shown from the left side.",
+      "width": 1600,
+      "height": 1133,
+      "credit": {
+        "author": "User:Kroush",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kimberstainlesscustomii.jpg",
+        "title": "File:Kimberstainlesscustomii.jpg",
+        "licenseType": "public-domain"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-16",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-kimber-custom",
+      "type": "wikipedia",
+      "title": "Kimber Custom",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1364056775",
+      "lang": "en",
+      "revision": "1364056775",
+      "accessed": "2026-12-16",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

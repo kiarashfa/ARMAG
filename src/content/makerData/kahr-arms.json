@@ -1,0 +1,37 @@
+{
+  "id": "kahr-arms",
+  "name": "Kahr Arms",
+  "wikidataId": "Q4217792",
+  "country": "united-states",
+  "founded": 1995,
+  "dissolved": null,
+  "website": "https://www.kahr.com/",
+  "logo": {
+    "src": "images/makers/kahr-arms/logo.webp",
+    "alt": "The Kahr Arms wordmark in red: a stylised K beside the words KAHR and ARMS set in slanted capitals on a white ground.",
+    "caption": "The Kahr Arms wordmark in red, from the company article on Wikipedia.",
+    "width": 960,
+    "height": 303,
+    "credit": {
+      "sourceUrl": "https://en.wikipedia.org/wiki/Kahr_Arms",
+      "title": "Kahr Arms logo (Wikipedia)",
+      "licenseType": "trademark-nominative-use",
+      "licenseNote": "The mark itself is its owner's trademark, reproduced here to identify the manufacturer whose entries it appears on, which is nominative use."
+    }
+  },
+  "lastVerified": "2026-12-16",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-kahr-arms",
+      "type": "wikipedia",
+      "title": "Kahr Arms",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1390640760",
+      "lang": "en",
+      "revision": "1390640760",
+      "accessed": "2026-12-16",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

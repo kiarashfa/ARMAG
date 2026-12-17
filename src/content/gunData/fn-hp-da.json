@@ -1,0 +1,155 @@
+{
+  "id": "fn-hp-da",
+  "name": "FN HP-DA",
+  "kind": "model",
+  "wikidataId": "Q952304",
+  "makerRef": "fn-herstal",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    {
+      "name": "Browning BDA",
+      "kind": "commercial",
+      "market": "US"
+    }
+  ],
+  "lineage": {
+    "derivedFrom": "browning-hi-power"
+  },
+  "type": "pistol",
+  "action": "self-loading",
+  "operatingSystem": "short-recoil",
+  "designedIn": "belgium",
+  "producedIn": [
+    "belgium"
+  ],
+  "introduced": 1983,
+  "productionYears": {
+    "start": 1983,
+    "end": 1999
+  },
+  "fireModes": [
+    "semi"
+  ],
+  "feedSystem": [
+    "detachable-box"
+  ],
+  "roles": [
+    "duty-sidearm"
+  ],
+  "massEmpty": {
+    "value": 0.92,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-fn-hp-da",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1368992548",
+    "sourceNote": "The Wikipedia infobox gives 920 g for the standard model, with no statement of whether the magazine is included."
+  },
+  "length": {
+    "value": 200,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-fn-hp-da",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1368992548",
+    "sourceNote": "The Wikipedia infobox gives 200 mm for the standard model, with no citation for that figure."
+  },
+  "barrelLength": {
+    "value": 118,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-fn-hp-da",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1368992548",
+    "sourceNote": "The Wikipedia infobox gives 118 mm for the standard model, with no citation for that figure."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "9x19mm-parabellum",
+      "capacity": {
+        "value": 14,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-fn-hp-da",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1368992548",
+        "sourceNote": "The Wikipedia infobox gives a 14-round detachable box magazine for the standard model, with no citation for that figure."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [
+    {
+      "id": "fn-hp-dam",
+      "name": "HP-DAM (BDAM)",
+      "summary": "The medium model, of the same frame width and height as the standard pistol but with a shorter barrel and overall length. The source says it was aimed at the law enforcement market.",
+      "overrides": {
+        "length": {
+          "value": 173,
+          "unit": "mm",
+          "status": "estimated",
+          "source": "wp-fn-hp-da",
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1368992548",
+          "sourceNote": "The Wikipedia infobox gives 173 mm for the medium model, with no citation for that figure."
+        },
+        "barrelLength": {
+          "value": 96,
+          "unit": "mm",
+          "status": "estimated",
+          "source": "wp-fn-hp-da",
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1368992548",
+          "sourceNote": "The Wikipedia infobox gives 96 mm for the medium model, with no citation for that figure."
+        },
+        "massEmpty": {
+          "value": 0.84,
+          "unit": "kg",
+          "status": "estimated",
+          "source": "wp-fn-hp-da",
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1368992548",
+          "sourceNote": "The Wikipedia infobox gives 840 g for the medium model, with no statement of whether the magazine is included."
+        }
+      }
+    }
+  ],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/fn-hp-da/hero.webp",
+      "alt": "A black semi-automatic pistol with a checkered grip, lying on a woven beige ground beside a white museum label printed in Finnish.",
+      "caption": "An FN HP-DA in Finnish service as the M/80, in a museum display at the Imatra Border Museum. The label reads Belgian military pistol M/80 FN, calibre 9.00.",
+      "width": 1600,
+      "height": 1199,
+      "credit": {
+        "author": "MKFI",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Browning_FN_HP-DA_Rajamuseo.JPG",
+        "title": "File:Browning FN HP-DA Rajamuseo.JPG",
+        "licenseType": "public-domain"
+      }
+    },
+    {
+      "src": "images/guns/fn-hp-da/detail.webp",
+      "alt": "A close view of a black pistol's grip and slide, with the slide marked Fabrique Nationale Herstal above the frame.",
+      "caption": "A close view of the slide marking and grip on a later production FN HP-DA (BDA-9).",
+      "width": 1200,
+      "height": 850,
+      "credit": {
+        "author": "Mikoyan21",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bda9.JPG",
+        "title": "File:Bda9.JPG",
+        "licenseType": "public-domain"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-16",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-fn-hp-da",
+      "type": "wikipedia",
+      "title": "FN HP-DA",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1368992548",
+      "lang": "en",
+      "revision": "1368992548",
+      "accessed": "2026-12-16",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

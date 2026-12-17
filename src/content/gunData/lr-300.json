@@ -1,0 +1,153 @@
+{
+  "id": "lr-300",
+  "name": "LR-300",
+  "kind": "model",
+  "wikidataId": "Q2735720",
+  "makerRef": "z-m-weapons",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    {
+      "name": "Para Tactical Target Rifle",
+      "kind": "commercial",
+      "note": "The name under which the rifle was offered from 2008, through a collaboration between Para USA and Z-M Weapons."
+    },
+    {
+      "name": "Master Blaster",
+      "kind": "commercial",
+      "note": "The name of the stockless short-barrelled pistol version, sold from 1996, from which the rifle was developed."
+    }
+  ],
+  "lineage": {
+    "derivedFrom": "ar-15"
+  },
+  "type": "rifle",
+  "action": "self-loading",
+  "operatingSystem": "gas-direct-impingement",
+  "designedIn": "united-states",
+  "producedIn": [
+    "united-states"
+  ],
+  "introduced": 2000,
+  "productionYears": {
+    "start": 2000,
+    "end": 2011
+  },
+  "fireModes": [
+    "semi",
+    "automatic",
+    "burst"
+  ],
+  "feedSystem": [
+    "detachable-box"
+  ],
+  "roles": [
+    "assault-rifle"
+  ],
+  "massEmpty": {
+    "value": 3.1,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-lr-300",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1326309025",
+    "sourceNote": "from the Wikipedia infobox, which gives no citation for it and does not say whether a magazine is included"
+  },
+  "length": {
+    "value": 546,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-lr-300",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1326309025",
+    "sourceNote": "overall length from the Wikipedia infobox, which does not state the stock position"
+  },
+  "barrelLength": {
+    "value": 292,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-lr-300",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1326309025",
+    "sourceNote": "from the Wikipedia infobox; the military models are listed there with an 11.53-inch barrel"
+  },
+  "cyclicRate": {
+    "value": 950,
+    "unit": "rpm",
+    "status": "estimated",
+    "source": "wp-lr-300",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1326309025",
+    "sourceNote": "a single figure from the Wikipedia infobox, which gives no citation for it"
+  },
+  "effectiveRange": {
+    "value": 300,
+    "unit": "m",
+    "status": "estimated",
+    "source": "wp-lr-300",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1326309025",
+    "sourceNote": "the figure the manufacturer regards as the effective range with a 55-grain full metal jacket bullet, as the Wikipedia article reports it"
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "5-56x45mm-nato",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "the source names only STANAG magazines, so no capacity is recorded"
+      },
+      "primary": true
+    }
+  ],
+  "variants": [
+    {
+      "id": "lr-300-sr",
+      "name": "LR-300 SR",
+      "summary": "The sport-rifle version, sold as semi-automatic only, with a longer barrel than the military models.",
+      "overrides": {
+        "fireModes": [
+          "semi"
+        ],
+        "barrelLength": {
+          "value": 418.8,
+          "unit": "mm",
+          "status": "estimated",
+          "source": "wp-lr-300",
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1326309025",
+          "sourceNote": "a 16.49-inch barrel listed for the sport-rifle models in the Wikipedia article, which gives no citation for it"
+        }
+      },
+      "configurations": []
+    }
+  ],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/lr-300/hero.webp",
+      "alt": "A black line drawing of an AR-15-pattern rifle with a folding skeleton stock, a rail-covered handguard and a magazine in place, with the words AUTO and SAFE by the selector",
+      "caption": "A line drawing of the LR-300, not a photograph. It shows the folding stock, the rail handguard and the selector, with the rifle's AUTO and SAFE positions marked.",
+      "width": 895,
+      "height": 283,
+      "credit": {
+        "author": "Lory Tek",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:LR_300.JPG",
+        "title": "File:LR 300.JPG",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-16",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-lr-300",
+      "type": "wikipedia",
+      "title": "LR-300",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1326309025",
+      "lang": "en",
+      "revision": "1326309025",
+      "accessed": "2026-12-16",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "hi-point-firearms",
+  "name": "Hi-Point Firearms",
+  "wikidataId": "Q4040635",
+  "country": "united-states",
+  "founded": 1990,
+  "dissolved": null,
+  "website": "https://www.hi-pointfirearms.com/",
+  "lastVerified": "2026-12-16",
+  "reviewStatus": "compiled",
+  "references": [
+    {
+      "key": "wp-hi-point-firearms",
+      "type": "wikipedia",
+      "title": "Hi-Point Firearms",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1390500154",
+      "lang": "en",
+      "revision": "1390500154",
+      "license": "CC BY-SA 4.0",
+      "accessed": "2026-12-16"
+    }
+  ],
+  "logo": {
+    "src": "images/makers/hi-point-firearms/logo.webp",
+    "alt": "The Hi-Point Firearms wordmark: HI-POINT in bold black capitals with a crosshair and a triangle beneath it, and FIREARMS in smaller capitals under a rule, on a white ground.",
+    "caption": "The Hi-Point Firearms wordmark, as used on the company's Wikipedia article.",
+    "width": 242,
+    "height": 86,
+    "credit": {
+      "sourceUrl": "https://en.wikipedia.org/wiki/Hi-Point_Firearms",
+      "licenseType": "trademark-nominative-use",
+      "licenseNote": "The mark itself is its owner's trademark, reproduced here to identify the manufacturer whose entry it appears on, which is nominative use."
+    }
+  }
+}

@@ -1,0 +1,155 @@
+{
+  "id": "an-94",
+  "name": "AN-94",
+  "kind": "model",
+  "wikidataId": "Q295513",
+  "makerRef": "izhmash",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    {
+      "name": "Abakan",
+      "kind": "military",
+      "note": "The name of the rifle taken from the Siberian city of Abakan."
+    }
+  ],
+  "lineage": {},
+  "type": "rifle",
+  "action": "self-loading",
+  "operatingSystem": "gas-operated",
+  "designedIn": "russia",
+  "producedIn": ["russia"],
+  "introduced": 1994,
+  "productionYears": { "start": 1994, "end": 2006 },
+  "fireModes": ["semi", "automatic", "burst"],
+  "feedSystem": ["detachable-box"],
+  "roles": ["assault-rifle"],
+  "massEmpty": {
+    "value": 3.85,
+    "unit": "kg",
+    "status": "verified",
+    "source": "militaryarms-an-94",
+    "sourceUrl": "https://militaryarms.ru/oruzhie/avtomaty/an-94-abakan/",
+    "sourceNote": "the Russian reference table gives 3.85 kg without ammunition and 4.2 kg with the magazine and the 1P29 sight fitted"
+  },
+  "length": {
+    "value": 943,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-an-94",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1391256751",
+    "sourceNote": "stock extended, from the Wikipedia infobox, which gives no citation for it"
+  },
+  "lengthFolded": {
+    "value": 728,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-an-94",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1391256751",
+    "sourceNote": "stock folded, from the Wikipedia infobox, which gives no citation for it"
+  },
+  "barrelLength": {
+    "value": 405,
+    "unit": "mm",
+    "status": "verified",
+    "source": "militaryarms-an-94",
+    "sourceUrl": "https://militaryarms.ru/oruzhie/avtomaty/an-94-abakan/",
+    "sourceNote": "barrel length as stated in the Russian reference table"
+  },
+  "cyclicRate": {
+    "value": 600,
+    "unit": "rpm",
+    "status": "verified",
+    "source": "militaryarms-an-94",
+    "sourceUrl": "https://militaryarms.ru/oruzhie/avtomaty/an-94-abakan/",
+    "sourceNote": "the automatic rate in the Russian reference table; the same table gives 1800 rpm for the two-round burst, which is recorded in the prose"
+  },
+  "sightRadius": {
+    "value": 700,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-an-94",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1391256751",
+    "sourceNote": "iron sight radius, from the Wikipedia infobox, which gives no citation for it"
+  },
+  "productionTotal": {
+    "value": 2250,
+    "unit": "",
+    "status": "estimated",
+    "source": "wp-an-94",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1391256751",
+    "sourceNote": "the midpoint of a published estimate of 2,000 to 2,500 rifles by the firearms historian Jonathan Ferguson, cited in the Wikipedia article to a video lecture"
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "5-45x39mm",
+      "capacity": {
+        "value": 30,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-an-94",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1391256751",
+        "sourceNote": "30-round box magazine, from the Wikipedia infobox; 45-round box magazines and 60-round casket magazines are also listed there as compatible"
+      },
+      "primary": true
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/an-94/hero.webp",
+      "alt": "A black AN-94 rifle with a canted curved magazine and a long forend lying on a wooden floor, with a wood-stocked SVD sniper rifle at the top of the frame for scale",
+      "caption": "An AN-94 rifle photographed on a wooden floor beside an SVD sniper rifle. The canted magazine and the long forend are visible.",
+      "width": 1600,
+      "height": 1032,
+      "credit": {
+        "author": "Vitaly V. Kuzmin",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:AN-94_Abakan_(3).jpg",
+        "title": "File:AN-94 Abakan (3).jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "src": "images/guns/an-94/detail.webp",
+      "alt": "A dark grey AN-94 display rifle on a wire grid, with its folding stock extended, an exhibition label reading AN-94 beside it, and the Russian word for mock-up on the receiver",
+      "caption": "A display model of the AN-94 at the Engineering Technologies 2012 exhibition in Russia. The receiver carries the Russian word for mock-up (МАКЕТ).",
+      "width": 1200,
+      "height": 378,
+      "credit": {
+        "author": "Mike1979 Russia",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:AN-94_assault_rifle_at_Engineering_Technologies_2012.jpg",
+        "title": "File:AN-94 assault rifle at Engineering Technologies 2012.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-16",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-an-94",
+      "type": "wikipedia",
+      "title": "AN-94",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1391256751",
+      "lang": "en",
+      "revision": "1391256751",
+      "accessed": "2026-12-16",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "militaryarms-an-94",
+      "type": "web",
+      "title": "Автомат Никонова АН-94 «Абакан»",
+      "publisher": "militaryarms.ru",
+      "url": "https://militaryarms.ru/oruzhie/avtomaty/an-94-abakan/",
+      "lang": "ru",
+      "accessed": "2026-12-16"
+    }
+  ]
+}
