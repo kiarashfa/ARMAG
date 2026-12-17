@@ -1,0 +1,34 @@
+{
+  "id": "sako",
+  "name": "Sako Limited",
+  "wikidataId": "Q3310",
+  "country": "finland",
+  "founded": 1921,
+  "lastVerified": "2026-12-17",
+  "reviewStatus": "compiled",
+  "references": [
+    {
+      "key": "wp-sako",
+      "type": "wikipedia",
+      "title": "SAKO",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1390450422",
+      "lang": "en",
+      "revision": "1390450422",
+      "license": "CC BY-SA 4.0",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "logo": {
+    "src": "images/makers/sako/logo.webp",
+    "alt": "The SAKO wordmark in heavy black capitals, with the words SINCE 1921 set in smaller spaced capitals beneath it.",
+    "caption": "The SAKO wordmark with its founding year, as shown on the company's Wikipedia article.",
+    "width": 960,
+    "height": 347,
+    "credit": {
+      "sourceUrl": "https://en.wikipedia.org/wiki/SAKO",
+      "licenseType": "trademark-nominative-use",
+      "licenseNote": "The mark is its owner's trademark, reproduced here to identify the manufacturer whose entry it appears on, which is nominative use. Taken from the page recorded as the source."
+    }
+  }
+}

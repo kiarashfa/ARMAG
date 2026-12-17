@@ -9,7 +9,7 @@
   "aliases": [
     { "name": "Rifle, .303 Pattern 1914", "kind": "military", "market": "United Kingdom" }
   ],
-  "lineage": {},
+  "lineage": { "derivedFrom": "pattern-1913-enfield" },
   "type": "rifle",
   "action": "bolt",
   "operatingSystem": "manual",

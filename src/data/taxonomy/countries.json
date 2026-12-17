@@ -175,6 +175,10 @@
       "label": "Peru"
     },
     {
+      "id": "philippines",
+      "label": "Philippines"
+    },
+    {
       "id": "poland",
       "label": "Poland"
     },
@@ -259,6 +263,10 @@
     {
       "id": "ukraine",
       "label": "Ukraine"
+    },
+    {
+      "id": "united-arab-emirates",
+      "label": "United Arab Emirates"
     },
     {
       "id": "united-kingdom",

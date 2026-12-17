@@ -1,0 +1,123 @@
+{
+  "id": "colt-m1892",
+  "name": "Colt M1892",
+  "kind": "model",
+  "wikidataId": "Q2376194",
+  "makerRef": "colt",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    {
+      "name": "New Army and Navy",
+      "kind": "military",
+      "note": "The appellation the encyclopedia article gives the revolver when the Army adopted it."
+    }
+  ],
+  "lineage": {},
+  "type": "revolver",
+  "action": "revolver",
+  "operatingSystem": "manual",
+  "designedIn": "united-states",
+  "producedIn": ["united-states"],
+  "introduced": 1892,
+  "fireModes": ["single-shot"],
+  "feedSystem": ["cylinder"],
+  "roles": ["duty-sidearm"],
+  "massEmpty": {
+    "value": 0.9389,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-colt-m1892",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1376108283",
+    "sourceNote": "The weight in the encyclopedia article's infobox, 2.07 lb, converted to kilograms. The infobox does not say whether the revolver is loaded."
+  },
+  "length": {
+    "value": 292.1,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-colt-m1892",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1376108283",
+    "sourceNote": "The overall length in the encyclopedia article's infobox, 11.5 inches, converted to millimetres. The article gives no other overall length."
+  },
+  "barrelLength": {
+    "value": 152.4,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-colt-m1892",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1376108283",
+    "sourceNote": "The six inch barrel the encyclopedia article gives for the revolver, converted to millimetres. The article also mentions 3 inch and 4.5 inch barrels, which are not recorded here."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "38-long-colt",
+      "capacity": {
+        "value": 6,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-colt-m1892",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1376108283",
+        "sourceNote": "The six round cylinder given in the encyclopedia article's infobox."
+      },
+      "primary": true
+    },
+    {
+      "cartridgeRef": "41-long-colt",
+      "capacity": {
+        "value": 6,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-colt-m1892",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1376108283",
+        "sourceNote": "The six round cylinder given in the encyclopedia article's infobox. The article says versions were also made in .41 calibre, and this capacity is the infobox figure."
+      },
+      "primary": false
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/colt-m1892/hero.webp",
+      "alt": "A blued double-action revolver with a long barrel, a swing-out cylinder and walnut grips, with a lanyard ring on the butt, shown with an inset of the cylinder swung out to the side",
+      "caption": "A Colt New Army and Navy revolver with a lanyard ring on the butt and the cylinder swung out in the inset.",
+      "width": 729,
+      "height": 453,
+      "credit": {
+        "author": "Hmaag",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Colt_New_Army_Model_1892.-1.jpg",
+        "title": "File:Colt New Army Model 1892.-1.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    },
+    {
+      "src": "images/guns/colt-m1892/drawing.webp",
+      "alt": "A black-and-white side drawing of a double-action revolver with a long barrel, a swing-out cylinder and a curved trigger guard, as drawn in the U.S. Army's official description of the gun",
+      "caption": "The Colt Double-Action Revolver, Army Model 1892, as drawn in the U.S. Army's official description of the gun.",
+      "width": 1200,
+      "height": 584,
+      "credit": {
+        "author": "U.S. Army Ordnance Department",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Colt_Double-Action_Revolver,_Army_Model_1892.jpg",
+        "title": "File:Colt Double-Action Revolver, Army Model 1892.jpg",
+        "licenseType": "public-domain"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-17",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-colt-m1892",
+      "type": "wikipedia",
+      "title": "Colt M1892",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1376108283",
+      "lang": "en",
+      "revision": "1376108283",
+      "accessed": "2026-12-17",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

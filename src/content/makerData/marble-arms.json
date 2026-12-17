@@ -1,0 +1,22 @@
+{
+  "id": "marble-arms",
+  "name": "Marble Arms",
+  "wikidataId": "Q6755157",
+  "country": "united-states",
+  "founded": 1892,
+  "lastVerified": "2026-12-17",
+  "reviewStatus": "compiled",
+  "references": [
+    {
+      "key": "wp-marble-arms",
+      "type": "wikipedia",
+      "title": "Marble Arms",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1390875328",
+      "lang": "en",
+      "revision": "1390875328",
+      "license": "CC BY-SA 4.0",
+      "accessed": "2026-12-17"
+    }
+  ]
+}

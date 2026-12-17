@@ -1,0 +1,195 @@
+{
+  "id": "38-long-colt",
+  "name": ".38 Long Colt",
+  "wikidataId": "Q1797555",
+  "aliases": [
+    {
+      "name": "38 Long Colt",
+      "kind": "commercial",
+      "note": "The name under which the C.I.P. datasheet lists the round."
+    },
+    {
+      "name": ".38 LC",
+      "kind": "nickname",
+      "note": "The abbreviation the encyclopedia article gives."
+    },
+    {
+      "name": "9.1×26mm",
+      "kind": "metric",
+      "note": "The metric designation the encyclopedia article gives for the round."
+    }
+  ],
+  "introduced": 1875,
+  "designedBy": "Colt's Manufacturing Company",
+  "standard": "cip",
+  "caseType": "rimmed",
+  "caseShape": "straight",
+  "bulletDiameter": {
+    "value": 9.12,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-38-long-colt",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-iv/tabivcal-en-page54.pdf",
+    "sourceNote": "C.I.P. G1, the bullet diameter on the datasheet."
+  },
+  "caseLength": {
+    "value": 26.29,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-38-long-colt",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-iv/tabivcal-en-page54.pdf",
+    "sourceNote": "C.I.P. L3, the case length on the datasheet."
+  },
+  "overallLength": {
+    "value": 34.54,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-38-long-colt",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-iv/tabivcal-en-page54.pdf",
+    "sourceNote": "C.I.P. L6, the cartridge overall length on the datasheet."
+  },
+  "rimDiameter": {
+    "value": 11.18,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-38-long-colt",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-iv/tabivcal-en-page54.pdf",
+    "sourceNote": "C.I.P. R1, the rim diameter on the datasheet."
+  },
+  "baseDiameter": {
+    "value": 9.63,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-38-long-colt",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-iv/tabivcal-en-page54.pdf",
+    "sourceNote": "C.I.P. P1, the base diameter on the datasheet."
+  },
+  "neckDiameter": {
+    "value": 9.6,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-38-long-colt",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-iv/tabivcal-en-page54.pdf",
+    "sourceNote": "C.I.P. H2, the neck diameter on the datasheet."
+  },
+  "maxPressure": {
+    "value": 90,
+    "unit": "MPa",
+    "status": "verified",
+    "source": "cip-38-long-colt",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-iv/tabivcal-en-page54.pdf",
+    "sourceNote": "C.I.P. Pmax of 900 bar, converted at 1 bar = 0.1 MPa."
+  },
+  "pressureStandard": "cip",
+  "loads": [
+    {
+      "id": "army-1893-150-grain",
+      "name": "Original United States Army loading, 150 grain bullet",
+      "bulletMass": {
+        "value": 9.72,
+        "unit": "g",
+        "status": "estimated",
+        "source": "army-ordnance-1893",
+        "sourceNote": "The 150 grain bullet in the U.S. Army Ordnance Department's 1893 annual report, converted to grams. The report is a book, so the figure is recorded as estimated."
+      },
+      "velocityByBarrel": [
+        {
+          "barrelLength": {
+            "value": 152.4,
+            "unit": "mm",
+            "status": "estimated",
+            "source": "army-ordnance-1893",
+            "sourceNote": "The 6 inch barrel of the Colt M1892 revolver, as the same 1893 report states it."
+          },
+          "velocity": {
+            "value": 215.8,
+            "unit": "m/s",
+            "status": "estimated",
+            "source": "army-ordnance-1893",
+            "sourceNote": "708 ft/s from the 1893 report, converted to metres per second. The report is a book, so the figure is recorded as estimated."
+          }
+        }
+      ]
+    }
+  ],
+  "images": [
+    {
+      "src": "images/cartridges/38-long-colt/hero.webp",
+      "alt": "A single brass .38 Long Colt cartridge standing upright on a pale background, with a lead round-nose bullet seated in the case mouth",
+      "caption": "A .38 Long Colt cartridge with a lead round-nose bullet.",
+      "width": 259,
+      "height": 331,
+      "credit": {
+        "author": "Ken",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:38_long_colt.jpg",
+        "title": "File:38 long colt.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    },
+    {
+      "src": "images/cartridges/38-long-colt/diagram.webp",
+      "alt": "A line drawing of a .38 Long Colt cartridge in section and elevation, with dimension call-outs in inches for the case, the bullet and the rim",
+      "caption": "U.S. Army drawing of the .38 Long Colt cartridge for the Colt M1892 revolver, with its dimensions in inches.",
+      "width": 1200,
+      "height": 856,
+      "credit": {
+        "author": "U.S. Army Ordnance Department",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Colt_Army_Model_1892_Revolver_caliber_.38_cartridge_diagram.jpg",
+        "title": "File:Colt Army Model 1892 Revolver caliber .38 cartridge diagram.jpg",
+        "licenseType": "public-domain"
+      }
+    },
+    {
+      "src": "images/cartridges/38-long-colt/revolver.webp",
+      "alt": "A nickel-finished Colt double-action revolver lying on a pale surface, with two brass cartridges laid in front of its cylinder",
+      "caption": "A Colt Model 1877 \"Lightning\" revolver chambered in .38 Long Colt, shown with two cartridges. It is an 1877 model, not the Army M1892 the entry describes.",
+      "width": 1200,
+      "height": 788,
+      "credit": {
+        "author": "Hmaag",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Colt_1877_Lightning.JPG",
+        "title": "File:Colt 1877 Lightning.JPG",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-17",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-38-long-colt",
+      "type": "wikipedia",
+      "title": ".38 Long Colt",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1358818914",
+      "lang": "en",
+      "revision": "1358818914",
+      "accessed": "2026-12-17",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "cip-38-long-colt",
+      "type": "standards-body",
+      "title": "C.I.P. TDCC datasheet, 38 Long Colt",
+      "publisher": "Commission Internationale Permanente pour l'Épreuve des Armes à Feu Portatives",
+      "url": "https://bobp.cip-bobp.org/uploads/tdcc/tab-iv/tabivcal-en-page54.pdf",
+      "revision": "2000-06-07",
+      "accessed": "2026-12-17"
+    },
+    {
+      "key": "army-ordnance-1893",
+      "type": "book",
+      "title": "Annual Report of the Chief of Ordnance to the Secretary of War for the Fiscal Year Ended June 30, 1893, Appendix 13",
+      "author": "U.S. Army Ordnance Department",
+      "publisher": "U.S. Government Printing Office",
+      "year": 1893,
+      "url": "https://hdl.handle.net/2027/uc1.b2979331?urlappend=%3Bseq=243",
+      "accessed": "2026-12-17",
+      "note": "The official description of the Colt Army Model 1892 revolver and its ammunition, as cited by the encyclopedia article."
+    }
+  ]
+}

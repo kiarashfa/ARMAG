@@ -1,0 +1,112 @@
+{
+  "id": "knight-s-armament-company-lamg",
+  "name": "Knight's Armament Company LAMG",
+  "kind": "model",
+  "wikidataId": "Q7619284",
+  "makerRef": "knights-armament-company",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    {
+      "name": "KAC LAMG",
+      "kind": "commercial",
+      "note": "The name the manufacturer's products are usually sold under."
+    },
+    {
+      "name": "Light Assault Machine Gun",
+      "kind": "military",
+      "note": "The name the encyclopedia article's infobox gives in full."
+    },
+    {
+      "name": "KAC LMG",
+      "kind": "commercial",
+      "note": "The name the 5.56 mm gun carried before it was renamed LAMG, as the encyclopedia article records."
+    }
+  ],
+  "lineage": {},
+  "type": "machine-gun",
+  "action": "self-loading",
+  "operatingSystem": "gas-operated",
+  "designedIn": "united-states",
+  "producedIn": ["united-states"],
+  "introduced": 2018,
+  "fireModes": ["automatic"],
+  "feedSystem": ["belt"],
+  "roles": [],
+  "massEmpty": {
+    "value": 5.1,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-knight-s-armament-company-lamg",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1391261466",
+    "sourceNote": "The weight of 11.4 lb for the 5.56 mm version, converted to kilograms. The encyclopedia article gives a figure for the 7.62 mm version separately, which is not recorded here."
+  },
+  "length": {
+    "value": 890,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-knight-s-armament-company-lamg",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1391261466",
+    "sourceNote": "The overall length of the 5.56 mm version in the encyclopedia article's infobox."
+  },
+  "barrelLength": {
+    "value": 381,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-knight-s-armament-company-lamg",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1391261466",
+    "sourceNote": "The barrel length of the 5.56 mm version in the encyclopedia article's infobox."
+  },
+  "cyclicRate": {
+    "value": 575,
+    "unit": "rpm",
+    "status": "estimated",
+    "source": "wp-knight-s-armament-company-lamg",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1391261466",
+    "sourceNote": "The midpoint of the 550 to 600 rounds per minute that the encyclopedia article's infobox gives for the 5.56 mm version."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "5-56x45mm-nato",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "The sources used here give no belt capacity for the gun."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/knight-s-armament-company-lamg/hero.webp",
+      "alt": "A soldier in a camouflage helmet and goggles aims a belt-fed machine gun with an optic on its top rail, with a belt of cartridges feeding into it, in a dark room with a window behind him",
+      "caption": "A Ranger of the 75th Ranger Regiment fires a Knight's Armament LAMG with a belt of cartridges feeding into it, during a live-fire exercise at Fort Benning, Georgia, in May 2025.",
+      "width": 1600,
+      "height": 1069,
+      "credit": {
+        "author": "Spc. Luke Sullivan",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:U.S._Army_Ranger_with_a_KAC_LAMG.jpg",
+        "title": "File:U.S. Army Ranger with a KAC LAMG.jpg",
+        "licenseType": "public-domain"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-17",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-knight-s-armament-company-lamg",
+      "type": "wikipedia",
+      "title": "Knight's Armament Company LAMG",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1391261466",
+      "lang": "en",
+      "revision": "1391261466",
+      "accessed": "2026-12-17",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

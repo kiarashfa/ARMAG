@@ -1,0 +1,136 @@
+{
+  "id": "8x63mm-patron-m-32",
+  "name": "8×63mm patron m/32",
+  "wikidataId": "Q6380646",
+  "aliases": [
+    {
+      "name": "8×63mm",
+      "kind": "metric",
+      "note": "The short form the encyclopedia article's infobox uses for the round."
+    }
+  ],
+  "designedBy": "AB Bofors, for Kungliga Armétygförvaltningen (KAF)",
+  "introduced": 1932,
+  "standard": "none",
+  "caseType": "rebated-rim",
+  "caseShape": "bottleneck",
+  "bulletDiameter": {
+    "value": 8.2,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-8-63mm-patron-m-32",
+    "sourceNote": "The bullet diameter in the encyclopedia article's cartridge infobox. No dimension drawing or standards sheet is cited for it."
+  },
+  "caseLength": {
+    "value": 62.81,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-8-63mm-patron-m-32",
+    "sourceNote": "The case length in the encyclopedia article's cartridge infobox. No dimension drawing or standards sheet is cited for it."
+  },
+  "overallLength": {
+    "value": 84.62,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-8-63mm-patron-m-32",
+    "sourceNote": "The overall length in the encyclopedia article's cartridge infobox. No dimension drawing or standards sheet is cited for it."
+  },
+  "neckDiameter": {
+    "value": 9.1,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-8-63mm-patron-m-32",
+    "sourceNote": "The neck diameter in the encyclopedia article's cartridge infobox. No dimension drawing or standards sheet is cited for it."
+  },
+  "baseDiameter": {
+    "value": 12.43,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-8-63mm-patron-m-32",
+    "sourceNote": "The base diameter in the encyclopedia article's cartridge infobox. No dimension drawing or standards sheet is cited for it."
+  },
+  "rimDiameter": {
+    "value": 12.18,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-8-63mm-patron-m-32",
+    "sourceNote": "The rim diameter in the encyclopedia article's cartridge infobox. No dimension drawing or standards sheet is cited for it."
+  },
+  "loads": [
+    {
+      "id": "m32-boat-tail-spitzer",
+      "name": "m/32 boat-tailed spitzer, 14.2 g",
+      "bulletMass": {
+        "value": 14.2,
+        "unit": "g",
+        "status": "estimated",
+        "source": "wp-8-63mm-patron-m-32",
+        "sourceNote": "The 14.2 gram bullet in the encyclopedia article's text and infobox. No standards sheet covers the round, so the figure is recorded as estimated."
+      },
+      "bulletType": "boat-tailed spitzer, full metal jacket",
+      "velocityByBarrel": [
+        {
+          "barrelLength": {
+            "value": 609,
+            "unit": "mm",
+            "status": "estimated",
+            "source": "wp-8-63mm-patron-m-32",
+            "sourceNote": "The 24 inch test barrel that the encyclopedia article's infobox names for the round, converted to millimetres."
+          },
+          "velocity": {
+            "value": 760,
+            "unit": "m/s",
+            "status": "estimated",
+            "source": "wp-8-63mm-patron-m-32",
+            "sourceNote": "The muzzle velocity of 760 m/s in the encyclopedia article's text and ballistics row. The velocity is recorded as estimated because the source is an encyclopedia, not a test report."
+          }
+        }
+      ]
+    }
+  ],
+  "images": [
+    {
+      "src": "images/cartridges/8x63mm-patron-m-32/hero.webp",
+      "alt": "Two full cartridges standing upright on a dark surface, one at the left and one at the right, with two loose pointed bullets standing between them against a pale wooden background",
+      "caption": "A comparison photograph of a Swedish 8×63mm patron m/32 and a 7.92×57mm Mauser, with two loose bullets set between them.",
+      "width": 1168,
+      "height": 1600,
+      "credit": {
+        "author": "Volhv944",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:8x63_and_8x57.jpg",
+        "title": "File:8x63 and 8x57.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "src": "images/cartridges/8x63mm-patron-m-32/rifle.webp",
+      "alt": "A bolt-action rifle with a light wooden stock and a muzzle brake at the end of the barrel, photographed side on against a pale background, shown in two views, one above the other",
+      "caption": "A Swedish Gevär m/1940, a Karabiner 98k rechambered in Sweden for the 8×63mm patron m/32, with the muzzle brake added for the heavier round. The rifle was issued to the machine gun troops who used the cartridge.",
+      "width": 1200,
+      "height": 600,
+      "credit": {
+        "author": "Armémuseum (The Swedish Army Museum)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gevär_m1940_-_8x63mm_-_AM.006920.jpg",
+        "title": "File:Gevär m1940 - 8x63mm - AM.006920.jpg",
+        "licenseType": "public-domain"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-17",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-8-63mm-patron-m-32",
+      "type": "wikipedia",
+      "title": "8×63mm patron m/32",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1380510212",
+      "lang": "en",
+      "revision": "1380510212",
+      "accessed": "2026-12-17",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "id": "marine-scout-sniper-rifle",
+  "name": "Marine Scout Sniper Rifle",
+  "kind": "model",
+  "wikidataId": "Q4204443",
+  "makerRef": null,
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    {
+      "name": "MSSR",
+      "kind": "nickname",
+      "note": "The abbreviation the encyclopedia article uses for the rifle."
+    }
+  ],
+  "lineage": { "derivedFrom": "m16-rifle" },
+  "type": "rifle",
+  "action": "self-loading",
+  "operatingSystem": "gas-operated",
+  "designedIn": "philippines",
+  "producedIn": ["philippines"],
+  "introduced": 1996,
+  "fireModes": ["semi"],
+  "feedSystem": ["detachable-box"],
+  "roles": ["dmr", "sniper"],
+  "massEmpty": {
+    "value": 4.5359,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-marine-scout-sniper-rifle",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1391211878",
+    "sourceNote": "The weight of 10 lb in the encyclopedia article's infobox, converted to kilograms. The infobox does not say whether the figure includes a magazine."
+  },
+  "length": {
+    "value": 1073.15,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-marine-scout-sniper-rifle",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1391211878",
+    "sourceNote": "The overall length of 42.25 inches in the encyclopedia article's infobox, converted to millimetres."
+  },
+  "barrelLength": {
+    "value": 609.6,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-marine-scout-sniper-rifle",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1391211878",
+    "sourceNote": "The 24 inch barrel the encyclopedia article gives for the Marine Corps rifle, converted to millimetres. The article gives a 20 inch barrel for a version made for the Naval Special Operations Group, which is not recorded here."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "5-56x45mm-nato",
+      "capacity": {
+        "value": 30,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-marine-scout-sniper-rifle",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1391211878",
+        "sourceNote": "The larger of the two STANAG magazine sizes, 20 to 30 rounds, that the encyclopedia article's infobox gives."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/marine-scout-sniper-rifle/hero.webp",
+      "alt": "A Philippine Marine in camouflage lies prone behind a rifle with a telescopic sight and a bipod, firing from behind a green canvas mat in a training exercise",
+      "caption": "A Philippine Marine fires a Marine Scout Sniper Rifle during marksmanship training at a 2007 joint exercise off Mindanao.",
+      "width": 1024,
+      "height": 768,
+      "credit": {
+        "author": "United States Marine Corp photo",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Philippine_Marine_Sniper.jpg",
+        "title": "File:Philippine Marine Sniper.jpg",
+        "licenseType": "public-domain"
+      }
+    },
+    {
+      "src": "images/guns/marine-scout-sniper-rifle/camo.webp",
+      "alt": "A rifle with a telescopic sight on a rail, a bipod folded under the fore end and a green camouflage paint finish on the receiver and stock, shown in profile on a grey background",
+      "caption": "A third-generation Marine Scout Sniper Rifle finished in green camouflage paint.",
+      "width": 1121,
+      "height": 439,
+      "credit": {
+        "author": "Philippine Navy",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:MSSR_rifle_camo_paint.jpg",
+        "title": "File:MSSR rifle camo paint.jpg",
+        "licenseType": "public-domain"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-17",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-marine-scout-sniper-rifle",
+      "type": "wikipedia",
+      "title": "Marine Scout Sniper Rifle",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1391211878",
+      "lang": "en",
+      "revision": "1391211878",
+      "accessed": "2026-12-17",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

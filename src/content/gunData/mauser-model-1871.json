@@ -1,0 +1,116 @@
+{
+  "id": "mauser-model-1871",
+  "name": "Mauser Model 1871",
+  "kind": "model",
+  "wikidataId": "Q746430",
+  "makerRef": "mauser",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    {
+      "name": "Gewehr 71",
+      "kind": "military",
+      "note": "The German service designation the encyclopedia article gives for the rifle."
+    },
+    {
+      "name": "Infanterie-Gewehr 71",
+      "kind": "military",
+      "note": "The full German designation, which the article gives as Infantry Rifle 71."
+    }
+  ],
+  "lineage": {},
+  "type": "rifle",
+  "action": "bolt",
+  "operatingSystem": "manual",
+  "designedIn": "german-empire",
+  "producedIn": ["german-empire", "austria"],
+  "introduced": 1871,
+  "fireModes": ["single-shot"],
+  "feedSystem": [],
+  "roles": [
+    "service-rifle"
+  ],
+  "massEmpty": {
+    "value": 4.5,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-mauser-model-1871",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388112432",
+    "sourceNote": "The weight of 4.5 kg in the encyclopedia article's infobox. The infobox does not say whether the figure includes any accessory."
+  },
+  "length": {
+    "value": 1350,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-mauser-model-1871",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388112432",
+    "sourceNote": "The overall length in the encyclopedia article's infobox."
+  },
+  "barrelLength": {
+    "value": 855,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-mauser-model-1871",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388112432",
+    "sourceNote": "The barrel length in the encyclopedia article's infobox."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "11-15x60mmr-mauser",
+      "capacity": {
+        "value": 1,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-mauser-model-1871",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388112432",
+        "sourceNote": "The encyclopedia article describes the rifle as single-shot, so the capacity is one round."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/mauser-model-1871/hero.webp",
+      "alt": "A long bolt-action rifle with a wooden stock and a metal-mounted barrel, shown in two views, one above the other, against a pale background",
+      "caption": "An Infanteriegewehr m/1871 Mauser from the Swedish Army Museum's collection, made in Germany.",
+      "width": 1600,
+      "height": 736,
+      "credit": {
+        "author": "Armémuseum (The Swedish Army Museum)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Infanteriegewehr_m-1871_Mauser_-_Tyskland_-_kaliber_10,95mm_-_Armémuseum.jpg",
+        "title": "File:Infanteriegewehr m-1871 Mauser - Tyskland - kaliber 10,95mm - Armémuseum.jpg",
+        "licenseType": "public-domain"
+      }
+    },
+    {
+      "src": "images/guns/mauser-model-1871/drawing.webp",
+      "alt": "A printed black-and-white drawing of the Mauser action of the Infanterie-Gewehr M/71, showing the bolt, the trigger and the receiver in side elevation with German labels",
+      "caption": "A German drawing of the Mauser action of the Infanteriegewehr M/71, titled as the Deutsches Infanteriegewehr M/71 (System Mauser).",
+      "width": 1087,
+      "height": 488,
+      "credit": {
+        "author": "Hmaag",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mauser_M71.jpg",
+        "title": "File:Mauser M71.jpg",
+        "licenseType": "public-domain"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-17",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-mauser-model-1871",
+      "type": "wikipedia",
+      "title": "Mauser Model 1871",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1388112432",
+      "lang": "en",
+      "revision": "1388112432",
+      "accessed": "2026-12-17",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

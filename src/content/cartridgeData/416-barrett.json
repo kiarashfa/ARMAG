@@ -1,0 +1,143 @@
+{
+  "id": "416-barrett",
+  "name": ".416 Barrett",
+  "wikidataId": "Q4545334",
+  "aliases": [
+    {
+      "name": "10.4×83mm",
+      "kind": "metric",
+      "note": "The metric designation the encyclopedia article gives, and the one the C.I.P. datasheet lists as an alternative name."
+    }
+  ],
+  "designedBy": "Chris Barrett and Pete Forras",
+  "standard": "cip",
+  "caseType": "rimless",
+  "caseShape": "bottleneck",
+  "bulletDiameter": {
+    "value": 10.57,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-416-barrett",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/416-barrett-250313-en.pdf",
+    "sourceNote": "C.I.P. G1, the bullet diameter on the datasheet."
+  },
+  "caseLength": {
+    "value": 83.06,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-416-barrett",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/416-barrett-250313-en.pdf",
+    "sourceNote": "C.I.P. L3, the maximum case length on the datasheet."
+  },
+  "overallLength": {
+    "value": 125.73,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-416-barrett",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/416-barrett-250313-en.pdf",
+    "sourceNote": "C.I.P. L6, the maximum cartridge overall length on the datasheet. Wikipedia's infobox gives 118.11 mm, which is shorter; the datasheet figure is its stated maximum."
+  },
+  "rimDiameter": {
+    "value": 20.42,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-416-barrett",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/416-barrett-250313-en.pdf",
+    "sourceNote": "C.I.P. R1, the rim diameter on the datasheet. The round is rimless, so this is the diameter of the case head."
+  },
+  "baseDiameter": {
+    "value": 20.4,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-416-barrett",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/416-barrett-250313-en.pdf",
+    "sourceNote": "C.I.P. P1, the base diameter on the datasheet."
+  },
+  "neckDiameter": {
+    "value": 11.63,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-416-barrett",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/416-barrett-250313-en.pdf",
+    "sourceNote": "C.I.P. H2, the neck diameter on the datasheet."
+  },
+  "maxPressure": {
+    "value": 440,
+    "unit": "MPa",
+    "status": "verified",
+    "source": "cip-416-barrett",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/416-barrett-250313-en.pdf",
+    "sourceNote": "C.I.P. Pmax of 4400 bar, converted at 1 bar = 0.1 MPa."
+  },
+  "pressureStandard": "cip",
+  "loads": [
+    {
+      "id": "solid-brass-398-grain",
+      "name": "398 grain solid brass boat-tail spitzer",
+      "bulletMass": {
+        "value": 25.8,
+        "unit": "g",
+        "status": "estimated",
+        "source": "wp-416-barrett",
+        "sourceNote": "The 398 grain projectile in the encyclopedia article's text, converted to grams. The C.I.P. datasheet does not give a bullet mass, so the figure is recorded as estimated."
+      },
+      "bulletType": "solid brass boat-tail spitzer",
+      "velocityByBarrel": []
+    }
+  ],
+  "images": [
+    {
+      "src": "images/cartridges/416-barrett/hero.webp",
+      "alt": "Two brass cartridges standing upright side by side on a grey background: a .50 BMG on the left, taller and with a longer case, and a shorter .416 Barrett on the right, with a narrower necked shoulder and a smaller bullet",
+      "caption": "A .416 Barrett cartridge (right) beside a .50 BMG cartridge (left), from which the .416 case was shortened and necked down.",
+      "width": 533,
+      "height": 1600,
+      "credit": {
+        "author": "Darkman IV",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:416barretand50bmg.png",
+        "title": "File:416barretand50bmg.png",
+        "licenseType": "cc0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+      }
+    },
+    {
+      "src": "images/cartridges/416-barrett/rifle.webp",
+      "alt": "The action and receiver of a Barrett Model 99 rifle lying on a bench, with a telescopic sight and a ranging optic mounted on the top rail and the Barrett name on the receiver",
+      "caption": "The action of a Barrett Model 99, the rifle that was initially the only commercial arm for the .416 Barrett, fitted with a telescopic sight and a ranging optic.",
+      "width": 1200,
+      "height": 790,
+      "credit": {
+        "author": "Pink talon",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Barrett_Model_99_side_view.jpg",
+        "title": "File:Barrett Model 99 side view.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-17",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-416-barrett",
+      "type": "wikipedia",
+      "title": ".416 Barrett",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1388211642",
+      "lang": "en",
+      "revision": "1388211642",
+      "accessed": "2026-12-17",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "cip-416-barrett",
+      "type": "standards-body",
+      "title": "C.I.P. TDCC datasheet, 416 Barrett",
+      "publisher": "Commission Internationale Permanente pour l'Épreuve des Armes à Feu Portatives",
+      "url": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/416-barrett-250313-en.pdf",
+      "revision": "2025-05-13",
+      "accessed": "2026-12-17"
+    }
+  ]
+}

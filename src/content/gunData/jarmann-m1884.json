@@ -1,0 +1,102 @@
+{
+  "id": "jarmann-m1884",
+  "name": "Jarmann M1884",
+  "kind": "model",
+  "wikidataId": "Q4570604",
+  "makerRef": "carl-gustafs-stads-gevarsfaktori",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    {
+      "name": "Norwegian Jarmann (two bands)",
+      "kind": "military",
+      "note": "The two-band forestock pattern the Norwegian Army adopted as the M1884, as the encyclopedia article describes it."
+    }
+  ],
+  "lineage": {},
+  "type": "rifle",
+  "action": "bolt",
+  "operatingSystem": "manual",
+  "designedIn": "norway",
+  "producedIn": ["norway", "sweden"],
+  "introduced": 1884,
+  "fireModes": ["single-shot"],
+  "feedSystem": ["tube"],
+  "roles": [
+    "service-rifle"
+  ],
+  "massEmpty": {
+    "value": 4.5,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-jarmann-m1884",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1321766309",
+    "sourceNote": "The weight of 10 lb in the encyclopedia article's infobox, converted to kilograms. The infobox does not say whether the figure includes any accessory."
+  },
+  "barrelLength": {
+    "value": 850,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-jarmann-m1884",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1321766309",
+    "sourceNote": "The barrel length of 850 mm in the encyclopedia article's infobox."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "10-15x61mmr-jarmann",
+      "capacity": {
+        "value": 8,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-jarmann-m1884",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1321766309",
+        "sourceNote": "The 8 round tubular magazine in the encyclopedia article's infobox."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/jarmann-m1884/hero.webp",
+      "alt": "A group of Norwegian soldiers in dark uniforms with peaked caps posed for a black-and-white photograph, some with rifles, one man reclining in front of the group",
+      "caption": "Norwegian soldiers armed with the Jarmann M1884, photographed in the late 1880s.",
+      "width": 586,
+      "height": 439,
+      "credit": {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Norwegian_soldiers_armed_with_Jarmann_(late_1880s).jpg",
+        "title": "File:Norwegian soldiers armed with Jarmann (late 1880s).jpg",
+        "licenseType": "public-domain"
+      }
+    },
+    {
+      "src": "images/guns/jarmann-m1884/action.webp",
+      "alt": "A black-and-white line drawing of the Jarmann M1884 action in section, showing the tubular magazine, the bolt and the trigger mechanism",
+      "caption": "A cross-section drawing of the Jarmann M1884 action, from an old Norwegian Army manual.",
+      "width": 400,
+      "height": 146,
+      "credit": {
+        "author": "The original uploader was WegianWarrior at English Wikipedia .",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jarmann_crossection.png",
+        "title": "File:Jarmann crossection.png",
+        "licenseType": "public-domain"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-17",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-jarmann-m1884",
+      "type": "wikipedia",
+      "title": "Jarmann M1884",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1321766309",
+      "lang": "en",
+      "revision": "1321766309",
+      "accessed": "2026-12-17",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

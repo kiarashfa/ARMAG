@@ -1,0 +1,90 @@
+{
+  "id": "asmi",
+  "name": "ASMI",
+  "kind": "model",
+  "wikidataId": "Q105409373",
+  "makerRef": "lokesh-machines",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    {
+      "name": "Asmita",
+      "kind": "native",
+      "note": "The full name that ASMI is short for, meaning pride, self-respect and hard work."
+    }
+  ],
+  "lineage": {},
+  "type": "submachine-gun",
+  "action": "self-loading",
+  "operatingSystem": "blowback-simple",
+  "designedIn": "india",
+  "producedIn": ["india"],
+  "introduced": 2024,
+  "fireModes": [],
+  "feedSystem": ["detachable-box"],
+  "roles": ["personal-defence"],
+  "massEmpty": {
+    "value": 1.85,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-asmi",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1369383073",
+    "sourceNote": "The midpoint of the 1.7 to 2 kg empty weight in the encyclopedia article's infobox. The article does not say whether the figure includes a magazine."
+  },
+  "length": {
+    "value": 612,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-asmi",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1369383073",
+    "sourceNote": "The length with the stock extended, in the encyclopedia article's infobox. With the stock folded the infobox gives 382 mm, which is not recorded here."
+  },
+  "barrelLength": {
+    "value": 182.88,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-asmi",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1369383073",
+    "sourceNote": "The 7.2 inch barrel in the encyclopedia article's infobox, converted to millimetres. The article gives a 6.5 inch barrel for the second configuration, which is not recorded here."
+  },
+  "cyclicRate": {
+    "value": 600,
+    "unit": "rpm",
+    "status": "estimated",
+    "source": "wp-asmi",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1369383073",
+    "sourceNote": "The rate of 600 rounds per minute in the encyclopedia article's infobox. It is a single figure with no range."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "9x19mm-parabellum",
+      "capacity": {
+        "value": 33,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-asmi",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1369383073",
+        "sourceNote": "The 33 round magazine given in the encyclopedia article's infobox. The magazine is a Glock pattern, loaded inside the pistol grip."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [],
+  "lastVerified": "2026-12-17",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-asmi",
+      "type": "wikipedia",
+      "title": "ASMI",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1369383073",
+      "lang": "en",
+      "revision": "1369383073",
+      "accessed": "2026-12-17",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "id": "11x59mmr-gras",
+  "name": "11×59mmR Gras",
+  "wikidataId": "Q30015047",
+  "aliases": [
+    {
+      "name": "11mm Vickers",
+      "kind": "nickname",
+      "note": "The alternative name the encyclopedia article gives for the round."
+    },
+    {
+      "name": "11x59mmR French Gras",
+      "kind": "military",
+      "note": "The name the encyclopedia article's infobox gives for the French cartridge."
+    }
+  ],
+  "introduced": 1874,
+  "standard": "none",
+  "caseType": "rimmed",
+  "caseShape": "bottleneck",
+  "bulletDiameter": {
+    "value": 11.3,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-11-59mmr-gras",
+    "sourceNote": "The bullet diameter in the encyclopedia article's cartridge infobox. No dimension drawing or standards sheet is cited for it."
+  },
+  "caseLength": {
+    "value": 59,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-11-59mmr-gras",
+    "sourceNote": "The case length in the encyclopedia article's cartridge infobox. No dimension drawing or standards sheet is cited for it."
+  },
+  "overallLength": {
+    "value": 76,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-11-59mmr-gras",
+    "sourceNote": "The overall length in the encyclopedia article's cartridge infobox. No dimension drawing or standards sheet is cited for it."
+  },
+  "neckDiameter": {
+    "value": 11.9,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-11-59mmr-gras",
+    "sourceNote": "The neck diameter in the encyclopedia article's cartridge infobox. No dimension drawing or standards sheet is cited for it."
+  },
+  "baseDiameter": {
+    "value": 13.8,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-11-59mmr-gras",
+    "sourceNote": "The base diameter in the encyclopedia article's cartridge infobox. No dimension drawing or standards sheet is cited for it."
+  },
+  "rimDiameter": {
+    "value": 16.9,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-11-59mmr-gras",
+    "sourceNote": "The rim diameter in the encyclopedia article's cartridge infobox. No dimension drawing or standards sheet is cited for it."
+  },
+  "loads": [
+    {
+      "id": "original-1874-lead-bullet",
+      "name": "Original 1874 loading, paper-patched lead bullet",
+      "bulletMass": {
+        "value": 25,
+        "unit": "g",
+        "status": "estimated",
+        "source": "wp-11-59mmr-gras",
+        "sourceNote": "The 386 grain bullet in the encyclopedia article's text, which the article's infobox gives as 25 g. No standards sheet covers the round, so the figure is recorded as estimated."
+      },
+      "bulletType": "paper-patched lead",
+      "velocityByBarrel": []
+    }
+  ],
+  "images": [
+    {
+      "src": "images/cartridges/11x59mmr-gras/hero.webp",
+      "alt": "Three cartridges standing side by side on a black background: a small rimmed rifle round at left, a paper-wrapped round in the centre, and a brass-cased metal cartridge with a pale bullet tip at right",
+      "caption": "Left to right: a .22 Long Rifle cartridge, an 11 mm paper cartridge for the Chassepot rifle, and the 11×59mmR metallic cartridge for the Fusil Gras mle 1874, which is the subject of this entry.",
+      "width": 350,
+      "height": 390,
+      "credit": {
+        "author": "Amenhtp",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chassepot-Gras_cart.jpg",
+        "title": "File:Chassepot-Gras cart.jpg",
+        "licenseType": "public-domain"
+      }
+    },
+    {
+      "src": "images/cartridges/11x59mmr-gras/breech.webp",
+      "alt": "The breech of a Fusil Gras rifle in a museum case, showing the steel bolt body and the bolt handle set against dark wood",
+      "caption": "The breech of a Fusil Gras mle 1874 rifle, photographed in a museum case. It shows the rifle the cartridge was made for, not the cartridge itself.",
+      "width": 1200,
+      "height": 658,
+      "credit": {
+        "author": "PHGCOM, photographed at Musée de l'Armée",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fusil_Gras_M80_1874_culasse.jpg",
+        "title": "File:Fusil Gras M80 1874 culasse.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-17",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-11-59mmr-gras",
+      "type": "wikipedia",
+      "title": "11×59mmR Gras",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1320445805",
+      "lang": "en",
+      "revision": "1320445805",
+      "accessed": "2026-12-17",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

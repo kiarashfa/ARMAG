@@ -1,0 +1,81 @@
+{
+  "id": "qts-11",
+  "name": "QTS-11",
+  "kind": "model",
+  "wikidataId": "Q49001765",
+  "makerRef": "norinco",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    {
+      "name": "Type 11",
+      "kind": "military",
+      "note": "The service designation of the integrated combat system, which the encyclopedia article gives as Type 11 individual integrated combat system."
+    },
+    {
+      "name": "ZH-05",
+      "kind": "military",
+      "note": "The name the system was first reported under in 2011, before it was identified as the QTS-11."
+    }
+  ],
+  "lineage": {},
+  "type": "rifle",
+  "action": "self-loading",
+  "operatingSystem": "gas-operated",
+  "designedIn": "china",
+  "producedIn": ["china"],
+  "introduced": 2011,
+  "fireModes": [],
+  "feedSystem": ["detachable-box"],
+  "roles": ["assault-rifle"],
+  "massEmpty": {
+    "value": null,
+    "unit": "kg",
+    "status": "placeholder",
+    "sourceNote": "The sources give weights for the whole system with its launcher, not for the rifle section alone."
+  },
+  "length": {
+    "value": null,
+    "unit": "mm",
+    "status": "placeholder",
+    "sourceNote": "The sources give an overall length for the whole system with its launcher, not for the rifle section alone."
+  },
+  "barrelLength": {
+    "value": null,
+    "unit": "mm",
+    "status": "placeholder",
+    "sourceNote": "No barrel length is given for the rifle section in the sources used here."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "5-8x42mm",
+      "capacity": {
+        "value": 30,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-qts-11",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1389456151",
+        "sourceNote": "The 30 round detachable box magazine in the encyclopedia article's infobox, for the rifle's 5.8 mm bullet."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [],
+  "lastVerified": "2026-12-17",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-qts-11",
+      "type": "wikipedia",
+      "title": "QTS-11",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1389456151",
+      "lang": "en",
+      "revision": "1389456151",
+      "accessed": "2026-12-17",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

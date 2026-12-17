@@ -1,0 +1,195 @@
+{
+  "id": "404-jeffery",
+  "name": ".404 Jeffery",
+  "wikidataId": "Q4545332",
+  "aliases": [
+    {
+      "name": ".404 Rimless Nitro Express",
+      "kind": "commercial",
+      "note": "The name the encyclopedia article gives alongside the abbreviation Riml. N.E."
+    },
+    {
+      "name": "404 Riml. N.E.",
+      "kind": "commercial",
+      "note": "The name under which the C.I.P. datasheet lists the round."
+    }
+  ],
+  "designedBy": "W. J. Jeffery & Co.",
+  "introduced": 1905,
+  "standard": "cip",
+  "caseType": "rimless",
+  "caseShape": "bottleneck",
+  "bulletDiameter": {
+    "value": 10.72,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-404-jeffery",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/404-riml-ne-en.pdf",
+    "sourceNote": "C.I.P. G1, the bullet diameter on the datasheet."
+  },
+  "caseLength": {
+    "value": 73.02,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-404-jeffery",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/404-riml-ne-en.pdf",
+    "sourceNote": "C.I.P. L3, the maximum case length on the datasheet."
+  },
+  "overallLength": {
+    "value": 89.66,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-404-jeffery",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/404-riml-ne-en.pdf",
+    "sourceNote": "C.I.P. L6, the maximum cartridge overall length on the datasheet."
+  },
+  "rimDiameter": {
+    "value": 13.79,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-404-jeffery",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/404-riml-ne-en.pdf",
+    "sourceNote": "C.I.P. R1, the rim diameter on the datasheet. The round is rimless, so this is the diameter of the case head."
+  },
+  "baseDiameter": {
+    "value": 13.84,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-404-jeffery",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/404-riml-ne-en.pdf",
+    "sourceNote": "C.I.P. P1, the base diameter on the datasheet."
+  },
+  "neckDiameter": {
+    "value": 11.48,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-404-jeffery",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/404-riml-ne-en.pdf",
+    "sourceNote": "C.I.P. H2, the neck diameter on the datasheet."
+  },
+  "maxPressure": {
+    "value": 365,
+    "unit": "MPa",
+    "status": "verified",
+    "source": "cip-404-jeffery",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/404-riml-ne-en.pdf",
+    "sourceNote": "C.I.P. Pmax of 3650 bar, converted at 1 bar = 0.1 MPa."
+  },
+  "pressureStandard": "cip",
+  "loads": [
+    {
+      "id": "300-grain-soft-point",
+      "name": "300 grain soft point",
+      "bulletMass": {
+        "value": 19.44,
+        "unit": "g",
+        "status": "estimated",
+        "source": "wp-404-jeffery",
+        "sourceNote": "The 300 grain bullet in the encyclopedia article's ballistics table, converted to grams."
+      },
+      "bulletType": "soft point",
+      "velocityByBarrel": [
+        {
+          "barrelLength": {
+            "value": 610,
+            "unit": "mm",
+            "status": "estimated",
+            "source": "wp-404-jeffery",
+            "sourceNote": "The 610 mm test barrel that the encyclopedia article's ballistics table names. The table takes its figures from a reference book, so the figures are recorded as estimated."
+          },
+          "velocity": {
+            "value": 792.5,
+            "unit": "m/s",
+            "status": "estimated",
+            "source": "wp-404-jeffery",
+            "sourceNote": "2600 ft/s in the encyclopedia article's ballistics table, converted to metres per second. The table takes its figures from a reference book, so the figure is recorded as estimated."
+          }
+        }
+      ]
+    },
+    {
+      "id": "400-grain-modern",
+      "name": "400 grain modern soft point or full metal jacket",
+      "bulletMass": {
+        "value": 25.92,
+        "unit": "g",
+        "status": "estimated",
+        "source": "wp-404-jeffery",
+        "sourceNote": "The 400 grain bullet in the encyclopedia article's ballistics table, converted to grams."
+      },
+      "bulletType": "full metal jacket or soft point",
+      "velocityByBarrel": [
+        {
+          "barrelLength": {
+            "value": 610,
+            "unit": "mm",
+            "status": "estimated",
+            "source": "wp-404-jeffery",
+            "sourceNote": "The 610 mm test barrel that the encyclopedia article's ballistics table names. The table takes its figures from a reference book, so the figures are recorded as estimated."
+          },
+          "velocity": {
+            "value": 701,
+            "unit": "m/s",
+            "status": "estimated",
+            "source": "wp-404-jeffery",
+            "sourceNote": "2300 ft/s in the encyclopedia article's ballistics table, converted to metres per second. The table takes its figures from a reference book, so the figure is recorded as estimated."
+          }
+        }
+      ]
+    }
+  ],
+  "images": [
+    {
+      "src": "images/cartridges/404-jeffery/hero.webp",
+      "alt": "Four rifle cartridges standing upright in a row on a reddish surface, graded from a slim bullet on the left to a large round with a copper bullet on the right; the third from the left is the .404 Jeffery",
+      "caption": "A comparison of four cartridges, from left to right: .30-06 Springfield, .375 H&H Magnum, .404 Jeffery and .505 Gibbs.",
+      "width": 1531,
+      "height": 1600,
+      "credit": {
+        "author": "Robert C. Wolf",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:404_Jeffery_Cartridge-01.jpg",
+        "title": "File:404 Jeffery Cartridge-01.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    },
+    {
+      "src": "images/cartridges/404-jeffery/advert.webp",
+      "alt": "A printed advertisement from about 1905 for the Jeffery's Magazine 404 rifle, with a line drawing of a bolt-action rifle, a cartridge illustration and small printed text describing the rifle's weight and models",
+      "caption": "A W. J. Jeffery & Co. advertisement for the .404 magazine safari rifle, circa 1905, which names the cartridge as rimless.",
+      "width": 1137,
+      "height": 1200,
+      "credit": {
+        "author": "Unknown author",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:404_Magazine_W._J._Jeffery_&_Co._Safari_Rifle_1905.jpg",
+        "title": "File:404 Magazine W. J. Jeffery & Co. Safari Rifle 1905.jpg",
+        "licenseType": "public-domain"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-17",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-404-jeffery",
+      "type": "wikipedia",
+      "title": ".404 Jeffery",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1388111378",
+      "lang": "en",
+      "revision": "1388111378",
+      "accessed": "2026-12-17",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "cip-404-jeffery",
+      "type": "standards-body",
+      "title": "C.I.P. TDCC datasheet, 404 Riml. N.E.",
+      "publisher": "Commission Internationale Permanente pour l'Épreuve des Armes à Feu Portatives",
+      "url": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/404-riml-ne-en.pdf",
+      "revision": "2020-04-21",
+      "accessed": "2026-12-17"
+    }
+  ]
+}

@@ -38,6 +38,9 @@
     "tikkakoski-oy": "No id, deliberately. Q753845 is the Suomi KP/-31 submachine gun, not Tikkakoski Oy the Finnish firm that built it; the firm has no Wikidata item of its own and its only free source is the article about the gun. The same case as saco-defense and grossfuss.",
     "military-police-systems": "No id, deliberately. Q753977 is the Atchisson AA-12 shotgun, not Military Police Systems the firm that produced it; the firm has no Wikidata item of its own and its only free source is the article about the gun. The same case as ar57-llc and la-france-specialties.",
     "28-gauge": "No id, deliberately. The cited article 'Gauge (firearms)' resolves to Q2330873, the gauge system as a whole; no Wikidata item is specific to the 28-gauge shotshell. The same case as 16-gauge.",
-    "7-62x17mm-type-64": "No id, deliberately. The cartridge has no Wikidata item of its own; its only free source is the article about the Type 64 pistol that fires it (Q4051905, the gun). The same case as 12-3x22mmr."
+    "7-62x17mm-type-64": "No id, deliberately. The cartridge has no Wikidata item of its own; its only free source is the article about the Type 64 pistol that fires it (Q4051905, the gun). The same case as 12-3x22mmr.",
+    "officine-di-villar-perosa": "No id, deliberately. Q547245 is the Villar Perosa submachine gun, not Officine di Villar Perosa the firm that produced it; the firm has no Wikidata item of its own and its only free source is the article about the gun. The same case as military-police-systems and ar57-llc.",
+    "lokesh-machines": "No id, deliberately. Q105409373 is the ASMI machine pistol, not Lokesh Machines the firm that produced it; the firm has no Wikidata item of its own and its only free source is the article about the gun. The same case as military-police-systems and ar57-llc.",
+    "sero-international": "No id, deliberately. Q1009592 is the Gepárd anti-materiel rifle, not Sero International the firm that produced it; the firm has no Wikidata item of its own and its only free source is the article about the rifle. The same case as military-police-systems and ar57-llc."
   }
 }

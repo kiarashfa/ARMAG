@@ -1,0 +1,136 @@
+{
+  "id": "aa-52-machine-gun",
+  "name": "AA-52 machine gun",
+  "kind": "model",
+  "wikidataId": "Q280565",
+  "makerRef": "mas-saint-etienne",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    {
+      "name": "Arme Automatique Transformable Modèle 1952",
+      "kind": "military",
+      "note": "The full French designation the encyclopedia article gives, which means transformable automatic weapon model 1952."
+    },
+    {
+      "name": "AANF-1",
+      "kind": "military",
+      "note": "The designation of the 7.62 mm NATO version, which the article also gives as ANF-1 and NF-1."
+    }
+  ],
+  "lineage": {},
+  "type": "machine-gun",
+  "action": "self-loading",
+  "operatingSystem": "blowback-delayed",
+  "designedIn": "france",
+  "producedIn": ["france"],
+  "introduced": 1952,
+  "fireModes": ["automatic"],
+  "feedSystem": ["belt"],
+  "roles": ["general-purpose"],
+  "massEmpty": {
+    "value": 9.97,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-aa-52-machine-gun",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388361113",
+    "sourceNote": "The weight in the encyclopedia article's infobox. The infobox does not say whether the figure includes a belt or a box."
+  },
+  "length": {
+    "value": 1080,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-aa-52-machine-gun",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388361113",
+    "sourceNote": "The overall length in the encyclopedia article's infobox."
+  },
+  "barrelLength": {
+    "value": 600,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-aa-52-machine-gun",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388361113",
+    "sourceNote": "The barrel length in the encyclopedia article's infobox. The article says a heavier barrel is fitted for sustained fire from a tripod, which is not recorded here."
+  },
+  "cyclicRate": {
+    "value": 900,
+    "unit": "rpm",
+    "status": "estimated",
+    "source": "wp-aa-52-machine-gun",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388361113",
+    "sourceNote": "The rate of 900 rounds per minute in the encyclopedia article's infobox. It is a single figure with no range."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "7-5x54mm-french",
+      "capacity": {
+        "value": 50,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-aa-52-machine-gun",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388361113",
+        "sourceNote": "The 50 round non-disintegrating belt given in the encyclopedia article's infobox."
+      },
+      "primary": true
+    },
+    {
+      "cartridgeRef": "7-62x51mm-nato",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "No belt capacity is given for the 7.62 mm NATO version in the sources used here."
+      },
+      "primary": false
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/aa-52-machine-gun/hero.webp",
+      "alt": "A soldier in a grey-green uniform crouches beside a light armoured truck on a dirt track and holds an AA-52 machine gun on its bipod, with the gun's belt running to the side",
+      "caption": "A soldier of the 11th Marine Artillery Regiment with an AA-52, with a VLRA truck behind him. The photograph was taken in the Central African Republic in 1992.",
+      "width": 738,
+      "height": 1062,
+      "credit": {
+        "author": "L'amateur d'aéroplanes",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mitrailleuse_AA-52_du_11e_RAMa,_Centrafrique,_1992.jpg",
+        "title": "File:Mitrailleuse AA-52 du 11e RAMa, Centrafrique, 1992.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "src": "images/guns/aa-52-machine-gun/vehicle.webp",
+      "alt": "An AA-52 machine gun on a ring mount atop an armoured vehicle, with an ammunition box at its left side and a street with a shop front behind it",
+      "caption": "An AA-52 on a ring mount on a French VBL armoured vehicle, with its ammunition box fitted to the left.",
+      "width": 1200,
+      "height": 658,
+      "credit": {
+        "author": "David Monniaux",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Machine_gun_p1040625.jpg",
+        "title": "File:Machine gun p1040625.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-17",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-aa-52-machine-gun",
+      "type": "wikipedia",
+      "title": "AA-52 machine gun",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1388361113",
+      "lang": "en",
+      "revision": "1388361113",
+      "accessed": "2026-12-17",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

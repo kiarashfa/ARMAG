@@ -1,0 +1,20 @@
+{
+  "id": "officine-di-villar-perosa",
+  "name": "Officine di Villar Perosa",
+  "country": "italy",
+  "lastVerified": "2026-12-17",
+  "reviewStatus": "compiled",
+  "references": [
+    {
+      "key": "wp-villar-perosa-submachine-gun",
+      "type": "wikipedia",
+      "title": "Villar Perosa submachine gun",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1376042836",
+      "lang": "en",
+      "revision": "1376042836",
+      "license": "CC BY-SA 4.0",
+      "accessed": "2026-12-17"
+    }
+  ]
+}

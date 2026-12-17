@@ -1,0 +1,126 @@
+{
+  "id": "villar-perosa-submachine-gun",
+  "name": "Villar Perosa submachine gun",
+  "kind": "model",
+  "wikidataId": "Q547245",
+  "makerRef": "officine-di-villar-perosa",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    {
+      "name": "Pistola Mitragliatrice Fiat Mod. 1915",
+      "kind": "military",
+      "note": "The official designation the encyclopedia article gives for the gun."
+    },
+    {
+      "name": "Pernacchia",
+      "kind": "nickname",
+      "note": "The nickname its operators gave the gun, which the article translates as raspberry."
+    }
+  ],
+  "lineage": {},
+  "type": "machine-gun",
+  "action": "self-loading",
+  "operatingSystem": "blowback-delayed",
+  "designedIn": "italy",
+  "producedIn": ["italy"],
+  "introduced": 1915,
+  "fireModes": ["automatic"],
+  "feedSystem": ["detachable-box"],
+  "roles": [],
+  "massEmpty": {
+    "value": 6.5,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-villar-perosa-submachine-gun",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1376042836",
+    "sourceNote": "The weight in the encyclopedia article's infobox. The infobox does not say whether the figure includes the magazines."
+  },
+  "length": {
+    "value": 533,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-villar-perosa-submachine-gun",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1376042836",
+    "sourceNote": "The overall length in the encyclopedia article's infobox, converted from the infobox's millimetre figure."
+  },
+  "barrelLength": {
+    "value": 320,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-villar-perosa-submachine-gun",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1376042836",
+    "sourceNote": "The barrel length in the encyclopedia article's infobox. The gun has two barrels, side by side, and this is the length of each."
+  },
+  "cyclicRate": {
+    "value": 2700,
+    "unit": "rpm",
+    "status": "estimated",
+    "source": "wp-villar-perosa-submachine-gun",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1376042836",
+    "sourceNote": "The midpoint of the 2400 to 3000 rounds per minute that the encyclopedia article's infobox gives for the two barrels together. The article's own range is 1200 to 1500 rounds per minute per barrel."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "9mm-glisenti",
+      "capacity": {
+        "value": 25,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-villar-perosa-submachine-gun",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1376042836",
+        "sourceNote": "The 25 round box magazine that the encyclopedia article's infobox gives for each barrel. The article's aviation version used two conjoined 50 round boxes, which are not recorded here."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/villar-perosa-submachine-gun/hero.webp",
+      "alt": "A twin-barrelled machine gun on a white background, with two box magazines standing upright on its receivers, its two barrels running to the right and a pistol grip with a trigger at the lower left",
+      "caption": "A Villar Perosa, with two barrels side by side and a box magazine for each.",
+      "width": 1600,
+      "height": 1553,
+      "credit": {
+        "author": "Atirador",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Villar-Perosa_M15.jpg",
+        "title": "File:Villar-Perosa M15.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    },
+    {
+      "src": "images/guns/villar-perosa-submachine-gun/bipod.webp",
+      "alt": "A Villar Perosa on a folding bipod in a museum display case, with its two barrels pointing forward and a pistol grip at the rear",
+      "caption": "A Villar Perosa on its bipod, in a museum display.",
+      "width": 1088,
+      "height": 1200,
+      "credit": {
+        "author": "M11rtinb",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Villar-Perosa_on_bipod.jpg",
+        "title": "File:Villar-Perosa on bipod.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-17",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-villar-perosa-submachine-gun",
+      "type": "wikipedia",
+      "title": "Villar Perosa submachine gun",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1376042836",
+      "lang": "en",
+      "revision": "1376042836",
+      "accessed": "2026-12-17",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

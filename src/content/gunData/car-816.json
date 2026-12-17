@@ -1,0 +1,124 @@
+{
+  "id": "car-816",
+  "name": "CAR 816",
+  "kind": "model",
+  "wikidataId": "Q60628699",
+  "makerRef": "caracal-international",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    {
+      "name": "Caliber 5.56 mm, CAR 816",
+      "kind": "military",
+      "note": "The name the encyclopedia article's infobox gives for the rifle."
+    },
+    {
+      "name": "Sultan",
+      "kind": "nickname",
+      "note": "The name the Emirati forces use for the CAR 816 in service, as a public affairs caption gives it."
+    }
+  ],
+  "lineage": {},
+  "type": "carbine",
+  "action": "self-loading",
+  "operatingSystem": "gas-short-stroke",
+  "designedIn": "united-arab-emirates",
+  "producedIn": ["united-arab-emirates", "indonesia"],
+  "introduced": 2014,
+  "fireModes": ["semi", "automatic"],
+  "feedSystem": ["detachable-box"],
+  "roles": ["assault-rifle", "personal-defence"],
+  "massEmpty": {
+    "value": 3.4,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-car-816",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1381237896",
+    "sourceNote": "The weight of 3.4 kg for the 406 mm barrel configuration in the encyclopedia article's infobox. The infobox does not say whether the figure includes a magazine."
+  },
+  "length": {
+    "value": 882.5,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-car-816",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1381237896",
+    "sourceNote": "The midpoint of the 840 to 925 mm length range the encyclopedia article's infobox gives for the 406 mm barrel configuration, which varies with the stock setting."
+  },
+  "barrelLength": {
+    "value": 406,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-car-816",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1381237896",
+    "sourceNote": "The 406 mm barrel the encyclopedia article's infobox lists first. Barrels of 368, 267 and 191 mm are also made, and they are not recorded here."
+  },
+  "cyclicRate": {
+    "value": 800,
+    "unit": "rpm",
+    "status": "estimated",
+    "source": "wp-car-816",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1381237896",
+    "sourceNote": "The rate of 800 rounds per minute in the encyclopedia article's infobox. It is a single figure with no range."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "5-56x45mm-nato",
+      "capacity": {
+        "value": 30,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-car-816",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1381237896",
+        "sourceNote": "The standard capacity of 30 rounds that the encyclopedia article gives for the STANAG magazine."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/car-816/hero.webp",
+      "alt": "A black AR-pattern carbine with a vertical forward grip, a rail handguard and an optical sight on the upper receiver, shown against a white background",
+      "caption": "A CAR 816 carbine with a vertical forward grip and an optical sight on the rail.",
+      "width": 893,
+      "height": 680,
+      "credit": {
+        "author": "Wikiemirati",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:CAR_816.jpg",
+        "title": "File:CAR 816.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "src": "images/guns/car-816/uae-soldier.webp",
+      "alt": "A soldier in a tan helmet and camouflage uniform, seen from behind, aims a rifle across a flat grassy field, with the rifle's optic just visible at his cheek",
+      "caption": "A soldier of the Emirati Presidential Guard fires a CAR 816, known in service as the Sultan, during a live-fire squad attack exercise in North Carolina in July 2024. Only the optic and part of the rifle are visible.",
+      "width": 1200,
+      "height": 800,
+      "credit": {
+        "author": "Lance Cpl. Hunter Kuester",
+        "sourceUrl": "https://www.dvidshub.net/image/8578440/fortifying-efforts-2-2-conducts-live-fire-squad-attacks-and-ranges-during-uae-uet-2024",
+        "title": "Fortifying Efforts: 2/2 Conducts Live Fire Squad Attacks and Ranges during UAE UET 2024",
+        "licenseType": "public-domain"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-17",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-car-816",
+      "type": "wikipedia",
+      "title": "CAR 816",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1381237896",
+      "lang": "en",
+      "revision": "1381237896",
+      "accessed": "2026-12-17",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

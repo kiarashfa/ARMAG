@@ -1,0 +1,100 @@
+{
+  "id": "jungle-carbine",
+  "name": "Jungle carbine",
+  "kind": "model",
+  "wikidataId": "Q3228829",
+  "makerRef": "bsa",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    {
+      "name": "Rifle No 5 Mk I",
+      "kind": "military",
+      "note": "The official designation of the carbine, which the encyclopedia article's infobox gives as its name."
+    }
+  ],
+  "lineage": { "derivedFrom": "lee-enfield" },
+  "type": "carbine",
+  "action": "bolt",
+  "operatingSystem": "manual",
+  "designedIn": "united-kingdom",
+  "producedIn": ["united-kingdom"],
+  "introduced": 1944,
+  "fireModes": ["single-shot"],
+  "feedSystem": ["detachable-box"],
+  "roles": [
+    "service-rifle"
+  ],
+  "massEmpty": {
+    "value": 3.1751,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-jungle-carbine",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1359386094",
+    "sourceNote": "The unloaded weight of 7 lb in the encyclopedia article's infobox, converted to kilograms."
+  },
+  "length": {
+    "value": 1003.3,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-jungle-carbine",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1359386094",
+    "sourceNote": "The overall length of 39.5 inches in the encyclopedia article's infobox, converted to millimetres."
+  },
+  "barrelLength": {
+    "value": 476.25,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-jungle-carbine",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1359386094",
+    "sourceNote": "The barrel length of 18.75 inches in the encyclopedia article's infobox, converted to millimetres."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "303-british",
+      "capacity": {
+        "value": 10,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-jungle-carbine",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1359386094",
+        "sourceNote": "The 10 round detachable magazine given in the encyclopedia article's infobox, loaded from five round charger clips."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/jungle-carbine/hero.webp",
+      "alt": "A bolt-action rifle with a short barrel, a conical flash hider and a wooden stock with a rubber butt pad, with a webbing sling, lying in profile on a dark grey background",
+      "caption": "A Rifle No 5 Mk I jungle carbine, shown in profile with its conical flash hider and rubber butt pad.",
+      "width": 1600,
+      "height": 1067,
+      "credit": {
+        "author": "Rama",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lee-Enfield_no_5-IMG_6559-gradient.jpg",
+        "title": "File:Lee-Enfield no 5-IMG 6559-gradient.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-17",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-jungle-carbine",
+      "type": "wikipedia",
+      "title": "Jungle carbine",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1359386094",
+      "lang": "en",
+      "revision": "1359386094",
+      "accessed": "2026-12-17",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

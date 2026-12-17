@@ -1,0 +1,103 @@
+{
+  "id": "pattern-1913-enfield",
+  "name": "Pattern 1913 Enfield",
+  "kind": "model",
+  "wikidataId": "Q954046",
+  "makerRef": "rsaf-enfield",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    {
+      "name": "P13",
+      "kind": "nickname",
+      "note": "The abbreviation the encyclopedia article uses for the rifle."
+    },
+    {
+      "name": "Rifle, Pattern 1913",
+      "kind": "military",
+      "note": "The official name the encyclopedia article's infobox gives."
+    }
+  ],
+  "lineage": {},
+  "type": "rifle",
+  "action": "bolt",
+  "operatingSystem": "manual",
+  "designedIn": "united-kingdom",
+  "producedIn": ["united-kingdom"],
+  "introduced": 1912,
+  "fireModes": ["single-shot"],
+  "feedSystem": ["stripper"],
+  "roles": [],
+  "massEmpty": {
+    "value": 3.6287,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-pattern-1913-enfield",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1364104466",
+    "sourceNote": "The empty weight of 8 lb in the encyclopedia article's infobox, converted to kilograms."
+  },
+  "length": {
+    "value": 914.4,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-pattern-1913-enfield",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1364104466",
+    "sourceNote": "The overall length of 3 feet in the encyclopedia article's infobox, converted to millimetres."
+  },
+  "barrelLength": {
+    "value": 660.4,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-pattern-1913-enfield",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1364104466",
+    "sourceNote": "The barrel length of 26 inches in the encyclopedia article's infobox, converted to millimetres."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "276-enfield",
+      "capacity": {
+        "value": 5,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-pattern-1913-enfield",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1364104466",
+        "sourceNote": "The five round internal magazine that the encyclopedia article's infobox gives, loaded by charger clip."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/pattern-1913-enfield/hero.webp",
+      "alt": "A bolt-action rifle with a long wooden stock and angled finger grooves cut into the fore end, lying in profile on a red background with its bolt handle at the right side of the action",
+      "caption": "A Pattern 1913 Enfield rifle in .276, shown in profile. Its angled finger grooves on the fore end are the feature that separates it from the later Pattern 1914 and M1917.",
+      "width": 640,
+      "height": 130,
+      "credit": {
+        "author": "Zachsplep",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:P13_Enfield_Rifle_in_.276_.jpg",
+        "title": "File:P13 Enfield Rifle in .276 .jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-17",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-pattern-1913-enfield",
+      "type": "wikipedia",
+      "title": "Pattern 1913 Enfield",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1364104466",
+      "lang": "en",
+      "revision": "1364104466",
+      "accessed": "2026-12-17",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

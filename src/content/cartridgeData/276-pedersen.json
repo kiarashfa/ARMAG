@@ -1,0 +1,117 @@
+{
+  "id": "276-pedersen",
+  "name": ".276 Pedersen",
+  "wikidataId": "Q4545234",
+  "aliases": [
+    {
+      "name": "7×51mm",
+      "kind": "metric",
+      "note": "The metric designation the encyclopedia article gives in its opening sentence."
+    }
+  ],
+  "designedBy": "John Pedersen",
+  "standard": "none",
+  "caseType": "rimless",
+  "caseShape": "bottleneck",
+  "bulletDiameter": {
+    "value": 7.22,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-276-pedersen",
+    "sourceNote": "The bullet diameter in the encyclopedia article's cartridge infobox, .2842 inch, which the article's text gives as 7.22 mm. No dimension drawing or standards sheet is cited for it."
+  },
+  "caseLength": {
+    "value": 51.38,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-276-pedersen",
+    "sourceNote": "The case length in the encyclopedia article's cartridge infobox, 2.023 inches, converted to millimetres. No dimension drawing or standards sheet is cited for it."
+  },
+  "overallLength": {
+    "value": 72.52,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-276-pedersen",
+    "sourceNote": "The overall length in the encyclopedia article's cartridge infobox, 2.855 inches, converted to millimetres. No dimension drawing or standards sheet is cited for it."
+  },
+  "neckDiameter": {
+    "value": 7.95,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-276-pedersen",
+    "sourceNote": "The neck diameter in the encyclopedia article's cartridge infobox, .313 inch, converted to millimetres. No dimension drawing or standards sheet is cited for it."
+  },
+  "baseDiameter": {
+    "value": 11.43,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-276-pedersen",
+    "sourceNote": "The base diameter in the encyclopedia article's cartridge infobox, .450 inch, converted to millimetres. No dimension drawing or standards sheet is cited for it."
+  },
+  "rimDiameter": {
+    "value": 11.43,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-276-pedersen",
+    "sourceNote": "The rim diameter in the encyclopedia article's cartridge infobox, .450 inch, converted to millimetres. The round is rimless, so this is the diameter of the case head."
+  },
+  "loads": [
+    {
+      "id": "experimental-bullet",
+      "name": "Experimental bullet, as tested",
+      "bulletMass": {
+        "value": null,
+        "unit": "g",
+        "status": "conflicting-sources",
+        "source": "wp-276-pedersen",
+        "sourceNote": "Wikipedia's infobox gives 125 grains, and its text gives 140 or 150 grains. The two disagree, so no mass is recorded."
+      },
+      "velocityByBarrel": []
+    }
+  ],
+  "images": [
+    {
+      "src": "images/cartridges/276-pedersen/hero.webp",
+      "alt": "Five cartridges standing upright in a row on a metal strip against a pale background, with brass and green-grey cases and reddish, pointed bullets of differing lengths",
+      "caption": "Five cartridges on a metal clip. The file is titled as a comparison that includes the .276 Pedersen, alongside the 6.5 Carcano, the 6.5 Grendel, the 7.62×39mm and the 7.62×45mm.",
+      "width": 1249,
+      "height": 1600,
+      "credit": {
+        "author": "Bullet308",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Comparison_of_6.5_Carcano,_.276_Pedersen,_6.5_Grendel,_7.62x39mm,_7.62x45mm.jpg",
+        "title": "File:Comparison of 6.5 Carcano, .276 Pedersen, 6.5 Grendel, 7.62x39mm, 7.62x45mm.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    },
+    {
+      "src": "images/cartridges/276-pedersen/clip.webp",
+      "alt": "A line drawing from the patent for John Pedersen's en-bloc clip, showing a row of ten cartridges held in a clip with a cross-section of the clip body and the bullet profile",
+      "caption": "Drawing from John Pedersen's patent for an en-bloc clip loaded with ten rounds of .276 Pedersen.",
+      "width": 1039,
+      "height": 1200,
+      "credit": {
+        "author": "John Pedersen",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pedersen_en-Block_Clip.PNG",
+        "title": "File:Pedersen en-Block Clip.PNG",
+        "licenseType": "public-domain"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-17",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-276-pedersen",
+      "type": "wikipedia",
+      "title": ".276 Pedersen",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1390939957",
+      "lang": "en",
+      "revision": "1390939957",
+      "accessed": "2026-12-17",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "id": "close-quarters-battle-receiver",
+  "name": "Close Quarters Battle Receiver",
+  "kind": "model",
+  "wikidataId": "Q843709",
+  "makerRef": "colt",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    {
+      "name": "CQBR",
+      "kind": "nickname",
+      "note": "The abbreviation the encyclopedia article uses for the receiver."
+    },
+    {
+      "name": "Close Quarter Battle Receiver",
+      "kind": "military",
+      "note": "The name the encyclopedia article's infobox gives, without the plural in the title."
+    },
+    {
+      "name": "Mk 18 MOD 0/1",
+      "kind": "military",
+      "note": "The type designation the encyclopedia article gives for complete rifles built with the receiver. The article does not record a separate entry for them."
+    }
+  ],
+  "lineage": { "derivedFrom": "colt-m4-carbine" },
+  "type": "carbine",
+  "action": "self-loading",
+  "operatingSystem": "gas-operated",
+  "designedIn": "united-states",
+  "producedIn": ["united-states"],
+  "introduced": 2000,
+  "fireModes": [],
+  "feedSystem": ["detachable-box"],
+  "roles": [],
+  "massEmpty": {
+    "value": 2.72,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-close-quarters-battle-receiver",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388642074",
+    "sourceNote": "The weight in the encyclopedia article's infobox. The infobox does not say whether the figure includes a magazine."
+  },
+  "length": {
+    "value": 762,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-close-quarters-battle-receiver",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388642074",
+    "sourceNote": "The length with the stock extended, in the encyclopedia article's infobox. With the stock collapsed the infobox gives 679.4 mm, which is not recorded here."
+  },
+  "barrelLength": {
+    "value": 262,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-close-quarters-battle-receiver",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388642074",
+    "sourceNote": "The 10.3 inch barrel the encyclopedia article gives for the receiver, converted to millimetres."
+  },
+  "cyclicRate": {
+    "value": 825,
+    "unit": "rpm",
+    "status": "estimated",
+    "source": "wp-close-quarters-battle-receiver",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388642074",
+    "sourceNote": "The midpoint of the 700 to 950 rounds per minute that the encyclopedia article's infobox gives as the cyclic rate."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "5-56x45mm-nato",
+      "capacity": {
+        "value": 30,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-close-quarters-battle-receiver",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388642074",
+        "sourceNote": "The larger of the two detachable magazine sizes the encyclopedia article's infobox names. A 20 round magazine is also used with the receiver."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/close-quarters-battle-receiver/hero.webp",
+      "alt": "An AR-pattern upper receiver with a short barrel, a flash hider at the muzzle and a carrying handle along the top, with a magazine inserted, shown in profile on a white background",
+      "caption": "A Close Quarters Battle Receiver with its short barrel and flash hider, shown with a magazine in place.",
+      "width": 436,
+      "height": 200,
+      "credit": {
+        "author": "United States Navy",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:CQBR-alone.jpg",
+        "title": "File:CQBR-alone.jpg",
+        "licenseType": "public-domain"
+      }
+    },
+    {
+      "src": "images/guns/close-quarters-battle-receiver/m4a1.webp",
+      "alt": "Two M4A1 carbines one above the other in profile on a white background: the upper has a long barrel, an optical sight and a collapsible stock, and the lower has a short barrel and a carrying handle",
+      "caption": "Above, an M4A1 with a standard barrel, a SOPMOD package and an ACOG sight, for comparison. Below, an M4A1 fitted with a Close Quarters Battle Receiver and its 10.3 inch barrel.",
+      "width": 501,
+      "height": 399,
+      "credit": {
+        "author": "United States Navy",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:M4A1-CQBR.png",
+        "title": "File:M4A1-CQBR.png",
+        "licenseType": "public-domain"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-17",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-close-quarters-battle-receiver",
+      "type": "wikipedia",
+      "title": "Close Quarters Battle Receiver",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1388642074",
+      "lang": "en",
+      "revision": "1388642074",
+      "accessed": "2026-12-17",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

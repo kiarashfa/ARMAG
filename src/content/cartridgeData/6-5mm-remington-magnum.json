@@ -1,0 +1,99 @@
+{
+  "id": "6-5mm-remington-magnum",
+  "name": "6.5mm Remington Magnum",
+  "wikidataId": "Q4641588",
+  "aliases": [],
+  "designedBy": "Remington",
+  "introduced": 1966,
+  "standard": "none",
+  "caseType": "belted",
+  "caseShape": "bottleneck",
+  "bulletDiameter": {
+    "value": 6.71,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-6-5mm-remington-magnum",
+    "sourceNote": "The bullet diameter in the encyclopedia article's cartridge infobox, .264 inch, converted to millimetres. No dimension drawing or standards sheet is cited for it."
+  },
+  "caseLength": {
+    "value": 55.12,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-6-5mm-remington-magnum",
+    "sourceNote": "The case length in the encyclopedia article's cartridge infobox, 2.170 inches, converted to millimetres. No dimension drawing or standards sheet is cited for it."
+  },
+  "overallLength": {
+    "value": 71.12,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-6-5mm-remington-magnum",
+    "sourceNote": "The overall length in the encyclopedia article's cartridge infobox, 2.800 inches, converted to millimetres. No dimension drawing or standards sheet is cited for it."
+  },
+  "neckDiameter": {
+    "value": 7.57,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-6-5mm-remington-magnum",
+    "sourceNote": "The neck diameter in the encyclopedia article's cartridge infobox, .298 inch, converted to millimetres. No dimension drawing or standards sheet is cited for it."
+  },
+  "baseDiameter": {
+    "value": 13.51,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-6-5mm-remington-magnum",
+    "sourceNote": "The base diameter in the encyclopedia article's cartridge infobox. No dimension drawing or standards sheet is cited for it."
+  },
+  "rimDiameter": {
+    "value": 13.51,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-6-5mm-remington-magnum",
+    "sourceNote": "The rim diameter in the encyclopedia article's cartridge infobox, .532 inch, converted to millimetres. No dimension drawing or standards sheet is cited for it."
+  },
+  "loads": [
+    {
+      "id": "remington-120-grain-psp-cl",
+      "name": "Remington 120 grain PSP-CL",
+      "manufacturer": "Remington",
+      "bulletMass": {
+        "value": 7.78,
+        "unit": "g",
+        "status": "estimated",
+        "source": "wp-6-5mm-remington-magnum",
+        "sourceNote": "The 120 grain bullet in the encyclopedia article's ballistics table, converted to grams. The article gives no test barrel for the load, so no velocity is recorded."
+      },
+      "bulletType": "pointed soft point (PSP-CL)",
+      "velocityByBarrel": []
+    }
+  ],
+  "images": [
+    {
+      "src": "images/cartridges/6-5mm-remington-magnum/hero.webp",
+      "alt": "A single rifle cartridge lying on a white background, with a brass case, a belt ring near the base and a pointed bullet with a dark tip at the mouth",
+      "caption": "A single 6.5mm Remington Magnum cartridge on a plain background, with its belt and its pointed bullet visible.",
+      "width": 500,
+      "height": 167,
+      "credit": {
+        "author": "Undefined",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:6.5-Remington-Magnum-cartridge-3D-CAD.jpg",
+        "title": "File:6.5-Remington-Magnum-cartridge-3D-CAD.jpg",
+        "licenseType": "public-domain"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-17",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-6-5mm-remington-magnum",
+      "type": "wikipedia",
+      "title": "6.5mm Remington Magnum",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1368987398",
+      "lang": "en",
+      "revision": "1368987398",
+      "accessed": "2026-12-17",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

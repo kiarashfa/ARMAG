@@ -1,0 +1,123 @@
+{
+  "id": "sharps-rifle",
+  "name": "Sharps rifle",
+  "kind": "model",
+  "wikidataId": "Q968374",
+  "makerRef": "sharps-rifle-manufacturing-company",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    {
+      "name": "Beecher's Bibles",
+      "kind": "nickname",
+      "note": "The nickname the encyclopedia article gives to the rifles supplied to anti-slavery factions, after the abolitionist Henry Ward Beecher."
+    }
+  ],
+  "lineage": {},
+  "type": "rifle",
+  "action": "falling-block",
+  "operatingSystem": "manual",
+  "designedIn": "united-states",
+  "producedIn": ["united-states"],
+  "fireModes": ["single-shot"],
+  "feedSystem": [],
+  "roles": [
+    "service-rifle"
+  ],
+  "introduced": 1850,
+  "massEmpty": {
+    "value": 4.3091,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-sharps-rifle",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1387022936",
+    "sourceNote": "The weight in the encyclopedia article's infobox, 9.5 lb, converted to kilograms. The infobox does not say whether the figure includes any accessory, and it is not a figure for a particular model."
+  },
+  "length": {
+    "value": 1193.8,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-sharps-rifle",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1387022936",
+    "sourceNote": "The overall length in the encyclopedia article's infobox, 47 inches, converted to millimetres. The article gives this for one configuration among several."
+  },
+  "barrelLength": {
+    "value": 762,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-sharps-rifle",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1387022936",
+    "sourceNote": "The 30 inch barrel given in the encyclopedia article's infobox, converted to millimetres. The article gives barrel lengths for other models, which are not recorded here."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "50-70-government",
+      "capacity": {
+        "value": 1,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-sharps-rifle",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1387022936",
+        "sourceNote": "The encyclopedia article describes the rifle as single-shot, so the capacity is one round."
+      },
+      "primary": true
+    },
+    {
+      "cartridgeRef": "45-70",
+      "capacity": {
+        "value": 1,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-sharps-rifle",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1387022936",
+        "sourceNote": "The encyclopedia article describes the rifle as single-shot, so the capacity is one round."
+      },
+      "primary": false
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/sharps-rifle/hero.webp",
+      "alt": "A Sharps carbine with a long barrel, a barrel band, a walnut stock and a finished lever shaped like a hook, shown against a white background",
+      "caption": "A Sharps carbine, photographed for the National Museum of American History.",
+      "width": 1600,
+      "height": 500,
+      "credit": {
+        "author": "National Museum of American History",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sharps_Carbine_at_the_National_Museum_of_American_History.jpg",
+        "title": "File:Sharps Carbine at the National Museum of American History.jpg",
+        "licenseType": "public-domain"
+      }
+    },
+    {
+      "src": "images/guns/sharps-rifle/breech-1874.webp",
+      "alt": "A printed line drawing of the breech of the Sharps Model 1874 rifle, with the breech block, lever, extractor and firing pin labelled by letter in a catalogue layout",
+      "caption": "The breech of the Model 1874 Sharps metallic cartridge rifle, from a Sharps Rifle Company catalogue of 1875.",
+      "width": 760,
+      "height": 532,
+      "credit": {
+        "author": "uncredited",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sharps_Model_1874_metallic_cartridge_rifle.jpg",
+        "title": "File:Sharps Model 1874 metallic cartridge rifle.jpg",
+        "licenseType": "public-domain"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-17",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-sharps-rifle",
+      "type": "wikipedia",
+      "title": "Sharps rifle",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1387022936",
+      "lang": "en",
+      "revision": "1387022936",
+      "accessed": "2026-12-17",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

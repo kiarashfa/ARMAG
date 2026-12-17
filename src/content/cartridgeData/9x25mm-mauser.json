@@ -1,0 +1,152 @@
+{
+  "id": "9x25mm-mauser",
+  "name": "9×25mm Mauser",
+  "wikidataId": "Q749063",
+  "aliases": [
+    {
+      "name": "9mm Mauser Export",
+      "kind": "commercial",
+      "note": "The export name the encyclopedia article gives for the round."
+    },
+    {
+      "name": "9 mm Mauser",
+      "kind": "commercial",
+      "note": "The name under which the C.I.P. datasheet lists the round."
+    }
+  ],
+  "designedBy": "Deutsche Waffen und Munitionsfabriken",
+  "introduced": 1904,
+  "standard": "cip",
+  "caseType": "rimless",
+  "caseShape": "straight",
+  "bulletDiameter": {
+    "value": 9.03,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-9-25mm-mauser",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-iv/9-mm-mauser-en.pdf",
+    "sourceNote": "C.I.P. G1, the bullet diameter on the datasheet for the 9 mm Mauser."
+  },
+  "caseLength": {
+    "value": 25,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-9-25mm-mauser",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-iv/9-mm-mauser-en.pdf",
+    "sourceNote": "C.I.P. L3, the maximum case length on the datasheet for the 9 mm Mauser."
+  },
+  "overallLength": {
+    "value": 35,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-9-25mm-mauser",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-iv/9-mm-mauser-en.pdf",
+    "sourceNote": "C.I.P. L6, the maximum cartridge overall length on the datasheet for the 9 mm Mauser."
+  },
+  "rimDiameter": {
+    "value": 9.98,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-9-25mm-mauser",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-iv/9-mm-mauser-en.pdf",
+    "sourceNote": "C.I.P. R1, the rim diameter on the datasheet. The round is rimless, so this is the diameter of the case head."
+  },
+  "baseDiameter": {
+    "value": 9.89,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-9-25mm-mauser",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-iv/9-mm-mauser-en.pdf",
+    "sourceNote": "C.I.P. P1, the base diameter on the datasheet."
+  },
+  "neckDiameter": {
+    "value": 9.63,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-9-25mm-mauser",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-iv/9-mm-mauser-en.pdf",
+    "sourceNote": "C.I.P. H2, the neck diameter on the datasheet."
+  },
+  "maxPressure": {
+    "value": 260,
+    "unit": "MPa",
+    "status": "verified",
+    "source": "cip-9-25mm-mauser",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-iv/9-mm-mauser-en.pdf",
+    "sourceNote": "C.I.P. Pmax of 2600 bar, converted at 1 bar = 0.1 MPa."
+  },
+  "pressureStandard": "cip",
+  "loads": [
+    {
+      "id": "127-grain-full-metal-jacket",
+      "name": "127 grain full metal jacket",
+      "bulletMass": {
+        "value": 8.23,
+        "unit": "g",
+        "status": "estimated",
+        "source": "wp-9-25mm-mauser",
+        "sourceNote": "The 127 grain bullet in the encyclopedia article's ballistics table, converted to grams."
+      },
+      "bulletType": "full metal jacket",
+      "velocityByBarrel": [
+        {
+          "barrelLength": {
+            "value": 139.7,
+            "unit": "mm",
+            "status": "estimated",
+            "source": "wp-9-25mm-mauser",
+            "sourceNote": "The 5.5 inch test barrel that the encyclopedia article's ballistics table names, converted to millimetres. The table's source is a reference book, so the figures are recorded as estimated."
+          },
+          "velocity": {
+            "value": 403.9,
+            "unit": "m/s",
+            "status": "estimated",
+            "source": "wp-9-25mm-mauser",
+            "sourceNote": "1325 ft/s in the encyclopedia article's ballistics table, converted to metres per second. The table's source is a reference book, so the figure is recorded as estimated."
+          }
+        }
+      ]
+    }
+  ],
+  "images": [
+    {
+      "src": "images/cartridges/9x25mm-mauser/hero.webp",
+      "alt": "Two cartridges standing upright side by side on a white background: a 9mm Parabellum on the left with a dark case and a red-tipped bullet, and a longer brass-cased 9mm Mauser Export on the right with a blunt-nosed bullet",
+      "caption": "A 9mm Parabellum (left) beside a 9mm Mauser Export cartridge (right), for comparison. The Mauser round is longer and straight-cased.",
+      "width": 303,
+      "height": 468,
+      "credit": {
+        "author": "Twalls",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:9x19vs9x25mm.jpg",
+        "title": "File:9x19vs9x25mm.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-17",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-9-25mm-mauser",
+      "type": "wikipedia",
+      "title": "9×25mm Mauser",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1379762241",
+      "lang": "en",
+      "revision": "1379762241",
+      "accessed": "2026-12-17",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "cip-9-25mm-mauser",
+      "type": "standards-body",
+      "title": "C.I.P. TDCC datasheet, 9 mm Mauser",
+      "publisher": "Commission Internationale Permanente pour l'Épreuve des Armes à Feu Portatives",
+      "url": "https://bobp.cip-bobp.org/uploads/tdcc/tab-iv/9-mm-mauser-en.pdf",
+      "revision": "2013-05-22",
+      "accessed": "2026-12-17"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "caracal-international",
+  "name": "Caracal International",
+  "wikidataId": "Q19903195",
+  "country": "united-arab-emirates",
+  "founded": 2007,
+  "lastVerified": "2026-12-17",
+  "reviewStatus": "compiled",
+  "references": [
+    {
+      "key": "wp-caracal-international",
+      "type": "wikipedia",
+      "title": "Caracal International",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1390932172",
+      "lang": "en",
+      "revision": "1390932172",
+      "license": "CC BY-SA 4.0",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "logo": {
+    "src": "images/makers/caracal-international/logo.webp",
+    "alt": "The CARACAL wordmark in heavy dark grey capitals on a white ground, with a short orange bar above the final letter.",
+    "caption": "The Caracal wordmark, as shown on the company's Wikipedia article.",
+    "width": 960,
+    "height": 195,
+    "credit": {
+      "sourceUrl": "https://en.wikipedia.org/wiki/Caracal_International",
+      "licenseType": "trademark-nominative-use",
+      "licenseNote": "The mark is its owner's trademark, reproduced here to identify the manufacturer whose entry it appears on, which is nominative use. Taken from the page recorded as the source."
+    }
+  }
+}

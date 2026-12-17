@@ -1,0 +1,104 @@
+{
+  "id": "sako-m23",
+  "name": "Sako M23",
+  "kind": "model",
+  "wikidataId": "Q110269207",
+  "makerRef": "sako",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    {
+      "name": "Kiväärijärjestelmä M23",
+      "kind": "military",
+      "note": "The official Finnish name for the rifle system, which means rifle system M23."
+    },
+    {
+      "name": "K22",
+      "kind": "military",
+      "note": "The name the rifle system carried during its development, before the M23 designation."
+    }
+  ],
+  "lineage": {},
+  "type": "rifle",
+  "action": "self-loading",
+  "operatingSystem": "gas-operated",
+  "designedIn": "finland",
+  "producedIn": ["finland"],
+  "introduced": 2022,
+  "fireModes": ["semi"],
+  "feedSystem": ["detachable-box"],
+  "roles": [
+    "dmr",
+    "sniper"
+  ],
+  "massEmpty": {
+    "value": 3.9,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-sako-m23",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1381308786",
+    "sourceNote": "The mass in the encyclopedia article's infobox, which does not say which configuration the figure describes or whether it includes a magazine."
+  },
+  "length": {
+    "value": 922.5,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-sako-m23",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1381308786",
+    "sourceNote": "The midpoint of the 880 to 965 mm overall length range in the encyclopedia article's infobox, which varies with the stock configuration."
+  },
+  "barrelLength": {
+    "value": 406.2,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-sako-m23",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1381308786",
+    "sourceNote": "The barrel length in the encyclopedia article's infobox, 16 inches."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "7-62x51mm-nato",
+      "capacity": {
+        "value": 20,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-sako-m23",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1381308786",
+        "sourceNote": "The larger of the two detachable box magazine sizes in the encyclopedia article's infobox. A 10 round magazine is also issued."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/sako-m23/hero.webp",
+      "alt": "A green-finished rifle with a long rail handguard, a telescopic sight with a large objective lens, a bipod folded under the fore end and a pistol grip, shown in profile on a white background",
+      "caption": "A Sako M23 rifle system with a telescopic sight and a folding bipod, shown on a white background.",
+      "width": 1600,
+      "height": 901,
+      "credit": {
+        "author": "Finnish Defense Forces/Puolustusvoimat/Försvarsmakten",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:LHE_8627-Edit.jpg",
+        "title": "File:LHE 8627-Edit.jpg",
+        "licenseType": "public-domain"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-17",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-sako-m23",
+      "type": "wikipedia",
+      "title": "Sako M23",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1381308786",
+      "lang": "en",
+      "revision": "1381308786",
+      "accessed": "2026-12-17",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,157 @@
+{
+  "id": "11-15x60mmr-mauser",
+  "name": "11.15×60mmR Mauser",
+  "wikidataId": "Q4548026",
+  "aliases": [
+    {
+      "name": "11×60mm Mauser",
+      "kind": "metric",
+      "note": "The title of the encyclopedia article on the round."
+    },
+    {
+      "name": "11×60mmR Mauser",
+      "kind": "metric",
+      "note": "The rimmed form of the designation the encyclopedia article gives."
+    },
+    {
+      "name": ".43 Mauser",
+      "kind": "imperial",
+      "note": "The inch designation under which the round is also known."
+    },
+    {
+      "name": "11,15 x 60 R",
+      "kind": "commercial",
+      "note": "The name under which the C.I.P. datasheet lists the round."
+    }
+  ],
+  "designedBy": "Paul Mauser",
+  "standard": "cip",
+  "caseType": "rimmed",
+  "caseShape": "bottleneck",
+  "bulletDiameter": {
+    "value": 11.4,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-11-15x60mmr-mauser",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/tabiical-en-page53.pdf",
+    "sourceNote": "C.I.P. G1, the maximum bullet diameter on the datasheet for the 11,15 x 60 R."
+  },
+  "caseLength": {
+    "value": 60.35,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-11-15x60mmr-mauser",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/tabiical-en-page53.pdf",
+    "sourceNote": "C.I.P. L3, the maximum case length on the datasheet."
+  },
+  "overallLength": {
+    "value": 78,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-11-15x60mmr-mauser",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/tabiical-en-page53.pdf",
+    "sourceNote": "C.I.P. L6, the maximum cartridge overall length on the datasheet."
+  },
+  "rimDiameter": {
+    "value": 15,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-11-15x60mmr-mauser",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/tabiical-en-page53.pdf",
+    "sourceNote": "C.I.P. R1, the rim diameter on the datasheet."
+  },
+  "baseDiameter": {
+    "value": 13.1,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-11-15x60mmr-mauser",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/tabiical-en-page53.pdf",
+    "sourceNote": "C.I.P. P1, the base diameter on the datasheet."
+  },
+  "neckDiameter": {
+    "value": 11.85,
+    "unit": "mm",
+    "status": "verified",
+    "source": "cip-11-15x60mmr-mauser",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/tabiical-en-page53.pdf",
+    "sourceNote": "C.I.P. H2, the neck diameter on the datasheet."
+  },
+  "maxPressure": {
+    "value": 280,
+    "unit": "MPa",
+    "status": "verified",
+    "source": "cip-11-15x60mmr-mauser",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/tabiical-en-page53.pdf",
+    "sourceNote": "C.I.P. Pmax of 2800 bar, converted at 1 bar = 0.1 MPa."
+  },
+  "pressureStandard": "cip",
+  "loads": [
+    {
+      "id": "original-370-grain-lead",
+      "name": "Original lead bullet, 370 grain",
+      "bulletMass": {
+        "value": 23.97,
+        "unit": "g",
+        "status": "estimated",
+        "source": "wp-11-60mm-mauser",
+        "sourceNote": "The 370 grain lead bullet in the encyclopedia article's infobox, converted to grams. The article gives no test barrel for the load, so no velocity is recorded."
+      },
+      "bulletType": "lead",
+      "velocityByBarrel": []
+    }
+  ],
+  "images": [
+    {
+      "src": "images/cartridges/11-15x60mmr-mauser/hero.webp",
+      "alt": "A brass rifle cartridge shown upright against a white background, its case cut off at the top of the frame and a round headstamp visible at the base",
+      "caption": "A specimen 11mm Mauser cartridge, with the headstamp of the Hauptlaboratorium in Munich, dated September 1878.",
+      "width": 963,
+      "height": 1600,
+      "credit": {
+        "author": "Jim Miles",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:11mm_Mauser_Hauptlab.jpg",
+        "title": "File:11mm Mauser Hauptlab.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "src": "images/cartridges/11-15x60mmr-mauser/dimensions.webp",
+      "alt": "A line drawing of the 11×60R Mauser cartridge in profile, with the bullet, neck, shoulder, case and rim dimensions in millimetres called out beside it",
+      "caption": "A dimension drawing of the 11×60R Mauser cartridge, with its dimensions in millimetres.",
+      "width": 350,
+      "height": 410,
+      "credit": {
+        "author": "Undefined",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:11x60R_Mauser_dimensions.gif",
+        "title": "File:11x60R Mauser dimensions.gif",
+        "licenseType": "public-domain"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-17",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-11-60mm-mauser",
+      "type": "wikipedia",
+      "title": "11×60mm Mauser",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1325548610",
+      "lang": "en",
+      "revision": "1325548610",
+      "accessed": "2026-12-17",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "cip-11-15x60mmr-mauser",
+      "type": "standards-body",
+      "title": "C.I.P. TDCC datasheet, 11,15 x 60 R",
+      "publisher": "Commission Internationale Permanente pour l'Épreuve des Armes à Feu Portatives",
+      "url": "https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/tabiical-en-page53.pdf",
+      "revision": "2002-05-15",
+      "accessed": "2026-12-17"
+    }
+  ]
+}

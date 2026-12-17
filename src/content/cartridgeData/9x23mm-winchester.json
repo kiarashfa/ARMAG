@@ -1,0 +1,147 @@
+{
+  "id": "9x23mm-winchester",
+  "name": "9×23mm Winchester",
+  "wikidataId": "Q4646728",
+  "aliases": [],
+  "designedBy": "John Ricco and Anthony Valdez",
+  "introduced": 1996,
+  "standard": "none",
+  "caseType": "rimless",
+  "caseShape": "straight",
+  "bulletDiameter": {
+    "value": 9.04,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-9-23mm-winchester",
+    "sourceNote": "The bullet diameter in the encyclopedia article's cartridge infobox. No dimension drawing or standards sheet is cited for it."
+  },
+  "caseLength": {
+    "value": 22.86,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-9-23mm-winchester",
+    "sourceNote": "The case length in the encyclopedia article's cartridge infobox. No dimension drawing or standards sheet is cited for it."
+  },
+  "overallLength": {
+    "value": 33.02,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-9-23mm-winchester",
+    "sourceNote": "The overall length in the encyclopedia article's cartridge infobox. No dimension drawing or standards sheet is cited for it."
+  },
+  "neckDiameter": {
+    "value": 9.68,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-9-23mm-winchester",
+    "sourceNote": "The neck diameter in the encyclopedia article's cartridge infobox. No dimension drawing or standards sheet is cited for it."
+  },
+  "baseDiameter": {
+    "value": 9.93,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-9-23mm-winchester",
+    "sourceNote": "The base diameter in the encyclopedia article's cartridge infobox. No dimension drawing or standards sheet is cited for it."
+  },
+  "rimDiameter": {
+    "value": 10.01,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-9-23mm-winchester",
+    "sourceNote": "The rim diameter in the encyclopedia article's cartridge infobox. The round is rimless, so this is the diameter of the head."
+  },
+  "loads": [
+    {
+      "id": "winchester-124-grain-jsp",
+      "name": "Winchester 124 grain jacketed soft point",
+      "manufacturer": "Winchester Ammunition",
+      "bulletMass": {
+        "value": 8.04,
+        "unit": "g",
+        "status": "estimated",
+        "source": "wp-9-23mm-winchester",
+        "sourceNote": "The 124 grain bullet in the encyclopedia article's ballistics table, converted to grams. The table gives no test barrel for this load, so no velocity is recorded."
+      },
+      "bulletType": "jacketed soft point",
+      "velocityByBarrel": []
+    },
+    {
+      "id": "super-x-silvertip-125-grain",
+      "name": "Super-X Silvertip 125 grain hollow point",
+      "manufacturer": "Winchester Ammunition",
+      "bulletMass": {
+        "value": 8.1,
+        "unit": "g",
+        "status": "estimated",
+        "source": "wp-9-23mm-winchester",
+        "sourceNote": "The 125 grain bullet in the encyclopedia article's ballistics table, converted to grams."
+      },
+      "bulletType": "hollow point",
+      "velocityByBarrel": [
+        {
+          "barrelLength": {
+            "value": 127,
+            "unit": "mm",
+            "status": "estimated",
+            "source": "wp-9-23mm-winchester",
+            "sourceNote": "The five inch test barrel that the encyclopedia article's ballistics table names for this load."
+          },
+          "velocity": {
+            "value": 442,
+            "unit": "m/s",
+            "status": "estimated",
+            "source": "wp-9-23mm-winchester",
+            "sourceNote": "1450 ft/s in the encyclopedia article's ballistics table, converted to metres per second. It is a catalogue figure carried by an encyclopedia table, not checked against the manufacturer's own data, so it is recorded as estimated."
+          }
+        }
+      ]
+    }
+  ],
+  "images": [
+    {
+      "src": "images/cartridges/9x23mm-winchester/hero.webp",
+      "alt": "Two factory 9×23mm Winchester cartridges side by side on a pale background: the left one has a copper-jacketed soft point, the right a nickel-plated hollow point, both with brass cases",
+      "caption": "Two factory loads of the 9×23mm Winchester, a 124 grain soft point (left) and a 125 grain silver-tip hollow point (right).",
+      "width": 500,
+      "height": 707,
+      "credit": {
+        "author": "The38superdude",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Winchester_9X23_ammunition.jpg",
+        "title": "File:Winchester 9X23 ammunition.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    },
+    {
+      "src": "images/cartridges/9x23mm-winchester/drawing.webp",
+      "alt": "A line drawing of the 9×23mm Winchester cartridge in side elevation, with dimension call-outs for the case length, the overall length and the diameters of the neck, base and rim",
+      "caption": "Dimension drawing of the 9×23mm Winchester cartridge, with its dimensions given in inches and millimetres.",
+      "width": 800,
+      "height": 498,
+      "credit": {
+        "author": "The38superdude",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:9X23_Winchester_Drawing.jpg",
+        "title": "File:9X23 Winchester Drawing.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-17",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-9-23mm-winchester",
+      "type": "wikipedia",
+      "title": "9×23mm Winchester",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1377429074",
+      "lang": "en",
+      "revision": "1377429074",
+      "accessed": "2026-12-17",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

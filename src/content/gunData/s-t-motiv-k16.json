@@ -1,0 +1,122 @@
+{
+  "id": "s-t-motiv-k16",
+  "name": "S&T Motiv K16",
+  "kind": "model",
+  "wikidataId": "Q1661640",
+  "makerRef": "snt-motiv",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    {
+      "name": "S&T Motiv K12",
+      "kind": "military",
+      "note": "The name the gun carried during development, as the encyclopedia article records it, before it was re-designated K16."
+    },
+    {
+      "name": "XK12",
+      "kind": "military",
+      "note": "The development designation the encyclopedia article gives for the gun."
+    }
+  ],
+  "lineage": {},
+  "type": "machine-gun",
+  "action": "self-loading",
+  "operatingSystem": "gas-operated",
+  "designedIn": "south-korea",
+  "producedIn": ["south-korea"],
+  "introduced": 2021,
+  "fireModes": ["automatic"],
+  "feedSystem": ["belt"],
+  "roles": ["general-purpose"],
+  "massEmpty": {
+    "value": 10.4,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-s-t-motiv-k16",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1357727744",
+    "sourceNote": "The weight of the K16 without its sight, in the encyclopedia article's infobox. The infobox does not say whether it includes the belt."
+  },
+  "length": {
+    "value": 1256,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-s-t-motiv-k16",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1357727744",
+    "sourceNote": "The length with the stock extended, in the encyclopedia article's infobox. The infobox gives 1196 mm with the stock retracted, which is not recorded here."
+  },
+  "barrelLength": {
+    "value": 559,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-s-t-motiv-k16",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1357727744",
+    "sourceNote": "The barrel length in the encyclopedia article's infobox."
+  },
+  "cyclicRate": {
+    "value": 800,
+    "unit": "rpm",
+    "status": "estimated",
+    "source": "wp-s-t-motiv-k16",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1357727744",
+    "sourceNote": "The midpoint of the 650 to 950 rounds per minute that the encyclopedia article's infobox gives."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "7-62x51mm-nato",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "The sources used here give no belt capacity for the gun."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/s-t-motiv-k16/hero.webp",
+      "alt": "A black general-purpose machine gun on a folding bipod, with an optical sight on its receiver rail and a pistol grip, displayed on a white table at an exhibition",
+      "caption": "A K16 general-purpose machine gun on display at an exhibition, photographed in September 2022.",
+      "width": 1225,
+      "height": 919,
+      "credit": {
+        "author": "Choehyeonjun2025",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:2022년_9월에_찍은_K16_기관총.jpg",
+        "title": "File:2022년 9월에 찍은 K16 기관총.jpg",
+        "licenseType": "cc0"
+      }
+    },
+    {
+      "src": "images/guns/s-t-motiv-k16/k16d.webp",
+      "alt": "A machine gun with tan-coloured furniture, a folding bipod and a sight on its rail, displayed on a white table in an exhibition hall",
+      "caption": "The K16D, a version with tan finish and a folding bipod, shown at an exhibition in 2023.",
+      "width": 1200,
+      "height": 770,
+      "credit": {
+        "author": "Mztourist",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:K16_machine_guns_at_IDEX_2023_(cropped).jpg",
+        "title": "File:K16 machine guns at IDEX 2023 (cropped).jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-17",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-s-t-motiv-k16",
+      "type": "wikipedia",
+      "title": "S&T Motiv K16",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1357727744",
+      "lang": "en",
+      "revision": "1357727744",
+      "accessed": "2026-12-17",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

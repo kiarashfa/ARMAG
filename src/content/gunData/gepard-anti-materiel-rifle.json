@@ -1,0 +1,88 @@
+{
+  "id": "gepard-anti-materiel-rifle",
+  "name": "Gepárd anti-materiel rifle",
+  "kind": "model",
+  "wikidataId": "Q1009592",
+  "makerRef": "sero-international",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    {
+      "name": "Gepárd M1",
+      "kind": "military",
+      "note": "The first model of the family, which the encyclopedia article calls the M1 and describes as the first Gepárd to enter service."
+    }
+  ],
+  "lineage": {},
+  "type": "rifle",
+  "action": "bolt",
+  "operatingSystem": "manual",
+  "designedIn": "hungary",
+  "producedIn": ["hungary"],
+  "introduced": 1990,
+  "fireModes": ["single-shot"],
+  "feedSystem": [],
+  "roles": ["sniper"],
+  "massEmpty": {
+    "value": null,
+    "unit": "kg",
+    "status": "placeholder",
+    "sourceNote": "The sources give a weight for the family, not for the M1 alone."
+  },
+  "length": {
+    "value": null,
+    "unit": "mm",
+    "status": "placeholder",
+    "sourceNote": "The sources give an overall length for the family, not for the M1 alone."
+  },
+  "barrelLength": {
+    "value": null,
+    "unit": "mm",
+    "status": "placeholder",
+    "sourceNote": "The sources describe the M1 as having a long barrel, without a figure."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "12-7-x-108-mm",
+      "capacity": {
+        "value": 1,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-gepard-anti-materiel-rifle",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1386229571",
+        "sourceNote": "The encyclopedia article describes the M1 as firing one shot before it must be reloaded by hand."
+      },
+      "primary": true
+    },
+    {
+      "cartridgeRef": "50-bmg",
+      "capacity": {
+        "value": 1,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-gepard-anti-materiel-rifle",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1386229571",
+        "sourceNote": "The encyclopedia article describes the M1 as firing one shot before it must be reloaded by hand."
+      },
+      "primary": false
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [],
+  "lastVerified": "2026-12-17",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-gepard-anti-materiel-rifle",
+      "type": "wikipedia",
+      "title": "Gepárd anti-materiel rifle",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1386229571",
+      "lang": "en",
+      "revision": "1386229571",
+      "accessed": "2026-12-17",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

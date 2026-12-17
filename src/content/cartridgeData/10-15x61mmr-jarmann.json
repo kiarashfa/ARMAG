@@ -1,0 +1,95 @@
+{
+  "id": "10-15x61mmr-jarmann",
+  "name": "10.15×61mmR Jarmann",
+  "wikidataId": "Q4545910",
+  "aliases": [
+    {
+      "name": "10.15×61mmR",
+      "kind": "metric",
+      "note": "The designation the encyclopedia article uses for the round, without the rifle's name."
+    },
+    {
+      "name": "10,15 mm Jarmann",
+      "kind": "military",
+      "note": "The name the Swedish Army Museum uses for the round in its collection."
+    }
+  ],
+  "standard": "none",
+  "caseType": "rimmed",
+  "bulletDiameter": {
+    "value": null,
+    "unit": "mm",
+    "status": "placeholder",
+    "sourceNote": "No source in this entry gives the bullet diameter. The name gives a nominal 10.15 mm, which is a designation rather than a measured bullet dimension."
+  },
+  "caseLength": {
+    "value": null,
+    "unit": "mm",
+    "status": "placeholder",
+    "sourceNote": "No dimension drawing or standards sheet in this entry gives the case length."
+  },
+  "overallLength": {
+    "value": null,
+    "unit": "mm",
+    "status": "placeholder",
+    "sourceNote": "No dimension drawing or standards sheet in this entry gives the overall length."
+  },
+  "loads": [
+    {
+      "id": "early-paper-wrapped-lead",
+      "name": "Early loading, paper-wrapped lead bullet",
+      "bulletMass": {
+        "value": 21.85,
+        "unit": "g",
+        "status": "estimated",
+        "source": "wp-10-15-61mmr",
+        "sourceNote": "The projectile weight of the earliest version in the encyclopedia article's text. No standards sheet covers the round, so the figure is recorded as estimated."
+      },
+      "bulletType": "paper-wrapped lead",
+      "velocityByBarrel": []
+    }
+  ],
+  "images": [
+    {
+      "src": "images/cartridges/10-15x61mmr-jarmann/hero.webp",
+      "alt": "Two views of a brass rifle cartridge with a lead bullet: above, the whole round, with an inventory mark on its case; below, a round of the same type cut open lengthwise, with its bullet at the right end",
+      "caption": "A 10.15×61mmR Jarmann cartridge in the Swedish Army Museum's collection, shown whole above and cut open below.",
+      "width": 550,
+      "height": 340,
+      "credit": {
+        "author": "Armémuseum (The Swedish Army Museum)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Patron_skarp_+_genomskuren_-_10,15_mm_Jarmann_-_Armémuseum.jpg",
+        "title": "File:Patron skarp + genomskuren - 10,15 mm Jarmann - Armémuseum.jpg",
+        "licenseType": "public-domain"
+      }
+    },
+    {
+      "src": "images/cartridges/10-15x61mmr-jarmann/rifle.webp",
+      "alt": "A bolt-action rifle with a light wooden stock and a two-band forestock, shown in two views, one above the other, against a grey background",
+      "caption": "The Swedish two-band trials model of the Jarmann repeating rifle, made by Carl Gustafs Stads Gevärsfaktori, chambered in 10.15×61mmR. It is the trials pattern of the rifle the Norwegian Army accepted as the Model 1884.",
+      "width": 1200,
+      "height": 554,
+      "credit": {
+        "author": "Armémuseum (The Swedish Army Museum)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gevär_fm-1881_-_magasinsgevär_system_Jarmann_-_Carl_Gustafs_-_Armémuseum.jpg",
+        "title": "File:Gevär fm-1881 - magasinsgevär system Jarmann - Carl Gustafs - Armémuseum.jpg",
+        "licenseType": "public-domain"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-17",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-10-15-61mmr",
+      "type": "wikipedia",
+      "title": "10.15×61mmR",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1257281666",
+      "lang": "en",
+      "revision": "1257281666",
+      "accessed": "2026-12-17",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "id": "marble-game-getter",
+  "name": "Marble Game Getter",
+  "kind": "model",
+  "wikidataId": "Q6755184",
+  "makerRef": "marble-arms",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [],
+  "lineage": {},
+  "type": "shotgun",
+  "action": "break",
+  "operatingSystem": "manual",
+  "designedIn": "united-states",
+  "producedIn": ["united-states"],
+  "introduced": 1908,
+  "fireModes": ["single-shot"],
+  "feedSystem": [],
+  "roles": [],
+  "massEmpty": {
+    "value": 1.0205,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-marble-game-getter",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1359191159",
+    "sourceNote": "The weight of 2¼ lb in the encyclopedia article's infobox, converted to kilograms. The infobox does not say whether the figure includes any accessory."
+  },
+  "barrelLength": {
+    "value": 381,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-marble-game-getter",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1359191159",
+    "sourceNote": "The 15 inch barrel that the encyclopedia article calls common for the first model, converted to millimetres. The article also gives 12 inch and 18 inch barrels, which are not recorded here."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "22-long-rifle",
+      "capacity": {
+        "value": 1,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-marble-game-getter",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1359191159",
+        "sourceNote": "The rifle barrel holds one round, as the break-action design of a combination gun does."
+      },
+      "primary": true
+    },
+    {
+      "cartridgeRef": "410-bore",
+      "capacity": {
+        "value": 1,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-marble-game-getter",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1359191159",
+        "sourceNote": "The .410 bore shotgun barrel holds one round."
+      },
+      "primary": false
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/marble-game-getter/hero.webp",
+      "alt": "A printed advertisement for Marble's Game Getter Gun, with a drawing of the gun with its barrels and folding stock, and a row of cartridges and a line of printed specification text below",
+      "caption": "A period advertisement for Marble's Game Getter Gun, showing the gun and its cartridges.",
+      "width": 576,
+      "height": 370,
+      "credit": {
+        "author": "Not stated, presumably Marble Company staff or commission",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:MarbleGameGetterGun.jpg",
+        "title": "File:MarbleGameGetterGun.jpg",
+        "licenseType": "public-domain"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-17",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-marble-game-getter",
+      "type": "wikipedia",
+      "title": "Marble Game Getter",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1359191159",
+      "lang": "en",
+      "revision": "1359191159",
+      "accessed": "2026-12-17",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}
