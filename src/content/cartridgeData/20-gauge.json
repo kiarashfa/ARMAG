@@ -62,7 +62,24 @@
   },
   "pressureStandard": "cip",
   "loads": [],
-  "images": [],
+  "images": [
+    {
+      "src": "images/cartridges/20-gauge/hero.webp",
+      "alt": "Several fired yellow shotgun hulls with opened crimps, lying on a rusty metal table in front of a green ammunition can.",
+      "caption": "Fired Federal Top Gun 20-gauge hulls. The can behind them is marked 7.62 mm and the small box at right .223 Remington; neither belongs to the shells.",
+      "width": 1023,
+      "height": 683,
+      "credit": {
+        "author": "crudmucosa",
+        "sourceUrl": "https://www.flickr.com/photos/51434786@N06/13367667125",
+        "title": "Spent 20 Gauge Hulls",
+        "licenseType": "cc-by",
+        "licenseVersion": "2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "licenseNote": "Found through Openverse; the licence is the one stated on the source page."
+      }
+    }
+  ],
   "lastVerified": "2026-08-27",
   "reviewStatus": "spot-checked",
   "references": [

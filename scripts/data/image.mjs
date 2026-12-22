@@ -10,16 +10,20 @@
  *   node scripts/data/image.mjs si      "Colt revolver"      # Smithsonian, CC0 specimens
  *   node scripts/data/image.mjs licence "File:AK-47 type II noBG.png"
  *   node scripts/data/image.mjs add     "File:AK-47 type II.jpg" guns/ak-47 hero
+ *   node scripts/data/image.mjs openverse "Howa" --match "1500"   # Flickr and museums
+ *   node scripts/data/image.mjs add     openverse:<id>           guns/howa-1500 hero
  *   node scripts/data/image.mjs add     dvids:image:6219032      guns/m4 in-service
  *   node scripts/data/image.mjs add     si:NMAH-AHB2015q114865   guns/colt-saa specimen
  *   node scripts/data/image.mjs credit  ak-47                      # bibliography rows
  *
- * ── Three sources, because one was never enough ────────────────────────────
+ * ── Four sources, because one was never enough ─────────────────────────────
  * Commons has isolated specimen photographs and runs out on the long tail.
- * DVIDS has 1.8M US military photographs of arms **in service** — the shots
+ * Openverse, searched second, reaches Flickr and museum collections; its
+ * licence tags are not trusted, so `add` reads the licence from the source
+ * page (`lib/openverse.mjs`). DVIDS has 1.8M US military photographs of arms **in service** — the shots
  * Commons almost never has. Smithsonian Open Access has museum accession
  * photography, CC0, which is the specimen shot again where Commons lacks one.
- * A thin gallery usually means only the first of the three was searched.
+ * A thin gallery usually means only the first of the four was searched.
  *
  * `add` is the whole phase in one command: fetch → licence capture → WebP →
  * cap enforcement → measure → emit. the definition of done
@@ -45,6 +49,12 @@ import {
 } from './lib/commons.mjs';
 import { assetMeta as dvidsAsset, searchImages as dvidsSearch } from './lib/dvids.mjs';
 import { objectMeta as siObject, searchObjects as siSearch } from './lib/smithsonian.mjs';
+import {
+  assetMeta as openverseAsset,
+  previewUrl as openversePreview,
+  searchImages as openverseSearch,
+} from './lib/openverse.mjs';
+import { sourceBytes } from './lib/openverse-api.mjs';
 import { getBuffer } from './lib/http.mjs';
 import { buildImageRef, licenseTypeFor } from './lib/imageref.mjs';
 import { REPO_ROOT, capsForBasename, encodeToWebp, writeSheet } from './lib/webp.mjs';
@@ -114,7 +124,45 @@ async function cmdCat(category) {
   for (const sub of subs) console.log(`  [subcat] ${sub}`);
 }
 
+/**
+ * `openverse <one or two words> [--match "…"] [--page N] [--source name]`
+ *
+ * The licence shown here is Openverse's own tag and is only a filter: `add`
+ * and `licence` read the real one from the source page.
+ */
+async function cmdOpenverse(query, { match, page, source }) {
+  if (!query) throw new Error('usage: image.mjs openverse <words> [--match "…"] [--page N]');
+  if (query.trim().split(/\s+/).length > 2) {
+    console.log('note: every word must match, so long queries often find nothing. Use --match.\n');
+  }
+  const { rows, total, fetched, unreadable } = await openverseSearch(query, {
+    match,
+    page,
+    source,
+  });
+  console.log(
+    `${total} Openverse result(s) for "${query}"; ${fetched} read, ${rows.length} listed` +
+      `${match ? ` naming "${match}"` : ''}` +
+      `${unreadable ? `, ${unreadable} dropped (source page cannot confirm a licence)` : ''}\n`,
+  );
+  for (const row of rows) {
+    const size = row.width ? `${row.width}×${row.height}` : '';
+    console.log(`  openverse:${row.id}  ${row.licence.padEnd(6)} ${size.padEnd(11)} ${row.source}`);
+    console.log(`      ${row.title}${row.creator ? `  (${row.creator})` : ''}`);
+    if (row.tags.length) console.log(`      tags   : ${row.tags.slice(0, 10).join(', ')}`);
+    console.log(`      page   : ${row.page}`);
+  }
+  if (rows.length) console.log('\nLook before choosing: image.mjs sheet <name> openverse:<id> …');
+}
+
 async function cmdLicence(rawFile) {
+  if (/^openverse:/i.test(rawFile ?? '')) {
+    const meta = await openverseAsset(rawFile.replace(/^openverse:/i, ''));
+    console.log(JSON.stringify(meta, null, 2));
+    buildImageRef({ src: 'images/probe.webp', meta });
+    console.error(`\nlicence resolves: ${licenseTypeFor(meta.licenseShortName)}`);
+    return;
+  }
   const file = asFileTitle(rawFile);
   const meta = (await fileMetadata([file])).get(file);
   console.log(JSON.stringify(meta ?? { onCommons: false }, null, 2));
@@ -216,6 +264,10 @@ async function resolveSource(handle, { from = null } = {}) {
     };
   }
 
+  if (/^openverse:/i.test(handle)) {
+    const meta = await openverseAsset(handle.replace(/^openverse:/i, ''));
+    return { meta, download: meta.downloadUrl, fetch: sourceBytes, label: handle };
+  }
   if (/^dvids:/i.test(handle)) {
     const meta = await dvidsAsset(handle.replace(/^dvids:/i, ''));
     return { meta, download: meta.downloadUrl, label: handle };
@@ -231,7 +283,8 @@ async function resolveSource(handle, { from = null } = {}) {
     throw new Error(
       `${file} is not on Commons — do not use it. If you guessed the filename, stop guessing: ` +
         'run `image.mjs find "<Article title>"` and use only a file it listed. ' +
-        'For a US service arm try `image.mjs dvids "<name>"`, for a museum specimen `image.mjs si "<name>"`.',
+        'Next try `image.mjs openverse "<word>"`; for a US service arm `image.mjs dvids "<name>"`, ' +
+        'for a museum specimen `image.mjs si "<name>"`.',
     );
   }
   return { meta, download: meta.thumbUrl ?? meta.originalUrl, label: file };
@@ -244,8 +297,8 @@ async function resolveSource(handle, { from = null } = {}) {
  * candidates than are worth opening. Opening three to five at full size in
  * order to reject most of them is what makes an image pass expensive.
  *
- * Takes handles from any of the three sources — `File:X.jpg`,
- * `dvids:image:N`, `si:ID` — because `resolveSource` already normalises them,
+ * Takes handles from any of the four sources — `File:X.jpg`, `openverse:ID`,
+ * `dvids:image:N`, `si:ID` — because each normalises to a file to fetch,
  * so one sheet can compare a Commons specimen against a DVIDS in-service shot
  * side by side, which is exactly the judgement asks for.
  *
@@ -263,8 +316,19 @@ async function cmdSheet(name, handles) {
   for (const [i, handle] of handles.entries()) {
     const label = String(i + 1).padStart(2, '0');
     try {
-      const { download, label: resolved } = await resolveSource(handle);
-      tiles.push({ label, bytes: await getBuffer(download) });
+      // Triage needs the picture only; an Openverse licence is confirmed at `add`.
+      const {
+        download,
+        fetch = getBuffer,
+        label: resolved,
+      } = /^openverse:/i.test(handle)
+        ? {
+            download: await openversePreview(handle.replace(/^openverse:/i, '')),
+            fetch: sourceBytes,
+            label: handle,
+          }
+        : await resolveSource(handle);
+      tiles.push({ label, bytes: await fetch(download) });
       console.log(`  ${label}  ${resolved}`);
     } catch (error) {
       failed.push(`  ${label}  ${handle} — ${error.message}`);
@@ -326,7 +390,7 @@ async function cmdAdd(
   // Licence FIRST. A file that cannot produce a valid imageRef is never fetched.
   const probe = buildImageRef({ src: relative.replace(/\\/g, '/').replace(/^public\//, ''), meta });
 
-  const bytes = await getBuffer(resolved.download);
+  const bytes = await (resolved.fetch ?? getBuffer)(resolved.download);
   // `--replace` exists because a file already on disk can be WRONG rather than
   // done: two early heroes were converted before this pipeline existed
   // and had their alpha channel flattened onto black, which showed as blotches
@@ -395,10 +459,10 @@ async function cmdLogo(slug, rawFile, { replace = false, from = null } = {}) {
 /**
  * The bibliography rows for the images already in an entry.
  *
- * `references[]` is per entry and a Commons file is a citable
- * source, so an entry whose photographs came from Commons should say so. This
- * reads what is already authored rather than what is on Commons, so it can be
- * run after the fact and cannot invent a file that was never used.
+ * `references[]` is per entry and a photograph's file page is a citable
+ * source, so an entry should say where its pictures came from. This reads what
+ * is already authored rather than what is on any source, so it can be run after
+ * the fact and cannot invent a file that was never used.
  */
 async function cmdCredit(slug) {
   const { readFile } = await import('node:fs/promises');
@@ -414,34 +478,42 @@ async function cmdCredit(slug) {
   }
   if (!data) throw new Error(`no data file for "${slug}" in gunData, cartridgeData or makerData`);
 
-  const rows = (data.images ?? []).map((image, index) => ({
-    key: `commons-${slug}-${index + 1}`,
-    type: 'commons',
-    title: image.credit.title ?? image.src,
-    author: image.credit.author,
-    publisher: 'Wikimedia Commons',
-    url: image.credit.sourceUrl,
-    accessed: new Date().toISOString().slice(0, 10),
-    license: image.credit.licenseType,
-  }));
+  const rows = (data.images ?? []).map((image, index) => {
+    const host = new URL(image.credit.sourceUrl).hostname.replace(/^www\./, '');
+    const onCommons = host === 'commons.wikimedia.org';
+    return {
+      key: `${onCommons ? 'commons' : 'photo'}-${slug}-${index + 1}`,
+      type: onCommons ? 'commons' : 'web',
+      title: image.credit.title ?? image.src,
+      author: image.credit.author,
+      publisher: onCommons ? 'Wikimedia Commons' : host,
+      url: image.credit.sourceUrl,
+      accessed: new Date().toISOString().slice(0, 10),
+      license: image.credit.licenseType,
+    };
+  });
   console.log(JSON.stringify(rows, null, 2));
 }
 
 const argv = process.argv.slice(2);
 const replace = argv.includes('--replace');
-const fromIndex = argv.indexOf('--from');
-const from = fromIndex === -1 ? null : argv[fromIndex + 1];
-// `fromIndex + 1` is only a value position when `--from` was actually passed;
-// without the guard it is 0, which silently eats the command itself.
-const fromValueIndex = fromIndex === -1 ? -1 : fromIndex + 1;
-const [command, ...args] = argv.filter(
-  (arg, i) => arg !== '--replace' && arg !== '--from' && i !== fromValueIndex,
-);
+// Options that take a value; the value is not a positional argument.
+const options = {};
+const positional = [];
+for (let i = 0; i < argv.length; i += 1) {
+  const named = /^--(from|match|page|source)$/.exec(argv[i]);
+  if (named) options[named[1]] = argv[++i];
+  else if (argv[i] !== '--replace') positional.push(argv[i]);
+}
+const { from = null, match = null, page = 1, source = null } = options;
+const [command, ...args] = positional;
 try {
   if (command === 'find') await cmdFind(args[0]);
   else if (command === 'search') await cmdSearch(args.join(' '));
   else if (command === 'cat') await cmdCat(args[0]);
-  else if (command === 'dvids') await cmdDvids(args.join(' '));
+  else if (command === 'openverse') {
+    await cmdOpenverse(args.join(' '), { match, page: Number(page) || 1, source });
+  } else if (command === 'dvids') await cmdDvids(args.join(' '));
   else if (command === 'si') await cmdSmithsonian(args.join(' '));
   else if (command === 'licence' || command === 'license') await cmdLicence(args[0]);
   else if (command === 'add') await cmdAdd(args[0], args[1], args[2], { replace });
@@ -451,10 +523,11 @@ try {
   else {
     console.error(
       'usage: image.mjs find "Article" | search "words" | cat "Category" | licence "File:X.jpg"\n' +
+        '       image.mjs openverse "word" [--match "model"] [--page N] [--source name]\n' +
         '       image.mjs dvids "words"   (US military, in service)   | si "words"  (Smithsonian, CC0)\n' +
-        '       image.mjs add <File:X.jpg | dvids:image:N | si:IDSID> guns/<slug> <basename> [--replace]\n' +
+        '       image.mjs add <File:X.jpg | openverse:ID | dvids:image:N | si:IDSID> guns/<slug> <basename> [--replace]\n' +
         '       image.mjs logo <maker-slug> <File:X.png | https://…> [--from <page>] [--replace]\n' +
-        '       image.mjs sheet <name> <handle> [handle …]   (one tiled sheet, ALL THREE sources)\n' +
+        '       image.mjs sheet <name> <handle> [handle …]   (one tiled sheet, any source)\n' +
         '       image.mjs credit <slug>',
     );
     process.exitCode = 1;

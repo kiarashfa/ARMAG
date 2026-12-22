@@ -13,6 +13,10 @@ Requires Python with `Pillow` (WebP encoding) and `pymupdf` (PDF text).
 (gitignored). They are read by `lib/env.mjs` and are needed only by
 `image.mjs dvids` and `image.mjs si`; everything else works without them.
 
+`OPENVERSE_CLIENT_ID` and `OPENVERSE_CLIENT_SECRET` live there too, for
+`image.mjs openverse` and `openverse:` handles. The credential is rate limited
+(100 requests a minute, 10,000 a day); the access token is cached in `.cache/`.
+
 ## One entry, start to finish
 
 ```
@@ -41,7 +45,7 @@ node scripts/data/cip.mjs sheet "<name>"
 | `new-entry.mjs` | Scaffolds `<slug>.mdx` + `<slug>.json` with a real Wikipedia permalink. Fabricates nothing; the scaffold deliberately fails `check:content`. |
 | `wiki.mjs` | `infobox` \| `loads` \| `refs` \| `cite` \| `raw` \| `grep`. Cites by `?oldid=`, never by title. |
 | `wikidata.mjs` | `id` \| `show` \| `native` \| `cite`. Join key, native name, aliases — not a catalogue. |
-| `image.mjs` | `find` \| `search` \| `cat` \| `dvids` \| `si` \| `licence` \| `add` \| `logo` \| `credit`. Three sources — Commons, DVIDS, Smithsonian Open Access — behind one `add`. Licence is resolved **before** anything is downloaded, in every one of them. |
+| `image.mjs` | `find` \| `search` \| `cat` \| `openverse` \| `dvids` \| `si` \| `licence` \| `add` \| `logo` \| `credit`. Four sources behind one `add`: Commons first, then Openverse, DVIDS and Smithsonian Open Access. Licence is resolved **before** anything is downloaded, in every one of them; for Openverse it is read from the source page (Flickr, DigitaltMuseum, the Met), not from the index. |
 | `spec.mjs` | `read` \| `pdf`. Five extraction strategies, and it says which one answered. |
 | `cip.mjs` | `sync` \| `find` \| `sheet`. Free cartridge dimensions and pressures. |
 | `manuals.mjs` | `list` \| `check` \| `find`. Public-domain US military manuals, with rot detection. |

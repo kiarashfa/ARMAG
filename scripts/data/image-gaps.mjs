@@ -81,5 +81,6 @@ for (const row of rows) {
     );
     if (++shown >= 6) break;
   }
-  if (shown === 0) console.log('    nothing usable on Commons — try `image.mjs si` and `dvids`');
+  if (shown === 0)
+    console.log('    nothing usable on Commons — try `image.mjs openverse`, `si` and `dvids`');
 }
