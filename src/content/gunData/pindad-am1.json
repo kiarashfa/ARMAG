@@ -1,0 +1,146 @@
+{
+  "id": "pindad-am1",
+  "name": "Pindad AM1",
+  "kind": "model",
+  "wikidataId": "Q117744997",
+  "makerRef": "pindad",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    {
+      "name": "Assault Military 1",
+      "kind": "nickname",
+      "note": "The expansion of the AM1 name."
+    },
+    {
+      "name": "SS3-M1",
+      "kind": "nickname",
+      "note": "The designation Pindad announced on 26 February 2025."
+    }
+  ],
+  "lineage": {},
+  "type": "rifle",
+  "action": "self-loading",
+  "operatingSystem": "gas-short-stroke",
+  "designedIn": "indonesia",
+  "producedIn": [
+    "indonesia"
+  ],
+  "fireModes": [],
+  "feedSystem": [
+    "detachable-box"
+  ],
+  "roles": [
+    "assault-rifle"
+  ],
+  "introduced": 2023,
+  "massEmpty": {
+    "value": 3.25,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-pindad-am1",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1367552735",
+    "sourceNote": "The 3.25 kg without a magazine, which the article gives from Pindad's own magazine of September 2023, as the article cites it."
+  },
+  "length": {
+    "value": 881,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-pindad-am1",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1367552735",
+    "sourceNote": "The overall length with the stock extended on the 14.5 in barrel, which the article gives from Pindad's own magazine of September 2023, as the article cites it. The stock retracted length is 797 mm."
+  },
+  "barrelLength": {
+    "value": 368.3,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-pindad-am1",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1367552735",
+    "sourceNote": "Converted from the 14.5 in barrel the infobox gives for the base rifle."
+  },
+  "productionTotal": {
+    "value": 15000,
+    "unit": "",
+    "status": "estimated",
+    "source": "wp-pindad-am1",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1367552735",
+    "sourceNote": "The 15,000 units that Pindad's chief executive said in July 2024 had been produced, as the article reports the statement. No independent count is given."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "5-56x45mm-nato",
+      "capacity": {
+        "value": 30,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-pindad-am1",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1367552735",
+        "sourceNote": "The 30-round STANAG magazine the infobox gives for the feed."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [
+    {
+      "id": "pindad-am1-10-5-inch",
+      "name": "10.5 in barrel",
+      "summary": "The short-barrelled form of the rifle, with a 10.5 in barrel and a telescopic stock, shown with a vertical grip, optics and a laser at trade shows.",
+      "overrides": {
+        "barrelLength": {
+          "value": 266.7,
+          "unit": "mm",
+          "status": "estimated",
+          "source": "wp-pindad-am1",
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1367552735",
+          "sourceNote": "Converted from the 10.5 in barrel the infobox gives for the short form."
+        }
+      }
+    }
+  ],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/pindad-am1/hero.webp",
+      "alt": "A black assault rifle with a retractable telescopic stock, a rail handguard with a laser and a vertical grip, and a flash hider on the muzzle, on a black display stand with a yellow specification card",
+      "caption": "The SS3-M1 with a 10.5 in barrel, shown at Indo Defence 2024 with a vertical grip, optics and a laser. The card on the stand gives the barrel as 10.5 in.",
+      "width": 1600,
+      "height": 712,
+      "credit": {
+        "author": "Jauhsekali",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pindad_SS3-M1_at_Indo_Defence_2024.jpg",
+        "title": "File:Pindad SS3-M1 at Indo Defence 2024.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "src": "images/guns/pindad-am1/in-service.webp",
+      "alt": "Rows of soldiers in camouflage and red berets with painted faces, marching with dark assault rifles held across their chests and bayonets fixed",
+      "caption": "Kopassus soldiers marching with dark assault rifles at an operational troops ceremony in August 2025. Wikimedia Commons identifies the rifle as the Pindad AM1.",
+      "width": 1200,
+      "height": 795,
+      "credit": {
+        "author": "Kominfo (Indonesian Government Ministry of Communication and Information); ANTARA FOTO/Abdan Syakura/YU",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Upacara_Gelar_Pasukan_Operasional_dan_Kehormatan_Militer_2025_-_Defile_Kopassus.jpg",
+        "title": "File:Upacara Gelar Pasukan Operasional dan Kehormatan Militer 2025 - Defile Kopassus.jpg",
+        "licenseType": "public-domain"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-22",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-pindad-am1",
+      "type": "wikipedia",
+      "title": "Pindad AM1",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1367552735",
+      "lang": "en",
+      "revision": "1367552735",
+      "accessed": "2026-12-22",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

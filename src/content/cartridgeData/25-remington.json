@@ -1,0 +1,142 @@
+{
+  "id": "25-remington",
+  "name": ".25 Remington",
+  "wikidataId": "Q4545223",
+  "aliases": [
+    {
+      "name": ".25 Remington Auto-Loading",
+      "kind": "nickname",
+      "note": "The alternative name the article gives for the cartridge."
+    }
+  ],
+  "designedBy": "Remington Arms",
+  "introduced": 1906,
+  "standard": "none",
+  "caseType": "rimless",
+  "bulletDiameter": {
+    "value": 6.54,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-25-remington",
+    "sourceNote": "Converted from the Wikipedia infobox's bullet diameter of 0.2575 in. No primary source for the cartridge was checked."
+  },
+  "neckDiameter": {
+    "value": 7.26,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-25-remington",
+    "sourceNote": "Converted from the Wikipedia infobox's neck diameter of 0.286 in. No primary source for the cartridge was checked."
+  },
+  "baseDiameter": {
+    "value": 10.59,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-25-remington",
+    "sourceNote": "Converted from the Wikipedia infobox's base diameter of 0.417 in. No primary source for the cartridge was checked."
+  },
+  "rimDiameter": {
+    "value": 10.64,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-25-remington",
+    "sourceNote": "Converted from the Wikipedia infobox's rim diameter of 0.419 in. No primary source for the cartridge was checked."
+  },
+  "caseLength": {
+    "value": 52.07,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-25-remington",
+    "sourceNote": "Converted from the Wikipedia infobox's case length of 2.05 in. No primary source for the cartridge was checked."
+  },
+  "overallLength": {
+    "value": 64.26,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-25-remington",
+    "sourceNote": "Converted from the Wikipedia infobox's overall length of 2.53 in. No primary source for the cartridge was checked."
+  },
+  "loads": [
+    {
+      "id": "rnsp-117-gr",
+      "name": "117 gr round-nose soft point",
+      "bulletMass": {
+        "value": 7.58,
+        "unit": "g",
+        "status": "estimated",
+        "source": "wp-25-remington",
+        "sourceNote": "Converted from the 117 grain bullet that the Wikipedia infobox gives, taken from a 1918 rifle book with no free link."
+      },
+      "bulletType": "RNSP",
+      "velocityByBarrel": []
+    },
+    {
+      "id": "fmj-101-gr",
+      "name": "101 gr full metal jacket",
+      "bulletMass": {
+        "value": 6.54,
+        "unit": "g",
+        "status": "estimated",
+        "source": "wp-25-remington",
+        "sourceNote": "Converted from the 101 grain bullet that the Wikipedia infobox gives, taken from a 1918 rifle book with no free link."
+      },
+      "bulletType": "FMJ",
+      "velocityByBarrel": []
+    },
+    {
+      "id": "express-mushroom-117-gr",
+      "name": "117 gr express mushroom",
+      "bulletMass": {
+        "value": 7.58,
+        "unit": "g",
+        "status": "estimated",
+        "source": "wp-25-remington",
+        "sourceNote": "Converted from the 117 grain bullet that the Wikipedia infobox gives, taken from a 1918 rifle book with no free link."
+      },
+      "bulletType": "Express Mushroom",
+      "velocityByBarrel": []
+    },
+    {
+      "id": "express-mushroom-87-gr",
+      "name": "87 gr express mushroom",
+      "bulletMass": {
+        "value": 5.64,
+        "unit": "g",
+        "status": "estimated",
+        "source": "wp-25-remington",
+        "sourceNote": "Converted from the 87 grain bullet that the Wikipedia infobox gives, taken from a 1918 rifle book with no free link."
+      },
+      "bulletType": "Express Mushroom",
+      "velocityByBarrel": []
+    }
+  ],
+  "images": [
+    {
+      "src": "images/cartridges/25-remington/hero.webp",
+      "alt": "Three rifle cartridges in a row beside a steel ruler marked in inches and millimetres: a short pointed bullet on the left, a rimless case in the centre and a longer bottleneck round on the right.",
+      "caption": "The .25 Remington is the centre cartridge, with a .223 Remington on the left and a .308 Winchester on the right for size.",
+      "width": 1600,
+      "height": 1279,
+      "credit": {
+        "author": "Ultratone85",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:.25_Remington_with_.223_Rem_and_.308_Win.JPG",
+        "title": "File:.25 Remington with .223 Rem and .308 Win.JPG",
+        "licenseType": "cc-by-sa"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-22",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-25-remington",
+      "type": "wikipedia",
+      "title": ".25 Remington",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1268770592",
+      "lang": "en",
+      "revision": "1268770592",
+      "accessed": "2026-12-22",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

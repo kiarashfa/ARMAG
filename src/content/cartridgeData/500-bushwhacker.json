@@ -1,0 +1,141 @@
+{
+  "id": "500-bushwhacker",
+  "name": ".500 Bushwhacker",
+  "wikidataId": "Q115814030",
+  "aliases": [
+    {
+      "name": ".500 Bushwhacker Magnum",
+      "kind": "nickname",
+      "note": "The longer name the article's infobox gives for the cartridge."
+    }
+  ],
+  "designedBy": "James Tow and Keith Tow",
+  "introduced": 2022,
+  "productionYears": {
+    "start": 2022,
+    "end": null
+  },
+  "standard": "none",
+  "caseType": "semi-rimmed",
+  "caseShape": "straight",
+  "bulletDiameter": {
+    "value": 12.7,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-500-bushwhacker",
+    "sourceNote": "Converted from the Wikipedia infobox's bullet diameter of 0.500 in. No primary source for the cartridge was checked."
+  },
+  "neckDiameter": {
+    "value": 13.34,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-500-bushwhacker",
+    "sourceNote": "Converted from the Wikipedia infobox's neck diameter of 0.525 in. No primary source for the cartridge was checked."
+  },
+  "baseDiameter": {
+    "value": 13.46,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-500-bushwhacker",
+    "sourceNote": "Converted from the Wikipedia infobox's base diameter of 0.530 in. No primary source for the cartridge was checked."
+  },
+  "rimDiameter": {
+    "value": 14.22,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-500-bushwhacker",
+    "sourceNote": "Converted from the Wikipedia infobox's rim diameter of 0.560 in. No primary source for the cartridge was checked."
+  },
+  "caseLength": {
+    "value": 62.23,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-500-bushwhacker",
+    "sourceNote": "Converted from the Wikipedia infobox's case length of 2.45 in. No primary source for the cartridge was checked."
+  },
+  "overallLength": {
+    "value": 74.93,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-500-bushwhacker",
+    "sourceNote": "Converted from the Wikipedia infobox's overall length of 2.95 in. No primary source for the cartridge was checked."
+  },
+  "loads": [
+    {
+      "id": "275-gr",
+      "name": "275 gr",
+      "bulletMass": {
+        "value": 17.82,
+        "unit": "g",
+        "status": "estimated",
+        "source": "wp-500-bushwhacker",
+        "sourceNote": "Converted from the 275 grain bullet that the Wikipedia infobox gives, taken from the manufacturer's load listing."
+      },
+      "velocityByBarrel": []
+    },
+    {
+      "id": "310-gr",
+      "name": "310 gr",
+      "bulletMass": {
+        "value": 20.09,
+        "unit": "g",
+        "status": "estimated",
+        "source": "wp-500-bushwhacker",
+        "sourceNote": "Converted from the 310 grain bullet that the Wikipedia infobox gives, taken from the manufacturer's load listing."
+      },
+      "velocityByBarrel": []
+    },
+    {
+      "id": "340-gr",
+      "name": "340 gr",
+      "bulletMass": {
+        "value": 22.03,
+        "unit": "g",
+        "status": "estimated",
+        "source": "wp-500-bushwhacker",
+        "sourceNote": "Converted from the 340 grain bullet that the Wikipedia infobox gives, taken from the manufacturer's load listing."
+      },
+      "velocityByBarrel": []
+    },
+    {
+      "id": "400-gr",
+      "name": "400 gr",
+      "bulletMass": {
+        "value": 25.92,
+        "unit": "g",
+        "status": "estimated",
+        "source": "wp-500-bushwhacker",
+        "sourceNote": "Converted from the 400 grain bullet that the Wikipedia infobox gives, taken from the manufacturer's load listing."
+      },
+      "velocityByBarrel": []
+    },
+    {
+      "id": "510-gr",
+      "name": "510 gr",
+      "bulletMass": {
+        "value": 33.05,
+        "unit": "g",
+        "status": "estimated",
+        "source": "wp-500-bushwhacker",
+        "sourceNote": "Converted from the 510 grain bullet that the Wikipedia infobox gives, taken from the manufacturer's load listing."
+      },
+      "velocityByBarrel": []
+    }
+  ],
+  "images": [],
+  "lastVerified": "2026-12-22",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-500-bushwhacker",
+      "type": "wikipedia",
+      "title": ".500 Bushwhacker",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1364519430",
+      "lang": "en",
+      "revision": "1364519430",
+      "accessed": "2026-12-22",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

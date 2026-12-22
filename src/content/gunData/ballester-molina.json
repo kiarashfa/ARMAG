@@ -1,0 +1,121 @@
+{
+  "id": "ballester-molina",
+  "name": "Ballester–Molina",
+  "kind": "model",
+  "wikidataId": "Q2354045",
+  "makerRef": "hispano-argentina",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    {
+      "name": "Ballester–Rigaud",
+      "kind": "nickname",
+      "note": "The name the pistol bore from 1938 to 1940, as the article gives it."
+    },
+    {
+      "name": "HAFDASA",
+      "kind": "nickname",
+      "note": "The name the article gives for the pistol after the initials of its manufacturer."
+    }
+  ],
+  "lineage": {},
+  "type": "pistol",
+  "action": "self-loading",
+  "operatingSystem": "short-recoil",
+  "designedIn": "argentina",
+  "producedIn": [
+    "argentina"
+  ],
+  "fireModes": [
+    "semi"
+  ],
+  "feedSystem": [
+    "detachable-box"
+  ],
+  "roles": [
+    "duty-sidearm"
+  ],
+  "introduced": 1938,
+  "productionYears": {
+    "start": 1938,
+    "end": 1953
+  },
+  "massEmpty": {
+    "value": 1.075,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-ballester-molina",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1381733309",
+    "sourceNote": "The Wikipedia infobox's unloaded weight of 1075 g."
+  },
+  "length": {
+    "value": 212,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-ballester-molina",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1381733309",
+    "sourceNote": "The Wikipedia infobox's overall length of 212 mm, which the infobox also gives as 8⅜ in."
+  },
+  "barrelLength": {
+    "value": 127,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-ballester-molina",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1381733309",
+    "sourceNote": "The Wikipedia infobox's part length of 127 mm, which the infobox also gives as 5 in and treats as the barrel length."
+  },
+  "productionTotal": {
+    "value": 113000,
+    "unit": "",
+    "status": "estimated",
+    "source": "wp-ballester-molina",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1381733309",
+    "sourceNote": "The Wikipedia infobox's figure of about 113,000 for the pistol, which the infobox gives as an approximate number."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "45-acp",
+      "capacity": {
+        "value": 7,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-ballester-molina",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1381733309",
+        "sourceNote": "The Wikipedia infobox's 7-round detachable single column magazine."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/ballester-molina/hero.webp",
+      "alt": "A blued semi-automatic pistol with ribbed wooden grips and the name Ballester–Molina engraved on the slide, lying on a white woven cloth.",
+      "caption": "A Ballester–Molina pistol with the Hispano-Argentina stamp on its slide, photographed on a white cloth.",
+      "width": 1600,
+      "height": 999,
+      "credit": {
+        "author": "Piero71",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:BM1125Wiki.jpg",
+        "title": "File:BM1125Wiki.jpg",
+        "licenseType": "cc-by-sa"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-22",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-ballester-molina",
+      "type": "wikipedia",
+      "title": "Ballester–Molina",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1381733309",
+      "lang": "en",
+      "revision": "1381733309",
+      "accessed": "2026-12-22",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

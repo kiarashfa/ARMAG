@@ -1,0 +1,112 @@
+{
+  "id": "arsenal-firearms-af2011a1",
+  "name": "Arsenal Firearms AF2011A1",
+  "kind": "model",
+  "wikidataId": "Q4796392",
+  "makerRef": "arsenal-firearms",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    {
+      "name": "AF2011-A1",
+      "kind": "nickname",
+      "note": "The hyphenated spelling the Wikipedia article uses for the pistol."
+    }
+  ],
+  "lineage": {},
+  "type": "pistol",
+  "action": "self-loading",
+  "operatingSystem": "short-recoil",
+  "designedIn": "italy",
+  "producedIn": [],
+  "fireModes": [
+    "semi"
+  ],
+  "feedSystem": [
+    "detachable-box"
+  ],
+  "roles": [],
+  "introduced": 2012,
+  "massEmpty": {
+    "value": 1.85,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-arsenal-firearms-af2011a1",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1373482034",
+    "sourceNote": "The Wikipedia infobox's weight for the standard model. The infobox does not say whether it includes magazines."
+  },
+  "length": {
+    "value": 220,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-arsenal-firearms-af2011a1",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1373482034",
+    "sourceNote": "The Wikipedia infobox's overall length for the standard model."
+  },
+  "barrelLength": {
+    "value": 125,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-arsenal-firearms-af2011a1",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1373482034",
+    "sourceNote": "The Wikipedia infobox's part length for the standard model, which the infobox treats as the barrel length."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "45-acp",
+      "capacity": {
+        "value": 16,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-arsenal-firearms-af2011a1",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1373482034",
+        "sourceNote": "Two 8-round magazines, one feeding each barrel, from the Wikipedia infobox's feed line."
+      },
+      "primary": true
+    },
+    {
+      "cartridgeRef": "38-super",
+      "capacity": {
+        "value": 16,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-arsenal-firearms-af2011a1",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1373482034",
+        "sourceNote": "Two 8-round magazines, one feeding each barrel, from the Wikipedia infobox's feed line."
+      },
+      "primary": false
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/arsenal-firearms-af2011a1/hero.webp",
+      "alt": "A stainless double-barrelled pistol on a white ground, with its two muzzles visible at the front, a double magazine lying beside it and two loose cartridges in front.",
+      "caption": "A stainless AF2011A1 with its double magazine and loose cartridges, showing the two muzzles at the front. The infobox caption gives the standard model in .45 ACP.",
+      "width": 450,
+      "height": 339,
+      "credit": {
+        "author": "teknologeek.com",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pistola-doble-cañon-450x339.jpg",
+        "title": "File:Pistola-doble-cañon-450x339.jpg",
+        "licenseType": "cc-by-sa"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-22",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-arsenal-firearms-af2011a1",
+      "type": "wikipedia",
+      "title": "Arsenal Firearms AF2011A1",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1373482034",
+      "lang": "en",
+      "revision": "1373482034",
+      "accessed": "2026-12-22",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

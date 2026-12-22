@@ -1,0 +1,62 @@
+{
+  "id": "11-15x42mmr-werndl",
+  "name": "11.15×42mmR Werndl",
+  "aliases": [
+    {
+      "name": "11 mm scharfe Patrone M.67",
+      "kind": "nickname",
+      "note": "The German service designation the rifle article gives for the cartridge."
+    }
+  ],
+  "introduced": 1867,
+  "standard": "none",
+  "caseType": "rimmed",
+  "bulletDiameter": {
+    "value": 11.15,
+    "unit": "mm",
+    "status": "estimated",
+    "sourceNote": "The calibre the Wikipedia infobox gives for the Werndl–Holub rifle, taken as the bullet diameter of its cartridge. The article gives no bullet dimension for the round itself."
+  },
+  "caseLength": {
+    "value": null,
+    "unit": "mm",
+    "status": "placeholder",
+    "sourceNote": "No published source gives the case length as a measurement."
+  },
+  "overallLength": {
+    "value": null,
+    "unit": "mm",
+    "status": "placeholder",
+    "sourceNote": "No published source gives the overall length of the round."
+  },
+  "images": [
+    {
+      "src": "images/cartridges/11-15x42mmr-werndl/hero.webp",
+      "alt": "A brass-cased rimmed cartridge lying on its side, with the rim at the left and a dark lead bullet with a pale band at the right, on a light ground",
+      "caption": "An 11.15×42mmR Werndl cartridge lying on its side, with the rim at the left and the bullet at the right.",
+      "width": 1600,
+      "height": 438,
+      "credit": {
+        "author": "EDUARD at municion.org",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:11x42_R_Werndl.jpg",
+        "title": "File:11x42 R Werndl.jpg",
+        "licenseType": "public-domain"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-22",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-werndl-holub-rifle",
+      "type": "wikipedia",
+      "title": "Werndl–Holub rifle",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1384877317",
+      "lang": "en",
+      "revision": "1384877317",
+      "accessed": "2026-12-22",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

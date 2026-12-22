@@ -1,0 +1,109 @@
+{
+  "id": "type-73-light-machine-gun",
+  "name": "Type 73 light machine gun",
+  "kind": "model",
+  "wikidataId": "Q5930844",
+  "makerRef": "first-machine-industry-bureau",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    {
+      "name": "Type 73",
+      "kind": "nickname",
+      "note": "The short name the Wikipedia article and its infobox use."
+    }
+  ],
+  "lineage": {},
+  "type": "machine-gun",
+  "action": "self-loading",
+  "operatingSystem": "gas-operated",
+  "designedIn": "north-korea",
+  "producedIn": [
+    "north-korea"
+  ],
+  "fireModes": [
+    "automatic"
+  ],
+  "feedSystem": [
+    "belt",
+    "detachable-box"
+  ],
+  "roles": [],
+  "introduced": 1973,
+  "massEmpty": {
+    "value": 10.6,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-type-73-light-machine-gun",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1391637804",
+    "sourceNote": "The 10.6 kg weight in the Wikipedia infobox. The infobox does not say whether a magazine or belt is included, and cites no primary source for it."
+  },
+  "length": {
+    "value": 1190,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-type-73-light-machine-gun",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1391637804",
+    "sourceNote": "The 1190 mm overall length in the Wikipedia infobox, which cites no primary source for it."
+  },
+  "barrelLength": {
+    "value": 608,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-type-73-light-machine-gun",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1391637804",
+    "sourceNote": "The 608 mm part length in the Wikipedia infobox, which cites no primary source for it."
+  },
+  "cyclicRate": {
+    "value": 650,
+    "unit": "rpm",
+    "status": "estimated",
+    "source": "wp-type-73-light-machine-gun",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1391637804",
+    "sourceNote": "The midpoint of the 600 to 700 rounds per minute range in the Wikipedia infobox, which cites no primary source for it."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "7-62x54mmr",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "No source gives a magazine or belt count for the gun."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/type-73-light-machine-gun/hero.webp",
+      "alt": "Two machine guns laid side by side on a pale ground: the upper with a tubular stock and a carry handle, the lower with a bipod and a wooden butt, and a separate cylindrical part at the lower left",
+      "caption": "A Russian PKM (top) and a North Korean Type 73 (bottom), in a photograph from the US National Ground Intelligence Center.",
+      "width": 1575,
+      "height": 660,
+      "credit": {
+        "author": "National Ground Intelligence Center",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pkm_type73.png",
+        "title": "File:Pkm type73.png",
+        "licenseType": "public-domain"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-22",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-type-73-light-machine-gun",
+      "type": "wikipedia",
+      "title": "Type 73 light machine gun",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1391637804",
+      "lang": "en",
+      "revision": "1391637804",
+      "accessed": "2026-12-22",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

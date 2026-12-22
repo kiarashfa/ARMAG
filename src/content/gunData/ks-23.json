@@ -1,0 +1,119 @@
+{
+  "id": "ks-23",
+  "name": "KS-23",
+  "kind": "model",
+  "wikidataId": "Q1137650",
+  "makerRef": "tula-arms-plant",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    {
+      "name": "Karabin Spetsialniy-23",
+      "kind": "nickname",
+      "note": "The transliterated name of the carbine, Special Carbine-23, which the article gives beside the Russian title."
+    }
+  ],
+  "lineage": {},
+  "type": "shotgun",
+  "action": "pump",
+  "operatingSystem": "manual",
+  "designedIn": "soviet-union",
+  "producedIn": [
+    "russia"
+  ],
+  "fireModes": [],
+  "feedSystem": [
+    "tube"
+  ],
+  "roles": [
+    "law-enforcement"
+  ],
+  "introduced": 1985,
+  "massEmpty": {
+    "value": 3.85,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-ks-23",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1392688361",
+    "sourceNote": "The mass in the Wikipedia infobox for the KS-23, which cites Terry J. Gander, Jane's Infantry Weapons 2002–2003."
+  },
+  "length": {
+    "value": 1040,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-ks-23",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1392688361",
+    "sourceNote": "The overall length of the KS-23 with its fixed wooden stock, from the Wikipedia article's variant section, which cites a Russian-language description of the carbine."
+  },
+  "barrelLength": {
+    "value": 510,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-ks-23",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1392688361",
+    "sourceNote": "The barrel length of the KS-23 in the Wikipedia article's variant section, which cites a Russian-language description of the carbine."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "23x75mmr",
+      "capacity": {
+        "value": 4,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-ks-23",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1392688361",
+        "sourceNote": "The infobox gives a feed of 3+1 shells: three in the underbarrel tube and one in the chamber, which makes four in all."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/ks-23/hero.webp",
+      "alt": "A product plate with four carbines in a row, two with wooden stocks and two with detachable or fixed stocks, with cartridges and grenade canisters printed below them",
+      "caption": "A Russian-language plate of the KS-23 (items 1 and 3) and the KS-23M (items 2 and 4), with their muzzle attachments, and the cartridges and grenades they fired shown below.",
+      "width": 595,
+      "height": 885,
+      "credit": {
+        "author": "Viktor Gennadievich",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:KS-23_Variants_and_muzzles.jpg",
+        "title": "File:KS-23 Variants and muzzles.jpg",
+        "licenseType": "cc-by",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    },
+    {
+      "src": "images/guns/ks-23/ks-23m-side.webp",
+      "alt": "A black pump-action carbine lying on an olive cloth, with a pistol grip, a tubular metal stock extended to the right and a sling over the forend",
+      "caption": "The KS-23M, the later variant of the KS-23, shown with its pistol grip and extended stock. It is not the original KS-23.",
+      "width": 1200,
+      "height": 800,
+      "credit": {
+        "author": "Vitaly V. Kuzmin",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%A1-23%D0%9C_%D0%92%D0%B8%D0%B4_%D1%81%D0%BB%D0%B5%D0%B2%D0%B0_%D1%81_%D0%BF%D1%80%D0%B8%D0%BA%D0%BB%D0%B0%D0%B4%D0%BE%D0%BC_01.jpg",
+        "title": "File:КС-23М Вид слева с прикладом 01.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-22",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-ks-23",
+      "type": "wikipedia",
+      "title": "KS-23",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1392688361",
+      "lang": "en",
+      "revision": "1392688361",
+      "accessed": "2026-12-22",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,147 @@
+{
+  "id": "werndl-holub-rifle",
+  "name": "M1867 Werndl–Holub",
+  "kind": "model",
+  "wikidataId": "Q6713597",
+  "makerRef": "steyr-arms",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    {
+      "name": "Werndl–Holub rifle",
+      "kind": "nickname",
+      "note": "The name the Wikipedia article's title uses."
+    },
+    {
+      "name": "Werndl M1867",
+      "kind": "nickname"
+    }
+  ],
+  "lineage": {},
+  "type": "rifle",
+  "action": "rotating-block",
+  "operatingSystem": "manual",
+  "designedIn": "austria-hungary",
+  "producedIn": [
+    "austria-hungary"
+  ],
+  "fireModes": [
+    "single-shot"
+  ],
+  "feedSystem": [],
+  "roles": [
+    "service-rifle"
+  ],
+  "introduced": 1867,
+  "productionYears": {
+    "start": 1867,
+    "end": 1888
+  },
+  "massEmpty": {
+    "value": 4.3773,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-werndl-holub-rifle",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1384877317",
+    "sourceNote": "Converted from the 9.65 lb the infobox gives for the rifle. The infobox does not say whether a magazine or bayonet is included."
+  },
+  "length": {
+    "value": 1280.2,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-werndl-holub-rifle",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1384877317",
+    "sourceNote": "Converted from the 50.4 in overall length the infobox gives for the rifle."
+  },
+  "barrelLength": {
+    "value": 845.8,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-werndl-holub-rifle",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1384877317",
+    "sourceNote": "Converted from the 33.3 in part length the infobox gives for the rifle."
+  },
+  "productionTotal": {
+    "value": 686000,
+    "unit": "",
+    "status": "estimated",
+    "source": "wp-werndl-holub-rifle",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1384877317",
+    "sourceNote": "The figure of 686,000 by 1874 in the Wikipedia infobox, which gives no inline citation for it. The article's text gives a 1867 order of 611,000 rifles, which is a different figure."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "11-15x42mmr-werndl",
+      "capacity": {
+        "value": 1,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-werndl-holub-rifle",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1384877317",
+        "sourceNote": "Derived from the infobox's single-shot breech-loading feed: one round is loaded at a time."
+      },
+      "primary": true
+    },
+    {
+      "cartridgeRef": "11-15x58mmr-werndl",
+      "capacity": {
+        "value": 1,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-werndl-holub-rifle",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1384877317",
+        "sourceNote": "Derived from the infobox's single-shot breech-loading feed: one round is loaded at a time."
+      },
+      "primary": false
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/werndl-holub-rifle/hero.webp",
+      "alt": "Two views of a Werndl rifle with a walnut-brown wooden stock, barrel bands and a steel cleaning rod beneath the barrel, one view above the other on a grey ground",
+      "caption": "A Werndl M1867 rifle from the Swedish Army Museum, in two views, one above the other, showing the stock, the barrel bands and the breech.",
+      "width": 1130,
+      "height": 430,
+      "credit": {
+        "author": "Armémuseum (The Swedish Army Museum)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Werndl_M1867.jpg",
+        "title": "File:Werndl M1867.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+      }
+    },
+    {
+      "src": "images/guns/werndl-holub-rifle/breech.webp",
+      "alt": "The metal receiver of a rifle with a grey finish, lying among other wooden-stocked rifles on a white cloth",
+      "caption": "The breech of a Werndl rifle photographed at a bazaar at Bagram Airfield in Afghanistan. The photographer was unsure whether it is an original or a Khyber Pass copy.",
+      "width": 800,
+      "height": 600,
+      "credit": {
+        "author": "MatthewVanitas",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wanzlbazaar.jpg",
+        "title": "File:Wanzlbazaar.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-22",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-werndl-holub-rifle",
+      "type": "wikipedia",
+      "title": "Werndl–Holub rifle",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1384877317",
+      "lang": "en",
+      "revision": "1384877317",
+      "accessed": "2026-12-22",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

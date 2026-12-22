@@ -1,0 +1,110 @@
+{
+  "id": "floro-mk-9",
+  "name": "Floro MK-9",
+  "kind": "model",
+  "wikidataId": "Q3439458",
+  "makerRef": "floro-international",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    {
+      "name": "FIC MK-9",
+      "kind": "nickname",
+      "note": "The name the Wikipedia infobox gives for the gun."
+    },
+    {
+      "name": "MK-9N",
+      "kind": "nickname",
+      "note": "The name a reference work gives for the gun, as the article records."
+    }
+  ],
+  "lineage": {},
+  "type": "submachine-gun",
+  "action": "self-loading",
+  "operatingSystem": "blowback-simple",
+  "designedIn": "philippines",
+  "producedIn": [
+    "philippines"
+  ],
+  "fireModes": [
+    "semi",
+    "automatic"
+  ],
+  "feedSystem": [
+    "detachable-box"
+  ],
+  "roles": [
+    "personal-defence"
+  ],
+  "introduced": 1997,
+  "massEmpty": {
+    "value": 3.18,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-floro-mk-9",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1338855013",
+    "sourceNote": "The Wikipedia infobox's empty weight for the MK-9. The infobox also gives 3.2 kg with a magazine."
+  },
+  "length": {
+    "value": 645,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-floro-mk-9",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1338855013",
+    "sourceNote": "The Wikipedia infobox's length of 64.5 cm with the stock extended."
+  },
+  "cyclicRate": {
+    "value": 825,
+    "unit": "rpm",
+    "status": "estimated",
+    "source": "wp-floro-mk-9",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1338855013",
+    "sourceNote": "The midpoint of the Wikipedia infobox's range of 800 to 850 rounds a minute."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "9x19mm-parabellum",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "conflicting-sources",
+        "source": "wp-floro-mk-9",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1338855013",
+        "sourceNote": "The Wikipedia infobox gives a 25 or 32 round magazine, and the article's design section gives 25 or 30 rounds."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/floro-mk-9/hero.webp",
+      "alt": "A black submachine gun with a perforated barrel jacket, a pistol grip and a folding stock swung out to the right, lying on a grey ground beside a steel ruler.",
+      "caption": "A Floro MK-9 with its folding stock to the right, photographed beside a ruler for scale.",
+      "width": 559,
+      "height": 248,
+      "credit": {
+        "author": "TheOriginalSSE1",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Floro_MK-9.webp",
+        "title": "File:Floro MK-9.webp",
+        "licenseType": "cc-by-sa"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-22",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-floro-mk-9",
+      "type": "wikipedia",
+      "title": "Floro MK-9",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1338855013",
+      "lang": "en",
+      "revision": "1338855013",
+      "accessed": "2026-12-22",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

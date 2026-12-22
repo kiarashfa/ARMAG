@@ -1,0 +1,75 @@
+{
+  "id": "10-75x58mmr-berdan",
+  "name": "10.75×58mmR Berdan",
+  "aliases": [
+    {
+      "name": "10.7×58mmR",
+      "kind": "metric",
+      "note": "The designation the cartridge section of the rifle article gives."
+    },
+    {
+      "name": "4.2 line",
+      "kind": "imperial",
+      "note": "The line measure the rifle article gives beside the designation."
+    },
+    {
+      "name": ".42 caliber",
+      "kind": "imperial",
+      "note": "The calibre the rifle article gives for the Russian Berdan rifles."
+    }
+  ],
+  "designedBy": "Hiram Berdan",
+  "introduced": 1868,
+  "standard": "none",
+  "caseType": "rimmed",
+  "caseShape": "bottleneck",
+  "bulletDiameter": {
+    "value": null,
+    "unit": "mm",
+    "status": "conflicting-sources",
+    "source": "wp-berdan-rifle",
+    "sourceNote": "Wikipedia's rifle article gives 10.6 mm in its text, 10.7 mm in its cartridge section and 10.75 mm in its infobox. The sources disagree on the calibre, so no single figure is recorded."
+  },
+  "caseLength": {
+    "value": null,
+    "unit": "mm",
+    "status": "placeholder",
+    "sourceNote": "No published source gives the case length as a measurement."
+  },
+  "overallLength": {
+    "value": null,
+    "unit": "mm",
+    "status": "placeholder",
+    "sourceNote": "No published source gives the overall length of the round."
+  },
+  "images": [
+    {
+      "src": "images/cartridges/10-75x58mmr-berdan/hero.webp",
+      "alt": "A technical drawing of a Berdan cartridge in section and profile, with dimension lines, the primer and the bullet, beside a table of figures in French",
+      "caption": "A French-language dimension drawing of the Berdan cartridge, with a table of weights and dimensions. The drawing is not a photograph of a loaded round.",
+      "width": 705,
+      "height": 896,
+      "credit": {
+        "author": "Unknown author",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:4,2-линейный_патрон_к_винтовке_Бердана.jpg",
+        "title": "File:4,2-линейный патрон к винтовке Бердана.jpg",
+        "licenseType": "public-domain"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-22",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-berdan-rifle",
+      "type": "wikipedia",
+      "title": "Berdan rifle",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1391886929",
+      "lang": "en",
+      "revision": "1391886929",
+      "accessed": "2026-12-22",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

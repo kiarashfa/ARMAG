@@ -55,6 +55,14 @@
       "description": "A single-shot breech block hinged at one side or at the front, which swings up and over to open the chamber for loading. Unlike a falling block, it does not slide or tilt vertically."
     },
     {
+      "id": "rotating-block",
+      "label": "Rotating block",
+      "aka": [
+        "drum breechblock"
+      ],
+      "description": "A single-shot breech block shaped as a drum that turns about an axis alongside the barrel to open the chamber for loading."
+    },
+    {
       "id": "self-loading",
       "label": "Self-loading",
       "aka": [

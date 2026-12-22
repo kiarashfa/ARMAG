@@ -36,6 +36,8 @@ export const caseType = z.enum([
   'rebated-rim',
   'belted',
   'shotshell',
+  /** Combustible paper case with no head or rim, as in the needle guns. */
+  'paper',
 ]);
 export type CaseType = z.infer<typeof caseType>;
 

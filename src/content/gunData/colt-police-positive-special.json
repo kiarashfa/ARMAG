@@ -1,0 +1,189 @@
+{
+  "id": "colt-police-positive-special",
+  "name": "Colt Police Positive Special",
+  "kind": "model",
+  "wikidataId": "Q5149423",
+  "makerRef": "colt",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    {
+      "name": "Police Positive Special",
+      "kind": "nickname",
+      "note": "The name without the manufacturer, as the article uses it."
+    }
+  ],
+  "lineage": {
+    "derivedFrom": "colt-police-positive"
+  },
+  "type": "revolver",
+  "action": "revolver",
+  "operatingSystem": "manual",
+  "designedIn": "united-states",
+  "producedIn": [
+    "united-states"
+  ],
+  "fireModes": [
+    "single-shot"
+  ],
+  "feedSystem": [
+    "cylinder"
+  ],
+  "roles": [
+    "law-enforcement"
+  ],
+  "introduced": 1907,
+  "productionYears": {
+    "start": 1907,
+    "end": 1995
+  },
+  "barrelLength": {
+    "value": null,
+    "unit": "mm",
+    "status": "placeholder",
+    "sourceNote": "The model was offered with 4, 5 and 6 inch barrels, so no single barrel length is recorded for the model."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "38-special",
+      "capacity": {
+        "value": 6,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-colt-police-positive-special",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1381275148",
+        "sourceNote": "The six-round cylinder the Wikipedia infobox gives for the model."
+      },
+      "primary": true
+    },
+    {
+      "cartridgeRef": "38-s-w",
+      "capacity": {
+        "value": 6,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-colt-police-positive-special",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1381275148",
+        "sourceNote": "The six-round cylinder the Wikipedia infobox gives for the model, in the .38 Colt New Police chambering, which is the .38 S&W cartridge."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "32-s-w-long",
+      "capacity": {
+        "value": 6,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-colt-police-positive-special",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1381275148",
+        "sourceNote": "The six-round cylinder the Wikipedia infobox gives for the model, in the .32 Colt New Police chambering, which is the .32 S&W Long cartridge."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "32-20-winchester",
+      "capacity": {
+        "value": 6,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-colt-police-positive-special",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1381275148",
+        "sourceNote": "The six-round cylinder the Wikipedia infobox gives for the model, in the .32-20 Winchester chambering."
+      },
+      "primary": false
+    }
+  ],
+  "variants": [
+    {
+      "id": "4-inch-barrel",
+      "name": "4 in barrel",
+      "summary": "The model with a 4 in barrel.",
+      "overrides": {
+        "barrelLength": {
+          "value": 101.6,
+          "unit": "mm",
+          "status": "estimated",
+          "source": "wp-colt-police-positive-special",
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1381275148",
+          "sourceNote": "Converted from the 4 in barrel the Wikipedia infobox gives."
+        }
+      }
+    },
+    {
+      "id": "5-inch-barrel",
+      "name": "5 in barrel",
+      "summary": "The model with a 5 in barrel.",
+      "overrides": {
+        "barrelLength": {
+          "value": 127,
+          "unit": "mm",
+          "status": "estimated",
+          "source": "wp-colt-police-positive-special",
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1381275148",
+          "sourceNote": "Converted from the 5 in barrel the Wikipedia infobox gives."
+        }
+      }
+    },
+    {
+      "id": "6-inch-barrel",
+      "name": "6 in barrel",
+      "summary": "The model with a 6 in barrel.",
+      "overrides": {
+        "barrelLength": {
+          "value": 152.4,
+          "unit": "mm",
+          "status": "estimated",
+          "source": "wp-colt-police-positive-special",
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1381275148",
+          "sourceNote": "Converted from the 6 in barrel the Wikipedia infobox gives."
+        }
+      }
+    }
+  ],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/colt-police-positive-special/hero.webp",
+      "alt": "A blued six-shot revolver with a short barrel, a checkered wooden grip and a bobbed hammer, lying on a wooden board",
+      "caption": "A Colt Police Positive Special in .38 caliber, with its barrel marked with the model name, photographed on wood.",
+      "width": 1089,
+      "height": 1600,
+      "credit": {
+        "author": "CreadDotson",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:ColtPolicePositiveSpecialCal38.jpg",
+        "title": "File:ColtPolicePositiveSpecialCal38.jpg",
+        "licenseType": "cc-by-sa"
+      }
+    },
+    {
+      "src": "images/guns/colt-police-positive-special/chambering-32.webp",
+      "alt": "A blued revolver with a long six-inch barrel and a dark chequered grip with a Colt medallion, photographed from the right side on a white ground",
+      "caption": "A Police Positive Special in .32 Colt New Police with a 6 in barrel, photographed from the right side.",
+      "width": 1200,
+      "height": 586,
+      "credit": {
+        "author": "Dake",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Colt.png",
+        "title": "File:Colt.png",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "1.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/1.0/"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-22",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-colt-police-positive-special",
+      "type": "wikipedia",
+      "title": "Colt Police Positive Special",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1381275148",
+      "lang": "en",
+      "revision": "1381275148",
+      "accessed": "2026-12-22",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

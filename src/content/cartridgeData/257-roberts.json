@@ -1,0 +1,142 @@
+{
+  "id": "257-roberts",
+  "name": ".257 Roberts",
+  "wikidataId": "Q4545217",
+  "aliases": [
+    {
+      "name": ".257 Bob",
+      "kind": "nickname",
+      "note": "The alternative name the article gives for the cartridge."
+    }
+  ],
+  "designedBy": "Ned Roberts",
+  "introduced": 1934,
+  "productionYears": {
+    "start": 1934,
+    "end": null
+  },
+  "standard": "none",
+  "caseType": "rimless",
+  "caseShape": "bottleneck",
+  "bulletDiameter": {
+    "value": 6.53,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-257-roberts",
+    "sourceNote": "Converted from the Wikipedia infobox's bullet diameter of 0.257 in. The article's text gives it as 6.5 mm."
+  },
+  "neckDiameter": {
+    "value": 7.37,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-257-roberts",
+    "sourceNote": "Converted from the Wikipedia infobox's neck diameter of 0.290 in. No primary source for the cartridge was checked."
+  },
+  "baseDiameter": {
+    "value": 11.99,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-257-roberts",
+    "sourceNote": "Converted from the Wikipedia infobox's base diameter of 0.472 in. No primary source for the cartridge was checked."
+  },
+  "rimDiameter": {
+    "value": 12.01,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-257-roberts",
+    "sourceNote": "Converted from the Wikipedia infobox's rim diameter of 0.473 in. No primary source for the cartridge was checked."
+  },
+  "caseLength": {
+    "value": 56.72,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-257-roberts",
+    "sourceNote": "Converted from the Wikipedia infobox's case length of 2.233 in. No primary source for the cartridge was checked."
+  },
+  "overallLength": {
+    "value": 70.49,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-257-roberts",
+    "sourceNote": "Converted from the Wikipedia infobox's overall length of 2.775 in. No primary source for the cartridge was checked."
+  },
+  "maxPressure": {
+    "value": 372,
+    "unit": "MPa",
+    "status": "estimated",
+    "source": "wp-257-roberts",
+    "sourceNote": "Converted from the Wikipedia infobox's maximum pressure of 54,000 psi for the standard loading, which the infobox gives as a SAAMI limit."
+  },
+  "pressureStandard": "saami",
+  "loads": [
+    {
+      "id": "hp-75-gr",
+      "name": "75 gr HP",
+      "bulletMass": {
+        "value": 4.86,
+        "unit": "g",
+        "status": "estimated",
+        "source": "wp-257-roberts",
+        "sourceNote": "Converted from the 75 grain hollow point bullet that the Wikipedia infobox gives, taken from an Accurate Powders load specification."
+      },
+      "bulletType": "HP",
+      "velocityByBarrel": []
+    },
+    {
+      "id": "b-tip-100-gr",
+      "name": "100 gr B-TIP",
+      "bulletMass": {
+        "value": 6.48,
+        "unit": "g",
+        "status": "estimated",
+        "source": "wp-257-roberts",
+        "sourceNote": "Converted from the 100 grain B-TIP bullet that the Wikipedia infobox gives, taken from an Accurate Powders load specification."
+      },
+      "bulletType": "B-TIP",
+      "velocityByBarrel": []
+    },
+    {
+      "id": "spbt-117-gr",
+      "name": "117 gr SPBT",
+      "bulletMass": {
+        "value": 7.58,
+        "unit": "g",
+        "status": "estimated",
+        "source": "wp-257-roberts",
+        "sourceNote": "Converted from the 117 grain spitzer boat-tail bullet that the Wikipedia infobox gives, taken from an Accurate Powders load specification."
+      },
+      "bulletType": "SPBT",
+      "velocityByBarrel": []
+    }
+  ],
+  "images": [
+    {
+      "src": "images/cartridges/257-roberts/hero.webp",
+      "alt": "A .257 Roberts cartridge standing upright on a pale ground, its pointed bullet at the top, with its case base lying on its side beside it.",
+      "caption": "A single .257 Roberts cartridge with its case base beside it, photographed out of any rifle.",
+      "width": 540,
+      "height": 535,
+      "credit": {
+        "author": "Ryan D. Larson",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:257_Roberts.JPG",
+        "title": "File:257 Roberts.JPG",
+        "licenseType": "public-domain"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-22",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-257-roberts",
+      "type": "wikipedia",
+      "title": ".257 Roberts",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1388300980",
+      "lang": "en",
+      "revision": "1388300980",
+      "accessed": "2026-12-22",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

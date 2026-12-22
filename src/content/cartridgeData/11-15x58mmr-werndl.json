@@ -1,0 +1,93 @@
+{
+  "id": "11-15x58mmr-werndl",
+  "name": "11.15×58mmR Werndl",
+  "wikidataId": "Q17560835",
+  "aliases": [
+    {
+      "name": "11×58mmR",
+      "kind": "metric",
+      "note": "The title of the encyclopedia article on the round."
+    },
+    {
+      "name": "11×58mmR M1877",
+      "kind": "metric",
+      "note": "The designation the article gives in its opening line, with the model year."
+    },
+    {
+      "name": "11mm Werndl",
+      "kind": "nickname"
+    }
+  ],
+  "introduced": 1877,
+  "standard": "none",
+  "caseType": "rimmed",
+  "caseShape": "bottleneck",
+  "bulletDiameter": {
+    "value": 11.2,
+    "unit": "mm",
+    "status": "estimated",
+    "sourceNote": "The bullet figure in the Wikipedia infobox, which takes its dimensions from Frank C. Barnes, Cartridges of the World (1972), p. 178."
+  },
+  "neckDiameter": {
+    "value": 11.84,
+    "unit": "mm",
+    "status": "estimated",
+    "sourceNote": "The neck figure in the Wikipedia infobox, which takes its dimensions from Frank C. Barnes, Cartridges of the World (1972), p. 178."
+  },
+  "baseDiameter": {
+    "value": 13.84,
+    "unit": "mm",
+    "status": "estimated",
+    "sourceNote": "The base figure in the Wikipedia infobox, which takes its dimensions from Frank C. Barnes, Cartridges of the World (1972), p. 178."
+  },
+  "rimDiameter": {
+    "value": 15.67,
+    "unit": "mm",
+    "status": "estimated",
+    "sourceNote": "The rim figure in the Wikipedia infobox, which takes its dimensions from Frank C. Barnes, Cartridges of the World (1972), p. 178."
+  },
+  "caseLength": {
+    "value": 57.66,
+    "unit": "mm",
+    "status": "estimated",
+    "sourceNote": "The case length in the Wikipedia infobox, which takes its dimensions from Frank C. Barnes, Cartridges of the World (1972), p. 178."
+  },
+  "overallLength": {
+    "value": 76.71,
+    "unit": "mm",
+    "status": "estimated",
+    "sourceNote": "The overall length in the Wikipedia infobox, which takes its dimensions from Frank C. Barnes, Cartridges of the World (1972), p. 178."
+  },
+  "images": [
+    {
+      "src": "images/cartridges/11-15x58mmr-werndl/hero.webp",
+      "alt": "A single dark-cased cartridge with a pale lead bullet, standing upright on a dark surface against a grey background",
+      "caption": "A single 11×58mmR Werndl cartridge, shown upright on its base.",
+      "width": 500,
+      "height": 667,
+      "credit": {
+        "author": "M11rtinb",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:11x58mmR_Werndl_cartridge.JPG",
+        "title": "File:11x58mmR Werndl cartridge.JPG",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-22",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-11-58mmr",
+      "type": "wikipedia",
+      "title": "11×58mmR",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1257281714",
+      "lang": "en",
+      "revision": "1257281714",
+      "accessed": "2026-12-22",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

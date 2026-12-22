@@ -1,0 +1,153 @@
+{
+  "id": "thompson-center-contender",
+  "name": "Thompson/Center Contender",
+  "kind": "model",
+  "wikidataId": "Q23892370",
+  "makerRef": "thompson-center-arms",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [],
+  "lineage": {},
+  "type": "pistol",
+  "action": "break",
+  "operatingSystem": "manual",
+  "designedIn": "united-states",
+  "producedIn": [
+    "united-states"
+  ],
+  "fireModes": [
+    "single-shot"
+  ],
+  "feedSystem": [],
+  "roles": [
+    "hunting"
+  ],
+  "introduced": 1967,
+  "productionYears": {
+    "start": 1967,
+    "end": 2000
+  },
+  "massEmpty": {
+    "value": null,
+    "unit": "kg",
+    "status": "placeholder",
+    "sourceNote": "No single mass is recorded, because the frame was sold with barrels of several lengths and calibres."
+  },
+  "length": {
+    "value": null,
+    "unit": "mm",
+    "status": "placeholder",
+    "sourceNote": "No single overall length is recorded, because the length depends on the barrel fitted."
+  },
+  "barrelLength": {
+    "value": null,
+    "unit": "mm",
+    "status": "placeholder",
+    "sourceNote": "No single barrel length is recorded, because the company made barrels in several lengths."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "22-long-rifle",
+      "capacity": {
+        "value": 1,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-thompson-center-contender",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1384620977",
+        "sourceNote": "The article gives the feed as single-shot, so one round is loaded at a time."
+      },
+      "primary": true
+    },
+    {
+      "cartridgeRef": "22-winchester-magnum-rimfire",
+      "capacity": {
+        "value": 1,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-thompson-center-contender",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1384620977",
+        "sourceNote": "The article gives the feed as single-shot, so one round is loaded at a time."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "22-hornet",
+      "capacity": {
+        "value": 1,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-thompson-center-contender",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1384620977",
+        "sourceNote": "The article gives the feed as single-shot, so one round is loaded at a time."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "38-special",
+      "capacity": {
+        "value": 1,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-thompson-center-contender",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1384620977",
+        "sourceNote": "The article gives the feed as single-shot, so one round is loaded at a time."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "45-70",
+      "capacity": {
+        "value": 1,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-thompson-center-contender",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1384620977",
+        "sourceNote": "The article gives the feed as single-shot, so one round is loaded at a time."
+      },
+      "primary": false
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/thompson-center-contender/hero.webp",
+      "alt": "A break-action pistol with a long blued barrel, a walnut fore-end and a black checkered grip, lying on a wooden floor.",
+      "caption": "A Thompson/Center Contender pistol with a long barrel and a walnut fore-end. The photograph shows the pistol form, not a carbine barrel.",
+      "width": 1085,
+      "height": 460,
+      "credit": {
+        "author": "Mike Searson at English Wikipedia",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Thompson_Center_Contender.jpg",
+        "title": "File:Thompson Center Contender.jpg",
+        "licenseType": "cc0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-22",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-thompson-center-contender",
+      "type": "wikipedia",
+      "title": "Thompson/Center Contender",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1384620977",
+      "lang": "en",
+      "revision": "1384620977",
+      "accessed": "2026-12-22",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "wp-thompson-center-arms",
+      "type": "wikipedia",
+      "title": "Thompson/Center Arms",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1390495747",
+      "lang": "en",
+      "revision": "1390495747",
+      "accessed": "2026-12-22",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

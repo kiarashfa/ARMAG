@@ -1,0 +1,63 @@
+{
+  "id": "13-9x33mmr-wanzl",
+  "name": "13.9×33mmR Wänzl",
+  "aliases": [
+    {
+      "name": "14 x 33 mm R",
+      "kind": "metric",
+      "note": "The designation the Commons category for the round uses."
+    }
+  ],
+  "standard": "none",
+  "caseType": "rimmed",
+  "bulletDiameter": {
+    "value": 13.9,
+    "unit": "mm",
+    "status": "estimated",
+    "sourceNote": "The calibre on a museum label beside the round, 13.9 mm, taken as the bullet diameter. No source measures the bullet itself."
+  },
+  "caseLength": {
+    "value": null,
+    "unit": "mm",
+    "status": "placeholder",
+    "sourceNote": "No published source gives the case length as a measurement."
+  },
+  "overallLength": {
+    "value": null,
+    "unit": "mm",
+    "status": "placeholder",
+    "sourceNote": "No published source gives the overall length of the round."
+  },
+  "images": [
+    {
+      "src": "images/cartridges/13-9x33mmr-wanzl/hero.webp",
+      "alt": "Two brass cartridges in a glass museum case, a live round with a lead bullet on the left and a drill round on the right, beside a printed label",
+      "caption": "A live cartridge (a) and a drill cartridge (b) for the Wänzl system, shown with a museum label that gives the calibre as 13.9 mm.",
+      "width": 1600,
+      "height": 1200,
+      "credit": {
+        "author": "M11rtinb",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wanzl_14_mm_cartridges.jpg",
+        "title": "File:Wanzl 14 mm cartridges.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-22",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-wanzl-rifle",
+      "type": "wikipedia",
+      "title": "Wänzl rifle",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1385667077",
+      "lang": "en",
+      "revision": "1385667077",
+      "accessed": "2026-12-22",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

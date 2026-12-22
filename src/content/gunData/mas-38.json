@@ -1,0 +1,133 @@
+{
+  "id": "mas-38",
+  "name": "MAS-38",
+  "kind": "model",
+  "wikidataId": "Q569258",
+  "makerRef": "mas-saint-etienne",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    {
+      "name": "Pistolet Mitrailleur de MAS modèle 38",
+      "kind": "nickname",
+      "note": "The full French name of the submachine gun."
+    },
+    {
+      "name": "MP722(f)",
+      "kind": "nickname",
+      "note": "The designation the German army gave the gun after it seized the factory in 1940."
+    }
+  ],
+  "lineage": {},
+  "type": "submachine-gun",
+  "action": "self-loading",
+  "operatingSystem": "blowback-simple",
+  "designedIn": "france",
+  "producedIn": [
+    "france"
+  ],
+  "fireModes": [
+    "automatic"
+  ],
+  "feedSystem": [
+    "detachable-box"
+  ],
+  "roles": [
+    "personal-defence"
+  ],
+  "introduced": 1938,
+  "productionYears": {
+    "start": 1938,
+    "end": 1949
+  },
+  "massEmpty": {
+    "value": 2.87,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-mas-38",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1377983622",
+    "sourceNote": "The 2.87 kg the Wikipedia infobox gives for the gun empty, which cites no primary source for it."
+  },
+  "length": {
+    "value": null,
+    "unit": "mm",
+    "status": "conflicting-sources",
+    "source": "wp-mas-38",
+    "sourceNote": "Wikipedia's infobox gives 630 mm and its text gives 623 mm. The sources disagree, so no single figure is recorded."
+  },
+  "barrelLength": {
+    "value": 224,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-mas-38",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1377983622",
+    "sourceNote": "The 224 mm barrel in the Wikipedia infobox and text, which cite no primary source for it."
+  },
+  "cyclicRate": {
+    "value": 650,
+    "unit": "rpm",
+    "status": "estimated",
+    "source": "wp-mas-38",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1377983622",
+    "sourceNote": "The midpoint of the 600 to 700 rounds per minute range in the Wikipedia infobox, which cites no primary source for it."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "7-65x20mm-long",
+      "capacity": {
+        "value": 32,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-mas-38",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1377983622",
+        "sourceNote": "The 32-round detachable box magazine in the Wikipedia article's design section and infobox."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/mas-38/hero.webp",
+      "alt": "A French submachine gun with a dark receiver, a wooden butt and a wooden pistol grip, with a long curved box magazine below the receiver, on a grey ground",
+      "caption": "A MAS-38 submachine gun, photographed on a grey ground from the Springfield Armory collection.",
+      "width": 640,
+      "height": 254,
+      "credit": {
+        "author": "Springfield Armoury",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:MAS-38.jpg",
+        "title": "File:MAS-38.jpg",
+        "licenseType": "public-domain"
+      }
+    },
+    {
+      "src": "images/guns/mas-38/feed-diagram.webp",
+      "alt": "A black and white technical plate showing a cutaway of the feed: the bolt, the receiver, the magazine with its elevator and feed ramps, and the magazine retaining collar",
+      "caption": "A plate from the 1938 French technical notice for the submachine gun, showing the feed: the magazine, the elevator and the feed ramps.",
+      "width": 1200,
+      "height": 768,
+      "credit": {
+        "author": "Unknown author",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:MAS_38-sch%C3%A9ma_de_montage-alimentation.jpg",
+        "title": "File:MAS 38-schéma de montage-alimentation.jpg",
+        "licenseType": "public-domain"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-22",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-mas-38",
+      "type": "wikipedia",
+      "title": "MAS-38",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1377983622",
+      "lang": "en",
+      "revision": "1377983622",
+      "accessed": "2026-12-22",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "metallurgica-bresciana-gia-tempini",
+  "name": "Metallurgica Bresciana già Tempini",
+  "country": "italy",
+  "lastVerified": "2026-12-22",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-fiat-revelli-modello-1935",
+      "type": "wikipedia",
+      "title": "Fiat–Revelli Modello 1935",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1343781550",
+      "lang": "en",
+      "revision": "1343781550",
+      "accessed": "2026-12-22",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

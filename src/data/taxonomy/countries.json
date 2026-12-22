@@ -17,6 +17,15 @@
       "label": "Austria"
     },
     {
+      "id": "austrian-empire",
+      "label": "Austrian Empire",
+      "existed": {
+        "start": 1804,
+        "end": 1867
+      },
+      "succeededBy": "austria-hungary"
+    },
+    {
       "id": "austria-hungary",
       "label": "Austria-Hungary",
       "existed": {
@@ -163,6 +172,10 @@
       "label": "Myanmar"
     },
     {
+      "id": "north-korea",
+      "label": "North Korea"
+    },
+    {
       "id": "norway",
       "label": "Norway"
     },
@@ -185,6 +198,15 @@
     {
       "id": "portugal",
       "label": "Portugal"
+    },
+    {
+      "id": "prussia",
+      "label": "Prussia",
+      "existed": {
+        "start": 1701,
+        "end": 1918
+      },
+      "succeededBy": "german-empire"
     },
     {
       "id": "romania",

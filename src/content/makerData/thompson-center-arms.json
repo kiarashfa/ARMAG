@@ -1,0 +1,33 @@
+{
+  "id": "thompson-center-arms",
+  "name": "Thompson/Center Arms",
+  "wikidataId": "Q7795702",
+  "country": "united-states",
+  "lastVerified": "2026-12-22",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-thompson-center-arms",
+      "type": "wikipedia",
+      "title": "Thompson/Center Arms",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1390495747",
+      "lang": "en",
+      "revision": "1390495747",
+      "accessed": "2026-12-22",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "logo": {
+    "src": "images/makers/thompson-center-arms/logo.webp",
+    "alt": "The Thompson/Center wordmark: a red roundel with the interlaced letters T and C, beside THOMPSON/CENTER in dark capitals on a white ground.",
+    "caption": "The Thompson/Center wordmark, from the Wikipedia article on the company.",
+    "width": 782,
+    "height": 127,
+    "credit": {
+      "sourceUrl": "https://en.wikipedia.org/wiki/Thompson/Center_Arms",
+      "licenseType": "trademark-nominative-use",
+      "licenseNote": "The mark is its owner's trademark, reproduced here to identify the manufacturer whose entry it appears on, which is nominative use. Taken from the Wikipedia article on the company."
+    }
+  }
+}

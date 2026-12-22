@@ -1,0 +1,146 @@
+{
+  "id": "remington-model-8",
+  "name": "Remington Model 8",
+  "kind": "model",
+  "wikidataId": "Q7311871",
+  "makerRef": "remington-arms",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [],
+  "lineage": {},
+  "type": "rifle",
+  "action": "self-loading",
+  "operatingSystem": "long-recoil",
+  "designedIn": "united-states",
+  "producedIn": [
+    "united-states"
+  ],
+  "fireModes": [
+    "semi"
+  ],
+  "feedSystem": [
+    "detachable-box"
+  ],
+  "roles": [
+    "hunting"
+  ],
+  "introduced": 1906,
+  "productionYears": {
+    "start": 1906,
+    "end": 1936
+  },
+  "massEmpty": {
+    "value": 3.63,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-remington-model-8",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1378507933",
+    "sourceNote": "Converted from the Wikipedia infobox's weight of 8 lb. The infobox does not say whether the figure includes the magazine."
+  },
+  "length": {
+    "value": 1043.94,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-remington-model-8",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1378507933",
+    "sourceNote": "Converted from the Wikipedia infobox's overall length of 41.1 in."
+  },
+  "barrelLength": {
+    "value": 558.8,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-remington-model-8",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1378507933",
+    "sourceNote": "Converted from the Wikipedia infobox's part length of 22 in, which the infobox treats as the barrel length."
+  },
+  "productionTotal": {
+    "value": 80600,
+    "unit": "",
+    "status": "estimated",
+    "source": "wp-remington-model-8",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1378507933",
+    "sourceNote": "The Wikipedia infobox's figure for the Model 8 under that name, from 1911 to 1936. The infobox gives it without an inline citation."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "25-remington",
+      "capacity": {
+        "value": 5,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-remington-model-8",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1378507933",
+        "sourceNote": "The Wikipedia infobox's fixed 5-round box magazine. The infobox also lists 10- and 15-round box magazines for the extended versions."
+      },
+      "primary": true
+    },
+    {
+      "cartridgeRef": "30-remington",
+      "capacity": {
+        "value": 5,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-remington-model-8",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1378507933",
+        "sourceNote": "The Wikipedia infobox's fixed 5-round box magazine. The infobox also lists 10- and 15-round box magazines for the extended versions."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "32-remington",
+      "capacity": {
+        "value": 5,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-remington-model-8",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1378507933",
+        "sourceNote": "The Wikipedia infobox's fixed 5-round box magazine. The infobox also lists 10- and 15-round box magazines for the extended versions."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "35-remington",
+      "capacity": {
+        "value": 5,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-remington-model-8",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1378507933",
+        "sourceNote": "The Wikipedia infobox's fixed 5-round box magazine. The infobox also lists 10- and 15-round box magazines for the extended versions."
+      },
+      "primary": false
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/remington-model-8/hero.webp",
+      "alt": "A semi-automatic rifle with a walnut stock and a long round barrel, lying on a dark cloth, with its receiver and an exposed box magazine in view.",
+      "caption": "A Remington Model 8 semi-automatic rifle, photographed by the Smithsonian and held in its collection.",
+      "width": 1600,
+      "height": 520,
+      "credit": {
+        "author": "The Smithsonian Institution",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Remington_Model_8_Semiauto_Rifle-NMAH-AHB2015q114741.jpg",
+        "title": "File:Remington Model 8 Semiauto Rifle-NMAH-AHB2015q114741.jpg",
+        "licenseType": "public-domain"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-22",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-remington-model-8",
+      "type": "wikipedia",
+      "title": "Remington Model 8",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1378507933",
+      "lang": "en",
+      "revision": "1378507933",
+      "accessed": "2026-12-22",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

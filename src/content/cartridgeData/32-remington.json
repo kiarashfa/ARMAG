@@ -1,0 +1,43 @@
+{
+  "id": "32-remington",
+  "name": ".32 Remington",
+  "aliases": [],
+  "designedBy": "Remington Arms",
+  "standard": "none",
+  "caseType": "rimless",
+  "bulletDiameter": {
+    "value": null,
+    "unit": "mm",
+    "status": "placeholder",
+    "sourceNote": "No published bullet diameter for this round was found."
+  },
+  "caseLength": {
+    "value": null,
+    "unit": "mm",
+    "status": "placeholder",
+    "sourceNote": "No published case length for this round was found."
+  },
+  "overallLength": {
+    "value": null,
+    "unit": "mm",
+    "status": "placeholder",
+    "sourceNote": "No published overall length for this round was found."
+  },
+  "loads": [],
+  "images": [],
+  "lastVerified": "2026-12-22",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-remington-model-8",
+      "type": "wikipedia",
+      "title": "Remington Model 8",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1378507933",
+      "lang": "en",
+      "revision": "1378507933",
+      "accessed": "2026-12-22",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

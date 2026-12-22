@@ -1,0 +1,95 @@
+{
+  "id": "ots-01-kobalt",
+  "name": "OTs-01 Kobalt",
+  "kind": "model",
+  "wikidataId": "Q7073118",
+  "makerRef": "kbp-instrument-design-bureau",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    {
+      "name": "OTs-01",
+      "kind": "nickname",
+      "note": "The short designation of the original 9×18mm Makarov model."
+    },
+    {
+      "name": "RSA",
+      "kind": "nickname",
+      "note": "The service designation the Ministry of the Interior adopted in 1992, for Revolver Stechkina-Avraamova."
+    }
+  ],
+  "lineage": {},
+  "type": "revolver",
+  "action": "revolver",
+  "operatingSystem": "manual",
+  "designedIn": "soviet-union",
+  "producedIn": [
+    "russia"
+  ],
+  "fireModes": [
+    "single-shot"
+  ],
+  "feedSystem": [
+    "cylinder"
+  ],
+  "roles": [
+    "duty-sidearm"
+  ],
+  "introduced": 1992,
+  "massEmpty": {
+    "value": 0.79,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-ots-01-kobalt",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1322774687",
+    "sourceNote": "The 790 g weight with small wooden grips, from the Wikipedia infobox, which cites a 2000 Russian small-arms reference. The large plastic grips add 30 g to 820 g."
+  },
+  "length": {
+    "value": 200,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-ots-01-kobalt",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1322774687",
+    "sourceNote": "The 200 mm overall length in the Wikipedia infobox, which cites no primary source for it."
+  },
+  "barrelLength": {
+    "value": 75,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-ots-01-kobalt",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1322774687",
+    "sourceNote": "The 75 mm barrel in the Wikipedia infobox, which cites no primary source for it."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "9x18mm-makarov",
+      "capacity": {
+        "value": 6,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-ots-01-kobalt",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1322774687",
+        "sourceNote": "The six-shot cylinder the article describes."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [],
+  "lastVerified": "2026-12-22",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-ots-01-kobalt",
+      "type": "wikipedia",
+      "title": "OTs-01 Kobalt",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1322774687",
+      "lang": "en",
+      "revision": "1322774687",
+      "accessed": "2026-12-22",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

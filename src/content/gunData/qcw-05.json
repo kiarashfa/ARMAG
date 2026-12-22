@@ -1,0 +1,122 @@
+{
+  "id": "qcw-05",
+  "name": "QCW-05",
+  "kind": "model",
+  "wikidataId": "Q797509",
+  "makerRef": "china-south-industries",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    {
+      "name": "QCW05",
+      "kind": "nickname",
+      "note": "The spelling without the hyphen, which the infobox gives alongside the QCQ05 name."
+    },
+    {
+      "name": "Type 05 Suppressed Submachine Gun",
+      "kind": "nickname",
+      "note": "The name the article gives for the gun as the Type 05 suppressed submachine gun."
+    }
+  ],
+  "lineage": {},
+  "type": "submachine-gun",
+  "action": "self-loading",
+  "operatingSystem": "blowback-simple",
+  "designedIn": "china",
+  "producedIn": [
+    "china"
+  ],
+  "fireModes": [
+    "semi",
+    "automatic"
+  ],
+  "feedSystem": [
+    "detachable-box"
+  ],
+  "roles": [
+    "personal-defence"
+  ],
+  "introduced": 2005,
+  "productionYears": {
+    "start": 2005,
+    "end": null
+  },
+  "massEmpty": {
+    "value": 2.2,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-qcw-05",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388332446",
+    "sourceNote": "The Wikipedia infobox's weight of 2.2 kg. The infobox does not say whether the figure includes the magazine or the suppressor."
+  },
+  "length": {
+    "value": 500,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-qcw-05",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388332446",
+    "sourceNote": "The Wikipedia infobox's overall length of 500 mm."
+  },
+  "barrelLength": {
+    "value": 250,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-qcw-05",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388332446",
+    "sourceNote": "The Wikipedia infobox's part length of 250 mm, which the infobox treats as the barrel length."
+  },
+  "cyclicRate": {
+    "value": 900,
+    "unit": "rpm",
+    "status": "estimated",
+    "source": "wp-qcw-05",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388332446",
+    "sourceNote": "The rate of fire of 900 rounds a minute that the Wikipedia infobox gives for the gun."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "5-8x21mm",
+      "capacity": {
+        "value": 50,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-qcw-05",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388332446",
+        "sourceNote": "The Wikipedia infobox's 50-round detachable box magazine."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/qcw-05/hero.webp",
+      "alt": "A bullpup submachine gun with a dark polymer body, a long cylindrical suppressor fixed to the muzzle, a pistol grip below the receiver and a curved magazine, hung on a pegboard.",
+      "caption": "The QCW-05 with its suppressor fitted, shown on a pegboard. The gun is the suppressed form; with the suppressor removed it is the QCQ-05.",
+      "width": 1600,
+      "height": 1200,
+      "credit": {
+        "author": "Tyg728",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:QCW05_-_5.8mm_submachine_gun_20170919.jpg",
+        "title": "File:QCW05 - 5.8mm submachine gun 20170919.jpg",
+        "licenseType": "cc-by-sa"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-22",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-qcw-05",
+      "type": "wikipedia",
+      "title": "QCW-05",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1388332446",
+      "lang": "en",
+      "revision": "1388332446",
+      "accessed": "2026-12-22",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

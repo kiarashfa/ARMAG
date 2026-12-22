@@ -1,0 +1,82 @@
+{
+  "id": "5-66x39mm-mps",
+  "name": "5.66×39mm MPS",
+  "aliases": [
+    {
+      "name": "5.66×39mm MPST",
+      "kind": "military",
+      "note": "The tracer variant of the round, which carries a tracer dart."
+    }
+  ],
+  "designedBy": "Pyotr Sazonov and Oleg Kravchenko",
+  "standard": "none",
+  "caseType": "rimless",
+  "caseShape": "bottleneck",
+  "bulletDiameter": {
+    "value": 5.66,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-ru-5-66-39",
+    "sourceUrl": "https://ru.wikipedia.org/w/index.php?oldid=156382363",
+    "sourceNote": "The calibre of the steel dart that the Russian Wikipedia article gives as 5.66 mm. No primary source was checked."
+  },
+  "caseLength": {
+    "value": 39.6,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-ru-5-66-39",
+    "sourceUrl": "https://ru.wikipedia.org/w/index.php?oldid=156382363",
+    "sourceNote": "The midpoint of the Russian Wikipedia article's case length of 39.5 to 39.7 mm. No primary source was checked."
+  },
+  "overallLength": {
+    "value": 150,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-ru-mps-cartridge",
+    "sourceUrl": "https://ru.wikipedia.org/w/index.php?oldid=136549742",
+    "sourceNote": "The length of the complete MPS round that the Russian Wikipedia article on the cartridge gives as 150 mm. The same article gives 149.6 to 150.3 mm in its infobox. No primary source was checked."
+  },
+  "loads": [
+    {
+      "id": "steel-dart-120-mm",
+      "name": "Steel dart, 120 mm",
+      "bulletMass": {
+        "value": 20,
+        "unit": "g",
+        "status": "estimated",
+        "source": "wp-ru-mps-cartridge",
+        "sourceUrl": "https://ru.wikipedia.org/w/index.php?oldid=136549742",
+        "sourceNote": "The mass of the steel dart that the Russian Wikipedia article on the cartridge gives as 20 g. No primary source was checked."
+      },
+      "bulletType": "steel dart",
+      "velocityByBarrel": []
+    }
+  ],
+  "images": [],
+  "lastVerified": "2026-12-22",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-ru-5-66-39",
+      "type": "wikipedia",
+      "title": "5,66 × 39 мм",
+      "publisher": "Wikipedia (Russian)",
+      "url": "https://ru.wikipedia.org/w/index.php?oldid=156382363",
+      "lang": "ru",
+      "revision": "156382363",
+      "accessed": "2026-12-22",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "wp-ru-mps-cartridge",
+      "type": "wikipedia",
+      "title": "МПС (патрон)",
+      "publisher": "Wikipedia (Russian)",
+      "url": "https://ru.wikipedia.org/w/index.php?oldid=136549742",
+      "lang": "ru",
+      "revision": "136549742",
+      "accessed": "2026-12-22",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

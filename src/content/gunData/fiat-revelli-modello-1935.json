@@ -1,0 +1,136 @@
+{
+  "id": "fiat-revelli-modello-1935",
+  "name": "Fiat–Revelli Modello 1935",
+  "kind": "model",
+  "wikidataId": "Q2299280",
+  "makerRef": "metallurgica-bresciana-gia-tempini",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    {
+      "name": "Fiat Modello 1935",
+      "kind": "nickname",
+      "note": "The name the article gives first, with Fiat Modello 14/35 as an alternative."
+    },
+    {
+      "name": "Fiat Mod.35",
+      "kind": "nickname",
+      "note": "The short form the article gives."
+    },
+    {
+      "name": "Mitragliatrice Fiat Mod.1935",
+      "kind": "nickname",
+      "note": "The Italian name the Wikipedia infobox gives for the gun."
+    }
+  ],
+  "lineage": {},
+  "type": "machine-gun",
+  "action": "self-loading",
+  "operatingSystem": "short-recoil",
+  "designedIn": "italy",
+  "producedIn": [
+    "italy"
+  ],
+  "fireModes": [
+    "automatic"
+  ],
+  "feedSystem": [
+    "belt"
+  ],
+  "roles": [],
+  "introduced": 1935,
+  "massEmpty": {
+    "value": 17.8,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-fiat-revelli-modello-1935",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1343781550",
+    "sourceNote": "The gun's unloaded weight of 17.8 kg, without the tripod, from the Wikipedia article's specification, which cites an Italian army technical manual of 1942."
+  },
+  "length": {
+    "value": null,
+    "unit": "mm",
+    "status": "conflicting-sources",
+    "source": "wp-fiat-revelli-modello-1935",
+    "sourceNote": "Wikipedia's infobox gives 1265 mm, and its text gives an overall length of 1650 mm including the 650 mm barrel. The sources disagree, so no single figure is recorded."
+  },
+  "barrelLength": {
+    "value": 650,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-fiat-revelli-modello-1935",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1343781550",
+    "sourceNote": "The 650 mm barrel in the Wikipedia article's text and infobox. The infobox cites no primary source for it."
+  },
+  "cyclicRate": {
+    "value": 600,
+    "unit": "rpm",
+    "status": "estimated",
+    "source": "wp-fiat-revelli-modello-1935",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1343781550",
+    "sourceNote": "The infobox's 600 rounds per minute, which it marks as a theoretical rate, not a measured one."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "8x59mmrb-breda",
+      "capacity": {
+        "value": 50,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-fiat-revelli-modello-1935",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1343781550",
+        "sourceNote": "The 50-round belt in the Wikipedia infobox. The gun is belt-fed, so this is a belt count, not a magazine."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/fiat-revelli-modello-1935/hero.webp",
+      "alt": "A machine gun on a three-legged tripod on a museum display table, with a red fire extinguisher at the left and a printed card in front",
+      "caption": "A Fiat–Revelli Modello 1935 on its tripod in a museum display, with a printed card in front of it.",
+      "width": 1600,
+      "height": 1067,
+      "credit": {
+        "author": "George E. Koronaios",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:FIAT_M1935_machine_gun_at_Athens_War_Museum_on_November_22,_2022.jpg",
+        "title": "File:FIAT M1935 machine gun at Athens War Museum on November 22, 2022.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "src": "images/guns/fiat-revelli-modello-1935/in-service.webp",
+      "alt": "Two helmeted soldiers in a stone position working on a machine gun, in a black and white photograph",
+      "caption": "Two Italian soldiers in steel helmets at a machine gun in a stone position, in a wartime photograph. The Commons description identifies the gun as a Fiat–Revelli.",
+      "width": 506,
+      "height": 796,
+      "credit": {
+        "author": "Demmer",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_101I-316-1196-25,_Italien,_italienische_Soldaten_in_MG-Stellung.jpg",
+        "title": "File:Bundesarchiv Bild 101I-316-1196-25, Italien, italienische Soldaten in MG-Stellung.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-22",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-fiat-revelli-modello-1935",
+      "type": "wikipedia",
+      "title": "Fiat–Revelli Modello 1935",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1343781550",
+      "lang": "en",
+      "revision": "1343781550",
+      "accessed": "2026-12-22",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

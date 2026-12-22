@@ -1,0 +1,20 @@
+{
+  "id": "first-machine-industry-bureau",
+  "name": "First Machine Industry Bureau",
+  "country": "north-korea",
+  "lastVerified": "2026-12-22",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-type-73-light-machine-gun",
+      "type": "wikipedia",
+      "title": "Type 73 light machine gun",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1391637804",
+      "lang": "en",
+      "revision": "1391637804",
+      "accessed": "2026-12-22",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

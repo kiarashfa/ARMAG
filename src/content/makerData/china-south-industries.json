@@ -1,0 +1,36 @@
+{
+  "id": "china-south-industries",
+  "name": "China South Industries Group Corporation",
+  "nativeName": "中国南方工业集团公司",
+  "wikidataId": "Q1022190",
+  "country": "china",
+  "founded": 1999,
+  "dissolved": null,
+  "lastVerified": "2026-12-22",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-china-south-industries-group",
+      "type": "wikipedia",
+      "title": "China South Industries Group",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1390793500",
+      "lang": "en",
+      "revision": "1390793500",
+      "accessed": "2026-12-22",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "logo": {
+    "src": "images/makers/china-south-industries/logo.webp",
+    "alt": "The China South Industries wordmark: a blue oval emblem with a white S-shaped stripe, beside Chinese characters in black and the company name in black capitals below.",
+    "caption": "The China South Industries Group wordmark, from the Wikipedia article on the company.",
+    "width": 960,
+    "height": 184,
+    "credit": {
+      "sourceUrl": "https://en.wikipedia.org/wiki/China_South_Industries_Group",
+      "licenseType": "trademark-nominative-use",
+      "licenseNote": "The mark is its owner's trademark, reproduced here to identify the manufacturer whose entry it appears on, which is nominative use. Taken from the Wikipedia article on the company."
+    }
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "id": "leader-dynamics-series-t2-mk5",
+  "name": "Leader Dynamics Series T2 MK5",
+  "kind": "model",
+  "wikidataId": "Q3228618",
+  "makerRef": "leader-dynamics",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    {
+      "name": "Leader T2",
+      "kind": "nickname",
+      "note": "The name the article uses for the rifle, and the name of the US import."
+    }
+  ],
+  "lineage": {},
+  "type": "rifle",
+  "action": "self-loading",
+  "operatingSystem": "gas-operated",
+  "designedIn": "australia",
+  "producedIn": [
+    "australia"
+  ],
+  "fireModes": [
+    "semi",
+    "automatic"
+  ],
+  "feedSystem": [
+    "detachable-box"
+  ],
+  "roles": [],
+  "introduced": 1978,
+  "massEmpty": {
+    "value": 3.4,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-leader-dynamics-series-t2-mk5",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1385398565",
+    "sourceNote": "Converted from the Wikipedia infobox's weight of 7.5 lb. The infobox does not say whether the figure includes a magazine."
+  },
+  "length": {
+    "value": 965,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-leader-dynamics-series-t2-mk5",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1385398565",
+    "sourceNote": "The Wikipedia infobox's overall length of 38 in, given as 965 mm."
+  },
+  "barrelLength": {
+    "value": 410,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-leader-dynamics-series-t2-mk5",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1385398565",
+    "sourceNote": "The Wikipedia infobox's part length of 16.125 in, given as 410 mm, which the infobox treats as the barrel length."
+  },
+  "cyclicRate": {
+    "value": 700,
+    "unit": "rpm",
+    "status": "estimated",
+    "source": "wp-leader-dynamics-series-t2-mk5",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1385398565",
+    "sourceNote": "The rate of fire of 700 rounds a minute that the Wikipedia infobox gives for the rifle."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "5-56x45mm-nato",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "The sources say the rifle fed from various STANAG magazines and do not give a single magazine capacity."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/leader-dynamics-series-t2-mk5/hero.webp",
+      "alt": "A dark semi-automatic rifle with a black plastic stock and pistol grip, a box magazine in place and a carrying handle over the receiver, on a white textured cloth.",
+      "caption": "A Leader T2 semi-automatic rifle as imported into the United States, shown with its box magazine in place.",
+      "width": 1600,
+      "height": 733,
+      "credit": {
+        "author": "Eq3",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Leader_t2_rifle.JPG",
+        "title": "File:Leader t2 rifle.JPG",
+        "licenseType": "cc-by-sa"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-22",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-leader-dynamics-series-t2-mk5",
+      "type": "wikipedia",
+      "title": "Leader Dynamics Series T2 MK5",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1385398565",
+      "lang": "en",
+      "revision": "1385398565",
+      "accessed": "2026-12-22",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

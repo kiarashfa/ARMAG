@@ -1,0 +1,48 @@
+{
+  "id": "23x75mmr",
+  "name": "23×75mmR",
+  "aliases": [
+    {
+      "name": "6 gauge",
+      "kind": "imperial",
+      "note": "The bore gauge the KS-23 article gives for the 23 mm shell, by British and American standards."
+    }
+  ],
+  "standard": "none",
+  "caseType": "shotshell",
+  "boreDiameter": {
+    "value": 23,
+    "unit": "mm",
+    "status": "estimated",
+    "sourceNote": "The calibre the Wikipedia infobox gives for the KS-23, 23 mm. The infobox cites no primary source for it."
+  },
+  "caseLength": {
+    "value": null,
+    "unit": "mm",
+    "status": "placeholder",
+    "sourceNote": "No published source gives the case length as a measurement."
+  },
+  "overallLength": {
+    "value": null,
+    "unit": "mm",
+    "status": "placeholder",
+    "sourceNote": "No published source gives the overall length of the shell."
+  },
+  "loads": [],
+  "images": [],
+  "lastVerified": "2026-12-22",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-ks-23",
+      "type": "wikipedia",
+      "title": "KS-23",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1392688361",
+      "lang": "en",
+      "revision": "1392688361",
+      "accessed": "2026-12-22",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

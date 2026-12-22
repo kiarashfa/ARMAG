@@ -1,0 +1,109 @@
+{
+  "id": "5mm-remington-rimfire-magnum",
+  "name": "5mm Remington Rimfire Magnum",
+  "wikidataId": "Q15964355",
+  "aliases": [],
+  "designedBy": "Remington Arms Company",
+  "introduced": 1969,
+  "productionYears": {
+    "start": 1969,
+    "end": null
+  },
+  "standard": "none",
+  "caseType": "rimmed",
+  "caseShape": "bottleneck",
+  "bulletDiameter": {
+    "value": 5.18,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-5mm-remington-rimfire-magnum",
+    "sourceNote": "Converted from the Wikipedia infobox's bullet diameter of 0.204 in. No primary source for the round was checked."
+  },
+  "neckDiameter": {
+    "value": 5.72,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-5mm-remington-rimfire-magnum",
+    "sourceNote": "Converted from the Wikipedia infobox's neck diameter of 0.225 in. No primary source for the round was checked."
+  },
+  "baseDiameter": {
+    "value": 6.58,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-5mm-remington-rimfire-magnum",
+    "sourceNote": "Converted from the Wikipedia infobox's base diameter of 0.259 in. No primary source for the round was checked."
+  },
+  "rimDiameter": {
+    "value": 8.26,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-5mm-remington-rimfire-magnum",
+    "sourceNote": "Converted from the Wikipedia infobox's rim diameter of 0.325 in. No primary source for the round was checked."
+  },
+  "caseLength": {
+    "value": 25.91,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-5mm-remington-rimfire-magnum",
+    "sourceNote": "Converted from the Wikipedia infobox's case length of 1.020 in. No primary source for the round was checked."
+  },
+  "overallLength": {
+    "value": 33.02,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-5mm-remington-rimfire-magnum",
+    "sourceNote": "Converted from the Wikipedia infobox's overall length of 1.30 in. No primary source for the round was checked."
+  },
+  "maxPressure": {
+    "value": 241,
+    "unit": "MPa",
+    "status": "estimated",
+    "source": "wp-5mm-remington-rimfire-magnum",
+    "sourceNote": "The midpoint of the infobox's published range of 33,000 to 37,000 psi, converted to MPa. The infobox gives the method as SAAMI."
+  },
+  "pressureStandard": "saami",
+  "loads": [
+    {
+      "id": "lead-38-gr",
+      "name": "38 gr lead",
+      "bulletMass": {
+        "value": 2.46,
+        "unit": "g",
+        "status": "estimated",
+        "source": "wp-5mm-remington-rimfire-magnum",
+        "sourceNote": "Converted from the Wikipedia infobox's 38 grain lead bullet, which the infobox takes from Cartridges of the World, a book with no free link."
+      },
+      "bulletType": "Lead",
+      "velocityByBarrel": []
+    },
+    {
+      "id": "jhp-30-gr",
+      "name": "30 gr JHP",
+      "bulletMass": {
+        "value": 1.94,
+        "unit": "g",
+        "status": "estimated",
+        "source": "wp-5mm-remington-rimfire-magnum",
+        "sourceNote": "Converted from the Wikipedia infobox's 30 grain jacketed hollow point bullet, which the infobox takes from Cartridges of the World, a book with no free link."
+      },
+      "bulletType": "JHP",
+      "velocityByBarrel": []
+    }
+  ],
+  "images": [],
+  "lastVerified": "2026-12-22",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-5mm-remington-rimfire-magnum",
+      "type": "wikipedia",
+      "title": "5mm Remington Rimfire Magnum",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1379945013",
+      "lang": "en",
+      "revision": "1379945013",
+      "accessed": "2026-12-22",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

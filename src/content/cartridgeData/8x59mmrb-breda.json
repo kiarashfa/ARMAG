@@ -1,0 +1,117 @@
+{
+  "id": "8x59mmrb-breda",
+  "name": "8×59mmRb Breda",
+  "wikidataId": "Q3600078",
+  "aliases": [
+    {
+      "name": "8×59mm Rb Breda",
+      "kind": "metric",
+      "note": "The title of the encyclopedia article on the round."
+    },
+    {
+      "name": "8mm Breda",
+      "kind": "nickname"
+    },
+    {
+      "name": "8 mm Modelo 35",
+      "kind": "nickname",
+      "note": "The name the municion.org dimension page, which the article links, gives for the round."
+    }
+  ],
+  "introduced": 1935,
+  "standard": "none",
+  "caseType": "rebated-rim",
+  "caseShape": "bottleneck",
+  "bulletDiameter": {
+    "value": 8.36,
+    "unit": "mm",
+    "status": "estimated",
+    "sourceNote": "The bullet figure in the Wikipedia infobox, which cites technical manuals and a dimension page for the round."
+  },
+  "neckDiameter": {
+    "value": 9.14,
+    "unit": "mm",
+    "status": "estimated",
+    "sourceNote": "The neck figure in the Wikipedia infobox, which cites technical manuals and a dimension page for the round."
+  },
+  "baseDiameter": {
+    "value": 12.49,
+    "unit": "mm",
+    "status": "estimated",
+    "sourceNote": "The base figure in the Wikipedia infobox, which cites technical manuals and a dimension page for the round."
+  },
+  "rimDiameter": {
+    "value": 11.92,
+    "unit": "mm",
+    "status": "estimated",
+    "sourceNote": "The rim figure in the Wikipedia infobox, which cites technical manuals and a dimension page for the round. The rim is smaller than the case body, which is what the rebated name describes."
+  },
+  "caseLength": {
+    "value": 58.84,
+    "unit": "mm",
+    "status": "estimated",
+    "sourceNote": "The case length in the Wikipedia infobox, which cites technical manuals and a dimension page for the round."
+  },
+  "overallLength": {
+    "value": 80.44,
+    "unit": "mm",
+    "status": "estimated",
+    "sourceNote": "The overall length in the Wikipedia infobox, which cites technical manuals and a dimension page for the round."
+  },
+  "loads": [
+    {
+      "id": "ball-mod-35",
+      "name": "Ball mod. 35",
+      "bulletMass": {
+        "value": 13.4,
+        "unit": "g",
+        "status": "estimated",
+        "sourceNote": "The bullet mass the Wikipedia infobox gives for the ball load, which takes it from technical manuals for the round."
+      },
+      "velocityByBarrel": []
+    },
+    {
+      "id": "ap-mod-39",
+      "name": "AP mod. 39",
+      "bulletMass": {
+        "value": 12.57,
+        "unit": "g",
+        "status": "estimated",
+        "sourceNote": "The bullet mass the Wikipedia infobox gives for the load it names AP mod. 39, which takes it from technical manuals for the round."
+      },
+      "velocityByBarrel": []
+    }
+  ],
+  "images": [
+    {
+      "src": "images/cartridges/8x59mmrb-breda/hero.webp",
+      "alt": "A corroded brass-cased cartridge with a pointed bullet and a narrow rim at the base, standing upright on a dark surface",
+      "caption": "A corroded 8×59mmRb Breda cartridge that was dug up, standing upright. The narrow rim at the base is the rebated rim the round is named for.",
+      "width": 365,
+      "height": 1600,
+      "credit": {
+        "author": "M11rtinb",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:8x59_Breda.jpg",
+        "title": "File:8x59 Breda.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-22",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-8-59mm-rb-breda",
+      "type": "wikipedia",
+      "title": "8×59mm Rb Breda",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1298177606",
+      "lang": "en",
+      "revision": "1298177606",
+      "accessed": "2026-12-22",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

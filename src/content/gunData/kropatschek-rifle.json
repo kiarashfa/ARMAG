@@ -1,0 +1,132 @@
+{
+  "id": "kropatschek-rifle",
+  "name": "Kropatschek rifle",
+  "kind": "model",
+  "wikidataId": "Q6439008",
+  "makerRef": "steyr-arms",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    {
+      "name": "Steyr-Kropatschek",
+      "kind": "nickname",
+      "note": "The name the Wikipedia infobox gives alongside the Kropatschek name, for the rifles made at Steyr."
+    }
+  ],
+  "lineage": {},
+  "type": "rifle",
+  "action": "bolt",
+  "operatingSystem": "manual",
+  "designedIn": "austria-hungary",
+  "producedIn": [
+    "austria-hungary"
+  ],
+  "fireModes": [
+    "single-shot"
+  ],
+  "feedSystem": [
+    "tube"
+  ],
+  "roles": [
+    "service-rifle"
+  ],
+  "introduced": 1886,
+  "productionYears": {
+    "start": 1886,
+    "end": 1898
+  },
+  "massEmpty": {
+    "value": 4.3,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-kropatschek-rifle",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1390518524",
+    "sourceNote": "The Wikipedia infobox's weight of 4.3 kg. The infobox does not say whether the figure includes the magazine."
+  },
+  "length": {
+    "value": 1320,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-kropatschek-rifle",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1390518524",
+    "sourceNote": "The Wikipedia infobox's overall length of 1320 mm. The infobox also gives it as 4 ft, which is about 1219 mm, so the metric figure is recorded."
+  },
+  "barrelLength": {
+    "value": 820,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-kropatschek-rifle",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1390518524",
+    "sourceNote": "The Wikipedia infobox's part length of 820 mm, which the infobox gives as 32.3 in and treats as the barrel length."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "11-15x58mmr-werndl",
+      "capacity": {
+        "value": 8,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-kropatschek-rifle",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1390518524",
+        "sourceNote": "The Wikipedia infobox's 8-round integral tubular magazine. The article gives a 7-round magazine for the French navy version."
+      },
+      "primary": true
+    },
+    {
+      "cartridgeRef": "11x59mmr-gras",
+      "capacity": {
+        "value": 8,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-kropatschek-rifle",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1390518524",
+        "sourceNote": "The Wikipedia infobox's 8-round integral tubular magazine. The article gives a 7-round magazine for the French navy version."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "8x50mmr-mannlicher",
+      "capacity": {
+        "value": 8,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-kropatschek-rifle",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1390518524",
+        "sourceNote": "The Wikipedia infobox's 8-round integral tubular magazine."
+      },
+      "primary": false
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/kropatschek-rifle/hero.webp",
+      "alt": "A long dark bolt-action rifle with a fixed bayonet, lying diagonally across a white background.",
+      "caption": "A Kropatschek rifle with its bayonet fixed, photographed on a white ground. The photograph does not identify the variant.",
+      "width": 1600,
+      "height": 1067,
+      "credit": {
+        "author": "Rama",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kropatschek_rifle-MnM_31_AR_17-IMG_8705-white.jpg",
+        "title": "File:Kropatschek rifle-MnM 31 AR 17-IMG 8705-white.jpg",
+        "licenseType": "cc-by-sa"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-22",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-kropatschek-rifle",
+      "type": "wikipedia",
+      "title": "Kropatschek rifle",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1390518524",
+      "lang": "en",
+      "revision": "1390518524",
+      "accessed": "2026-12-22",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

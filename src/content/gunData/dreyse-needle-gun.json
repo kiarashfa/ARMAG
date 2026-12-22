@@ -1,0 +1,110 @@
+{
+  "id": "dreyse-needle-gun",
+  "name": "Dreyse needle gun",
+  "kind": "model",
+  "wikidataId": "Q248292",
+  "makerRef": "dreyse-zundnadel-factory",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    {
+      "name": "Zündnadelgewehr",
+      "kind": "nickname",
+      "note": "The German name the article gives for the rifle, meaning ignition needle rifle."
+    }
+  ],
+  "lineage": {},
+  "type": "rifle",
+  "action": "bolt",
+  "operatingSystem": "manual",
+  "designedIn": "prussia",
+  "producedIn": [
+    "prussia"
+  ],
+  "fireModes": [
+    "single-shot"
+  ],
+  "feedSystem": [],
+  "roles": [
+    "service-rifle"
+  ],
+  "introduced": 1841,
+  "massEmpty": {
+    "value": 4.9,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-dreyse-needle-gun",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1391604036",
+    "sourceNote": "The Wikipedia infobox's weight for the rifle. The infobox does not say which model or stock configuration it measures."
+  },
+  "length": {
+    "value": 1430,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-dreyse-needle-gun",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1391604036",
+    "sourceNote": "The Wikipedia infobox's overall length of 143 cm. The infobox gives a shorter figure for a later model, so this is one stock configuration."
+  },
+  "barrelLength": {
+    "value": 910,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-dreyse-needle-gun",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1391604036",
+    "sourceNote": "The Wikipedia infobox's part length of 91 cm, which the infobox treats as the barrel length."
+  },
+  "productionTotal": {
+    "value": 1375000,
+    "unit": "",
+    "status": "estimated",
+    "source": "wp-dreyse-needle-gun",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1391604036",
+    "sourceNote": "The Wikipedia infobox gives 1,375,000 as a minimum, so the total is at least this figure."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "dreyse-paper-cartridge",
+      "capacity": {
+        "value": 1,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-dreyse-needle-gun",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1391604036",
+        "sourceNote": "Derived from the infobox's single-shot feed: one round is loaded at a time, with no magazine."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/dreyse-needle-gun/hero.webp",
+      "alt": "Two views of a wooden-stocked bolt-action rifle on a plain buff ground, one above the other: brass bands on the barrel, an iron sight near the breech, and a raised bolt knob on the receiver.",
+      "caption": "An M/1841 Dreyse needle-gun from the collection of the Swedish Army Museum, Stockholm, shown from both sides. It is the 1841 model, not a later variant.",
+      "width": 1600,
+      "height": 640,
+      "credit": {
+        "author": "Armémuseum (The Swedish Army Museum)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zündnadelgewehr_m-1841_-_Preussen_-_Armémuseum.jpg",
+        "title": "File:Zündnadelgewehr m-1841 - Preussen - Armémuseum.jpg",
+        "licenseType": "public-domain"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-22",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-dreyse-needle-gun",
+      "type": "wikipedia",
+      "title": "Dreyse needle gun",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1391604036",
+      "lang": "en",
+      "revision": "1391604036",
+      "accessed": "2026-12-22",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

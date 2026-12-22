@@ -1,0 +1,20 @@
+{
+  "id": "floro-international",
+  "name": "Floro International Corporation",
+  "country": "philippines",
+  "lastVerified": "2026-12-22",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-floro-mk-9",
+      "type": "wikipedia",
+      "title": "Floro MK-9",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1338855013",
+      "lang": "en",
+      "revision": "1338855013",
+      "accessed": "2026-12-22",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "id": "12-17x42mm-rf",
+  "name": "12.17×42mm RF",
+  "wikidataId": "Q4548052",
+  "aliases": [
+    {
+      "name": "12.17×44mm RF",
+      "kind": "metric",
+      "note": "The slightly longer variant, which the article describes as interchangeable with this round."
+    },
+    {
+      "name": "12.17 × 44 mm rimfire",
+      "kind": "metric",
+      "note": "The form the Krag–Petersson article names for its chambering."
+    }
+  ],
+  "introduced": 1867,
+  "standard": "none",
+  "caseType": "rimmed",
+  "bulletDiameter": {
+    "value": 12.615,
+    "unit": "mm",
+    "status": "estimated",
+    "sourceNote": "The millimetre conversion of .497 inch that the Wikipedia infobox gives for the bullet. The infobox cites municion.org, a collector's dimension page that is no longer online."
+  },
+  "neckDiameter": {
+    "value": 13.44,
+    "unit": "mm",
+    "status": "estimated",
+    "sourceNote": "The neck figure in the Wikipedia infobox for the 42 mm form. The infobox cites municion.org, which is no longer online."
+  },
+  "baseDiameter": {
+    "value": 13.93,
+    "unit": "mm",
+    "status": "estimated",
+    "sourceNote": "The base figure in the Wikipedia infobox for the 42 mm form. The infobox cites municion.org, which is no longer online."
+  },
+  "rimDiameter": {
+    "value": 15.94,
+    "unit": "mm",
+    "status": "estimated",
+    "sourceNote": "The rim figure in the Wikipedia infobox for the 42 mm form. The infobox cites municion.org, which is no longer online."
+  },
+  "caseLength": {
+    "value": 41.2,
+    "unit": "mm",
+    "status": "estimated",
+    "sourceNote": "The case length in the Wikipedia infobox for the 42 mm form, which gives 44 mm for the 44 mm form. The infobox cites municion.org, which is no longer online."
+  },
+  "overallLength": {
+    "value": 51.78,
+    "unit": "mm",
+    "status": "estimated",
+    "sourceNote": "The overall length in the Wikipedia infobox for the 42 mm form, which gives 57.38 mm for the 44 mm form. The infobox cites municion.org, which is no longer online."
+  },
+  "maxPressure": {
+    "value": null,
+    "unit": "MPa",
+    "status": "placeholder",
+    "sourceNote": "The Wikipedia infobox gives a range, 89.63 to 103.42 MPa, and does not say which form each value belongs to, so no single figure is recorded."
+  },
+  "images": [
+    {
+      "src": "images/cartridges/12-17x42mm-rf/hero.webp",
+      "alt": "Two brown-cased rimfire cartridges with grey-blue lead bullets standing side by side on a white ground, the right one visibly longer than the left",
+      "caption": "The 12.17 mm rimfire cartridge in its two lengths, the 42 mm and the 44 mm forms, shown side by side on a white ground.",
+      "width": 1151,
+      "height": 1600,
+      "credit": {
+        "author": "Jim Miles",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:12,17x42_and_44mmRF_compared.jpg",
+        "title": "File:12,17x42 and 44mmRF compared.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "src": "images/cartridges/12-17x42mm-rf/base-rim.webp",
+      "alt": "A brown-cased rimfire cartridge with a grey-blue bullet, standing beside its separate round base disc, which shows the rim",
+      "caption": "A 12.17 mm rimfire cartridge beside its separated base disc, which shows the flange of the rim.",
+      "width": 903,
+      "height": 1200,
+      "credit": {
+        "author": "Jim Miles",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:12,17x42mmRF_sweden-11.jpg",
+        "title": "File:12,17x42mmRF sweden-11.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-22",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-12-17x42mm-rf",
+      "type": "wikipedia",
+      "title": "12.17×42mm RF",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1365267294",
+      "lang": "en",
+      "revision": "1365267294",
+      "accessed": "2026-12-22",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

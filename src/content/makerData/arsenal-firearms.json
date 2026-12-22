@@ -1,0 +1,20 @@
+{
+  "id": "arsenal-firearms",
+  "name": "Arsenal Firearms",
+  "country": "italy",
+  "lastVerified": "2026-12-22",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-arsenal-firearms-af2011a1",
+      "type": "wikipedia",
+      "title": "Arsenal Firearms AF2011A1",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1373482034",
+      "lang": "en",
+      "revision": "1373482034",
+      "accessed": "2026-12-22",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

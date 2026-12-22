@@ -1,0 +1,23 @@
+{
+  "id": "hispano-argentina",
+  "name": "Hispano-Argentina Fábrica de Automóviles S.A.",
+  "wikidataId": "Q5772831",
+  "country": "argentina",
+  "founded": 1925,
+  "dissolved": 1961,
+  "lastVerified": "2026-12-22",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-hispano-argentina",
+      "type": "wikipedia",
+      "title": "Hispano-Argentina",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1390639036",
+      "lang": "en",
+      "revision": "1390639036",
+      "accessed": "2026-12-22",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

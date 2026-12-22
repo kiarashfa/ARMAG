@@ -1,0 +1,102 @@
+{
+  "id": "savage-model-24",
+  "name": "Savage Model 24",
+  "kind": "model",
+  "wikidataId": "Q60739978",
+  "makerRef": "savage-arms",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    {
+      "name": "Stevens Model 22-410",
+      "kind": "nickname",
+      "note": "The name the gun was introduced under by Stevens Arms in 1938."
+    }
+  ],
+  "lineage": {},
+  "type": "shotgun",
+  "action": "break",
+  "operatingSystem": "manual",
+  "designedIn": "united-states",
+  "producedIn": [
+    "united-states"
+  ],
+  "fireModes": [
+    "single-shot"
+  ],
+  "feedSystem": [],
+  "roles": [],
+  "introduced": 1938,
+  "productionYears": {
+    "start": 1938,
+    "end": 2010
+  },
+  "massEmpty": {
+    "value": 3.18,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-savage-model-24",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1362555706",
+    "sourceNote": "Converted from the Wikipedia infobox's weight of 7 lb. The infobox does not say whether the figure includes any accessory."
+  },
+  "length": {
+    "value": 1041,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-savage-model-24",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1362555706",
+    "sourceNote": "Converted from the Wikipedia infobox's overall length of 41 in. The article gives the same overall length for the basic model."
+  },
+  "barrelLength": {
+    "value": 609.6,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-savage-model-24",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1362555706",
+    "sourceNote": "Converted from the 24-inch barrel length that the Wikipedia article gives for the basic model."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "22-long-rifle",
+      "capacity": {
+        "value": 1,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-savage-model-24",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1362555706",
+        "sourceNote": "One round in the .22 barrel of the over-and-under, with no magazine."
+      },
+      "primary": true
+    },
+    {
+      "cartridgeRef": "410-bore",
+      "capacity": {
+        "value": 1,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-savage-model-24",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1362555706",
+        "sourceNote": "One round in the .410 barrel of the over-and-under, with no magazine."
+      },
+      "primary": false
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [],
+  "lastVerified": "2026-12-22",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-savage-model-24",
+      "type": "wikipedia",
+      "title": "Savage Model 24",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1362555706",
+      "lang": "en",
+      "revision": "1362555706",
+      "accessed": "2026-12-22",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "id": "aps-underwater-rifle",
+  "name": "APS underwater rifle",
+  "kind": "model",
+  "wikidataId": "Q296296",
+  "makerRef": "tula-arms-plant",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    {
+      "name": "АПС",
+      "kind": "nickname",
+      "note": "The Russian designation, Avtomat Podvodny Spetsialny, which the article gives in full."
+    }
+  ],
+  "lineage": {},
+  "type": "rifle",
+  "action": "self-loading",
+  "operatingSystem": "gas-operated",
+  "designedIn": "soviet-union",
+  "producedIn": [
+    "russia"
+  ],
+  "fireModes": [
+    "semi",
+    "automatic"
+  ],
+  "feedSystem": [
+    "detachable-box"
+  ],
+  "roles": [],
+  "introduced": 1975,
+  "productionYears": {
+    "start": 1975,
+    "end": null
+  },
+  "massEmpty": {
+    "value": 3,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-aps-underwater-rifle",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1384315252",
+    "sourceNote": "The Wikipedia infobox's empty weight of 3.0 kg. The infobox gives 3.9 kg loaded, and does not say whether the empty figure includes the magazine."
+  },
+  "length": {
+    "value": 840,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-aps-underwater-rifle",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1384315252",
+    "sourceNote": "The Wikipedia infobox's length of 840 mm with the stock extended. The infobox gives 620 mm with the stock retracted."
+  },
+  "barrelLength": {
+    "value": 300,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-aps-underwater-rifle",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1384315252",
+    "sourceNote": "The Wikipedia infobox's part length of 300 mm, which the infobox treats as the barrel length. The barrel is not rifled."
+  },
+  "cyclicRate": {
+    "value": 600,
+    "unit": "rpm",
+    "status": "estimated",
+    "source": "wp-aps-underwater-rifle",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1384315252",
+    "sourceNote": "The rate of 600 rounds a minute that the Wikipedia infobox gives for firing on land."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "5-66x39mm-mps",
+      "capacity": {
+        "value": 26,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-aps-underwater-rifle",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1384315252",
+        "sourceNote": "The Wikipedia article's 26-round detachable magazine."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/aps-underwater-rifle/hero.webp",
+      "alt": "A dark steel rifle with a folding wire stock and a brown plastic pistol grip, a curved 26-round magazine in place and a steel dart lying in front of it on a pale ground.",
+      "caption": "The APS underwater rifle with its magazine in place and a 5.66 mm steel dart in front of it. The gun is shown with its wire stock extended.",
+      "width": 1200,
+      "height": 478,
+      "credit": {
+        "author": "Remigiusz Wilk (REMOV)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:APS_underwater_rifle_REMOV.jpg",
+        "title": "File:APS underwater rifle REMOV.jpg",
+        "licenseType": "cc-by"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-22",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-aps-underwater-rifle",
+      "type": "wikipedia",
+      "title": "APS underwater rifle",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1384315252",
+      "lang": "en",
+      "revision": "1384315252",
+      "accessed": "2026-12-22",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

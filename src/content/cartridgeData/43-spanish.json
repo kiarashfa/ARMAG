@@ -1,0 +1,85 @@
+{
+  "id": "43-spanish",
+  "name": ".43 Spanish",
+  "wikidataId": "Q15964371",
+  "aliases": [
+    {
+      "name": ".433 Spanish",
+      "kind": "nickname",
+      "note": "The alternative name the article gives for the cartridge."
+    },
+    {
+      "name": "11.15×57mmR",
+      "kind": "nickname",
+      "note": "The metric designation the article gives alongside the .43 Spanish name."
+    }
+  ],
+  "standard": "none",
+  "caseType": "rimmed",
+  "caseShape": "bottleneck",
+  "bulletDiameter": {
+    "value": 11.15,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-43-spanish",
+    "sourceNote": "The Wikipedia infobox's bullet diameter of 11.15 mm, which the article gives as about .439 in. No primary source for the round was checked."
+  },
+  "baseDiameter": {
+    "value": 13.26,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-43-spanish",
+    "sourceNote": "The Wikipedia infobox's base diameter of 13.26 mm. No primary source for the round was checked."
+  },
+  "rimDiameter": {
+    "value": 15.98,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-43-spanish",
+    "sourceNote": "The Wikipedia infobox's rim diameter of 15.98 mm. No primary source for the round was checked."
+  },
+  "caseLength": {
+    "value": 57.28,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-43-spanish",
+    "sourceNote": "The Wikipedia infobox's case length of 2.255 in, given as 57.277 mm. No primary source for the round was checked."
+  },
+  "overallLength": {
+    "value": 72.26,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-43-spanish",
+    "sourceNote": "The Wikipedia infobox's overall length of 2.845 in, given as 72.263 mm. No primary source for the round was checked."
+  },
+  "loads": [
+    {
+      "id": "396-gr",
+      "name": "396 gr",
+      "bulletMass": {
+        "value": 25.66,
+        "unit": "g",
+        "status": "estimated",
+        "source": "wp-43-spanish",
+        "sourceNote": "Converted from the 396 grain bullet weight that the Wikipedia article gives for the round, taken from a cartridge history site rather than a primary source."
+      },
+      "velocityByBarrel": []
+    }
+  ],
+  "images": [],
+  "lastVerified": "2026-12-22",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-43-spanish",
+      "type": "wikipedia",
+      "title": ".43 Spanish",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1365569625",
+      "lang": "en",
+      "revision": "1365569625",
+      "accessed": "2026-12-22",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

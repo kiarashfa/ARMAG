@@ -1,0 +1,20 @@
+{
+  "id": "obr-sm-tarnow",
+  "name": "OBR SM Tarnów",
+  "country": "poland",
+  "lastVerified": "2026-12-22",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-bor-rifle",
+      "type": "wikipedia",
+      "title": "Bor rifle",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1291043935",
+      "lang": "en",
+      "revision": "1291043935",
+      "accessed": "2026-12-22",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

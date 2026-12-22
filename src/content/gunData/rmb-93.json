@@ -1,0 +1,105 @@
+{
+  "id": "rmb-93",
+  "name": "RMB-93",
+  "kind": "model",
+  "wikidataId": "Q2571197",
+  "makerRef": "kbp-instrument-design-bureau",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    {
+      "name": "Rys-K",
+      "kind": "nickname",
+      "note": "The model name the article says the RMB-93 takes within the Rys series of shotguns."
+    },
+    {
+      "name": "RMb-93",
+      "kind": "nickname",
+      "note": "The transliteration the article uses in its opening line."
+    }
+  ],
+  "lineage": {},
+  "type": "shotgun",
+  "action": "pump",
+  "operatingSystem": "manual",
+  "designedIn": "russia",
+  "producedIn": [
+    "russia"
+  ],
+  "fireModes": [],
+  "feedSystem": [
+    "tube"
+  ],
+  "roles": [
+    "law-enforcement"
+  ],
+  "introduced": 1993,
+  "productionYears": {
+    "start": 1993,
+    "end": 2007
+  },
+  "massEmpty": {
+    "value": 2.5,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-rmb-93",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388555267",
+    "sourceNote": "The 2.5 kg weight in the Wikipedia infobox, which does not say whether a magazine is included. The infobox cites no primary source for it."
+  },
+  "length": {
+    "value": 920,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-rmb-93",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388555267",
+    "sourceNote": "The 920 mm overall length with the stock extended, from the Wikipedia infobox. The infobox gives 671 mm with the stock folded, and cites no primary source for either."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "12-gauge",
+      "capacity": {
+        "value": 8,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-rmb-93",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388555267",
+        "sourceNote": "The 8-round over-barrel tubular magazine in the Wikipedia infobox, which cites no primary source for it."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/rmb-93/hero.webp",
+      "alt": "A black pump-action shotgun with a ribbed forend and a pistol grip, lying on a red velvet display beside two submachine guns and their labels",
+      "caption": "An RMB-93 12-gauge shotgun in a museum case in Tula, with its Russian label and two other firearms beside it.",
+      "width": 1600,
+      "height": 1067,
+      "credit": {
+        "author": "Vitaly V. Kuzmin",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%A0%D0%9C%D0%91-93_-_%D0%A2%D1%83%D0%BB%D1%8C%D1%81%D0%BA%D0%B8%D0%B9_%D0%93%D0%BE%D1%81%D1%83%D0%B4%D0%B0%D1%80%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9_%D0%9C%D1%83%D0%B7%D0%B5%D1%8F_%D0%9E%D1%80%D1%83%D0%B6%D0%B8%D1%8F_01.jpg",
+        "title": "File:РМБ-93 - Тульский Государственный Музея Оружия 01.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-22",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-rmb-93",
+      "type": "wikipedia",
+      "title": "RMB-93",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1388555267",
+      "lang": "en",
+      "revision": "1388555267",
+      "accessed": "2026-12-22",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

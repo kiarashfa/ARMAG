@@ -1,0 +1,146 @@
+{
+  "id": "remington-model-95",
+  "name": "Remington Model 95",
+  "kind": "model",
+  "wikidataId": "Q7311873",
+  "makerRef": "remington-arms",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    {
+      "name": "Remington Double Derringer",
+      "kind": "nickname",
+      "note": "The name the article and the company's catalogues use for the gun."
+    },
+    {
+      "name": "Remington Model 95 Double Derringer",
+      "kind": "nickname",
+      "note": "The name the Wikipedia infobox gives for the gun."
+    }
+  ],
+  "lineage": {},
+  "type": "pistol",
+  "action": "break",
+  "operatingSystem": "manual",
+  "designedIn": "united-states",
+  "producedIn": [
+    "united-states"
+  ],
+  "fireModes": [
+    "single-shot"
+  ],
+  "feedSystem": [],
+  "roles": [
+    "concealed-carry"
+  ],
+  "introduced": 1866,
+  "productionYears": {
+    "start": 1866,
+    "end": 1935
+  },
+  "massEmpty": {
+    "value": 0.3118,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-remington-model-95",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1363183049",
+    "sourceNote": "Converted from the 11 oz the infobox gives for the gun. The infobox cites no primary source for it."
+  },
+  "length": {
+    "value": 123.825,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-remington-model-95",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1363183049",
+    "sourceNote": "Converted from the 4.875 in overall length the infobox gives for the gun. The infobox cites no primary source for it."
+  },
+  "barrelLength": {
+    "value": 76.2,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-remington-model-95",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1363183049",
+    "sourceNote": "Converted from the 3 in barrel length the infobox gives for the gun. The infobox cites no primary source for it."
+  },
+  "productionTotal": {
+    "value": null,
+    "unit": "",
+    "status": "conflicting-sources",
+    "source": "wp-remington-model-95",
+    "sourceNote": "Wikipedia's infobox gives 132,000 guns, and its text gives more than 150,000 over-under derringers made from 1866 to 1935, citing American Rifleman. The sources disagree, so no single figure is recorded."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "41-short",
+      "capacity": {
+        "value": 2,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-remington-model-95",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1363183049",
+        "sourceNote": "One round in each of the two barrels, the double-barrel design the article describes. A period advertisement in the photographs gives the gun as two-shot."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/remington-model-95/hero.webp",
+      "alt": "A small double-barrel pistol with pearl grips, its barrels hinged up and open on a green and purple patterned cloth",
+      "caption": "A Remington Model 95 with pearl grips and its barrels open for reloading.",
+      "width": 1254,
+      "height": 1600,
+      "credit": {
+        "author": "Southpaw Dutch",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Remington_Derringer.jpg",
+        "title": "File:Remington Derringer.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "src": "images/guns/remington-model-95/smithsonian-object.webp",
+      "alt": "A grey double-barrel derringer with a dark chequered grip, photographed on a black ground with its hammer spur and trigger guard visible",
+      "caption": "A Remington over-under double-barrel pistol in the collection of the National Museum of American History, photographed closed.",
+      "width": 1200,
+      "height": 900,
+      "credit": {
+        "author": "NMAH",
+        "sourceUrl": "https://collections.si.edu/search/detail/edanmdm:NMAH-AHB2015q022502",
+        "title": "Remington Over-Under Double Barrel Pistol",
+        "licenseType": "cc0"
+      }
+    },
+    {
+      "src": "images/guns/remington-model-95/with-cartridge.webp",
+      "alt": "An engraved illustration of a double derringer with a dark grip beside a .41 Short cartridge, with advertising text to the right",
+      "caption": "A Remington Double Derringer in an old catalogue advertisement, beside a .41 Short cartridge. The advertisement gives it as two-shot, weighing 11 ounces, and takes regular .41 Short rimfire cartridges.",
+      "width": 1115,
+      "height": 430,
+      "credit": {
+        "author": "Undefined",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Remington_derringer_and_41_Short_cartridge.jpg",
+        "title": "File:Remington derringer and 41 Short cartridge.jpg",
+        "licenseType": "public-domain"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-22",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-remington-model-95",
+      "type": "wikipedia",
+      "title": "Remington Model 95",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1363183049",
+      "lang": "en",
+      "revision": "1363183049",
+      "accessed": "2026-12-22",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

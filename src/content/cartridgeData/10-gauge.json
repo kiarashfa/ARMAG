@@ -1,0 +1,46 @@
+{
+  "id": "10-gauge",
+  "name": "10 gauge",
+  "aliases": [],
+  "standard": "none",
+  "caseType": "shotshell",
+  "boreDiameter": {
+    "value": 19.69,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-gauge-firearms",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1390940361",
+    "sourceNote": "Converted from the nominal 10 gauge bore of 0.775 in."
+  },
+  "caseLength": {
+    "value": 88.9,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-gauge-firearms",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1390940361",
+    "sourceNote": "The common 3½ in shell length, converted to millimetres."
+  },
+  "overallLength": {
+    "value": null,
+    "unit": "mm",
+    "status": "placeholder",
+    "sourceNote": "No free source publishes a loaded length for a 10 gauge shell, and the figure varies with the crimp and the payload."
+  },
+  "loads": [],
+  "images": [],
+  "lastVerified": "2026-12-22",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-gauge-firearms",
+      "type": "wikipedia",
+      "title": "Gauge (firearms)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1390940361",
+      "lang": "en",
+      "revision": "1390940361",
+      "accessed": "2026-12-22",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

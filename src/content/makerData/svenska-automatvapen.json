@@ -1,0 +1,20 @@
+{
+  "id": "svenska-automatvapen",
+  "name": "Svenska Automatvapen AB",
+  "country": "sweden",
+  "lastVerified": "2026-12-22",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-kulsprutegevar-m-40",
+      "type": "wikipedia",
+      "title": "Kulsprutegevär m/40",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1392048046",
+      "lang": "en",
+      "revision": "1392048046",
+      "accessed": "2026-12-22",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

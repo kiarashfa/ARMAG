@@ -1,0 +1,116 @@
+{
+  "id": "berdan-rifle",
+  "name": "Berdan rifle No. 2",
+  "kind": "model",
+  "wikidataId": "Q961805",
+  "makerRef": "tula-arms-plant",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    {
+      "name": "Berdan II",
+      "kind": "nickname",
+      "note": "The model 1870 designation the article gives for this rifle."
+    },
+    {
+      "name": "Berdanka",
+      "kind": "nickname",
+      "note": "The name the Russian army used for the rifle, as the article gives it."
+    }
+  ],
+  "lineage": {},
+  "type": "rifle",
+  "action": "bolt",
+  "operatingSystem": "manual",
+  "designedIn": "russian-empire",
+  "producedIn": [
+    "united-kingdom",
+    "russian-empire"
+  ],
+  "fireModes": [
+    "single-shot"
+  ],
+  "feedSystem": [],
+  "roles": [
+    "service-rifle"
+  ],
+  "introduced": 1870,
+  "massEmpty": {
+    "value": 4.2,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-berdan-rifle",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1391886929",
+    "sourceNote": "The infantry rifle's weight without bayonet, from the Wikipedia infobox, which gives no inline citation for it."
+  },
+  "length": {
+    "value": 1300,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-berdan-rifle",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1391886929",
+    "sourceNote": "The infantry rifle's overall length of 130 cm, from the Wikipedia infobox, which gives no inline citation for it."
+  },
+  "barrelLength": {
+    "value": 830,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-berdan-rifle",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1391886929",
+    "sourceNote": "The infantry rifle's part length of 83 cm, from the Wikipedia infobox, which gives no inline citation for it."
+  },
+  "productionTotal": {
+    "value": 3000000,
+    "unit": "",
+    "status": "estimated",
+    "source": "wp-berdan-rifle",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1391886929",
+    "sourceNote": "The infobox gives 3,000,000 and the article's text says an estimated total of over 3 million for all models."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "10-75x58mmr-berdan",
+      "capacity": {
+        "value": 1,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-berdan-rifle",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1391886929",
+        "sourceNote": "Derived from the infobox's single-shot feed: one round is loaded at a time, with no magazine."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/berdan-rifle/hero.webp",
+      "alt": "Three line drawings of Berdan No. 2 rifles, from the top: an infantry rifle with a full-length stock and bayonet fitting, a shorter dragoon rifle, and a cossack rifle with a shorter stock and a button trigger",
+      "caption": "Line drawings from a Russian reference work of the Berdan No. 2 infantry, dragoon and cossack rifles. The drawings show the variants, not a photograph of a surviving example.",
+      "width": 1600,
+      "height": 736,
+      "credit": {
+        "author": "Unknown author",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:RussianFirearmsXIX_197-199_BerdanNo2.jpg",
+        "title": "File:RussianFirearmsXIX 197-199 BerdanNo2.jpg",
+        "licenseType": "public-domain"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-22",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-berdan-rifle",
+      "type": "wikipedia",
+      "title": "Berdan rifle",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1391886929",
+      "lang": "en",
+      "revision": "1391886929",
+      "accessed": "2026-12-22",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

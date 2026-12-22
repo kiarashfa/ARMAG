@@ -1,0 +1,172 @@
+{
+  "id": "ukm-2000",
+  "name": "UKM-2000",
+  "kind": "model",
+  "wikidataId": "Q2491922",
+  "makerRef": "zaklady-mechaniczne-tarnow",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    {
+      "name": "Uniwersalny Karabin Maszynowy",
+      "kind": "nickname",
+      "note": "The Polish name the gun's designation comes from, meaning Universal Machine Gun."
+    }
+  ],
+  "lineage": {},
+  "type": "machine-gun",
+  "action": "self-loading",
+  "operatingSystem": "gas-operated",
+  "designedIn": "poland",
+  "producedIn": [
+    "poland"
+  ],
+  "fireModes": [
+    "automatic"
+  ],
+  "feedSystem": [
+    "belt"
+  ],
+  "roles": [
+    "general-purpose"
+  ],
+  "introduced": 2000,
+  "massEmpty": {
+    "value": 8.4,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-ukm-2000",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1282576848",
+    "sourceNote": "The 8.4 kg of the infantry version, UKM-2000P, in the Wikipedia infobox. The infobox does not say whether a belt or box is included, and cites no primary source for it."
+  },
+  "length": {
+    "value": 1203,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-ukm-2000",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1282576848",
+    "sourceNote": "The 1203 mm overall length of the UKM-2000P and UKM-2000D in the Wikipedia infobox, which cites no primary source for it."
+  },
+  "barrelLength": {
+    "value": 547,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-ukm-2000",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1282576848",
+    "sourceNote": "The 547 mm part length of the UKM-2000P and UKM-2000D in the Wikipedia infobox, which cites no primary source for it."
+  },
+  "cyclicRate": {
+    "value": 775,
+    "unit": "rpm",
+    "status": "estimated",
+    "source": "wp-ukm-2000",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1282576848",
+    "sourceNote": "The midpoint of the 700 to 850 rounds per minute range in the Wikipedia infobox, which cites no primary source for it."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "7-62x51mm-nato",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "No source gives a belt or box count for the gun."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [
+    {
+      "id": "ukm-2000d",
+      "name": "UKM-2000D",
+      "summary": "The airborne version, with a folding stock.",
+      "overrides": {
+        "massEmpty": {
+          "value": 8.9,
+          "unit": "kg",
+          "status": "estimated",
+          "source": "wp-ukm-2000",
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1282576848",
+          "sourceNote": "The 8.9 kg of the airborne version in the Wikipedia infobox, which cites no primary source for it."
+        }
+      }
+    },
+    {
+      "id": "ukm-2000c",
+      "name": "UKM-2000C",
+      "summary": "The coaxial version for vehicles, with the stock removed, a longer and heavier barrel, a gas regulator and an electric solenoid trigger. The CL form is fed from the left.",
+      "overrides": {
+        "length": {
+          "value": 1098,
+          "unit": "mm",
+          "status": "estimated",
+          "source": "wp-ukm-2000",
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1282576848",
+          "sourceNote": "The 1098 mm overall length of the coaxial versions in the Wikipedia infobox, which cites no primary source for it."
+        },
+        "barrelLength": {
+          "value": 636,
+          "unit": "mm",
+          "status": "estimated",
+          "source": "wp-ukm-2000",
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1282576848",
+          "sourceNote": "The 636 mm part length of the coaxial versions in the Wikipedia infobox, which cites no primary source for it."
+        },
+        "massEmpty": {
+          "value": 10.7,
+          "unit": "kg",
+          "status": "estimated",
+          "source": "wp-ukm-2000",
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1282576848",
+          "sourceNote": "The 10.7 kg of the coaxial versions in the Wikipedia infobox, which cites no primary source for it."
+        }
+      }
+    }
+  ],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/ukm-2000/hero.webp",
+      "alt": "A machine gun with a bipod and a reflex sight, lying on a khaki cloth beside a belt box and a camouflaged pouch, with a printed card in front",
+      "caption": "A UKM-2000 machine gun on its bipod, with its belt box, on a display table beside an information card from the Polish armed forces.",
+      "width": 1600,
+      "height": 898,
+      "credit": {
+        "author": "Wlodek k1",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:UKM-2000P,_Gliwice_2019.04.06.jpg",
+        "title": "File:UKM-2000P, Gliwice 2019.04.06.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+      }
+    },
+    {
+      "src": "images/guns/ukm-2000/in-service.webp",
+      "alt": "A soldier in camouflage and a helmet with goggles, lying prone in a trench and firing a machine gun on a bipod, with a belt box beside him",
+      "caption": "A Polish soldier firing a UKM-2000P from a prone trench position during an exercise, with the belt box beside the gun.",
+      "width": 1200,
+      "height": 657,
+      "credit": {
+        "author": "SFJZ13",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ex_STEADFAST_JAZZ_(10710370233).jpg",
+        "title": "File:Ex STEADFAST JAZZ (10710370233).jpg",
+        "licenseType": "cc-by"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-22",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-ukm-2000",
+      "type": "wikipedia",
+      "title": "UKM-2000",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1282576848",
+      "lang": "en",
+      "revision": "1282576848",
+      "accessed": "2026-12-22",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

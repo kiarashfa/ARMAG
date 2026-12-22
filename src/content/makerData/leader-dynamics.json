@@ -1,0 +1,20 @@
+{
+  "id": "leader-dynamics",
+  "name": "Leader Dynamics",
+  "country": "australia",
+  "lastVerified": "2026-12-22",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-leader-dynamics-series-t2-mk5",
+      "type": "wikipedia",
+      "title": "Leader Dynamics Series T2 MK5",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1385398565",
+      "lang": "en",
+      "revision": "1385398565",
+      "accessed": "2026-12-22",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

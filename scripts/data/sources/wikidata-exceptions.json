@@ -2,6 +2,15 @@
   "note": "Entries whose `wikidataId` deliberately differs from the item their cited Wikipedia article resolves to. `wikidata.mjs verify` treats a listed entry as reviewed and exits 0; an unlisted mismatch fails. Every line here was checked against the Wikidata label, and the reason is the same one in every case: an English Wikipedia article is often broader than the thing this site records (one item per family, not per model).",
   "checked": "2026-09-09",
   "exceptions": {
+    "10-gauge": "No id, deliberately. Q2330873 is the gauge measurement system, not the 10 gauge shell; the only free source is the article on the whole system. The same case as 16-gauge.",
+    "32-remington": "No id, deliberately. Q7311871 is the Remington Model 8 rifle, not the cartridge; .32 Remington has no article of its own.",
+    "4-5x40mmr-spp-1": "No id, deliberately. Q2632324 is the SPP-1 pistol, not its cartridge.",
+    "dreyse-paper-cartridge": "No id, deliberately. Q248292 is the Dreyse needle gun, not its cartridge.",
+    "arsenal-firearms": "No id, deliberately. Q4796392 is the AF2011A1 pistol, not the firm.",
+    "dreyse-zundnadel-factory": "No id, deliberately. Q71006 is Johann Nicolaus von Dreyse the person, not the factory; a person's item on a manufacturer record is a wrong join.",
+    "floro-international": "No id, deliberately. Q3439458 is the MK-9 submachine gun, not the firm.",
+    "leader-dynamics": "No id, deliberately. Q3228618 is the Leader rifle, not the firm.",
+    "svenska-automatvapen": "No id, deliberately. Q6398726 is the Kg m/40 gun, not the firm.",
     "glock-17": "Q172172 is 'Glock 17 — semi-automatic pistol'. The cited article 'Glock' resolves to Q739882, the pistol brand, which covers the whole series.",
     "glock": "Q702135 is 'Glock Ges.m.b.H. — Austrian weapons manufacturing company'. The cited article resolves to Q739882, the brand rather than the company.",
     "5-56x45mm-nato": "Q238456 is '5.56×45mm NATO — intermediate firearms cartridge'. This entry cites the M16 rifle article because that is where its sourced figures come from, not because the article is about the cartridge.",
@@ -41,6 +50,14 @@
     "7-62x17mm-type-64": "No id, deliberately. The cartridge has no Wikidata item of its own; its only free source is the article about the Type 64 pistol that fires it (Q4051905, the gun). The same case as 12-3x22mmr.",
     "officine-di-villar-perosa": "No id, deliberately. Q547245 is the Villar Perosa submachine gun, not Officine di Villar Perosa the firm that produced it; the firm has no Wikidata item of its own and its only free source is the article about the gun. The same case as military-police-systems and ar57-llc.",
     "lokesh-machines": "No id, deliberately. Q105409373 is the ASMI machine pistol, not Lokesh Machines the firm that produced it; the firm has no Wikidata item of its own and its only free source is the article about the gun. The same case as military-police-systems and ar57-llc.",
-    "sero-international": "No id, deliberately. Q1009592 is the Gepárd anti-materiel rifle, not Sero International the firm that produced it; the firm has no Wikidata item of its own and its only free source is the article about the rifle. The same case as military-police-systems and ar57-llc."
+    "sero-international": "No id, deliberately. Q1009592 is the Gepárd anti-materiel rifle, not Sero International the firm that produced it; the firm has no Wikidata item of its own and its only free source is the article about the rifle. The same case as military-police-systems and ar57-llc.",
+    "10-75x58mmr-berdan": "No id, deliberately. Q961805 is the Berdan rifle, not the cartridge; the only cited article is about that subject.",
+    "11-15x42mmr-werndl": "No id, deliberately. Q6713597 is the Werndl rifle, not the cartridge; the only cited article is about that subject.",
+    "13-9x33mmr-wanzl": "No id, deliberately. Q11735457 is the Wänzl rifle, not the cartridge; the only cited article is about that subject.",
+    "23x75mmr": "No id, deliberately. Q1137650 is the KS-23 carbine, not the shell; the only cited article is about that subject.",
+    "first-machine-industry-bureau": "No id, deliberately. Q5930844 is the Type 73 machine gun, not its maker; the only cited article is about that subject.",
+    "metallurgica-bresciana-gia-tempini": "No id, deliberately. Q2299280 is the Fiat–Revelli Modello 1935, not its maker; the only cited article is about that subject.",
+    "obr-sm-tarnow": "No id, deliberately. Q934899 is the Bor rifle, not the centre that developed it; the only cited article is about that subject.",
+    "pearl-manufacturing": "No id, deliberately. Q131578366 is the UC-9, not the firm; the only cited article is about that subject."
   }
 }

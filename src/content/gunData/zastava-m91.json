@@ -1,0 +1,100 @@
+{
+  "id": "zastava-m91",
+  "name": "Zastava M91",
+  "kind": "model",
+  "wikidataId": "Q148257",
+  "makerRef": "zastava-arms",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [],
+  "lineage": {
+    "derivedFrom": "zastava-m76"
+  },
+  "type": "rifle",
+  "action": "self-loading",
+  "operatingSystem": "gas-operated",
+  "designedIn": "serbia",
+  "producedIn": [
+    "serbia"
+  ],
+  "fireModes": [
+    "semi"
+  ],
+  "feedSystem": [
+    "detachable-box"
+  ],
+  "roles": [
+    "dmr"
+  ],
+  "introduced": 1992,
+  "massEmpty": {
+    "value": 5.15,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-zastava-m91",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1389073739",
+    "sourceNote": "The 5.15 kg the Wikipedia infobox gives with the optical sight fitted. The figure is not an empty weight, and the infobox cites no primary source for it."
+  },
+  "length": {
+    "value": 1195,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-zastava-m91",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1389073739",
+    "sourceNote": "The 1195 mm overall length in the Wikipedia infobox, which cites no primary source for it."
+  },
+  "barrelLength": {
+    "value": 620,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-zastava-m91",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1389073739",
+    "sourceNote": "The 620 mm part length in the Wikipedia infobox, which cites no primary source for it."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "7-62x54mmr",
+      "capacity": {
+        "value": 10,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-zastava-m91",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1389073739",
+        "sourceNote": "The 10-round detachable box magazine the Wikipedia article gives for the rifle."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/zastava-m91/hero.webp",
+      "alt": "A black semi-automatic rifle with a synthetic thumbhole stock, a telescopic sight on a side rail and a slotted muzzle device, on a grey display stand with a printed specification card",
+      "caption": "The Zastava M91 sniper rifle on display, with its telescopic sight and a specification card in front of it.",
+      "width": 1600,
+      "height": 461,
+      "credit": {
+        "author": "Srđan Popović",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zastava_M91.jpg",
+        "title": "File:Zastava M91.jpg",
+        "licenseType": "cc-by-sa"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-22",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-zastava-m91",
+      "type": "wikipedia",
+      "title": "Zastava M91",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1389073739",
+      "lang": "en",
+      "revision": "1389073739",
+      "accessed": "2026-12-22",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

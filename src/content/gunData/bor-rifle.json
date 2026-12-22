@@ -1,0 +1,147 @@
+{
+  "id": "bor-rifle",
+  "name": "Bor rifle",
+  "kind": "model",
+  "wikidataId": "Q934899",
+  "makerRef": "obr-sm-tarnow",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    {
+      "name": "Alex",
+      "kind": "nickname",
+      "note": "The development name, after the lead designer Aleksander Leżucha."
+    },
+    {
+      "name": "Alex-762",
+      "kind": "nickname",
+      "note": "The manufacturer's code for the 7.62 mm rifle after the .338 Lapua Magnum version was started."
+    }
+  ],
+  "lineage": {},
+  "type": "rifle",
+  "action": "bolt",
+  "operatingSystem": "manual",
+  "designedIn": "poland",
+  "producedIn": [
+    "poland"
+  ],
+  "fireModes": [
+    "single-shot"
+  ],
+  "feedSystem": [
+    "detachable-box"
+  ],
+  "roles": [
+    "sniper"
+  ],
+  "introduced": 2007,
+  "massEmpty": {
+    "value": 6.1,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-bor-rifle",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1291043935",
+    "sourceNote": "The 6.1 kg weight in the Wikipedia infobox. The infobox does not say whether a magazine is included, and cites no primary source for it."
+  },
+  "length": {
+    "value": 1038,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-bor-rifle",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1291043935",
+    "sourceNote": "The 1038 mm overall length of the 7.62 mm rifle, from the Wikipedia article's design section and infobox, which cite no primary source for it."
+  },
+  "barrelLength": {
+    "value": 680,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-bor-rifle",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1291043935",
+    "sourceNote": "The 680 mm barrel of the 7.62 mm rifle, from the Wikipedia article's design section and infobox, which cite no primary source for it."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "7-62x51mm-nato",
+      "capacity": {
+        "value": 10,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-bor-rifle",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1291043935",
+        "sourceNote": "The 10-round detachable box magazine in the Wikipedia infobox, which cites no primary source for it."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [
+    {
+      "id": "alex-tactical-sport-308",
+      "name": "Alex Tactical Sport .308 Winchester",
+      "summary": "The civilian form, chambered for .308 Winchester, with a simplified design that has fewer components and a 660 mm barrel.",
+      "overrides": {
+        "barrelLength": {
+          "value": 660,
+          "unit": "mm",
+          "status": "estimated",
+          "source": "wp-bor-rifle",
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1291043935",
+          "sourceNote": "The 660 mm barrel the Wikipedia article gives for the Alex Tactical Sport, which cites no primary source for it."
+        },
+        "massEmpty": {
+          "value": 5.3,
+          "unit": "kg",
+          "status": "estimated",
+          "source": "wp-bor-rifle",
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1291043935",
+          "sourceNote": "The 5.3 kg weight the Wikipedia article gives for the Alex Tactical Sport, which cites no primary source for it."
+        },
+        "chamberings": [
+          {
+            "cartridgeRef": "308-winchester",
+            "capacity": {
+              "value": 10,
+              "unit": "",
+              "status": "estimated",
+              "source": "wp-bor-rifle",
+              "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1291043935",
+              "sourceNote": "The 10-round double-stack box magazine the Wikipedia article gives for the Alex Tactical Sport."
+            },
+            "primary": true
+          }
+        ]
+      }
+    }
+  ],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/bor-rifle/hero.webp",
+      "alt": "A tan bolt-action sniper rifle with a large telescopic sight and a bipod, resting on the roof of a military vehicle, with a soldier in a maroon beret behind it",
+      "caption": "A 7.62 mm Bor, also called Alex, with a Leupold telescopic sight and bipod, on a vehicle at a public display.",
+      "width": 1600,
+      "height": 1068,
+      "credit": {
+        "author": "Silar",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:KBW_ALEX_Leupold_Mark_IV_7,62mm.jpg",
+        "title": "File:KBW ALEX Leupold Mark IV 7,62mm.jpg",
+        "licenseType": "cc-by-sa"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-22",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-bor-rifle",
+      "type": "wikipedia",
+      "title": "Bor rifle",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1291043935",
+      "lang": "en",
+      "revision": "1291043935",
+      "accessed": "2026-12-22",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

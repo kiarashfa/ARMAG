@@ -1,0 +1,155 @@
+{
+  "id": "heckler-koch-hk45",
+  "name": "Heckler & Koch HK45",
+  "kind": "model",
+  "wikidataId": "Q1563763",
+  "makerRef": "heckler-koch",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    {
+      "name": "HK45",
+      "kind": "nickname",
+      "note": "The short name the manufacturer and the article use."
+    }
+  ],
+  "lineage": {
+    "derivedFrom": "heckler-koch-usp"
+  },
+  "type": "pistol",
+  "action": "self-loading",
+  "operatingSystem": "short-recoil",
+  "designedIn": "germany",
+  "producedIn": [
+    "germany"
+  ],
+  "fireModes": [
+    "semi"
+  ],
+  "feedSystem": [
+    "detachable-box"
+  ],
+  "roles": [
+    "duty-sidearm"
+  ],
+  "introduced": 2006,
+  "massEmpty": {
+    "value": 0.77,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-heckler-koch-hk45",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1379044088",
+    "sourceNote": "The 770 g weight the Wikipedia infobox gives for the full-size HK45. The infobox does not say whether a magazine is included, and cites no primary source for it."
+  },
+  "length": {
+    "value": 204,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-heckler-koch-hk45",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1379044088",
+    "sourceNote": "The 204 mm overall length the Wikipedia infobox gives for the full-size HK45, which cites no primary source for it."
+  },
+  "barrelLength": {
+    "value": 113,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-heckler-koch-hk45",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1379044088",
+    "sourceNote": "The 113 mm barrel the Wikipedia infobox gives for the full-size HK45, which cites no primary source for it."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "45-acp",
+      "capacity": {
+        "value": 10,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-heckler-koch-hk45",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1379044088",
+        "sourceNote": "The 10-round detachable box magazine the Wikipedia infobox gives for the full-size HK45."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [
+    {
+      "id": "hk45c",
+      "name": "HK45 Compact (HK45C)",
+      "summary": "The compact form, with a shorter grip and a shorter slide and barrel, which takes the full-size magazines and the eight-round magazines.",
+      "overrides": {
+        "length": {
+          "value": 184,
+          "unit": "mm",
+          "status": "estimated",
+          "source": "wp-heckler-koch-hk45",
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1379044088",
+          "sourceNote": "The 184 mm overall length the Wikipedia infobox gives for the compact form."
+        },
+        "barrelLength": {
+          "value": 99,
+          "unit": "mm",
+          "status": "estimated",
+          "source": "wp-heckler-koch-hk45",
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1379044088",
+          "sourceNote": "The 99 mm barrel the Wikipedia infobox gives for the compact form."
+        },
+        "massEmpty": {
+          "value": 0.72,
+          "unit": "kg",
+          "status": "estimated",
+          "source": "wp-heckler-koch-hk45",
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1379044088",
+          "sourceNote": "The 720 g weight the Wikipedia infobox gives for the compact form. The infobox does not say whether a magazine is included."
+        }
+      }
+    }
+  ],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/heckler-koch-hk45/hero.webp",
+      "alt": "A black semi-automatic pistol with a threaded barrel, a rail under the front of the frame and a textured grip, photographed on a white ground",
+      "caption": "An HK45C, the compact form, with its threaded barrel, photographed on a white ground.",
+      "width": 1600,
+      "height": 1368,
+      "credit": {
+        "author": "Ckindel",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:HK_45C_Threaded_Barrel_Rear_View.JPG",
+        "title": "File:HK 45C Threaded Barrel Rear View.JPG",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+      }
+    },
+    {
+      "src": "images/guns/heckler-koch-hk45/threaded-barrel.webp",
+      "alt": "An HK45C with a threaded barrel, resting on its black carrying case with three .45 ACP cartridges in front",
+      "caption": "An HK45C with a threaded barrel for a suppressor, resting on its carrying case beside three .45 ACP cartridges.",
+      "width": 1200,
+      "height": 874,
+      "credit": {
+        "author": "Ckindel",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:HK45C_Threaded_Barrel.jpg",
+        "title": "File:HK45C Threaded Barrel.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-22",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-heckler-koch-hk45",
+      "type": "wikipedia",
+      "title": "Heckler & Koch HK45",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1379044088",
+      "lang": "en",
+      "revision": "1379044088",
+      "accessed": "2026-12-22",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

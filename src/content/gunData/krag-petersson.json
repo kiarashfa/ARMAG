@@ -1,0 +1,124 @@
+{
+  "id": "krag-petersson",
+  "name": "Krag–Petersson",
+  "kind": "model",
+  "wikidataId": "Q1773525",
+  "makerRef": null,
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    {
+      "name": "Krag-Petersson M1876",
+      "kind": "nickname",
+      "note": "The model designation the Norwegian Navy used, which the article gives in its references."
+    },
+    {
+      "name": "Krag-Petersson repeating rifle",
+      "kind": "nickname"
+    }
+  ],
+  "lineage": {},
+  "type": "rifle",
+  "action": "falling-block",
+  "operatingSystem": "manual",
+  "designedIn": "norway",
+  "producedIn": [
+    "sweden",
+    "norway"
+  ],
+  "fireModes": [],
+  "feedSystem": [
+    "tube"
+  ],
+  "roles": [
+    "service-rifle"
+  ],
+  "introduced": 1876,
+  "length": {
+    "value": null,
+    "unit": "mm",
+    "status": "placeholder",
+    "sourceNote": "The Wikipedia infobox and comparison table both give the overall length as unknown."
+  },
+  "massEmpty": {
+    "value": null,
+    "unit": "kg",
+    "status": "placeholder",
+    "sourceNote": "The Wikipedia infobox and comparison table both give the weight as unknown."
+  },
+  "barrelLength": {
+    "value": 951,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-krag-petersson",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1392340349",
+    "sourceNote": "The part length of 951 mm in the Wikipedia infobox, repeated as the barrel length in its comparison table, with no inline citation for it."
+  },
+  "productionTotal": {
+    "value": 975,
+    "unit": "",
+    "status": "estimated",
+    "source": "wp-krag-petersson",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1392340349",
+    "sourceNote": "The 975 production rifles in the Wikipedia infobox, which counts them apart from 17 prototypes and preproduction models, 30 Norwegian trial rifles and 115 Danish trial rifles."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "12-17x42mm-rf",
+      "capacity": {
+        "value": 10,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-krag-petersson",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1392340349",
+        "sourceNote": "The 10-round tubular magazine the article describes, with one more round that the article says could be fired from the chamber. The article's figure is not cited to a primary source."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/krag-petersson/hero.webp",
+      "alt": "Four rifles hung on a white museum wall, from the top: a carved-stock rifle with a telescope sight, a Krag–Petersson with a silver receiver and a sling, a Jarmann rifle with a long barrel, and a Remington rolling-block rifle",
+      "caption": "A Krag–Petersson, second from the top, displayed at the Fram Museum in Oslo with a Krag–Jørgensen, a Jarmann M1884 and a Remington M1867.",
+      "width": 1600,
+      "height": 878,
+      "credit": {
+        "author": "WegianWarrior at English Wikipedia",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Krag-J%C3%B8rgensen,_Krag-Petersson,_Jarman_M1884_and_Remington_M1867.jpg",
+        "title": "File:Krag-Jørgensen, Krag-Petersson, Jarman M1884 and Remington M1867.jpg",
+        "licenseType": "public-domain"
+      }
+    },
+    {
+      "src": "images/guns/krag-petersson/training-manual.webp",
+      "alt": "A line drawing of the action in side section, with lettered parts, a tubular magazine, a hammer and a trigger guard, under a handwritten caption",
+      "caption": "A figure from the rifle's original training manual, captioned for loading the magazine. It shows the action's internal parts with the magazine loaded.",
+      "width": 1000,
+      "height": 439,
+      "credit": {
+        "author": "Unknown author",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Krag_Petersson_1.jpg",
+        "title": "File:Krag Petersson 1.jpg",
+        "licenseType": "public-domain"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-22",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-krag-petersson",
+      "type": "wikipedia",
+      "title": "Krag–Petersson",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1392340349",
+      "lang": "en",
+      "revision": "1392340349",
+      "accessed": "2026-12-22",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

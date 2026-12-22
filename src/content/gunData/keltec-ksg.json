@@ -1,0 +1,104 @@
+{
+  "id": "keltec-ksg",
+  "name": "KelTec KSG",
+  "kind": "model",
+  "wikidataId": "Q4202781",
+  "makerRef": "kel-tec",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    {
+      "name": "Kel-Tec KSG",
+      "kind": "nickname",
+      "note": "The hyphenated spelling of the company name."
+    }
+  ],
+  "lineage": {},
+  "type": "shotgun",
+  "action": "pump",
+  "operatingSystem": "manual",
+  "designedIn": "united-states",
+  "producedIn": [],
+  "fireModes": [
+    "single-shot"
+  ],
+  "feedSystem": [
+    "tube"
+  ],
+  "roles": [],
+  "introduced": 2011,
+  "productionYears": {
+    "start": 2011,
+    "end": null
+  },
+  "massEmpty": {
+    "value": 3.13,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-keltec-ksg",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1379431726",
+    "sourceNote": "Converted from the Wikipedia infobox's weight of 6.9 lb. The infobox does not say whether the figure includes any accessory."
+  },
+  "length": {
+    "value": null,
+    "unit": "mm",
+    "status": "conflicting-sources",
+    "source": "wp-keltec-ksg",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1379431726",
+    "sourceNote": "The Wikipedia infobox gives an overall length of 26.1 in (662.9 mm), and the article's text gives 633 mm."
+  },
+  "barrelLength": {
+    "value": 469.9,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-keltec-ksg",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1379431726",
+    "sourceNote": "Converted from the Wikipedia infobox's part length of 18.5 in, which the infobox treats as the barrel length."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "12-gauge",
+      "capacity": {
+        "value": 15,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-keltec-ksg",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1379431726",
+        "sourceNote": "Fourteen rounds in the two tubes, seven in each for 2¾-inch shells, and one in the chamber, from the article's description of the magazines and its 14+1 rating."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/keltec-ksg/hero.webp",
+      "alt": "A black bullpup shotgun with a shell carrier on its top rail holding six 12-gauge shells, with the pistol grip and the folding stock at either end, on a white ground.",
+      "caption": "A KelTec KSG with a shell carrier fitted to the top rail, holding six shotshells, shown on a white ground.",
+      "width": 1600,
+      "height": 637,
+      "credit": {
+        "author": "Mesa Tactical",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kel-tec_KSG1.jpg",
+        "title": "File:Kel-tec KSG1.jpg",
+        "licenseType": "cc-by"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-22",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-keltec-ksg",
+      "type": "wikipedia",
+      "title": "KelTec KSG",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1379431726",
+      "lang": "en",
+      "revision": "1379431726",
+      "accessed": "2026-12-22",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

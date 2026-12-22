@@ -1,0 +1,93 @@
+{
+  "id": "type-85-submachine-gun",
+  "name": "Type 85 submachine gun",
+  "kind": "model",
+  "wikidataId": "Q1027598",
+  "makerRef": "norinco",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    {
+      "name": "1985 Year Type Submachine Gun",
+      "kind": "nickname",
+      "note": "The English translation of the Chinese name that the article gives."
+    }
+  ],
+  "lineage": {},
+  "type": "submachine-gun",
+  "action": "self-loading",
+  "operatingSystem": "blowback-simple",
+  "designedIn": "china",
+  "producedIn": [
+    "china"
+  ],
+  "fireModes": [
+    "semi",
+    "automatic"
+  ],
+  "feedSystem": [
+    "detachable-box"
+  ],
+  "roles": [
+    "personal-defence"
+  ],
+  "introduced": 1985,
+  "productionYears": {
+    "start": 1985,
+    "end": null
+  },
+  "massEmpty": {
+    "value": 1.9,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-type-85-submachine-gun",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1346148674",
+    "sourceNote": "The Wikipedia infobox's weight of 1.9 kg. The infobox does not say whether the figure includes the magazine."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "7-62x25mm-tokarev",
+      "capacity": {
+        "value": 30,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-type-85-submachine-gun",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1346148674",
+        "sourceNote": "The Wikipedia infobox's 30-round box magazine, the same magazine the article says the Type 64 used."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/type-85-submachine-gun/hero.webp",
+      "alt": "A light submachine gun on a pegboard display, with a wooden pistol grip, a tubular receiver, a curved 30-round magazine and a folding stock extended to the left, beside a Chinese caption card.",
+      "caption": "A Type 85 submachine gun on display, with its stock extended, beside a card that gives its designation as the 85 type 7.62 mm light submachine gun.",
+      "width": 1600,
+      "height": 800,
+      "credit": {
+        "author": "Tyg728",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Type_85_submachine_gun.jpg",
+        "title": "File:Type 85 submachine gun.jpg",
+        "licenseType": "cc-by-sa"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-22",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-type-85-submachine-gun",
+      "type": "wikipedia",
+      "title": "Type 85 submachine gun",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1346148674",
+      "lang": "en",
+      "revision": "1346148674",
+      "accessed": "2026-12-22",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "id": "35-whelen",
+  "name": ".35 Whelen",
+  "wikidataId": "Q4545305",
+  "aliases": [],
+  "designedBy": "Townsend Whelen and James Howe",
+  "productionYears": {
+    "start": 1988,
+    "end": null
+  },
+  "standard": "none",
+  "caseType": "rimless",
+  "caseShape": "bottleneck",
+  "bulletDiameter": {
+    "value": 9.09,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-35-whelen",
+    "sourceNote": "Converted from the Wikipedia infobox's bullet diameter of 0.358 in. No primary source for the cartridge was checked."
+  },
+  "neckDiameter": {
+    "value": 9.78,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-35-whelen",
+    "sourceNote": "Converted from the Wikipedia infobox's neck diameter of 0.385 in. No primary source for the cartridge was checked."
+  },
+  "baseDiameter": {
+    "value": 11.99,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-35-whelen",
+    "sourceNote": "Converted from the Wikipedia infobox's base diameter of 0.472 in. No primary source for the cartridge was checked."
+  },
+  "rimDiameter": {
+    "value": 12.01,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-35-whelen",
+    "sourceNote": "Converted from the Wikipedia infobox's rim diameter of 0.473 in. No primary source for the cartridge was checked."
+  },
+  "caseLength": {
+    "value": 63.35,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-35-whelen",
+    "sourceNote": "Converted from the Wikipedia infobox's case length of 2.494 in. No primary source for the cartridge was checked."
+  },
+  "overallLength": {
+    "value": 84.84,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-35-whelen",
+    "sourceNote": "Converted from the Wikipedia infobox's overall length of 3.340 in. No primary source for the cartridge was checked."
+  },
+  "loads": [
+    {
+      "id": "fn-180-gr",
+      "name": "180 gr FN",
+      "bulletMass": {
+        "value": 11.66,
+        "unit": "g",
+        "status": "estimated",
+        "source": "wp-35-whelen",
+        "sourceNote": "Converted from the 180 grain bullet that the Wikipedia infobox gives, taken from an Accurate Powder load guide."
+      },
+      "bulletType": "FN",
+      "velocityByBarrel": []
+    },
+    {
+      "id": "sp-200-gr",
+      "name": "200 gr SP",
+      "bulletMass": {
+        "value": 12.96,
+        "unit": "g",
+        "status": "estimated",
+        "source": "wp-35-whelen",
+        "sourceNote": "Converted from the 200 grain bullet that the Wikipedia infobox gives, taken from an Accurate Powder load guide."
+      },
+      "bulletType": "SP",
+      "velocityByBarrel": []
+    },
+    {
+      "id": "sbt-225-gr",
+      "name": "225 gr SBT",
+      "bulletMass": {
+        "value": 14.58,
+        "unit": "g",
+        "status": "estimated",
+        "source": "wp-35-whelen",
+        "sourceNote": "Converted from the 225 grain bullet that the Wikipedia infobox gives, taken from an Accurate Powder load guide."
+      },
+      "bulletType": "SBT",
+      "velocityByBarrel": []
+    },
+    {
+      "id": "rn-250-gr",
+      "name": "250 gr RN",
+      "bulletMass": {
+        "value": 16.2,
+        "unit": "g",
+        "status": "estimated",
+        "source": "wp-35-whelen",
+        "sourceNote": "Converted from the 250 grain bullet that the Wikipedia infobox gives, taken from an Accurate Powder load guide."
+      },
+      "bulletType": "RN",
+      "velocityByBarrel": []
+    }
+  ],
+  "images": [
+    {
+      "src": "images/cartridges/35-whelen/hero.webp",
+      "alt": "Two rifle cartridges side by side in front of an ammunition box: a .30-06 Springfield with a grey-tipped bullet on the left and a .35 Whelen with a copper pointed bullet on the right.",
+      "caption": "The .30-06 Springfield on the left and the .35 Whelen on the right. The .35 Whelen is the .30-06 case necked up to take a .35 calibre bullet.",
+      "width": 528,
+      "height": 1200,
+      "credit": {
+        "author": "Hellbus",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:.30-06,_.35_Whelen.jpg",
+        "title": "File:.30-06, .35 Whelen.jpg",
+        "licenseType": "cc-by-sa"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-22",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-35-whelen",
+      "type": "wikipedia",
+      "title": ".35 Whelen",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1377872599",
+      "lang": "en",
+      "revision": "1377872599",
+      "accessed": "2026-12-22",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "id": "colt-2000",
+  "name": "Colt 2000",
+  "kind": "model",
+  "wikidataId": "Q5149385",
+  "makerRef": "colt",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    {
+      "name": "All American 2000",
+      "kind": "commercial",
+      "note": "The name the pistol was marketed under when it was introduced."
+    }
+  ],
+  "lineage": {},
+  "type": "pistol",
+  "action": "self-loading",
+  "operatingSystem": "short-recoil",
+  "designedIn": "united-states",
+  "producedIn": [
+    "united-states"
+  ],
+  "fireModes": [
+    "semi"
+  ],
+  "feedSystem": [
+    "detachable-box"
+  ],
+  "roles": [
+    "duty-sidearm"
+  ],
+  "introduced": 1990,
+  "productionYears": {
+    "start": 1992,
+    "end": 1994
+  },
+  "massEmpty": {
+    "value": 0.8221,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-colt-2000",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1369063773",
+    "sourceNote": "Converted from the 29 oz the infobox gives for the polymer-framed version. The infobox does not say whether a magazine is included."
+  },
+  "length": {
+    "value": 190,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-colt-2000",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1369063773",
+    "sourceNote": "The 190 mm overall length in the infobox, which cites no primary source for it."
+  },
+  "productionTotal": {
+    "value": 20000,
+    "unit": "",
+    "status": "estimated",
+    "source": "wp-colt-2000",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1369063773",
+    "sourceNote": "The figure of about 20,000 in the infobox, which cites no primary source for it."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "9x19mm-parabellum",
+      "capacity": {
+        "value": 15,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-colt-2000",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1369063773",
+        "sourceNote": "The 15-round detachable box magazine in the article's opening sentence and the infobox."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [
+    {
+      "id": "aluminum-frame",
+      "name": "Aluminum frame",
+      "summary": "The aluminum-framed version, with wooden grips, made in a short run alongside the polymer-framed pistol.",
+      "overrides": {
+        "massEmpty": {
+          "value": 0.9072,
+          "unit": "kg",
+          "status": "estimated",
+          "source": "wp-colt-2000",
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1369063773",
+          "sourceNote": "Converted from the 32 oz the infobox gives for the aluminum-framed version. The infobox does not say whether a magazine is included."
+        }
+      }
+    }
+  ],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/colt-2000/hero.webp",
+      "alt": "A black polymer-framed pistol with a squared slide and textured grip panels, photographed from the right side on a plain pale ground",
+      "caption": "A polymer-framed Colt All American 2000 pistol, photographed from the side in a private collection.",
+      "width": 250,
+      "height": 188,
+      "credit": {
+        "author": "Mike Searson at en.wikipedia",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Colt2000.jpg",
+        "title": "File:Colt2000.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-22",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-colt-2000",
+      "type": "wikipedia",
+      "title": "Colt 2000",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1369063773",
+      "lang": "en",
+      "revision": "1369063773",
+      "accessed": "2026-12-22",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

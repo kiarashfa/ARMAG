@@ -1,0 +1,140 @@
+{
+  "id": "m250-light-machine-gun",
+  "name": "M250 light machine gun",
+  "kind": "model",
+  "wikidataId": "Q112229804",
+  "makerRef": "sig-sauer-ag",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    {
+      "name": "XM250",
+      "kind": "nickname",
+      "note": "The designation the light machine gun carried before it was type classified as the M250 in May 2025."
+    },
+    {
+      "name": "SIG LMG-6.8",
+      "kind": "commercial",
+      "note": "The manufacturer's name for the 6.8×51mm Common Cartridge form of the light machine gun."
+    }
+  ],
+  "lineage": {},
+  "type": "machine-gun",
+  "action": "self-loading",
+  "operatingSystem": "gas-short-stroke",
+  "designedIn": "united-states",
+  "producedIn": [],
+  "fireModes": [
+    "automatic"
+  ],
+  "feedSystem": [
+    "belt"
+  ],
+  "roles": [],
+  "introduced": 2024,
+  "cyclicRate": {
+    "value": 825,
+    "unit": "rpm",
+    "status": "estimated",
+    "source": "wp-m250-light-machine-gun",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1385624950",
+    "sourceNote": "The midpoint of the 700 to 950 rounds per minute range the Wikipedia infobox gives. No primary source gives a single rate for the rifle."
+  },
+  "massEmpty": {
+    "value": 5.8967,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-m250-light-machine-gun",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1385624950",
+    "sourceNote": "Converted from the 13 lb the article gives for the M250. The article does not say whether a pouch or the bipod is included."
+  },
+  "length": {
+    "value": null,
+    "unit": "mm",
+    "status": "placeholder",
+    "sourceNote": "The Wikipedia infobox gives 41.87 in with a suppressor fitted and no unsuppressed overall length, so no figure is recorded."
+  },
+  "barrelLength": {
+    "value": 444.5,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-m250-light-machine-gun",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1385624950",
+    "sourceNote": "Converted from the 17.5 in part length the infobox gives, which cites The Firearm Blog."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "277-fury",
+      "capacity": {
+        "value": 100,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-m250-light-machine-gun",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1385624950",
+        "sourceNote": "The 100-round semi-rigid pouch the article gives for the basic combat load. The gun is belt-fed, so this is a belt count, not a magazine."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [
+    {
+      "id": "m250a1",
+      "name": "M250A1",
+      "summary": "The improved variant, with weight reduction and a 13 in barrel.",
+      "overrides": {
+        "barrelLength": {
+          "value": 330.2,
+          "unit": "mm",
+          "status": "estimated",
+          "source": "wp-m250-light-machine-gun",
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1385624950",
+          "sourceNote": "Converted from the 13 in barrel the article gives for the M250A1, which cites a TWZ report of October 2026."
+        }
+      }
+    }
+  ],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/m250-light-machine-gun/hero.webp",
+      "alt": "A tan light machine gun with an optic on a rail, a suppressor on the muzzle, a bipod and a semi-rigid ammunition pouch hanging below the receiver, on a white ground",
+      "caption": "An M250 with its optic, suppressor, bipod and a semi-rigid ammunition pouch, shown on a white ground. The caption does not identify a variant.",
+      "width": 1600,
+      "height": 645,
+      "credit": {
+        "author": "Todd Mozes",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:M250_Automatic_Rifle.png",
+        "title": "File:M250 Automatic Rifle.png",
+        "licenseType": "public-domain"
+      }
+    },
+    {
+      "src": "images/guns/m250-light-machine-gun/in-service.webp",
+      "alt": "A soldier in a camouflage hood lying prone in snow, firing a tan machine gun with an optic, a suppressor and a bipod, with an ammunition pouch beneath the receiver",
+      "caption": "A soldier firing an M250 from the prone position in snow, with its optic, suppressor and bipod, during a combined arms live-fire exercise in 2026.",
+      "width": 1200,
+      "height": 800,
+      "credit": {
+        "author": "Staff Sgt. Jewell Fatula",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Operation_Lethal_Eagle_26.1_3MBDE_CALFEX_07.jpg",
+        "title": "File:Operation Lethal Eagle 26.1 3MBDE CALFEX 07.jpg",
+        "licenseType": "public-domain"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-22",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-m250-light-machine-gun",
+      "type": "wikipedia",
+      "title": "M250 light machine gun",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1385624950",
+      "lang": "en",
+      "revision": "1385624950",
+      "accessed": "2026-12-22",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

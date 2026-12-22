@@ -1,0 +1,131 @@
+{
+  "id": "winchester-model-1887-1901",
+  "name": "Winchester Model 1887/1901",
+  "kind": "model",
+  "wikidataId": "Q1361561",
+  "makerRef": "winchester-repeating-arms",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    {
+      "name": "Winchester Model 1887",
+      "kind": "nickname",
+      "note": "The name the article gives the 1887 shotgun, which the 1901 model followed."
+    },
+    {
+      "name": "Winchester Model 1901",
+      "kind": "nickname",
+      "note": "The name the article gives the redesigned 10-gauge shotgun of 1901."
+    }
+  ],
+  "lineage": {},
+  "type": "shotgun",
+  "action": "lever",
+  "operatingSystem": "manual",
+  "designedIn": "united-states",
+  "producedIn": [
+    "united-states"
+  ],
+  "fireModes": [
+    "single-shot"
+  ],
+  "feedSystem": [
+    "tube"
+  ],
+  "roles": [],
+  "introduced": 1887,
+  "productionYears": {
+    "start": 1887,
+    "end": 1920
+  },
+  "massEmpty": {
+    "value": 3.63,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-winchester-model-1887",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1375010011",
+    "sourceNote": "Converted from the Wikipedia infobox's weight of 8 lb. The infobox does not say whether the figure includes the magazine."
+  },
+  "length": {
+    "value": 997,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-winchester-model-1887",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1375010011",
+    "sourceNote": "The Wikipedia infobox's overall length of 39¼ in, given as 997 mm."
+  },
+  "barrelLength": {
+    "value": 762,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-winchester-model-1887",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1375010011",
+    "sourceNote": "The Wikipedia article's standard barrel length of 30 in, converted to millimetres. The article gives 32 in as a special order and 20 in as a later option."
+  },
+  "productionTotal": {
+    "value": 64855,
+    "unit": "",
+    "status": "estimated",
+    "source": "wp-winchester-model-1887",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1375010011",
+    "sourceNote": "The Wikipedia article's figure for the Model 1887 from 1887 to 1901, which the article takes from a 2007 collectors' guide."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "12-gauge",
+      "capacity": {
+        "value": 6,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-winchester-model-1887",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1375010011",
+        "sourceNote": "The Wikipedia infobox's 5+1 round tubular magazine, which counts one round in the chamber."
+      },
+      "primary": true
+    },
+    {
+      "cartridgeRef": "10-gauge",
+      "capacity": {
+        "value": 6,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-winchester-model-1887",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1375010011",
+        "sourceNote": "The Wikipedia infobox's 5+1 round tubular magazine, which counts one round in the chamber."
+      },
+      "primary": false
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/winchester-model-1887-1901/hero.webp",
+      "alt": "A lever-action shotgun with a long barrel, a tube magazine under it, a walnut stock and a looped lever, on a white ground.",
+      "caption": "A modern reproduction of the Winchester Model 1887 lever-action shotgun, not an original gun. The photograph shows the 1887 pattern.",
+      "width": 1270,
+      "height": 370,
+      "credit": {
+        "author": "Commander Zulu",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:M1887_LH_noBG.png",
+        "title": "File:M1887 LH noBG.png",
+        "licenseType": "cc-by-sa"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-22",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-winchester-model-1887",
+      "type": "wikipedia",
+      "title": "Winchester Model 1887/1901",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1375010011",
+      "lang": "en",
+      "revision": "1375010011",
+      "accessed": "2026-12-22",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

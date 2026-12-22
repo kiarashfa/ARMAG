@@ -1,0 +1,144 @@
+{
+  "id": "blaser-r93-tactical",
+  "name": "Blaser R93 Tactical",
+  "kind": "model",
+  "wikidataId": "Q1054711",
+  "makerRef": "blaser",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    {
+      "name": "Blaser Tactical 2",
+      "kind": "nickname",
+      "note": "The name of the second generation of the Tactical, from 2005."
+    },
+    {
+      "name": "Blaser R93 LRS2",
+      "kind": "nickname",
+      "note": "The name the infobox gives for the rifle, from the Long Range Sporter 2 line."
+    }
+  ],
+  "lineage": {
+    "derivedFrom": "blaser-r93"
+  },
+  "type": "rifle",
+  "action": "straight-pull",
+  "operatingSystem": "manual",
+  "designedIn": "germany",
+  "producedIn": [
+    "germany"
+  ],
+  "fireModes": [
+    "single-shot"
+  ],
+  "feedSystem": [
+    "detachable-box"
+  ],
+  "roles": [
+    "sniper"
+  ],
+  "introduced": 1993,
+  "productionYears": {
+    "start": 1993,
+    "end": 2017
+  },
+  "massEmpty": {
+    "value": 5.4,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-blaser-r93-tactical",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1387820294",
+    "sourceNote": "The 5.4 kg empty weight the infobox gives for the .223 Remington, .308 Winchester and .300 Winchester Magnum versions. The infobox does not say whether a magazine is included."
+  },
+  "barrelLength": {
+    "value": 635,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-blaser-r93-tactical",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1387820294",
+    "sourceNote": "Converted from the 25 in barrel the infobox gives for the .223 Remington, .308 Winchester and .300 Winchester Magnum versions, citing a Blaser specification sheet for the LRS2."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "308-winchester",
+      "capacity": {
+        "value": 5,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-blaser-r93-tactical",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1387820294",
+        "sourceNote": "The 5-round detachable box magazine the infobox gives for the rifle, which it says holds four rounds in .300 Winchester Magnum."
+      },
+      "primary": true
+    },
+    {
+      "cartridgeRef": "223-remington",
+      "capacity": {
+        "value": 5,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-blaser-r93-tactical",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1387820294",
+        "sourceNote": "The 5-round detachable box magazine the infobox gives for the rifle."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "300-winchester-magnum",
+      "capacity": {
+        "value": 4,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-blaser-r93-tactical",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1387820294",
+        "sourceNote": "The four-round capacity the infobox gives for .300 Winchester Magnum, against five for the other chamberings."
+      },
+      "primary": false
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/blaser-r93-tactical/hero.webp",
+      "alt": "A dark bolt-action rifle with a scope, a bipod and a muzzle brake, lying on a pavement beside a grass verge in bright sunlight, with a shooting bag under the stock",
+      "caption": "A Blaser R93 Tactical rifle on its bipod, with a scope and a shooting bag, on a pavement.",
+      "width": 1600,
+      "height": 920,
+      "credit": {
+        "author": "André Gustavo Stumpf from Brasil",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blaser_R93_Tactical_(7029716561).jpg",
+        "title": "File:Blaser R93 Tactical (7029716561).jpg",
+        "licenseType": "cc-by"
+      }
+    },
+    {
+      "src": "images/guns/blaser-r93-tactical/in-service.webp",
+      "alt": "A man in dark clothing and a dark cap lying prone behind a bolt-action rifle with a scope and a bipod, firing on a paved range beside grass",
+      "caption": "A prone sniper of Brazil's Comando de Operações Táticas, the federal police counter-terrorism unit, with a bolt-action rifle on its bipod.",
+      "width": 1200,
+      "height": 795,
+      "credit": {
+        "author": "André Gustavo Stumpf from Brasil",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:COT_(6883626676).jpg",
+        "title": "File:COT (6883626676).jpg",
+        "licenseType": "cc-by"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-22",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-blaser-r93-tactical",
+      "type": "wikipedia",
+      "title": "Blaser R93 Tactical",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1387820294",
+      "lang": "en",
+      "revision": "1387820294",
+      "accessed": "2026-12-22",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

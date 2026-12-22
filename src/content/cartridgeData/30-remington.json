@@ -1,0 +1,109 @@
+{
+  "id": "30-remington",
+  "name": ".30 Remington",
+  "wikidataId": "Q4209700",
+  "aliases": [
+    {
+      "name": "7.8×52mm",
+      "kind": "nickname",
+      "note": "The metric designation the article gives alongside the .30 Remington name."
+    }
+  ],
+  "designedBy": "Remington Arms",
+  "introduced": 1906,
+  "standard": "none",
+  "caseType": "rimless",
+  "bulletDiameter": {
+    "value": 7.82,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-30-remington",
+    "sourceNote": "Converted from the Wikipedia infobox's bullet diameter of 0.308 in. No primary source for the cartridge was checked."
+  },
+  "baseDiameter": {
+    "value": 10.69,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-30-remington",
+    "sourceNote": "Converted from the Wikipedia infobox's base diameter of 0.421 in. No primary source for the cartridge was checked."
+  },
+  "rimDiameter": {
+    "value": 10.72,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-30-remington",
+    "sourceNote": "Converted from the Wikipedia infobox's rim diameter of 0.422 in. No primary source for the cartridge was checked."
+  },
+  "caseLength": {
+    "value": 52.32,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-30-remington",
+    "sourceNote": "Converted from the Wikipedia infobox's case length of 2.06 in. No primary source for the cartridge was checked."
+  },
+  "overallLength": {
+    "value": 64.14,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-30-remington",
+    "sourceNote": "Converted from the Wikipedia infobox's overall length of 2.525 in. No primary source for the cartridge was checked."
+  },
+  "loads": [
+    {
+      "id": "round-nose-150-gr",
+      "name": "150 gr Core-Lokt round nose",
+      "bulletMass": {
+        "value": 9.72,
+        "unit": "g",
+        "status": "estimated",
+        "source": "wp-30-remington",
+        "sourceNote": "Converted from the 150 grain bullet that the Wikipedia infobox gives for a Core-Lokt round-nose load."
+      },
+      "bulletType": "Core-Lokt Round Nose",
+      "velocityByBarrel": []
+    },
+    {
+      "id": "hp-rn-170-gr",
+      "name": "170 gr Core-Lokt HP round nose",
+      "bulletMass": {
+        "value": 11.02,
+        "unit": "g",
+        "status": "estimated",
+        "source": "wp-30-remington",
+        "sourceNote": "Converted from the 170 grain bullet that the Wikipedia infobox gives for a Core-Lokt hollow-point round-nose load."
+      },
+      "bulletType": "Core-Lokt HP RN",
+      "velocityByBarrel": []
+    }
+  ],
+  "images": [
+    {
+      "src": "images/cartridges/30-remington/hero.webp",
+      "alt": "Three rifle cartridges in a row beside a steel ruler marked in inches and millimetres: a short pointed bullet on the left, a rimless case with a rounded bullet in the centre and a longer bottleneck round on the right.",
+      "caption": "The .30 Remington is the centre cartridge, with a .223 Remington on the left and a .308 Winchester on the right for size.",
+      "width": 1600,
+      "height": 1285,
+      "credit": {
+        "author": "Ultratone85",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:.30_Remington_with_.223_Rem_and_.308_Win.JPG",
+        "title": "File:.30 Remington with .223 Rem and .308 Win.JPG",
+        "licenseType": "cc-by-sa"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-22",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-30-remington",
+      "type": "wikipedia",
+      "title": ".30 Remington",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1297105287",
+      "lang": "en",
+      "revision": "1297105287",
+      "accessed": "2026-12-22",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

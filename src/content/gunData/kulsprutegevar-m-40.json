@@ -1,0 +1,103 @@
+{
+  "id": "kulsprutegevar-m-40",
+  "name": "Kulsprutegevär m/40",
+  "kind": "model",
+  "wikidataId": "Q6398726",
+  "makerRef": "svenska-automatvapen",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    {
+      "name": "Kg m/40",
+      "kind": "nickname",
+      "note": "The abbreviated designation the article uses throughout."
+    },
+    {
+      "name": "Kulsprutegevär m/1940",
+      "kind": "nickname",
+      "note": "The full designation the infobox gives for the gun."
+    }
+  ],
+  "lineage": {},
+  "type": "machine-gun",
+  "action": "self-loading",
+  "operatingSystem": "gas-long-stroke",
+  "designedIn": "sweden",
+  "producedIn": [
+    "sweden"
+  ],
+  "fireModes": [
+    "automatic"
+  ],
+  "feedSystem": [
+    "detachable-box"
+  ],
+  "roles": [],
+  "introduced": 1941,
+  "productionYears": {
+    "start": 1941,
+    "end": 1943
+  },
+  "cyclicRate": {
+    "value": 480,
+    "unit": "rpm",
+    "status": "estimated",
+    "source": "wp-kulsprutegevar-m-40",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1392048046",
+    "sourceNote": "The rate of fire of 480 rounds a minute that the Wikipedia article gives for the 6.5×55mm version."
+  },
+  "productionTotal": {
+    "value": 4926,
+    "unit": "",
+    "status": "estimated",
+    "source": "wp-kulsprutegevar-m-40",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1392048046",
+    "sourceNote": "The Wikipedia article's total of 4,926 rifles delivered to Swedish forces. The infobox gives a different figure of 5,406."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "6-5x55mm-swedish",
+      "capacity": {
+        "value": 20,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-kulsprutegevar-m-40",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1392048046",
+        "sourceNote": "The 20-round magazine that the Wikipedia article describes for the gun."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/kulsprutegevar-m-40/hero.webp",
+      "alt": "Two views of a light machine gun with a wooden stock and pistol grip and a bipod under the barrel, one above the other on a white ground.",
+      "caption": "The Kulsprutegevär m/40 from the Swedish Army Museum, shown from both sides, in its 6.5×55mm form.",
+      "width": 1600,
+      "height": 924,
+      "credit": {
+        "author": "Armémuseum (The Swedish Army Museum) through the Digital Museum",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kulsprutegevär_m_1940_Sverige_6,5x55mm_Armémuseum_noBG.jpg",
+        "title": "File:Kulsprutegevär m 1940 Sverige 6,5x55mm Armémuseum noBG.jpg",
+        "licenseType": "cc-by-sa"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-22",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-kulsprutegevar-m-40",
+      "type": "wikipedia",
+      "title": "Kulsprutegevär m/40",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1392048046",
+      "lang": "en",
+      "revision": "1392048046",
+      "accessed": "2026-12-22",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

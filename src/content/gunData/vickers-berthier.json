@@ -1,0 +1,122 @@
+{
+  "id": "vickers-berthier",
+  "name": "Vickers–Berthier",
+  "kind": "model",
+  "wikidataId": "Q544568",
+  "makerRef": "vickers-armstrongs",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    {
+      "name": "VB light machine gun",
+      "kind": "nickname",
+      "note": "The abbreviation the article uses for the gun."
+    }
+  ],
+  "lineage": {},
+  "type": "machine-gun",
+  "action": "self-loading",
+  "operatingSystem": "gas-operated",
+  "designedIn": "united-kingdom",
+  "producedIn": [
+    "united-kingdom",
+    "india"
+  ],
+  "fireModes": [
+    "automatic"
+  ],
+  "feedSystem": [
+    "detachable-box"
+  ],
+  "roles": [],
+  "introduced": 1928,
+  "productionYears": {
+    "start": 1933,
+    "end": 1942
+  },
+  "massEmpty": {
+    "value": 11.1,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-vickers-berthier",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1362835943",
+    "sourceNote": "The 11.1 kg the Wikipedia infobox gives for the 24.4 lb weight. The article's text gives about 24 lb and does not say whether a magazine is included."
+  },
+  "length": {
+    "value": 1155.7,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-vickers-berthier",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1362835943",
+    "sourceNote": "Converted from the 45.5 in overall length the infobox gives. The infobox cites no primary source for it."
+  },
+  "cyclicRate": {
+    "value": 500,
+    "unit": "rpm",
+    "status": "estimated",
+    "source": "wp-vickers-berthier",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1362835943",
+    "sourceNote": "The 500 rounds per minute the article gives from Neil Grant's The Bren Gun (2013). The infobox gives a range of 450 to 600, and 500 falls within it."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "303-british",
+      "capacity": {
+        "value": 30,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-vickers-berthier",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1362835943",
+        "sourceNote": "The 30-round box magazine the article describes, which the infobox also gives."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/vickers-berthier/hero.webp",
+      "alt": "A dark-finished light machine gun on a folding bipod, with a grip on the barrel and a wooden butt, displayed in a glass case beside a yellow label",
+      "caption": "A Vickers–Berthier light machine gun on its bipod, in a museum case at the Batey ha-Osef museum in Tel Aviv.",
+      "width": 1600,
+      "height": 891,
+      "credit": {
+        "author": "Bukvoed",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vickers-Berthier-M1924-light-machine-gun-batey-haosef-1.jpg",
+        "title": "File:Vickers-Berthier-M1924-light-machine-gun-batey-haosef-1.jpg",
+        "licenseType": "cc-by",
+        "licenseVersion": "3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0/"
+      }
+    },
+    {
+      "src": "images/guns/vickers-berthier/wartime-plate.webp",
+      "alt": "A black and white line drawing of a light machine gun with a curved box magazine, a bipod and a wooden butt, on a pale ground",
+      "caption": "A German wartime plate of the Vickers–Berthier, catalogued as leichtes Maschinengewehr 135(e) and dated January 1941. It is a drawing, not a photograph of a surviving gun.",
+      "width": 631,
+      "height": 315,
+      "credit": {
+        "author": "Heereswaffenamt",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:D50-2_Nr_135_(e)_(1941-01-02)_7,7_mm_leichtes_Maschinengewehr_135_(e)_-_Vickers-Berthier_Light_Machine_Gun_(Bild).png",
+        "title": "File:D50-2 Nr 135 (e) (1941-01-02) 7,7 mm leichtes Maschinengewehr 135 (e) - Vickers-Berthier Light Machine Gun (Bild).png",
+        "licenseType": "public-domain"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-22",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-vickers-berthier",
+      "type": "wikipedia",
+      "title": "Vickers–Berthier",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1362835943",
+      "lang": "en",
+      "revision": "1362835943",
+      "accessed": "2026-12-22",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "id": "spp-1-underwater-pistol",
+  "name": "SPP-1 underwater pistol",
+  "kind": "model",
+  "wikidataId": "Q2632324",
+  "makerRef": "tula-arms-plant",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    {
+      "name": "SPP-1M",
+      "kind": "nickname",
+      "note": "The later version with a stronger trigger spring and a larger trigger guard, as the Wikipedia article describes it."
+    }
+  ],
+  "lineage": {},
+  "type": "pistol",
+  "action": "break",
+  "operatingSystem": "manual",
+  "designedIn": "soviet-union",
+  "producedIn": [
+    "russia"
+  ],
+  "fireModes": [
+    "single-shot"
+  ],
+  "feedSystem": [],
+  "roles": [],
+  "introduced": 1975,
+  "massEmpty": {
+    "value": 0.95,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-spp-1-underwater-pistol",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1381385927",
+    "sourceNote": "The Wikipedia infobox's empty weight of 950 g. The infobox gives 1030 g loaded."
+  },
+  "length": {
+    "value": 244,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-spp-1-underwater-pistol",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1381385927",
+    "sourceNote": "The Wikipedia infobox's overall length of 244 mm."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "4-5x40mmr-spp-1",
+      "capacity": {
+        "value": 4,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-spp-1-underwater-pistol",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1381385927",
+        "sourceNote": "One cartridge in each of the four barrels, from the Wikipedia article's description of the pistol."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/spp-1-underwater-pistol/hero.webp",
+      "alt": "A black polymer-gripped pistol with four barrels grouped in a block above the trigger guard, on a wooden display table beside a printed specification card.",
+      "caption": "The SPP-1M, the later version of the SPP-1, shown on a display table beside its specification card.",
+      "width": 1600,
+      "height": 1067,
+      "credit": {
+        "author": "Vitaly V. Kuzmin",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Подводный_пистолет_СПП-1М_-_ЦНИИТОЧМАШ_01.jpg",
+        "title": "File:Подводный пистолет СПП-1М - ЦНИИТОЧМАШ 01.jpg",
+        "licenseType": "cc-by-sa"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-22",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-spp-1-underwater-pistol",
+      "type": "wikipedia",
+      "title": "SPP-1 underwater pistol",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1381385927",
+      "lang": "en",
+      "revision": "1381385927",
+      "accessed": "2026-12-22",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

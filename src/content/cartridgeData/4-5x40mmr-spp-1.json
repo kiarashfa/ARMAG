@@ -1,0 +1,44 @@
+{
+  "id": "4-5x40mmr-spp-1",
+  "name": "4.5×40mmR (SPP-1)",
+  "aliases": [],
+  "designedBy": "Pyotr Sazonov and Oleg Kravchenko",
+  "standard": "none",
+  "caseType": "rimmed",
+  "bulletDiameter": {
+    "value": 4.5,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-spp-1-underwater-pistol",
+    "sourceNote": "The Wikipedia article's stated calibre of 4.5 mm, taken from its infobox and text. No primary source for the round was checked."
+  },
+  "caseLength": {
+    "value": null,
+    "unit": "mm",
+    "status": "placeholder",
+    "sourceNote": "No published case length for this round was found."
+  },
+  "overallLength": {
+    "value": null,
+    "unit": "mm",
+    "status": "placeholder",
+    "sourceNote": "No published overall length for this round was found."
+  },
+  "loads": [],
+  "images": [],
+  "lastVerified": "2026-12-22",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-spp-1-underwater-pistol",
+      "type": "wikipedia",
+      "title": "SPP-1 underwater pistol",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1381385927",
+      "lang": "en",
+      "revision": "1381385927",
+      "accessed": "2026-12-22",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

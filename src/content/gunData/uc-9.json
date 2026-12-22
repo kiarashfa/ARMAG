@@ -1,0 +1,96 @@
+{
+  "id": "uc-9",
+  "name": "UC-9",
+  "kind": "model",
+  "wikidataId": "Q131578366",
+  "makerRef": "pearl-manufacturing",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    {
+      "name": "DEB M21",
+      "kind": "nickname",
+      "note": "The name the article gives for the original production run, after the designer's partner, David E. Boatman."
+    }
+  ],
+  "lineage": {},
+  "type": "submachine-gun",
+  "action": "self-loading",
+  "operatingSystem": "blowback-simple",
+  "designedIn": "united-states",
+  "producedIn": [
+    "united-states"
+  ],
+  "fireModes": [
+    "automatic"
+  ],
+  "feedSystem": [
+    "detachable-box"
+  ],
+  "roles": [
+    "personal-defence"
+  ],
+  "introduced": 1975,
+  "massEmpty": {
+    "value": 3.5153,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-uc-9",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1358923443",
+    "sourceNote": "Converted from the 7.75 lb the infobox gives for the gun. The infobox does not say whether a magazine is included and cites no primary source for it."
+  },
+  "length": {
+    "value": 520.7,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-uc-9",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1358923443",
+    "sourceNote": "Converted from the 20.5 in overall length with the gun deployed, which the infobox gives. The folded length is 10.38 in, and the infobox cites no primary source for either figure."
+  },
+  "barrelLength": {
+    "value": 212.85,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-uc-9",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1358923443",
+    "sourceNote": "Converted from the 8.38 in part length the infobox gives. The infobox cites no primary source for it."
+  },
+  "cyclicRate": {
+    "value": 792.5,
+    "unit": "rpm",
+    "status": "estimated",
+    "source": "wp-uc-9",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1358923443",
+    "sourceNote": "The midpoint of the 690 to 895 rounds per minute range that the article gives for the original run, which depends on the ammunition and the buffer pads fitted. The article gives 602 to 761 for the later run, which is not recorded here."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "9x19mm-parabellum",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "The article says the gun takes 25- and 32-round Uzi magazines, and gives no single capacity for the gun."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [],
+  "lastVerified": "2026-12-22",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-uc-9",
+      "type": "wikipedia",
+      "title": "UC-9",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1358923443",
+      "lang": "en",
+      "revision": "1358923443",
+      "accessed": "2026-12-22",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

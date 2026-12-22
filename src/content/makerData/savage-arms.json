@@ -1,0 +1,35 @@
+{
+  "id": "savage-arms",
+  "name": "Savage Arms",
+  "wikidataId": "Q1346872",
+  "country": "united-states",
+  "founded": 1894,
+  "dissolved": null,
+  "lastVerified": "2026-12-22",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-savage-arms",
+      "type": "wikipedia",
+      "title": "Savage Arms",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1390430396",
+      "lang": "en",
+      "revision": "1390430396",
+      "accessed": "2026-12-22",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "logo": {
+    "src": "images/makers/savage-arms/logo.webp",
+    "alt": "The Savage wordmark: the word SAVAGE in black slanted capitals, beside a red stylised emblem of three stripes on the left.",
+    "caption": "The Savage wordmark, from the Wikipedia article on the company.",
+    "width": 960,
+    "height": 169,
+    "credit": {
+      "sourceUrl": "https://en.wikipedia.org/wiki/Savage_Arms",
+      "licenseType": "trademark-nominative-use",
+      "licenseNote": "The mark is its owner's trademark, reproduced here to identify the manufacturer whose entry it appears on, which is nominative use. Taken from the Wikipedia article on the company."
+    }
+  }
+}

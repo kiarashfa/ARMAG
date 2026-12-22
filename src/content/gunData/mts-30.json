@@ -1,0 +1,92 @@
+{
+  "id": "mts-30",
+  "name": "MTs 30",
+  "kind": "model",
+  "wikidataId": "Q66363093",
+  "makerRef": "tskib-soo",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    {
+      "name": "MTs-30",
+      "kind": "nickname",
+      "note": "The spelling of the designation the article gives as an alternative, with a hyphen."
+    }
+  ],
+  "lineage": {},
+  "type": "shotgun",
+  "action": "break",
+  "operatingSystem": "manual",
+  "designedIn": "soviet-union",
+  "producedIn": [
+    "soviet-union"
+  ],
+  "fireModes": [
+    "single-shot"
+  ],
+  "feedSystem": [],
+  "roles": [
+    "hunting"
+  ],
+  "massEmpty": {
+    "value": 3.8,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-mts-30",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1289651632",
+    "sourceNote": "The midpoint of the Wikipedia infobox's range of 3.6 to 4.0 kg, given without the optical sight."
+  },
+  "introduced": 1979,
+  "barrelLength": {
+    "value": 637.5,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-mts-30",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1289651632",
+    "sourceNote": "The midpoint of the Wikipedia infobox's range of 600 to 675 mm for the part length, which the infobox treats as the barrel length."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "12-gauge",
+      "capacity": {
+        "value": 2,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-mts-30",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1289651632",
+        "sourceNote": "Derived from the article's description of two smoothbore 12-gauge barrels, one shot per barrel."
+      },
+      "primary": true
+    },
+    {
+      "cartridgeRef": "9x53mmr",
+      "capacity": {
+        "value": 1,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-mts-30",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1289651632",
+        "sourceNote": "Derived from the article's description of one rifled 9×53mmR barrel, one round per barrel."
+      },
+      "primary": false
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [],
+  "lastVerified": "2026-12-22",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-mts-30",
+      "type": "wikipedia",
+      "title": "MTs 30",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1289651632",
+      "lang": "en",
+      "revision": "1289651632",
+      "accessed": "2026-12-22",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "id": "wanzl-rifle",
+  "name": "Wänzl rifle",
+  "kind": "model",
+  "wikidataId": "Q11735457",
+  "makerRef": "steyr-arms",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    {
+      "name": "Wänzel rifle",
+      "kind": "nickname",
+      "note": "The alternative spelling the article uses in its opening line."
+    }
+  ],
+  "lineage": {},
+  "type": "rifle",
+  "action": "hinged-block",
+  "operatingSystem": "manual",
+  "designedIn": "austrian-empire",
+  "producedIn": [
+    "austrian-empire"
+  ],
+  "fireModes": [
+    "single-shot"
+  ],
+  "feedSystem": [],
+  "roles": [
+    "service-rifle"
+  ],
+  "introduced": 1867,
+  "productionYears": {
+    "start": 1867,
+    "end": 1869
+  },
+  "length": {
+    "value": null,
+    "unit": "mm",
+    "status": "placeholder",
+    "sourceNote": "The Wikipedia infobox gives a range of 41.4 to 52.6 in across the stock configurations, with no single figure for the rifle, so none is recorded."
+  },
+  "barrelLength": {
+    "value": null,
+    "unit": "mm",
+    "status": "placeholder",
+    "sourceNote": "No published source gives a barrel length for the rifle."
+  },
+  "productionTotal": {
+    "value": null,
+    "unit": "",
+    "status": "conflicting-sources",
+    "source": "wp-wanzl-rifle",
+    "sourceNote": "Wikipedia's text gives 70,000 conversions counted by Mike Bennighof, against 80,000 planned, and about 120,000 converted by Steyr in 1867 to 1869, from John Walter. The sources disagree, so no single figure is recorded."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "13-9x33mmr-wanzl",
+      "capacity": {
+        "value": 1,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-wanzl-rifle",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1385667077",
+        "sourceNote": "Derived from the infobox's feed entry, single-shot: one round is loaded at a time."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/wanzl-rifle/hero.webp",
+      "alt": "A Wänzl carbine with a dark wooden stock and a long steel barrel, lying in a museum display case above a printed panel",
+      "caption": "A Wänzl carbine of 1866 on display in a museum case, with its explanatory panel beneath. It is a carbine, not the infantry rifle.",
+      "width": 1600,
+      "height": 1067,
+      "credit": {
+        "author": "Thomas Quine",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:1866_Wanzl_carbine_(45651826435).jpg",
+        "title": "File:1866 Wanzl carbine (45651826435).jpg",
+        "licenseType": "cc-by",
+        "licenseVersion": "2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+      }
+    },
+    {
+      "src": "images/guns/wanzl-rifle/sights.webp",
+      "alt": "The folding leaf sight of a Wänzl rifle in a museum case, its leaf raised with numbered graduations, mounted on a long steel barrel",
+      "caption": "The folding leaf sight of a Wänzl rifle, with numbered graduations on the leaf and stamped marks on the sight base. The rifle is in a museum case, and the sight is the only part shown.",
+      "width": 900,
+      "height": 1200,
+      "credit": {
+        "author": "M11rtinb",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wanzl_rifle_sights.jpg",
+        "title": "File:Wanzl rifle sights.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-22",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-wanzl-rifle",
+      "type": "wikipedia",
+      "title": "Wänzl rifle",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1385667077",
+      "lang": "en",
+      "revision": "1385667077",
+      "accessed": "2026-12-22",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

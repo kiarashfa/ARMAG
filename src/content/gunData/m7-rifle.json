@@ -1,0 +1,132 @@
+{
+  "id": "m7-rifle",
+  "name": "M7 rifle",
+  "kind": "model",
+  "wikidataId": "Q111710863",
+  "makerRef": "sig-sauer-ag",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    {
+      "name": "XM7 rifle",
+      "kind": "nickname",
+      "note": "The designation the rifle carried before it was type classified as the M7 in May 2025."
+    },
+    {
+      "name": "XM5 rifle",
+      "kind": "nickname",
+      "note": "The original designation the article gives for the rifle."
+    },
+    {
+      "name": "SIG MCX Spear",
+      "kind": "commercial",
+      "note": "The manufacturer's name for the rifle the Army designated M7."
+    }
+  ],
+  "lineage": {},
+  "type": "rifle",
+  "action": "self-loading",
+  "operatingSystem": "gas-short-stroke",
+  "designedIn": "united-states",
+  "producedIn": [],
+  "fireModes": [],
+  "feedSystem": [
+    "detachable-box"
+  ],
+  "roles": [
+    "assault-rifle"
+  ],
+  "introduced": 2024,
+  "massEmpty": {
+    "value": 3.8011,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-m7-rifle",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1390957268",
+    "sourceNote": "Converted from 8.38 lb, the weight the article gives for the rifle, which cites Military.com. The source does not say whether a magazine is included."
+  },
+  "length": {
+    "value": null,
+    "unit": "mm",
+    "status": "placeholder",
+    "sourceNote": "The Wikipedia infobox gives 36 inches with a suppressor fitted and no unsuppressed overall length, so no figure is recorded."
+  },
+  "barrelLength": {
+    "value": 342.9,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-m7-rifle",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1390957268",
+    "sourceNote": "Converted from 13.5 in, the barrel length the infobox gives, which cites The Firearm Blog."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "277-fury",
+      "capacity": {
+        "value": 20,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-m7-rifle",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1390957268",
+        "sourceNote": "The 20-round magazine the article gives for the proposed combat load. The same SR-25 pattern magazine family also takes 25 rounds."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [
+    {
+      "id": "m8-carbine",
+      "name": "M8 carbine",
+      "summary": "The shortened carbine, with a 10.5 in barrel, lightened internal parts and a reprofiled handguard.",
+      "overrides": {
+        "barrelLength": {
+          "value": 266.7,
+          "unit": "mm",
+          "status": "estimated",
+          "source": "wp-m7-rifle",
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1390957268",
+          "sourceNote": "Converted from 10.5 in, the barrel length the article gives for the M8, which cites the Army's Capability Program Executive page for the XM8 carbine."
+        },
+        "massEmpty": {
+          "value": 3.311,
+          "unit": "kg",
+          "status": "estimated",
+          "source": "wp-m7-rifle",
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1390957268",
+          "sourceNote": "Converted from 7.3 lb unloaded, the figure the article gives for the M8."
+        }
+      }
+    }
+  ],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/m7-rifle/hero.webp",
+      "alt": "A tan SIG Sauer rifle with a suppressor fitted to the muzzle, a long M-LOK handguard, a folding stock and a detachable box magazine, on a white ground",
+      "caption": "The rifle the Army designated XM7 and later M7, with a suppressor fitted and a detachable box magazine. The photograph is a Defense Department image of the rifle on a white ground, not a soldier's rifle in use.",
+      "width": 1600,
+      "height": 558,
+      "credit": {
+        "author": "United States Department of Defense",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:SIG_Sauer_XM5.png",
+        "title": "File:SIG Sauer XM5.png",
+        "licenseType": "public-domain"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-22",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-m7-rifle",
+      "type": "wikipedia",
+      "title": "M7 rifle",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1390957268",
+      "lang": "en",
+      "revision": "1390957268",
+      "accessed": "2026-12-22",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

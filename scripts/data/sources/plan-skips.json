@@ -2,6 +2,12 @@
   "_note": "Plan rows adjudicated out of scope or otherwise unauthorable, with the ruling that settled each. `plan.mjs next` and `status` drop them, so a row decided once is never rediscovered by the next author. This is the same shape as wikidata-exceptions.json: a judgement a person has made, recorded so the machine stops asking. Remove a row here to put it back in the queue.",
   "_rules": "slug -> reason. The reason is shown by `plan.mjs skips`, so write it for whoever reopens the question.",
   "skips": {
+    "patrone-88": "The M/88 round is covered by the authored `7-92x57mm-mauser` entry, which treats both bores.",
+    "pancor-jackhammer": "Prototypes only; never series-produced.",
+    "sac-46-handgun": "A carbon-dioxide dart pistol, 15 built: a gas gun, out of scope like air guns.",
+    "carlo-submachine-gun": "An improvised, clandestinely made weapon type, not a model from a maker.",
+    "freedom-arms": "A manufacturer article, not a cartridge.",
+    "icl-cartridges": "Family article covering several wildcat cartridges, not one round.",
     "beretta-m9": "The US military designation of the Beretta 92, already covered by the authored `beretta-92` entry.",
     "20-gauge-shotgun": "The article already backs `20-gauge`.",
     "5-56x30mm-minsas": "Blocked: `caseType` is mandatory and no free source publishes it. Reopen when a source appears; it unblocks amogh-carbine and the JVPC.",
@@ -81,6 +87,8 @@
     "lorenz-rifle": "A muzzle-loading percussion rifle: no cartridge, so no chambering to author. The muzzleloader exclusion.",
     "cei-rigotti": "A prototype rifle: a small trial batch was built for the 1911 Italian trials and the article says no mass production took place; never series-produced.",
     "20x82mm": "Blocked pair: the 20×82mm cartridge cannot be authored because no source states its case shape (caseShape is mandatory). Collectors' sources give it as rimless; none says bottlenecked or straight. Requeue both rows when a source states the shape.",
-    "denel-ntw-20": "Blocked with the 20×82mm cartridge, its primary chambering: the 20×82mm cartridge cannot be authored because no source states its case shape (caseShape is mandatory). Collectors' sources give it as rimless; none says bottlenecked or straight. Requeue both rows when a source states the shape."
+    "denel-ntw-20": "Blocked with the 20×82mm cartridge, its primary chambering: the 20×82mm cartridge cannot be authored because no source states its case shape (caseShape is mandatory). Collectors' sources give it as rimless; none says bottlenecked or straight. Requeue both rows when a source states the shape.",
+    "huot-automatic-rifle": "About five prototypes were made before the war ended; never series-produced.",
+    "schmidt-rubin": "A family article. The K31 is authored on its own; a family entry would need member entries linked to it."
   }
 }

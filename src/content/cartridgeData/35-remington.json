@@ -1,0 +1,116 @@
+{
+  "id": "35-remington",
+  "name": ".35 Remington",
+  "wikidataId": "Q4545299",
+  "aliases": [
+    {
+      "name": "9.1×49mm",
+      "kind": "nickname",
+      "note": "The metric designation the article gives alongside the .35 Remington name."
+    },
+    {
+      "name": "9×49mm Browning",
+      "kind": "nickname",
+      "note": "One of the other names the article gives for the cartridge."
+    },
+    {
+      "name": "9mm Don Gonzalo",
+      "kind": "nickname",
+      "note": "One of the other names the article gives for the cartridge."
+    }
+  ],
+  "designedBy": "Remington",
+  "introduced": 1906,
+  "productionYears": {
+    "start": 1906,
+    "end": null
+  },
+  "standard": "none",
+  "caseType": "rimless",
+  "caseShape": "bottleneck",
+  "bulletDiameter": {
+    "value": 9.09,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-35-remington",
+    "sourceNote": "Converted from the Wikipedia infobox's bullet diameter of 0.358 in. No primary source for the cartridge was checked."
+  },
+  "neckDiameter": {
+    "value": 9.75,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-35-remington",
+    "sourceNote": "Converted from the Wikipedia infobox's neck diameter of 0.384 in. No primary source for the cartridge was checked."
+  },
+  "baseDiameter": {
+    "value": 11.63,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-35-remington",
+    "sourceNote": "Converted from the Wikipedia infobox's base diameter of 0.458 in. No primary source for the cartridge was checked."
+  },
+  "rimDiameter": {
+    "value": 11.68,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-35-remington",
+    "sourceNote": "Converted from the Wikipedia infobox's rim diameter of 0.460 in. No primary source for the cartridge was checked."
+  },
+  "caseLength": {
+    "value": 48.77,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-35-remington",
+    "sourceNote": "Converted from the Wikipedia infobox's case length of 1.920 in. No primary source for the cartridge was checked."
+  },
+  "overallLength": {
+    "value": 64.14,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-35-remington",
+    "sourceNote": "Converted from the Wikipedia infobox's overall length of 2.525 in. No primary source for the cartridge was checked."
+  },
+  "loads": [
+    {
+      "id": "200-gr",
+      "name": "200 gr",
+      "bulletMass": {
+        "value": 12.96,
+        "unit": "g",
+        "status": "estimated",
+        "source": "wp-35-remington",
+        "sourceNote": "Converted from the 200 grain bullet that the Wikipedia infobox gives for its lead and round-nose loads."
+      },
+      "velocityByBarrel": []
+    },
+    {
+      "id": "180-gr",
+      "name": "180 gr",
+      "bulletMass": {
+        "value": 11.66,
+        "unit": "g",
+        "status": "estimated",
+        "source": "wp-35-remington",
+        "sourceNote": "Converted from the 180 grain bullet that the Wikipedia infobox gives for a full-metal-jacket load."
+      },
+      "bulletType": "FN",
+      "velocityByBarrel": []
+    }
+  ],
+  "images": [],
+  "lastVerified": "2026-12-22",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-35-remington",
+      "type": "wikipedia",
+      "title": ".35 Remington",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1384920396",
+      "lang": "en",
+      "revision": "1384920396",
+      "accessed": "2026-12-22",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}
