@@ -77,10 +77,10 @@
       "bulletMass": {
         "value": 12.96,
         "unit": "g",
-        "status": "estimated",
-        "source": "wp-41-long-colt",
-        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1351092817",
-        "sourceNote": "From the Wikipedia article, which gives 200-grain bullets for the original loadings, converted here. No velocity is recorded for this load, because the article gives none with a barrel length."
+        "status": "verified",
+        "source": "book-cartridge-41-long-colt-factory-ballistics",
+        "sourceSection": "Tables, .41 Long Colt Factory Ballistics",
+        "sourceNote": "The 200 grain lead bullet in the factory ballistics table, converted to grams. The table gives no barrel length, so no velocity is recorded for this load."
       }
     }
   ],
@@ -102,6 +102,16 @@
   "lastVerified": "2026-12-15",
   "reviewStatus": "draft",
   "references": [
+    {
+      "key": "book-cartridge-41-long-colt-factory-ballistics",
+      "type": "book",
+      "title": "Cartridges of the World",
+      "author": "Frank C. Barnes, edited by W. Todd Woodard",
+      "edition": "14th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2014,
+      "section": "Tables, .41 Long Colt Factory Ballistics"
+    },
     {
       "key": "cip-41-long-colt",
       "type": "standards-body",

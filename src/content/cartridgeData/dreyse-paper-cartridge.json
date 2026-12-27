@@ -24,7 +24,22 @@
     "sourceNote": "No published overall length for this paper cartridge was found."
   },
   "loads": [],
-  "images": [],
+  "images": [
+    {
+      "src": "images/cartridges/dreyse-paper-cartridge/hero.webp",
+      "alt": "A long bolt-action rifle above an old engraved plate showing its needle, spring and bolt in section, with the egg-shaped bullet and cartridge at the right.",
+      "caption": "A Dreyse needle gun above a period plate of its mechanism. The cartridge is drawn at the right.",
+      "view": "detail",
+      "width": 1000,
+      "height": 820,
+      "credit": {
+        "author": "PHGCOM and A. Mattenheimer, respectively",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dreyse_needle_gun_with_diagrams.jpg",
+        "title": "File:Dreyse needle gun with diagrams.jpg",
+        "licenseType": "public-domain"
+      }
+    }
+  ],
   "lastVerified": "2026-12-22",
   "reviewStatus": "draft",
   "references": [

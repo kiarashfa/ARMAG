@@ -145,28 +145,9 @@
         "status": "verified",
         "source": "wp-7mm-08-remington",
         "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1368969714",
-        "sourceNote": "175 gr as published in the article's ballistics table, converted to grams (1 gr = 0.06479891 g). The table separately cites Hodgdon's rifle reloading data for this specific bullet weight."
+        "sourceNote": "175 gr as published in the article's ballistics table, converted to grams (1 gr = 0.06479891 g)."
       },
-      "velocityByBarrel": [
-        {
-          "barrelLength": {
-            "value": 609.6,
-            "unit": "mm",
-            "status": "verified",
-            "source": "wp-7mm-08-remington",
-            "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1368969714",
-            "sourceNote": "Test barrel length stated for the whole ballistics table: 24 inches."
-          },
-          "velocity": {
-            "value": 790.96,
-            "unit": "m/s",
-            "status": "verified",
-            "source": "wp-7mm-08-remington",
-            "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1368969714",
-            "sourceNote": "2595 ft/s as published in the article's ballistics table."
-          }
-        }
-      ]
+      "velocityByBarrel": []
     }
   ],
   "images": [
@@ -199,7 +180,7 @@
       }
     }
   ],
-  "lastVerified": "2026-09-01",
+  "lastVerified": "2026-12-25",
   "reviewStatus": "compiled",
   "references": [
     {

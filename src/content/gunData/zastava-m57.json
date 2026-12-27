@@ -1,0 +1,165 @@
+{
+  "id": "zastava-m57",
+  "name": "Zastava M57",
+  "kind": "model",
+  "wikidataId": "Q4053545",
+  "makerRef": "zastava-arms",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [],
+  "lineage": {},
+  "type": "pistol",
+  "action": "self-loading",
+  "operatingSystem": "short-recoil",
+  "designedIn": "yugoslavia",
+  "producedIn": [
+    "yugoslavia"
+  ],
+  "introduced": 1963,
+  "fireModes": [
+    "semi"
+  ],
+  "feedSystem": [
+    "detachable-box"
+  ],
+  "roles": [
+    "duty-sidearm"
+  ],
+  "massEmpty": {
+    "value": 0.854,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-zastava-m57",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1389165509",
+    "sourceNote": "Wikipedia's infobox gives 854 g, without saying whether the magazine is included."
+  },
+  "length": {
+    "value": 194,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-zastava-m57",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1389165509",
+    "sourceNote": "Wikipedia's infobox gives 194 mm overall."
+  },
+  "barrelLength": {
+    "value": 116,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-zastava-m57",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1389165509",
+    "sourceNote": "Wikipedia's infobox gives 116 mm for the barrel."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "7-62x25mm-tokarev",
+      "capacity": {
+        "value": 9,
+        "unit": "",
+        "status": "verified",
+        "source": "book-military-model-57",
+        "sourceSection": "Yugoslavia & Serbia, Model 57",
+        "sourceNote": "The catalog gives a 9-round magazine for the Model 57."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/zastava-m57/hero.webp",
+      "alt": "A blued pistol with a fluted grip panel bearing a star badge and a serrated rear slide, lying on a green painted crate with its muzzle pointing to the upper right.",
+      "caption": "A Zastava M57 pistol, a Yugoslav copy of the Soviet Tokarev, photographed on a painted crate.",
+      "view": "right",
+      "width": 1200,
+      "height": 1600,
+      "credit": {
+        "author": "Sakiruze",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zastava_M57_pistol.jpg",
+        "title": "File:Zastava M57 pistol.jpg",
+        "licenseType": "cc-by-sa"
+      }
+    },
+    {
+      "src": "images/guns/zastava-m57/side.webp",
+      "alt": "A blued pistol with a fluted grip and a star badge in its grip panel, lying on a white cloth with its muzzle pointing left and a detachable box magazine beside it.",
+      "caption": "A Zastava M57 pistol with its detachable box magazine, shown from the left side.",
+      "view": "detail",
+      "width": 1200,
+      "height": 808,
+      "credit": {
+        "author": "Surv1v4l1st",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yugo_Tokarev_M57.jpg",
+        "title": "File:Yugo Tokarev M57.jpg",
+        "licenseType": "cc-by-sa"
+      }
+    },
+    {
+      "src": "images/guns/zastava-m57/left-profile.webp",
+      "alt": "A blued pistol lying on pale gray cloth, seen from its left side with the muzzle to the left, with ribbed black grips and a star medallion.",
+      "caption": "The left side of an M57 made in 1964.",
+      "view": "left",
+      "width": 1200,
+      "height": 795,
+      "credit": {
+        "author": "Self Loader",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tokarev_M57_Yugoslavian_7.62x25mm_G77658_L_DSC7776.jpg",
+        "title": "File:Tokarev M57 Yugoslavian 7.62x25mm G77658 L DSC7776.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "src": "images/guns/zastava-m57/right-profile.webp",
+      "alt": "The same blued pistol from its right side with the muzzle to the right, its ejection port and ribbed black grip in view.",
+      "caption": "The right side of the same M57, made in 1964.",
+      "view": "right",
+      "width": 1200,
+      "height": 795,
+      "credit": {
+        "author": "Self Loader",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tokarev_M57_Yugoslavian_7.62x25mm_G77658_R_DSC7780.jpg",
+        "title": "File:Tokarev M57 Yugoslavian 7.62x25mm G77658 R DSC7780.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-25",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-zastava-m57",
+      "type": "wikipedia",
+      "title": "Zastava M57",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1389165509",
+      "lang": "en",
+      "revision": "1389165509",
+      "accessed": "2026-12-25",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "book-military-model-57",
+      "type": "book",
+      "title": "Standard Catalog of Military Firearms",
+      "author": "Phillip Peterson",
+      "edition": "9th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2020,
+      "section": "Yugoslavia & Serbia, Model 57"
+    },
+    {
+      "key": "book-military-tokarev-tt-30-tt-33",
+      "type": "book",
+      "title": "Standard Catalog of Military Firearms",
+      "author": "Phillip Peterson",
+      "edition": "9th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2020,
+      "section": "Russia, Tokarev TT-30 & TT-33"
+    }
+  ]
+}

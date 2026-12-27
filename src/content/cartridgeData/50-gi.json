@@ -45,10 +45,10 @@
       "bulletMass": {
         "value": 17.82,
         "unit": "g",
-        "status": "estimated",
-        "source": "wp-50-gi",
-        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1368987388",
-        "sourceNote": "275 grains from the infobox ballistics table, converted. No test barrel is stated, so no velocity is recorded."
+        "status": "verified",
+        "source": "book-cartridge-50-gi",
+        "sourceSection": "Chapter 4: Proprietary Cartridges, .50 GI",
+        "sourceNote": "Printed as 275 grains, converted at 0.0648 g to the grain."
       }
     },
     {
@@ -58,10 +58,10 @@
       "bulletMass": {
         "value": 19.44,
         "unit": "g",
-        "status": "estimated",
-        "source": "wp-50-gi",
-        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1368987388",
-        "sourceNote": "300 grains from the infobox ballistics table, converted. No test barrel is stated, so no velocity is recorded."
+        "status": "verified",
+        "source": "book-cartridge-50-gi",
+        "sourceSection": "Chapter 4: Proprietary Cartridges, .50 GI",
+        "sourceNote": "Printed as 300 grains, converted at 0.0648 g to the grain."
       }
     }
   ],
@@ -94,7 +94,7 @@
       }
     }
   ],
-  "lastVerified": "2026-11-19",
+  "lastVerified": "2026-12-25",
   "reviewStatus": "draft",
   "references": [
     {
@@ -107,6 +107,26 @@
       "revision": "1368987388",
       "accessed": "2026-11-19",
       "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "book-cartridge-dimensional-data-2-34-swissminigun-rimfi",
+      "type": "book",
+      "title": "Cartridges of the World",
+      "author": "Frank C. Barnes, edited by W. Todd Woodard",
+      "edition": "14th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2014,
+      "section": "Tables, Dimensional Data: 2.34 SwissMiniGun (rimfire) to .950 JDJ"
+    },
+    {
+      "key": "book-cartridge-50-gi",
+      "type": "book",
+      "title": "Cartridges of the World",
+      "author": "Frank C. Barnes, edited by W. Todd Woodard",
+      "edition": "14th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2014,
+      "section": "Chapter 4: Proprietary Cartridges, .50 GI"
     }
   ],
   "pressureStandard": "cip",
@@ -114,52 +134,52 @@
   "introduced": 2004,
   "designedBy": "Alex Zimmermann of Guncrafter Industries",
   "caseLength": {
-    "value": 22.84,
+    "value": 22.83,
     "unit": "mm",
-    "status": "estimated",
-    "source": "wp-50-gi",
-    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1368987388",
-    "sourceNote": "0.899 inch from the infobox, converted; no C.I.P. or SAAMI sheet exists for the cartridge."
+    "status": "verified",
+    "source": "book-cartridge-dimensional-data-2-34-swissminigun-rimfi",
+    "sourceSection": "Tables, Dimensional Data: 2.34 SwissMiniGun (rimfire) to .950 JDJ",
+    "sourceNote": "Printed as .899 inch, converted at 25.4 mm to the inch."
   },
   "overallLength": {
     "value": 31.01,
     "unit": "mm",
-    "status": "estimated",
-    "source": "wp-50-gi",
-    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1368987388",
-    "sourceNote": "1.221 inch from the infobox, converted."
+    "status": "verified",
+    "source": "book-cartridge-dimensional-data-2-34-swissminigun-rimfi",
+    "sourceSection": "Tables, Dimensional Data: 2.34 SwissMiniGun (rimfire) to .950 JDJ",
+    "sourceNote": "Printed as 1.221 inches, converted at 25.4 mm to the inch."
   },
   "bulletDiameter": {
     "value": 12.7,
     "unit": "mm",
-    "status": "estimated",
-    "source": "wp-50-gi",
-    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1368987388",
-    "sourceNote": "0.500 inch from the infobox, converted."
+    "status": "verified",
+    "source": "book-cartridge-dimensional-data-2-34-swissminigun-rimfi",
+    "sourceSection": "Tables, Dimensional Data: 2.34 SwissMiniGun (rimfire) to .950 JDJ",
+    "sourceNote": "Printed as .500 inch, converted at 25.4 mm to the inch."
   },
   "neckDiameter": {
     "value": 13.36,
     "unit": "mm",
-    "status": "estimated",
-    "source": "wp-50-gi",
-    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1368987388",
-    "sourceNote": "0.526 inch from the infobox, converted."
+    "status": "verified",
+    "source": "book-cartridge-dimensional-data-2-34-swissminigun-rimfi",
+    "sourceSection": "Tables, Dimensional Data: 2.34 SwissMiniGun (rimfire) to .950 JDJ",
+    "sourceNote": "Printed as .526 inch, converted at 25.4 mm to the inch."
   },
   "baseDiameter": {
     "value": 13.36,
     "unit": "mm",
-    "status": "estimated",
-    "source": "wp-50-gi",
-    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1368987388",
-    "sourceNote": "0.526 inch from the infobox, converted; the same as the neck, as the case is straight."
+    "status": "verified",
+    "source": "book-cartridge-dimensional-data-2-34-swissminigun-rimfi",
+    "sourceSection": "Tables, Dimensional Data: 2.34 SwissMiniGun (rimfire) to .950 JDJ",
+    "sourceNote": "Printed as .526 inch, converted at 25.4 mm to the inch."
   },
   "rimDiameter": {
     "value": 12.19,
     "unit": "mm",
-    "status": "estimated",
-    "source": "wp-50-gi",
-    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1368987388",
-    "sourceNote": "0.480 inch from the infobox, converted; the rim is narrower than the case body, which is what rebated means."
+    "status": "verified",
+    "source": "book-cartridge-dimensional-data-2-34-swissminigun-rimfi",
+    "sourceSection": "Tables, Dimensional Data: 2.34 SwissMiniGun (rimfire) to .950 JDJ",
+    "sourceNote": "Printed as .480 inch, converted at 25.4 mm to the inch."
   },
   "maxPressure": {
     "value": null,

@@ -83,7 +83,36 @@
       "bulletType": "Power-Point, strategic notching, alloyed lead core"
     }
   ],
-  "images": [],
+  "images": [
+    {
+      "src": "images/cartridges/307-winchester/hero.webp",
+      "alt": "A drawing in color of a rimmed bottlenecked cartridge with a pointed bullet, lying with its tip to the right.",
+      "caption": "A drawing of the .307 Winchester.",
+      "view": "right",
+      "width": 700,
+      "height": 220,
+      "credit": {
+        "author": "Undefined",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:307_Winchester_3D.jpg",
+        "title": "File:307 Winchester 3D.jpg",
+        "licenseType": "public-domain"
+      }
+    },
+    {
+      "src": "images/cartridges/307-winchester/dimensions.webp",
+      "alt": "A black line drawing of the cartridge in outline with its dimensions in millimeters.",
+      "caption": "The .307 Winchester with its dimensions in millimeters.",
+      "view": "detail",
+      "width": 800,
+      "height": 620,
+      "credit": {
+        "author": "C.I.P.",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:307_Winchester_CIP.jpg",
+        "title": "File:307 Winchester CIP.jpg",
+        "licenseType": "public-domain"
+      }
+    }
+  ],
   "lastVerified": "2026-12-10",
   "reviewStatus": "draft",
   "references": [

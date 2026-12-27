@@ -10,38 +10,50 @@
   "caseLength": {
     "value": 59.44,
     "unit": "mm",
-    "status": "estimated",
-    "sourceNote": "Converted from 2.34 in, Cartridges of the World, via the Wikipedia infobox (no primary dimensional standard exists for this obsolete British service round)."
+    "status": "verified",
+    "source": "book-cartridge-dimensional-data-4-85mm-british-to-14-5x",
+    "sourceSection": "Tables, Dimensional Data: 4.85mm British to 14.5x114mm",
+    "sourceNote": "Printed as 2.34 in a dimension table, converted at 25.4 mm to the inch."
   },
   "overallLength": {
     "value": 79.25,
     "unit": "mm",
-    "status": "estimated",
-    "sourceNote": "Converted from 3.12 in, Cartridges of the World, via the Wikipedia infobox."
+    "status": "verified",
+    "source": "book-cartridge-dimensional-data-4-85mm-british-to-14-5x",
+    "sourceSection": "Tables, Dimensional Data: 4.85mm British to 14.5x114mm",
+    "sourceNote": "Printed as 3.12 in a dimension table, converted at 25.4 mm to the inch."
   },
   "bulletDiameter": {
     "value": 11.56,
     "unit": "mm",
-    "status": "estimated",
-    "sourceNote": "Converted from .455 in, Cartridges of the World, via the Wikipedia infobox."
+    "status": "verified",
+    "source": "book-cartridge-dimensional-data-4-85mm-british-to-14-5x",
+    "sourceSection": "Tables, Dimensional Data: 4.85mm British to 14.5x114mm",
+    "sourceNote": "Printed as .455 in a dimension table, converted at 25.4 mm to the inch."
   },
   "neckDiameter": {
     "value": 12.37,
     "unit": "mm",
-    "status": "estimated",
-    "sourceNote": "Converted from .487 in, Cartridges of the World, via the Wikipedia infobox."
+    "status": "verified",
+    "source": "book-cartridge-dimensional-data-4-85mm-british-to-14-5x",
+    "sourceSection": "Tables, Dimensional Data: 4.85mm British to 14.5x114mm",
+    "sourceNote": "Printed as .487 in a dimension table, converted at 25.4 mm to the inch."
   },
   "baseDiameter": {
     "value": 16.97,
     "unit": "mm",
-    "status": "estimated",
-    "sourceNote": "Converted from .668 in, Cartridges of the World, via the Wikipedia infobox."
+    "status": "verified",
+    "source": "book-cartridge-dimensional-data-4-85mm-british-to-14-5x",
+    "sourceSection": "Tables, Dimensional Data: 4.85mm British to 14.5x114mm",
+    "sourceNote": "Printed as .668 in a dimension table, converted at 25.4 mm to the inch."
   },
   "rimDiameter": {
     "value": 18.95,
     "unit": "mm",
-    "status": "estimated",
-    "sourceNote": "Converted from .746 in, Cartridges of the World, via the Wikipedia infobox."
+    "status": "verified",
+    "source": "book-cartridge-dimensional-data-4-85mm-british-to-14-5x",
+    "sourceSection": "Tables, Dimensional Data: 4.85mm British to 14.5x114mm",
+    "sourceNote": "Printed as .746 in a dimension table, converted at 25.4 mm to the inch."
   },
   "loads": [
     {
@@ -86,6 +98,26 @@
       "revision": "1366237810",
       "accessed": "2026-09-09",
       "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "book-cartridge-dimensional-data-4-85mm-british-to-14-5x",
+      "type": "book",
+      "title": "Cartridges of the World",
+      "author": "Frank C. Barnes, edited by W. Todd Woodard",
+      "edition": "14th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2014,
+      "section": "Tables, Dimensional Data: 4.85mm British to 14.5x114mm"
+    },
+    {
+      "key": "book-cartridge-577-450-martini-henry-factory-ballistics",
+      "type": "book",
+      "title": "Cartridges of the World",
+      "author": "Frank C. Barnes, edited by W. Todd Woodard",
+      "edition": "14th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2014,
+      "section": "Tables, .577/450 Martini-Henry Factory Ballistics"
     }
   ]
 }

@@ -16,46 +16,85 @@
   "caseLength": {
     "value": 35.56,
     "unit": "mm",
-    "status": "estimated",
-    "sourceUrl": "https://web.archive.org/web/20081120154743/http://www.accuratepowder.com/data/PerCaliber2Guide/Handgun/Standarddata/22Cal(5.56mm)/221%20Remington%20Fireball%20T-C%20data%20page%2048.pdf",
-    "sourceNote": "No free SAAMI or C.I.P. datasheet exists for this cartridge. Value read from Accurate Powder's reloading-guide dimensional drawing (1.400 in / 35.56 mm), which matches the figure in the Wikipedia infobox."
+    "status": "verified",
+    "source": "book-cartridge-cartridge-identification-by-measurement",
+    "sourceSection": "Tables, Cartridge Identification by Measurement",
+    "sourceNote": "Printed as 1.40 in, converted at 25.4 mm to the inch."
   },
   "overallLength": {
-    "value": 46.48,
+    "value": null,
     "unit": "mm",
-    "status": "estimated",
-    "sourceUrl": "https://web.archive.org/web/20081120154743/http://www.accuratepowder.com/data/PerCaliber2Guide/Handgun/Standarddata/22Cal(5.56mm)/221%20Remington%20Fireball%20T-C%20data%20page%2048.pdf",
-    "sourceNote": "No free SAAMI or C.I.P. datasheet exists for this cartridge. Value read from Accurate Powder's reloading-guide dimensional drawing (1.830 in / 46.48 mm), which matches the figure in the Wikipedia infobox."
+    "status": "conflicting-sources",
+    "source": "book-cartridge-cartridge-identification-by-measurement",
+    "sourceNote": "Cartridges of the World prints a cartridge length of 1.82 in (46.23 mm). Accurate Powder and Wikipedia both print 1.830 in (46.48 mm). The two differ, so no figure is given."
   },
   "bulletDiameter": {
     "value": 5.69,
     "unit": "mm",
-    "status": "estimated",
-    "sourceUrl": "https://web.archive.org/web/20081120154743/http://www.accuratepowder.com/data/PerCaliber2Guide/Handgun/Standarddata/22Cal(5.56mm)/221%20Remington%20Fireball%20T-C%20data%20page%2048.pdf",
-    "sourceNote": "No free SAAMI or C.I.P. datasheet exists for this cartridge. Published as .224 in, the standard bullet diameter shared with every other .22-centerfire cartridge derived from the .222 Remington case."
+    "status": "verified",
+    "source": "book-cartridge-cartridge-identification-by-measurement",
+    "sourceSection": "Tables, Cartridge Identification by Measurement",
+    "sourceNote": "Printed as .224 in, converted at 25.4 mm to the inch."
   },
   "rimDiameter": {
-    "value": 9.6,
+    "value": 9.53,
     "unit": "mm",
-    "status": "estimated",
-    "sourceUrl": "https://web.archive.org/web/20081120154743/http://www.accuratepowder.com/data/PerCaliber2Guide/Handgun/Standarddata/22Cal(5.56mm)/221%20Remington%20Fireball%20T-C%20data%20page%2048.pdf",
-    "sourceNote": "No free SAAMI or C.I.P. datasheet exists for this cartridge. Value read from Accurate Powder's reloading-guide dimensional drawing (.378 in / 9.60 mm)."
+    "status": "verified",
+    "source": "book-cartridge-cartridge-identification-by-measurement",
+    "sourceSection": "Tables, Cartridge Identification by Measurement",
+    "sourceNote": "Printed as .375 in, converted at 25.4 mm to the inch. Accurate Powder and Wikipedia print .378 in."
   },
   "baseDiameter": {
-    "value": 9.55,
+    "value": 9.53,
     "unit": "mm",
-    "status": "estimated",
-    "sourceUrl": "https://web.archive.org/web/20081120154743/http://www.accuratepowder.com/data/PerCaliber2Guide/Handgun/Standarddata/22Cal(5.56mm)/221%20Remington%20Fireball%20T-C%20data%20page%2048.pdf",
-    "sourceNote": "No free SAAMI or C.I.P. datasheet exists for this cartridge. Value read from Accurate Powder's reloading-guide dimensional drawing (.376 in / 9.55 mm)."
+    "status": "verified",
+    "source": "book-cartridge-cartridge-identification-by-measurement",
+    "sourceSection": "Tables, Cartridge Identification by Measurement",
+    "sourceNote": "Printed as .375 in, converted at 25.4 mm to the inch. Accurate Powder and Wikipedia print .376 in."
   },
   "neckDiameter": {
-    "value": 6.43,
+    "value": 6.38,
     "unit": "mm",
-    "status": "estimated",
-    "sourceUrl": "https://web.archive.org/web/20081120154743/http://www.accuratepowder.com/data/PerCaliber2Guide/Handgun/Standarddata/22Cal(5.56mm)/221%20Remington%20Fireball%20T-C%20data%20page%2048.pdf",
-    "sourceNote": "No free SAAMI or C.I.P. datasheet exists for this cartridge. Value read from Accurate Powder's reloading-guide dimensional drawing (.253 in / 6.43 mm)."
+    "status": "verified",
+    "source": "book-cartridge-cartridge-identification-by-measurement",
+    "sourceSection": "Tables, Cartridge Identification by Measurement",
+    "sourceNote": "Printed as .251 in, converted at 25.4 mm to the inch. Accurate Powder and Wikipedia print .253 in."
   },
   "loads": [
+    {
+      "id": "remington-50gr-accutip-v-factory",
+      "name": "Remington Premier AccuTip-V 50 gr",
+      "manufacturer": "Remington",
+      "bulletMass": {
+        "value": 3.24,
+        "unit": "g",
+        "status": "verified",
+        "source": "remington-221-accutip-v",
+        "sourceUrl": "https://www.remington.com/rifle/premier-accutip-v/29-29172.html",
+        "sourceNote": "Published as 50 grain."
+      },
+      "bulletType": "AccuTip-V polymer tip",
+      "velocityByBarrel": [
+        {
+          "barrelLength": {
+            "value": 609.6,
+            "unit": "mm",
+            "status": "estimated",
+            "source": "chuckhawks-221-fireball",
+            "sourceUrl": "https://chuckhawks.com/221fireball.htm",
+            "sourceNote": "Chuck Hawks states a 24 in barrel for Remington's 2,995 ft/s factory load with a 50 grain V-Max bullet. Remington's page for this load gives no barrel length."
+          },
+          "velocity": {
+            "value": 912.9,
+            "unit": "m/s",
+            "status": "verified",
+            "source": "remington-221-accutip-v",
+            "sourceUrl": "https://www.remington.com/rifle/premier-accutip-v/29-29172.html",
+            "sourceNote": "Published by Remington as 2995 fps, converted at 0.3048 m/s per fps."
+          }
+        }
+      ]
+    },
     {
       "id": "nosler-45gr-sp-pistol",
       "name": "Nosler 45 gr SP",
@@ -127,7 +166,7 @@
       }
     }
   ],
-  "lastVerified": "2026-09-01",
+  "lastVerified": "2026-12-26",
   "reviewStatus": "compiled",
   "references": [
     {
@@ -144,10 +183,46 @@
     {
       "key": "accurate-221-fireball-tc",
       "type": "manufacturer-spec",
-      "title": ".221 Remington Fireball — Thompson/Center Contender pistol reload data (page 48)",
+      "title": ".221 Remington Fireball: Thompson/Center Contender pistol reload data (page 48)",
       "publisher": "Accurate Powder (Western Powders, Inc.)",
       "url": "https://web.archive.org/web/20081120154743/http://www.accuratepowder.com/data/PerCaliber2Guide/Handgun/Standarddata/22Cal(5.56mm)/221%20Remington%20Fireball%20T-C%20data%20page%2048.pdf",
       "accessed": "2026-09-01"
+    },
+    {
+      "key": "book-cartridge-cartridge-identification-by-measurement",
+      "type": "book",
+      "title": "Cartridges of the World",
+      "author": "Frank C. Barnes, edited by W. Todd Woodard",
+      "edition": "14th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2014,
+      "section": "Tables, Cartridge Identification by Measurement"
+    },
+    {
+      "key": "book-cartridge-221-remington-fireball",
+      "type": "book",
+      "title": "Cartridges of the World",
+      "author": "Frank C. Barnes, edited by W. Todd Woodard",
+      "edition": "14th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2014,
+      "section": "Chapter 5: Handgun Cartridges of the World, .221 Remington Fireball"
+    },
+    {
+      "key": "remington-221-accutip-v",
+      "type": "manufacturer-spec",
+      "title": "Premier AccuTip-V .221 Fireball, 50 grain (part 29172)",
+      "publisher": "Remington Arms",
+      "url": "https://www.remington.com/rifle/premier-accutip-v/29-29172.html",
+      "accessed": "2026-12-26"
+    },
+    {
+      "key": "chuckhawks-221-fireball",
+      "type": "web",
+      "title": "The .221 Fireball",
+      "publisher": "Chuck Hawks",
+      "url": "https://chuckhawks.com/221fireball.htm",
+      "accessed": "2026-12-26"
     }
   ]
 }

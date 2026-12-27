@@ -192,7 +192,36 @@
       ]
     }
   ],
-  "images": [],
+  "images": [
+    {
+      "src": "images/cartridges/277-fury/hero.webp",
+      "alt": "A bottlenecked cartridge standing upright, its brass case joined to a darker steel base, with a copper bullet tipped in bronze.",
+      "caption": "The US Army XM1186 general purpose round, the 6.8×51mm military form of the .277 Fury. The steel base of the hybrid case shows as a darker band.",
+      "view": "detail",
+      "width": 296,
+      "height": 1600,
+      "credit": {
+        "author": "U.S. Army",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:XM1186.jpg",
+        "title": "File:XM1186.jpg",
+        "licenseType": "public-domain"
+      }
+    },
+    {
+      "src": "images/cartridges/277-fury/xm1188.webp",
+      "alt": "A similar cartridge standing upright, with a plain copper bullet and the same dark steel base.",
+      "caption": "The XM1188 reduced range round, for training on shorter ranges.",
+      "view": "variant",
+      "width": 246,
+      "height": 1200,
+      "credit": {
+        "author": "U.S. Army",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:XM1188.jpg",
+        "title": "File:XM1188.jpg",
+        "licenseType": "public-domain"
+      }
+    }
+  ],
   "lastVerified": "2026-09-09",
   "reviewStatus": "compiled",
   "references": [

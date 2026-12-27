@@ -16,38 +16,50 @@
   "caseLength": {
     "value": 43.18,
     "unit": "mm",
-    "status": "estimated",
-    "sourceNote": "Converted from 1.700 in, via the Wikipedia infobox and article text. No C.I.P. or SAAMI dimensional drawing has been located for this cartridge."
+    "status": "verified",
+    "source": "book-cartridge-dimensional-data-saami-maximum-cartridge",
+    "sourceSection": "Tables, Dimensional Data (SAAMI Maximum Cartridge Data): .17 Hornet to .50 BMG",
+    "sourceNote": "Printed as 1.700 inches, converted at 25.4 mm to the inch."
   },
   "overallLength": {
     "value": 57.4,
     "unit": "mm",
-    "status": "estimated",
-    "sourceNote": "Converted from 2.260 in, via the Wikipedia infobox and article text."
+    "status": "verified",
+    "source": "book-cartridge-dimensional-data-saami-maximum-cartridge",
+    "sourceSection": "Tables, Dimensional Data (SAAMI Maximum Cartridge Data): .17 Hornet to .50 BMG",
+    "sourceNote": "Printed as 2.260 inches, converted at 25.4 mm to the inch."
   },
   "bulletDiameter": {
     "value": 11.48,
     "unit": "mm",
-    "status": "estimated",
-    "sourceNote": "Converted from .452 in, via the Wikipedia infobox."
+    "status": "verified",
+    "source": "hornady-450-bushmaster-bullet",
+    "sourceUrl": "https://www.hornady.com/bullets/rifle/45-cal-452-250-gr-ftx-450-bushmaster",
+    "sourceNote": "Hornady lists its 250 grain FTX bullet for this cartridge at .452 inch; one published dimensional table gives .458 inch."
   },
   "neckDiameter": {
     "value": 12.19,
     "unit": "mm",
-    "status": "estimated",
-    "sourceNote": "Converted from .480 in, via the Wikipedia infobox."
+    "status": "verified",
+    "source": "book-cartridge-dimensional-data-saami-maximum-cartridge",
+    "sourceSection": "Tables, Dimensional Data (SAAMI Maximum Cartridge Data): .17 Hornet to .50 BMG",
+    "sourceNote": "Printed as .480 inch, converted at 25.4 mm to the inch."
   },
   "rimDiameter": {
     "value": 12.01,
     "unit": "mm",
-    "status": "estimated",
-    "sourceNote": "Converted from .473 in, via the Wikipedia infobox."
+    "status": "verified",
+    "source": "book-cartridge-dimensional-data-saami-maximum-cartridge",
+    "sourceSection": "Tables, Dimensional Data (SAAMI Maximum Cartridge Data): .17 Hornet to .50 BMG",
+    "sourceNote": "Printed as .473 inch, converted at 25.4 mm to the inch."
   },
   "baseDiameter": {
     "value": 12.7,
     "unit": "mm",
-    "status": "estimated",
-    "sourceNote": "Converted from .500 in, via the Wikipedia infobox."
+    "status": "verified",
+    "source": "book-cartridge-dimensional-data-saami-maximum-cartridge",
+    "sourceSection": "Tables, Dimensional Data (SAAMI Maximum Cartridge Data): .17 Hornet to .50 BMG",
+    "sourceNote": "Printed as .500 inch, converted at 25.4 mm to the inch."
   },
   "maxPressure": {
     "value": 265.45,
@@ -117,8 +129,10 @@
       "bulletMass": {
         "value": 16.2,
         "unit": "g",
-        "status": "estimated",
-        "sourceNote": "250 gr, converted from the grain weight in the Wikipedia infobox."
+        "status": "verified",
+        "source": "book-cartridge-450-bushmaster-factory-ballistics",
+        "sourceSection": "Tables, .450 Bushmaster Factory Ballistics",
+        "sourceNote": "Printed as 250 grains, converted at 0.0648 g to the grain."
       },
       "bulletType": "FTX",
       "velocityByBarrel": [
@@ -156,7 +170,7 @@
       }
     }
   ],
-  "lastVerified": "2026-12-15",
+  "lastVerified": "2026-12-25",
   "reviewStatus": "compiled",
   "references": [
     {
@@ -169,6 +183,35 @@
       "revision": "1343875578",
       "license": "CC BY-SA 4.0",
       "accessed": "2026-12-15"
+    },
+    {
+      "key": "book-cartridge-dimensional-data-saami-maximum-cartridge",
+      "type": "book",
+      "title": "Cartridges of the World",
+      "author": "Frank C. Barnes, edited by W. Todd Woodard",
+      "edition": "14th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2014,
+      "section": "Tables, Dimensional Data (SAAMI Maximum Cartridge Data): .17 Hornet to .50 BMG"
+    },
+    {
+      "key": "book-cartridge-450-bushmaster-factory-ballistics",
+      "type": "book",
+      "title": "Cartridges of the World",
+      "author": "Frank C. Barnes, edited by W. Todd Woodard",
+      "edition": "14th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2014,
+      "section": "Tables, .450 Bushmaster Factory Ballistics"
+    },
+    {
+      "key": "hornady-450-bushmaster-bullet",
+      "type": "web",
+      "title": "45 Cal .452 250 gr FTX (450 Bushmaster)",
+      "publisher": "Hornady",
+      "url": "https://www.hornady.com/bullets/rifle/45-cal-452-250-gr-ftx-450-bushmaster",
+      "lang": "en",
+      "accessed": "2026-12-25"
     }
   ]
 }

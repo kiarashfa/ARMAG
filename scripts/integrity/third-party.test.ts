@@ -53,10 +53,10 @@ test('every figure is brought up to date, and a new source gets a row', () => {
 
 test('an unlisted photo source or licence is reported', () => {
   const { problems } = tally([
-    { images: [image('https://example.test/a'), image('https://flickr.com/b', 'cc-by-nc')] },
+    { images: [image('https://example.test/a'), image('https://flickr.com/b', 'cc-by-nd')] },
   ]);
   assert.match(problems.join('\n'), /unlisted photo source https:\/\/example\.test\/a/);
-  assert.match(problems.join('\n'), /unlisted licence cc-by-nc/);
+  assert.match(problems.join('\n'), /unlisted licence cc-by-nd/);
 });
 
 test('a sentence that has gone missing is reported', () => {

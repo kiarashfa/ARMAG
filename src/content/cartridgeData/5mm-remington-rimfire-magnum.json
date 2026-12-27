@@ -17,35 +17,39 @@
     "unit": "mm",
     "status": "estimated",
     "source": "wp-5mm-remington-rimfire-magnum",
-    "sourceNote": "Converted from the Wikipedia infobox's bullet diameter of 0.204 in. No primary source for the round was checked."
+    "sourceNote": "Converted from the Wikipedia infobox's bullet diameter of 0.204 in. No primary source for the round was checked. Cartridges of the World gives .205 in in its dimension table and .2045 in in its text, so the sources disagree."
   },
   "neckDiameter": {
     "value": 5.72,
     "unit": "mm",
-    "status": "estimated",
-    "source": "wp-5mm-remington-rimfire-magnum",
-    "sourceNote": "Converted from the Wikipedia infobox's neck diameter of 0.225 in. No primary source for the round was checked."
+    "status": "verified",
+    "source": "book-cartridge-dimensional-data-17-mach-2-to-58-miller",
+    "sourceSection": "Tables, Dimensional Data: .17 Mach 2 to .58 Miller",
+    "sourceNote": "Printed as .225 in a dimension table, converted at 25.4 mm to the inch."
   },
   "baseDiameter": {
     "value": 6.58,
     "unit": "mm",
-    "status": "estimated",
-    "source": "wp-5mm-remington-rimfire-magnum",
-    "sourceNote": "Converted from the Wikipedia infobox's base diameter of 0.259 in. No primary source for the round was checked."
+    "status": "verified",
+    "source": "book-cartridge-dimensional-data-17-mach-2-to-58-miller",
+    "sourceSection": "Tables, Dimensional Data: .17 Mach 2 to .58 Miller",
+    "sourceNote": "Printed as .259 in a dimension table, converted at 25.4 mm to the inch."
   },
   "rimDiameter": {
     "value": 8.26,
     "unit": "mm",
-    "status": "estimated",
-    "source": "wp-5mm-remington-rimfire-magnum",
-    "sourceNote": "Converted from the Wikipedia infobox's rim diameter of 0.325 in. No primary source for the round was checked."
+    "status": "verified",
+    "source": "book-cartridge-dimensional-data-17-mach-2-to-58-miller",
+    "sourceSection": "Tables, Dimensional Data: .17 Mach 2 to .58 Miller",
+    "sourceNote": "Printed as .325 in a dimension table, converted at 25.4 mm to the inch."
   },
   "caseLength": {
     "value": 25.91,
     "unit": "mm",
-    "status": "estimated",
-    "source": "wp-5mm-remington-rimfire-magnum",
-    "sourceNote": "Converted from the Wikipedia infobox's case length of 1.020 in. No primary source for the round was checked."
+    "status": "verified",
+    "source": "book-cartridge-dimensional-data-17-mach-2-to-58-miller",
+    "sourceSection": "Tables, Dimensional Data: .17 Mach 2 to .58 Miller",
+    "sourceNote": "Printed as 1.020 in a dimension table, converted at 25.4 mm to the inch."
   },
   "overallLength": {
     "value": 33.02,
@@ -69,9 +73,10 @@
       "bulletMass": {
         "value": 2.46,
         "unit": "g",
-        "status": "estimated",
-        "source": "wp-5mm-remington-rimfire-magnum",
-        "sourceNote": "Converted from the Wikipedia infobox's 38 grain lead bullet, which the infobox takes from Cartridges of the World, a book with no free link."
+        "status": "verified",
+        "source": "book-cartridge-5mm-remington-rimfire-magnum",
+        "sourceSection": "Chapter 9: American Rimfire Cartridges, 5mm Remington Rimfire Magnum",
+        "sourceNote": "The 38 grain bullet, printed in grains, converted to grams."
       },
       "bulletType": "Lead",
       "velocityByBarrel": []
@@ -90,7 +95,24 @@
       "velocityByBarrel": []
     }
   ],
-  "images": [],
+  "images": [
+    {
+      "src": "images/cartridges/5mm-remington-rimfire-magnum/hero.webp",
+      "alt": "A black line drawing of a small rimmed, bottlenecked cartridge with its dimensions in inches and millimeters.",
+      "caption": "The 5mm Remington Rimfire Magnum with its dimensions.",
+      "view": "detail",
+      "width": 1052,
+      "height": 459,
+      "credit": {
+        "author": "Werky Deprow",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:5mm_Remington_Rimfire_Magnum_case_design.png",
+        "title": "File:5mm Remington Rimfire Magnum case design.png",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    }
+  ],
   "lastVerified": "2026-12-22",
   "reviewStatus": "draft",
   "references": [
@@ -104,6 +126,26 @@
       "revision": "1379945013",
       "accessed": "2026-12-22",
       "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "book-cartridge-dimensional-data-17-mach-2-to-58-miller",
+      "type": "book",
+      "title": "Cartridges of the World",
+      "author": "Frank C. Barnes, edited by W. Todd Woodard",
+      "edition": "14th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2014,
+      "section": "Tables, Dimensional Data: .17 Mach 2 to .58 Miller"
+    },
+    {
+      "key": "book-cartridge-5mm-remington-rimfire-magnum",
+      "type": "book",
+      "title": "Cartridges of the World",
+      "author": "Frank C. Barnes, edited by W. Todd Woodard",
+      "edition": "14th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2014,
+      "section": "Chapter 9: American Rimfire Cartridges, 5mm Remington Rimfire Magnum"
     }
   ]
 }

@@ -11,7 +11,7 @@ import { licenceFromUrl, namesAll, readDigitaltMuseum, searchImages } from './op
 import { sourceText } from './openverse-api.mjs';
 
 const BY = 'https://creativecommons.org/licenses/by/4.0/deed.en';
-const NC = 'https://creativecommons.org/licenses/by-nc/4.0/deed.en';
+const ND = 'https://creativecommons.org/licenses/by-nd/4.0/deed.en';
 const PAGE = 'https://digitaltmuseum.org/000/patron';
 
 const image = (identifier: string, url: string) => ({
@@ -42,12 +42,12 @@ test('a Creative Commons URL is read for its kind and version', () => {
 });
 
 test('each image on a museum page is credited from its own record', () => {
-  const html = museumPage([image('AAAAAAAA01', BY), image('BBBBBBBB02', NC)]);
+  const html = museumPage([image('AAAAAAAA01', BY), image('BBBBBBBB02', ND)]);
   const read = readDigitaltMuseum(html, 'AAAAAAAA01', PAGE);
   assert.equal(read.licence.kind, 'by');
   assert.equal(read.author, 'AAAAAAAA01 Person / Armémuseum');
   assert.equal(read.title, '6,5 mm patron m/1894');
-  assert.throws(() => readDigitaltMuseum(html, 'BBBBBBBB02', PAGE), /CC BY-NC 4\.0/);
+  assert.throws(() => readDigitaltMuseum(html, 'BBBBBBBB02', PAGE), /CC BY-ND 4\.0/);
 });
 
 test('an image the page no longer shows is refused', () => {

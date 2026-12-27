@@ -1,0 +1,136 @@
+{
+  "id": "zh-29",
+  "name": "ZH-29",
+  "kind": "model",
+  "wikidataId": "Q136141",
+  "makerRef": "zbrojovka-brno",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [],
+  "lineage": {},
+  "type": "rifle",
+  "action": "self-loading",
+  "operatingSystem": "gas-operated",
+  "designedIn": "czechoslovakia",
+  "producedIn": [
+    "czechoslovakia"
+  ],
+  "introduced": 1929,
+  "fireModes": [
+    "semi"
+  ],
+  "feedSystem": [
+    "detachable-box"
+  ],
+  "roles": [
+    "service-rifle"
+  ],
+  "massEmpty": {
+    "value": 4.54,
+    "unit": "kg",
+    "status": "estimated",
+    "sourceNote": "The catalog gives about 10 pounds, converted at 0.4536 kg to the pound."
+  },
+  "length": {
+    "value": 1150,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-zh-29",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1389755306",
+    "sourceNote": "Wikipedia's infobox gives 1150 mm overall."
+  },
+  "barrelLength": {
+    "value": 546.1,
+    "unit": "mm",
+    "status": "verified",
+    "source": "book-military-model-zh29",
+    "sourceSection": "Czechoslovakia, Model ZH29",
+    "sourceNote": "The catalog gives a 21.5 in barrel, converted at 25.4 mm to the inch."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "7-92x57mm-mauser",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "conflicting-sources",
+        "source": "book-military-model-zh29",
+        "sourceNote": "The catalog gives a 10- or 25-round box magazine, while Wikipedia's infobox gives 5, 10 or 20 rounds."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/zh-29/hero.webp",
+      "alt": "A semi-automatic rifle with a wooden stock, a ribbed aluminum cooling jacket over the barrel, a detachable box magazine and a bayonet lug at the muzzle, shown in side profile with the muzzle pointing right.",
+      "caption": "A ZH-29 automatic rifle, side view, from an old illustration of the Czechoslovak rifle.",
+      "view": "right",
+      "width": 640,
+      "height": 157,
+      "credit": {
+        "author": "Československá Zbrojovka",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:ZH-29_Automatic_rifle_Side_view.jpg",
+        "title": "File:ZH-29 Automatic rifle Side view.jpg",
+        "licenseType": "public-domain"
+      }
+    },
+    {
+      "src": "images/guns/zh-29/manual.webp",
+      "alt": "A set of black and white technical drawings of the ZH-29 rifle, with numbered parts shown in side elevation, sectional views and exploded detail, including the magazine, the bolt group and the sights.",
+      "caption": "Technical drawings of the ZH-29 from a manual, with the rifle in side elevation and its parts numbered.",
+      "view": "detail",
+      "width": 1200,
+      "height": 778,
+      "credit": {
+        "author": "Československá Zbrojovka",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zh29manual-27.jpg",
+        "title": "File:Zh29manual-27.jpg",
+        "licenseType": "public-domain"
+      }
+    },
+    {
+      "src": "images/guns/zh-29/museum.webp",
+      "alt": "Three long rifles mounted one above another in a yellow-lit display case, the middle one with a finned metal jacket behind the muzzle and a long box magazine.",
+      "caption": "A ZH-29, the middle rifle of the three, with a long magazine, in the Museo de Armas in Buenos Aires.",
+      "view": "variant",
+      "width": 1200,
+      "height": 900,
+      "credit": {
+        "author": "Gelpgim22 (Sergio Moises Panei Pitrau)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Armamento_-_Museo_de_Armas_de_la_Nación_97.jpg",
+        "title": "File:Armamento - Museo de Armas de la Nación 97.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-25",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-zh-29",
+      "type": "wikipedia",
+      "title": "ZH-29",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1389755306",
+      "lang": "en",
+      "revision": "1389755306",
+      "accessed": "2026-12-25",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "book-military-model-zh29",
+      "type": "book",
+      "title": "Standard Catalog of Military Firearms",
+      "author": "Phillip Peterson",
+      "edition": "9th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2020,
+      "section": "Czechoslovakia, Model ZH29"
+    }
+  ]
+}

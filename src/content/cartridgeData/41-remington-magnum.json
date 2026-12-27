@@ -71,73 +71,150 @@
         "unit": "g",
         "status": "verified",
         "sourceUrl": "http://ballisticsbytheinch.com/41mag.html",
-        "sourceNote": "170 gr, per Ballistics by the Inch.",
-        "source": "bti-41mag"
+        "source": "bti-41mag",
+        "sourceNote": "Printed as 170 gr."
       },
       "bulletType": "JHP",
       "velocityByBarrel": [
         {
-          "barrelLength": { "value": 165.1, "unit": "mm", "status": "verified", "sourceUrl": "http://ballisticsbytheinch.com/41mag.html", "source": "bti-41mag" },
-          "velocity": { "value": 388.6, "unit": "m/s", "status": "verified", "sourceUrl": "http://ballisticsbytheinch.com/41mag.html", "sourceNote": "6.5 in test barrel; ½mv² reproduces the published 614 ft·lbf to within 0.1%.", "source": "bti-41mag" }
+          "barrelLength": {
+            "value": 101.6,
+            "unit": "mm",
+            "status": "verified",
+            "sourceUrl": "http://ballisticsbytheinch.com/41mag.html",
+            "source": "bti-41mag",
+            "sourceNote": "Printed as a 4 in test barrel."
+          },
+          "velocity": {
+            "value": 360.0,
+            "unit": "m/s",
+            "status": "verified",
+            "sourceUrl": "http://ballisticsbytheinch.com/41mag.html",
+            "source": "bti-41mag",
+            "sourceNote": "Printed as 1,181 ft/s, converted at 0.3048 m/s per ft/s."
+          }
+        },
+        {
+          "barrelLength": {
+            "value": 152.4,
+            "unit": "mm",
+            "status": "verified",
+            "sourceUrl": "http://ballisticsbytheinch.com/41mag.html",
+            "source": "bti-41mag",
+            "sourceNote": "Printed as a 6 in test barrel."
+          },
+          "velocity": {
+            "value": 403.9,
+            "unit": "m/s",
+            "status": "verified",
+            "sourceUrl": "http://ballisticsbytheinch.com/41mag.html",
+            "source": "bti-41mag",
+            "sourceNote": "Printed as 1,325 ft/s, converted at 0.3048 m/s per ft/s."
+          }
         }
       ]
     },
     {
-      "id": "210gr-jhp",
-      "name": "210 gr JHP",
+      "id": "210gr-gold-dot-speer",
+      "name": "210 gr Gold Dot HP (Speer)",
+      "manufacturer": "Speer",
       "bulletMass": {
         "value": 13.61,
         "unit": "g",
         "status": "verified",
         "sourceUrl": "http://ballisticsbytheinch.com/41mag.html",
-        "sourceNote": "210 gr, per Ballistics by the Inch.",
-        "source": "bti-41mag"
+        "source": "bti-41mag",
+        "sourceNote": "Printed as 210 gr."
       },
       "bulletType": "JHP",
       "velocityByBarrel": [
         {
-          "barrelLength": { "value": 165.1, "unit": "mm", "status": "verified", "sourceUrl": "http://ballisticsbytheinch.com/41mag.html", "source": "bti-41mag" },
-          "velocity": { "value": 475.5, "unit": "m/s", "status": "verified", "sourceUrl": "http://ballisticsbytheinch.com/41mag.html", "sourceNote": "6.5 in test barrel; ½mv² reproduces the published 1135 ft·lbf almost exactly.", "source": "bti-41mag" }
+          "barrelLength": {
+            "value": 101.6,
+            "unit": "mm",
+            "status": "verified",
+            "sourceUrl": "http://ballisticsbytheinch.com/41mag.html",
+            "source": "bti-41mag",
+            "sourceNote": "Printed as a 4 in test barrel."
+          },
+          "velocity": {
+            "value": 386.5,
+            "unit": "m/s",
+            "status": "verified",
+            "sourceUrl": "http://ballisticsbytheinch.com/41mag.html",
+            "source": "bti-41mag",
+            "sourceNote": "Printed as 1,268 ft/s, converted at 0.3048 m/s per ft/s."
+          }
+        },
+        {
+          "barrelLength": {
+            "value": 152.4,
+            "unit": "mm",
+            "status": "verified",
+            "sourceUrl": "http://ballisticsbytheinch.com/41mag.html",
+            "source": "bti-41mag",
+            "sourceNote": "Printed as a 6 in test barrel."
+          },
+          "velocity": {
+            "value": 440.4,
+            "unit": "m/s",
+            "status": "verified",
+            "sourceUrl": "http://ballisticsbytheinch.com/41mag.html",
+            "source": "bti-41mag",
+            "sourceNote": "Printed as 1,445 ft/s, converted at 0.3048 m/s per ft/s."
+          }
         }
       ]
     },
     {
-      "id": "240gr-fmj-plus-p-winchester",
-      "name": "240 gr FMJ +P (Winchester)",
+      "id": "240gr-platinum-tip-winchester",
+      "name": "240 gr Platinum Tip (Winchester)",
       "manufacturer": "Winchester",
       "bulletMass": {
         "value": 15.55,
         "unit": "g",
         "status": "verified",
         "sourceUrl": "http://ballisticsbytheinch.com/41mag.html",
-        "sourceNote": "240 gr, per Ballistics by the Inch.",
-        "source": "bti-41mag"
+        "source": "bti-41mag",
+        "sourceNote": "Printed as 240 gr."
       },
-      "bulletType": "FMJ +P",
+      "bulletType": "Platinum Tip",
       "velocityByBarrel": [
         {
-          "barrelLength": { "value": 165.1, "unit": "mm", "status": "verified", "sourceUrl": "http://ballisticsbytheinch.com/41mag.html", "source": "bti-41mag" },
-          "velocity": { "value": 381.0, "unit": "m/s", "status": "verified", "sourceUrl": "http://ballisticsbytheinch.com/41mag.html", "sourceNote": "6.5 in test barrel; ½mv² reproduces the published 833 ft·lbf to within 0.1%.", "source": "bti-41mag" }
-        }
-      ]
-    },
-    {
-      "id": "265gr-hp-gc-buffalo-bore-heavy",
-      "name": "265 gr HP-GC (Buffalo Bore Heavy)",
-      "manufacturer": "Buffalo Bore",
-      "bulletMass": {
-        "value": 17.17,
-        "unit": "g",
-        "status": "verified",
-        "sourceUrl": "http://ballisticsbytheinch.com/41mag.html",
-        "sourceNote": "265 gr, per Ballistics by the Inch.",
-        "source": "bti-41mag"
-      },
-      "bulletType": "HP-GC",
-      "velocityByBarrel": [
+          "barrelLength": {
+            "value": 101.6,
+            "unit": "mm",
+            "status": "verified",
+            "sourceUrl": "http://ballisticsbytheinch.com/41mag.html",
+            "source": "bti-41mag",
+            "sourceNote": "Printed as a 4 in test barrel."
+          },
+          "velocity": {
+            "value": 334.7,
+            "unit": "m/s",
+            "status": "verified",
+            "sourceUrl": "http://ballisticsbytheinch.com/41mag.html",
+            "source": "bti-41mag",
+            "sourceNote": "Printed as 1,098 ft/s, converted at 0.3048 m/s per ft/s."
+          }
+        },
         {
-          "barrelLength": { "value": 165.1, "unit": "mm", "status": "verified", "sourceUrl": "http://ballisticsbytheinch.com/41mag.html", "source": "bti-41mag" },
-          "velocity": { "value": 411.5, "unit": "m/s", "status": "verified", "sourceUrl": "http://ballisticsbytheinch.com/41mag.html", "sourceNote": "6.5 in test barrel; ½mv² reproduces the published 1072 ft·lbf almost exactly.", "source": "bti-41mag" }
+          "barrelLength": {
+            "value": 152.4,
+            "unit": "mm",
+            "status": "verified",
+            "sourceUrl": "http://ballisticsbytheinch.com/41mag.html",
+            "source": "bti-41mag",
+            "sourceNote": "Printed as a 6 in test barrel."
+          },
+          "velocity": {
+            "value": 379.8,
+            "unit": "m/s",
+            "status": "verified",
+            "sourceUrl": "http://ballisticsbytheinch.com/41mag.html",
+            "source": "bti-41mag",
+            "sourceNote": "Printed as 1,246 ft/s, converted at 0.3048 m/s per ft/s."
+          }
         }
       ]
     }
@@ -157,7 +234,7 @@
       }
     }
   ],
-  "lastVerified": "2026-09-02",
+  "lastVerified": "2026-12-26",
   "reviewStatus": "compiled",
   "references": [
     {

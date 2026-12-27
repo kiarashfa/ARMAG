@@ -29,16 +29,16 @@ The ballistics solver is the project's own. Open-source implementations are used
 | Name | Used for | Terms |
 | --- | --- | --- |
 | [Wikimedia Commons](https://commons.wikimedia.org) | photographs and manufacturer marks, credited per file | the license recorded for each file (see Media) |
-| [Wikipedia](https://en.wikipedia.org) | figures and facts, cited per entry at a permanent revision link (810 references) | CC BY-SA 4.0, as recorded on each reference |
-| Wikidata | identifiers, native-script labels and aliases (744 entries carry an identifier) | CC0 |
+| [Wikipedia](https://en.wikipedia.org) | figures and facts, cited per entry at a permanent revision link (827 references) | CC BY-SA 4.0, as recorded on each reference |
+| Wikidata | identifiers, native-script labels and aliases (758 entries carry an identifier) | CC0 |
 | [DVIDS](https://www.dvidshub.net) | 26 photographs by US military photographers | public domain, as recorded on each image |
 | Smithsonian Open Access (National Museum of American History and National Museum of African American History and Culture) | 6 photographs | CC0, as recorded on each image |
 | [Flickr](https://www.flickr.com) | 1 photograph | the license recorded on the image |
 | [Openverse](https://openverse.org) | search index used at authoring time to find photographs, with no runtime call | each license is read from the source page, not from the index |
 | US Army Ballistic Research Laboratory G1 and G7 standard drag functions | drag tables for the trajectory solver, transcribed from the tables published by [JBM Ballistics](https://jbmballistics.com) and cross-checked against an independent implementation | public domain |
-| SAAMI and C.I.P. | cartridge and chamber dimensions and maximum pressures; the figures are transcribed and the drawings are not republished | cited per figure (165 references) |
+| SAAMI and C.I.P. | cartridge and chamber dimensions and maximum pressures; the figures are transcribed and the drawings are not republished | cited per figure (166 references) |
 | [US Bureau of Labor Statistics](https://www.bls.gov/cpi/) | Consumer Price Index series (CPI-U, annual average) used to adjust historical prices; baked into the site at authoring time, with no runtime call | US Government data |
-| Manufacturer specifications, US military manuals, periodicals and other web sources | figures and facts, cited per entry (112 manufacturer specification, 10 military manual, 12 periodical, 6 book and 94 web references) | cited, not reproduced; public-domain manuals are recorded as such on their reference |
+| Manufacturer specifications, US military manuals, periodicals and other web sources | figures and facts, cited per entry (113 manufacturer specification, 10 military manual, 12 periodical, 87 book and 102 web references) | cited, not reproduced; public-domain manuals are recorded as such on their reference |
 | Google Analytics (loaded from `www.googletagmanager.com`) | page-view statistics in the published site only, and only after the visitor accepts analytics in the cookie bar; the page address is sent without query string or fragment | Google's terms apply |
 | [py-ballisticcalc](https://github.com/o-murphy/py-ballisticcalc) 2.2.0 | reference trajectories computed once and committed as a test fixture (`test-fixtures/ballistics/reference-trajectories.json`); the library is not a dependency and is not distributed | LGPL-3.0 (the library) |
 
@@ -46,16 +46,16 @@ The site makes no other runtime call to a third party. Everything else it fetche
 
 ## Media
 
-Photographs and marks are credited where they appear: every image carries a source page and license type in its data record, with the author and a license note where they apply, shown in the credit panel opened by the "i" button on the image. The records are in the `credit` field of each image in `src/content/gunData/`, `src/content/cartridgeData/` and `src/content/makerData/`. 1,113 images carry a credit: 1,041 photographs and 72 manufacturer marks.
+Photographs and marks are credited where they appear: every image carries a source page and license type in its data record, with the author and a license note where they apply, shown in the credit panel opened by the "i" button on the image. The records are in the `credit` field of each image in `src/content/gunData/`, `src/content/cartridgeData/` and `src/content/makerData/`. 1,181 images carry a credit: 1,109 photographs and 72 manufacturer marks.
 
-**Photographs (1,041)** come from Wikimedia Commons (1,008), DVIDS (26), the Smithsonian (6) and Flickr (1), each under the license recorded on the image:
+**Photographs (1,109)** come from Wikimedia Commons (1,076), DVIDS (26), the Smithsonian (6) and Flickr (1), each under the license recorded on the image:
 
 | License | Count |
 | --- | --- |
-| CC BY-SA (4.0: 290, 3.0: 191, 2.5: 4, 2.0: 32, 1.0: 5, version not recorded: 27) | 549 |
-| CC BY (4.0: 35, 3.0: 21, 2.5: 10, 2.0: 30, version not recorded: 10) | 106 |
-| CC0 | 45 |
-| Public domain | 337 |
+| CC BY-SA (4.0: 309, 3.0: 198, 2.5: 4, 2.0: 33, 1.0: 5, version not recorded: 34) | 583 |
+| CC BY (4.0: 38, 3.0: 21, 2.5: 10, 2.0: 31, version not recorded: 10) | 110 |
+| CC0 | 49 |
+| Public domain | 363 |
 | GFDL | 2 |
 | Open Government Licence | 2 |
 

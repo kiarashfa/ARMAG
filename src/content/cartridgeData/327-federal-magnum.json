@@ -16,45 +16,116 @@
   "bulletDiameter": {
     "value": 7.92,
     "unit": "mm",
-    "status": "estimated",
-    "sourceNote": "From the Wikipedia infobox, uncited there (.312 in)."
+    "status": "verified",
+    "source": "book-cartridge-cartridge-identification-by-measurement",
+    "sourceSection": "Tables, Cartridge Identification by Measurement",
+    "sourceNote": "Printed as .312 in, converted at 25.4 mm to the inch."
+  },
+  "neckDiameter": {
+    "value": 8.56,
+    "unit": "mm",
+    "status": "verified",
+    "source": "book-cartridge-cartridge-identification-by-measurement",
+    "sourceSection": "Tables, Cartridge Identification by Measurement",
+    "sourceNote": "Printed as .337 in, converted at 25.4 mm to the inch."
   },
   "baseDiameter": {
     "value": 8.56,
     "unit": "mm",
-    "status": "estimated",
-    "sourceNote": "From the Wikipedia infobox, uncited there (.337 in)."
+    "status": "verified",
+    "source": "book-cartridge-cartridge-identification-by-measurement",
+    "sourceSection": "Tables, Cartridge Identification by Measurement",
+    "sourceNote": "Printed as .337 in, converted at 25.4 mm to the inch."
   },
   "rimDiameter": {
-    "value": 9.53,
+    "value": 9.42,
     "unit": "mm",
-    "status": "estimated",
-    "sourceNote": "From the Wikipedia infobox, uncited there (.375 in)."
+    "status": "verified",
+    "source": "book-cartridge-cartridge-identification-by-measurement",
+    "sourceSection": "Tables, Cartridge Identification by Measurement",
+    "sourceNote": "Printed as .371 in, converted at 25.4 mm to the inch. Wikipedia's infobox gives .375 in, uncited."
   },
   "caseLength": {
-    "value": 30.5,
+    "value": 30.48,
     "unit": "mm",
-    "status": "estimated",
-    "sourceNote": "From the Wikipedia infobox, uncited there (1.20 in)."
+    "status": "verified",
+    "source": "book-cartridge-cartridge-identification-by-measurement",
+    "sourceSection": "Tables, Cartridge Identification by Measurement",
+    "sourceNote": "Printed as 1.20 in, converted at 25.4 mm to the inch."
   },
   "overallLength": {
-    "value": 37.3,
+    "value": 37.08,
     "unit": "mm",
-    "status": "estimated",
-    "sourceNote": "From the Wikipedia infobox, uncited there (1.47 in)."
+    "status": "verified",
+    "source": "book-cartridge-cartridge-identification-by-measurement",
+    "sourceSection": "Tables, Cartridge Identification by Measurement",
+    "sourceNote": "Printed as 1.46 in, converted at 25.4 mm to the inch. Wikipedia's infobox gives 1.47 in, uncited."
   },
   "maxPressure": {
     "value": 310.3,
     "unit": "MPa",
     "status": "estimated",
-    "sourceNote": "From the Wikipedia infobox, uncited there (45,000 psi, SAAMI method)."
+    "source": "book-cartridge-327-federal-magnum",
+    "sourceNote": "Printed as 45,000 psi, converted at 6.895 MPa per 1,000 psi. The book gives the same loading pressure without naming the method that measured it, and the SAAMI method is taken from the Wikipedia infobox."
   },
   "pressureStandard": "saami",
   "loads": [
     {
-      "id": "100gr-jhp",
-      "name": "100 gr JHP",
+      "id": "85gr-jhp-federal",
+      "name": "85 gr JHP (Federal)",
+      "manufacturer": "Federal",
       "bulletType": "JHP",
+      "bulletMass": {
+        "value": 5.51,
+        "unit": "g",
+        "status": "verified",
+        "source": "book-cartridge-327-federal-magnum-factory-ballistics",
+        "sourceSection": "Tables, 327 Federal Magnum Factory Ballistics",
+        "sourceNote": "Printed as 85 grain, converted at 0.0648 g per grain."
+      },
+      "velocityByBarrel": [
+        {
+          "barrelLength": {
+            "value": 76.2,
+            "unit": "mm",
+            "status": "verified",
+            "source": "bbti-327-federal",
+            "sourceUrl": "http://www.ballisticsbytheinch.com/327mag.html",
+            "sourceNote": "Printed as a 3 in test barrel."
+          },
+          "velocity": {
+            "value": 405.7,
+            "unit": "m/s",
+            "status": "verified",
+            "source": "bbti-327-federal",
+            "sourceUrl": "http://www.ballisticsbytheinch.com/327mag.html",
+            "sourceNote": "Printed as 1,331 ft/s, converted at 0.3048 m/s per ft/s."
+          }
+        },
+        {
+          "barrelLength": {
+            "value": 77.8,
+            "unit": "mm",
+            "status": "verified",
+            "source": "bbti-327-federal",
+            "sourceUrl": "http://www.ballisticsbytheinch.com/327mag.html",
+            "sourceNote": "Printed as the 3.0625 in barrel of a Ruger SP-101."
+          },
+          "velocity": {
+            "value": 422.1,
+            "unit": "m/s",
+            "status": "verified",
+            "source": "bbti-327-federal",
+            "sourceUrl": "http://www.ballisticsbytheinch.com/327mag.html",
+            "sourceNote": "Printed as 1,385 ft/s, converted at 0.3048 m/s per ft/s."
+          }
+        }
+      ]
+    },
+    {
+      "id": "100gr-jsp",
+      "name": "100 gr JSP (American Eagle)",
+      "bulletType": "JSP",
       "bulletMass": {
         "value": 6.48,
         "unit": "g",
@@ -66,45 +137,46 @@
       "velocityByBarrel": [
         {
           "barrelLength": {
-            "value": 78,
+            "value": 76.2,
             "unit": "mm",
             "status": "verified",
             "source": "bbti-327-federal",
             "sourceUrl": "http://www.ballisticsbytheinch.com/327mag.html",
-            "sourceNote": "3 1/16-inch barrel, a Ruger SP101 revolver."
+            "sourceNote": "Printed as a 3 in test barrel."
           },
           "velocity": {
-            "value": 426.7,
+            "value": 426.1,
             "unit": "m/s",
             "status": "verified",
             "source": "bbti-327-federal",
             "sourceUrl": "http://www.ballisticsbytheinch.com/327mag.html",
-            "sourceNote": "1,400 ft/s as chronographed by Ballistics By The Inch."
+            "sourceNote": "Printed as 1,398 ft/s, converted at 0.3048 m/s per ft/s."
           }
         },
         {
           "barrelLength": {
-            "value": 140,
+            "value": 77.8,
             "unit": "mm",
             "status": "verified",
             "source": "bbti-327-federal",
             "sourceUrl": "http://www.ballisticsbytheinch.com/327mag.html",
-            "sourceNote": "5 1/2-inch barrel, a Ruger Blackhawk revolver."
+            "sourceNote": "Printed as the 3.0625 in barrel of a Ruger SP-101."
           },
           "velocity": {
-            "value": 504.4,
+            "value": 433.4,
             "unit": "m/s",
             "status": "verified",
             "source": "bbti-327-federal",
             "sourceUrl": "http://www.ballisticsbytheinch.com/327mag.html",
-            "sourceNote": "1,655 ft/s as chronographed by Ballistics By The Inch."
+            "sourceNote": "Printed as 1,422 ft/s, converted at 0.3048 m/s per ft/s."
           }
         }
-      ]
+      ],
+      "manufacturer": "American Eagle"
     },
     {
       "id": "115gr-jhp",
-      "name": "115 gr JHP",
+      "name": "115 gr JHP (Speer Gold Dot)",
       "bulletType": "JHP",
       "bulletMass": {
         "value": 7.45,
@@ -117,41 +189,42 @@
       "velocityByBarrel": [
         {
           "barrelLength": {
-            "value": 78,
+            "value": 76.2,
             "unit": "mm",
             "status": "verified",
             "source": "bbti-327-federal",
             "sourceUrl": "http://www.ballisticsbytheinch.com/327mag.html",
-            "sourceNote": "3 1/16-inch barrel, a Ruger SP101 revolver."
+            "sourceNote": "Printed as a 3 in test barrel."
           },
           "velocity": {
-            "value": 396.2,
+            "value": 401.1,
             "unit": "m/s",
             "status": "verified",
             "source": "bbti-327-federal",
             "sourceUrl": "http://www.ballisticsbytheinch.com/327mag.html",
-            "sourceNote": "1,300 ft/s as chronographed by Ballistics By The Inch."
+            "sourceNote": "Printed as 1,316 ft/s, converted at 0.3048 m/s per ft/s."
           }
         },
         {
           "barrelLength": {
-            "value": 140,
+            "value": 77.8,
             "unit": "mm",
             "status": "verified",
             "source": "bbti-327-federal",
             "sourceUrl": "http://www.ballisticsbytheinch.com/327mag.html",
-            "sourceNote": "5 1/2-inch barrel, a Ruger Blackhawk revolver."
+            "sourceNote": "Printed as the 3.0625 in barrel of a Ruger SP-101."
           },
           "velocity": {
-            "value": 483.7,
+            "value": 413.3,
             "unit": "m/s",
             "status": "verified",
             "source": "bbti-327-federal",
             "sourceUrl": "http://www.ballisticsbytheinch.com/327mag.html",
-            "sourceNote": "1,587 ft/s as chronographed by Ballistics By The Inch."
+            "sourceNote": "Printed as 1,356 ft/s, converted at 0.3048 m/s per ft/s."
           }
         }
-      ]
+      ],
+      "manufacturer": "Speer"
     }
   ],
   "images": [
@@ -186,7 +259,7 @@
       }
     }
   ],
-  "lastVerified": "2026-09-24",
+  "lastVerified": "2026-12-26",
   "reviewStatus": "compiled",
   "references": [
     {
@@ -206,7 +279,37 @@
       "title": "Bench Tests of the .327 Federal Magnum",
       "publisher": "Ballistics By The Inch",
       "url": "http://www.ballisticsbytheinch.com/327mag.html",
-      "accessed": "2026-09-24"
+      "accessed": "2026-12-26"
+    },
+    {
+      "key": "book-cartridge-cartridge-identification-by-measurement",
+      "type": "book",
+      "title": "Cartridges of the World",
+      "author": "Frank C. Barnes, edited by W. Todd Woodard",
+      "edition": "14th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2014,
+      "section": "Tables, Cartridge Identification by Measurement"
+    },
+    {
+      "key": "book-cartridge-327-federal-magnum",
+      "type": "book",
+      "title": "Cartridges of the World",
+      "author": "Frank C. Barnes, edited by W. Todd Woodard",
+      "edition": "14th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2014,
+      "section": "Chapter 5: Handgun Cartridges of the World, .327 Federal Magnum"
+    },
+    {
+      "key": "book-cartridge-327-federal-magnum-factory-ballistics",
+      "type": "book",
+      "title": "Cartridges of the World",
+      "author": "Frank C. Barnes, edited by W. Todd Woodard",
+      "edition": "14th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2014,
+      "section": "Tables, 327 Federal Magnum Factory Ballistics"
     }
   ]
 }

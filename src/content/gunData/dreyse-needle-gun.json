@@ -30,28 +30,27 @@
   ],
   "introduced": 1841,
   "massEmpty": {
-    "value": 4.9,
+    "value": 4.5,
     "unit": "kg",
-    "status": "estimated",
-    "source": "wp-dreyse-needle-gun",
-    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1391604036",
-    "sourceNote": "The Wikipedia infobox's weight for the rifle. The infobox does not say which model or stock configuration it measures."
+    "status": "verified",
+    "source": "book-gun-dreyse-needle-gun-model-1841",
+    "sourceSection": "Dreyse Needle Gun, DREYSE NEEDLE GUN, MODEL 1841",
+    "sourceNote": "Printed as 10 lb (4.5 kg). Wikipedia's infobox gives 4.9 kg, uncited."
   },
   "length": {
-    "value": 1430,
+    "value": 1346.2,
     "unit": "mm",
-    "status": "estimated",
-    "source": "wp-dreyse-needle-gun",
-    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1391604036",
-    "sourceNote": "The Wikipedia infobox's overall length of 143 cm. The infobox gives a shorter figure for a later model, so this is one stock configuration."
+    "status": "verified",
+    "source": "book-military-prussian-m1841-dreyse-needle-gun",
+    "sourceSection": "Germany, Prussian M1841 Dreyse Needle Gun",
+    "sourceNote": "Printed as 53 in total length, converted at 25.4 mm to the inch. Wikipedia's infobox gives 143 cm, uncited."
   },
   "barrelLength": {
-    "value": 910,
+    "value": null,
     "unit": "mm",
-    "status": "estimated",
-    "source": "wp-dreyse-needle-gun",
-    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1391604036",
-    "sourceNote": "The Wikipedia infobox's part length of 91 cm, which the infobox treats as the barrel length."
+    "status": "conflicting-sources",
+    "source": "book-military-prussian-m1841-dreyse-needle-gun",
+    "sourceNote": "The Standard Catalog of Military Firearms gives a 33½ in barrel. Gun: A Visual History gives 27 in (70 cm). The two differ, so no figure is given."
   },
   "productionTotal": {
     "value": 1375000,
@@ -89,10 +88,41 @@
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zündnadelgewehr_m-1841_-_Preussen_-_Armémuseum.jpg",
         "title": "File:Zündnadelgewehr m-1841 - Preussen - Armémuseum.jpg",
         "licenseType": "public-domain"
+      },
+      "view": "left"
+    },
+    {
+      "src": "images/guns/dreyse-needle-gun/side.webp",
+      "width": 1200,
+      "height": 251,
+      "view": "right",
+      "alt": "A long wooden-stocked rifle with brass barrel bands and a raised bolt knob on the receiver, shown from the right against a dark background.",
+      "caption": "A Dreyse needle gun in a museum case; the file describes it as the 1841 or 1862 model.",
+      "credit": {
+        "author": "PHGCOM",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dreyse_needle_gun.jpg",
+        "title": "File:Dreyse needle gun.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    },
+    {
+      "src": "images/guns/dreyse-needle-gun/breech.webp",
+      "width": 1200,
+      "height": 553,
+      "view": "detail",
+      "alt": "Close view of a bolt-action breech on grey carpet: a raised bolt knob above a steel receiver with stamped numbers, and a walnut stock with a sling ring at its end.",
+      "caption": "The breech of a Dreyse carbine of 1857, showing the bolt knob and receiver of the same needle system.",
+      "credit": {
+        "author": "Hmaag",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dreyse_Verschluss.JPG",
+        "title": "File:Dreyse Verschluss.JPG",
+        "licenseType": "public-domain"
       }
     }
   ],
-  "lastVerified": "2026-12-22",
+  "lastVerified": "2026-12-26",
   "reviewStatus": "draft",
   "references": [
     {
@@ -105,6 +135,27 @@
       "revision": "1391604036",
       "accessed": "2026-12-22",
       "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "book-gun-dreyse-needle-gun-model-1841",
+      "type": "book",
+      "title": "Gun: A Visual History",
+      "author": "DK Publishing",
+      "edition": "Paperback edition",
+      "publisher": "DK Publishing",
+      "year": 2012,
+      "section": "Dreyse Needle Gun, DREYSE NEEDLE GUN, MODEL 1841",
+      "page": "168"
+    },
+    {
+      "key": "book-military-prussian-m1841-dreyse-needle-gun",
+      "type": "book",
+      "title": "Standard Catalog of Military Firearms",
+      "author": "Phillip Peterson",
+      "edition": "9th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2020,
+      "section": "Germany, Prussian M1841 Dreyse Needle Gun"
     }
   ]
 }

@@ -19,7 +19,8 @@
  */
 import { openverseGet, sourceJson, sourceText } from './openverse-api.mjs';
 
-const LICENCES = 'by,by-sa,cc0,pdm';
+/** NonCommercial is included: the site is free and carries no advertising. */
+const LICENCES = 'by,by-sa,by-nc,cc0,pdm';
 const PASSES = ['flickr', 'digitaltmuseum,europeana,met'];
 
 /** Source pages the licence can be read from, by host. */
@@ -78,7 +79,7 @@ export function licenceFromUrl(value) {
   return { kind, shortName, url };
 }
 
-const USABLE = new Set(['by', 'by-sa', 'cc0', 'pdm']);
+const USABLE = new Set(['by', 'by-sa', 'by-nc', 'cc0', 'pdm']);
 
 /** The page's licence, or a refusal naming what the page says instead. */
 function requireUsable(licence, pageUrl) {

@@ -663,12 +663,14 @@ export async function runIntegrityChecks(options: IntegrityOptions): Promise<Vio
           });
         }
 
-        // Gate 2 — a citation that cannot be clicked cannot be spot-checked.
-        if (status === 'verified' && typeof pv.sourceUrl !== 'string') {
+        // Gate 2: a citation nobody can follow cannot be spot-checked. A page is
+        // followed by its address, a printed book by the heading in it.
+        const locatable = typeof pv.sourceUrl === 'string' || typeof pv.sourceSection === 'string';
+        if (status === 'verified' && !locatable) {
           violations.push({
             file: entry.file,
             rule: 'trust/verified-without-url',
-            message: `\`${at}\` is 'verified' with no \`sourceUrl\``,
+            message: `\`${at}\` is 'verified' with neither a \`sourceUrl\` nor a \`sourceSection\``,
           });
         }
 

@@ -38,7 +38,7 @@ export function licenseTypeFor(shortName) {
   if (!name) return null;
   if (name.includes('cc0') || name.includes('zero')) return 'cc0';
   if (name.includes('cc by-sa') || name.includes('cc-by-sa')) return 'cc-by-sa';
-  if (name.includes('cc by-nd') || name.includes('cc-by-nd')) return 'cc-by-nd';
+  if (/cc[ -]by-(nc-)?nd/.test(name)) return 'cc-by-nd';
   if (name.includes('cc by-nc') || name.includes('cc-by-nc')) return 'cc-by-nc';
   if (name.includes('cc by') || name.includes('cc-by')) return 'cc-by';
   if (name.includes('gfdl')) return 'gfdl';

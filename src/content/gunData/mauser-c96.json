@@ -7,27 +7,46 @@
   "familyRef": null,
   "alsoInFamilies": [],
   "aliases": [
-    { "name": "Broomhandle Mauser", "kind": "nickname" },
-    { "name": "Construktion 96", "kind": "military" }
+    {
+      "name": "Broomhandle Mauser",
+      "kind": "nickname"
+    },
+    {
+      "name": "Construktion 96",
+      "kind": "military"
+    }
   ],
   "lineage": {},
   "type": "pistol",
   "action": "self-loading",
   "operatingSystem": "short-recoil",
   "designedIn": "germany",
-  "producedIn": ["germany", "china", "spain"],
+  "producedIn": [
+    "germany",
+    "china",
+    "spain"
+  ],
   "introduced": 1896,
-  "productionYears": { "start": 1896, "end": 1937 },
-  "fireModes": ["semi"],
-  "feedSystem": ["fixed-box"],
-  "roles": ["duty-sidearm"],
+  "productionYears": {
+    "start": 1896,
+    "end": 1937
+  },
+  "fireModes": [
+    "semi"
+  ],
+  "feedSystem": [
+    "fixed-box"
+  ],
+  "roles": [
+    "duty-sidearm"
+  ],
   "massEmpty": {
     "value": 1.25,
     "unit": "kg",
     "status": "verified",
     "source": "mf-mauser-c96",
     "sourceUrl": "http://modernfirearms.net/en/handguns/handguns-en/germany-semi-automatic-pistols/mauser-c-96-eng/",
-    "sourceNote": "unloaded; Wikipedia's own infobox instead gives an uncited 1.13 kg"
+    "sourceNote": "Printed as 1.25 kg unloaded. Gun: A Visual History gives 2½ lb (1.1 kg), and Wikipedia's infobox gives 1.13 kg, so the published weights differ."
   },
   "length": {
     "value": 312,
@@ -67,7 +86,7 @@
     "status": "estimated",
     "source": "wp-mauser-c96",
     "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1371853738",
-    "sourceNote": "published as '1,100,000+', so this is a floor rather than a count; uncited on Wikipedia"
+    "sourceNote": "Wikipedia's infobox gives 1,100,000 as a minimum, uncited there; recorded as the minimum."
   },
   "chamberings": [
     {
@@ -88,7 +107,7 @@
         "value": null,
         "unit": "",
         "status": "placeholder",
-        "sourceNote": "no source found giving magazine capacity specifically for this secondary chambering"
+        "sourceNote": "No magazine capacity is published for this chambering."
       },
       "primary": false
     },
@@ -98,7 +117,7 @@
         "value": null,
         "unit": "",
         "status": "placeholder",
-        "sourceNote": "no source found giving magazine capacity specifically for this secondary chambering"
+        "sourceNote": "No magazine capacity is published for this chambering."
       },
       "primary": false
     }
@@ -107,11 +126,19 @@
     {
       "id": "m712-schnellfeuer",
       "name": "M712 Schnellfeuer",
-      "productionYears": { "start": 1932, "end": 1938 },
+      "productionYears": {
+        "start": 1932,
+        "end": 1938
+      },
       "summary": "A selective-fire version built in the 1930s, feeding from a detachable box magazine, in response to selective-fire C96 copies already being sold from Spain.",
       "overrides": {
-        "fireModes": ["semi", "automatic"],
-        "feedSystem": ["detachable-box"],
+        "fireModes": [
+          "semi",
+          "automatic"
+        ],
+        "feedSystem": [
+          "detachable-box"
+        ],
         "chamberings": [
           {
             "cartridgeRef": "7-63x25mm-mauser",
@@ -127,12 +154,11 @@
           }
         ],
         "cyclicRate": {
-          "value": 950,
+          "value": null,
           "unit": "rpm",
-          "status": "estimated",
+          "status": "conflicting-sources",
           "source": "fw-schnellfeuer",
-          "sourceUrl": "https://www.forgottenweapons.com/mauser-schnellfeuer-or-model-712-machine-pistol/",
-          "sourceNote": "midpoint of the published 900-1000 rounds a minute"
+          "sourceNote": "Forgotten Weapons gives 900 to 1,000 rounds per minute. The Standard Catalog of Military Firearms gives 900 to 1,100. The two ranges differ, so no figure is given."
         }
       },
       "configurations": []
@@ -153,7 +179,8 @@
         "licenseType": "cc-by-sa",
         "licenseVersion": "4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-      }
+      },
+      "view": "left"
     },
     {
       "src": "images/guns/mauser-c96/with-stock.webp",
@@ -168,10 +195,41 @@
         "licenseType": "cc-by",
         "licenseVersion": "4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+      },
+      "view": "variant"
+    },
+    {
+      "src": "images/guns/mauser-c96/schnellfeuer.webp",
+      "width": 1200,
+      "height": 708,
+      "view": "variant",
+      "alt": "A dark pistol with a long barrel, a wooden grip and a detachable box magazine below the frame, its muzzle to the right and the maker's name stamped on the frame.",
+      "caption": "A Mauser Model 712 Schnellfeuer, the selective-fire variant, seen from the right with its detachable box magazine.",
+      "credit": {
+        "author": "Naval History & Heritage Command from Washington, DC, USA",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:95-79-A_Pistol,_7.65MM,_German,_Mauser_Model_712_(5208753253).jpg",
+        "title": "File:95-79-A Pistol, 7.65MM, German, Mauser Model 712 (5208753253).jpg",
+        "licenseType": "cc-by",
+        "licenseVersion": "2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+      }
+    },
+    {
+      "src": "images/guns/mauser-c96/in-use.webp",
+      "width": 900,
+      "height": 1200,
+      "view": "in-use",
+      "alt": "A smiling soldier in a Chinese army uniform with a cartridge bandolier, his arm round a comrade's shoulder; the wooden stock of a Mauser C96 is partly visible at the lower left.",
+      "caption": "An Eighth Route Army soldier with a stocked Mauser C96; the pistol is only partly visible at the lower left.",
+      "credit": {
+        "author": "Unknown author",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eighth_Route_Army_Soldier_with_C96.png",
+        "title": "File:Eighth Route Army Soldier with C96.png",
+        "licenseType": "public-domain"
       }
     }
   ],
-  "lastVerified": "2026-09-04",
+  "lastVerified": "2026-12-26",
   "reviewStatus": "draft",
   "references": [
     {
@@ -200,6 +258,27 @@
       "publisher": "Forgotten Weapons",
       "url": "https://www.forgottenweapons.com/mauser-schnellfeuer-or-model-712-machine-pistol/",
       "accessed": "2026-09-04"
+    },
+    {
+      "key": "book-gun-mauser-c-96",
+      "type": "book",
+      "title": "Gun: A Visual History",
+      "author": "DK Publishing",
+      "edition": "Paperback edition",
+      "publisher": "DK Publishing",
+      "year": 2012,
+      "section": "Mauser C/96, MAUSER C/96",
+      "page": "69"
+    },
+    {
+      "key": "book-military-mauser-schnellfeuer-model-712-or-model-3",
+      "type": "book",
+      "title": "Standard Catalog of Military Firearms",
+      "author": "Phillip Peterson",
+      "edition": "9th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2020,
+      "section": "Germany, Mauser Schnellfeuer (Model 712 or Model 32)"
     }
   ]
 }

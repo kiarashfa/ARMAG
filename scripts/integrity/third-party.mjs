@@ -54,6 +54,12 @@ const SOURCES = [
   },
 ];
 
+/** A picture reproduced from a printed book, credited on the picture by book. */
+const BOOKS = {
+  name: 'reference books',
+  row: '| Reference books (pictures)',
+};
+
 /** Licence rows, in table order. `versions` breaks the row down by version. */
 const LICENCES = [
   { type: 'cc-by-sa', label: 'CC BY-SA', versions: true },
@@ -63,6 +69,8 @@ const LICENCES = [
   { type: 'gfdl', label: 'GFDL' },
   { type: 'ogl', label: 'Open Government Licence' },
   { type: 'licence-ouverte', label: 'Licence Ouverte' },
+  { type: 'cc-by-nc', label: 'CC BY-NC', versions: true },
+  { type: 'fair-use-editorial', label: 'Copyrighted, reproduced for reference' },
 ];
 
 const LISTED_REFERENCES = [
@@ -85,7 +93,7 @@ const list = (items) =>
 /** Every `{ src, credit }` object in a record, however deeply it sits. */
 function* images(value) {
   if (!value || typeof value !== 'object') return;
-  if (value.src && value.credit?.sourceUrl) yield value;
+  if (value.src && (value.credit?.sourceUrl || value.credit?.book)) yield value;
   for (const child of Object.values(value)) yield* images(child);
 }
 
@@ -111,7 +119,7 @@ export function tally(records) {
         else counts.marks.maker += 1;
         continue;
       }
-      const source = SOURCES.find((s) => s.match.test(credit.sourceUrl));
+      const source = credit.book ? BOOKS : SOURCES.find((s) => s.match.test(credit.sourceUrl));
       const licence = LICENCES.find((l) => l.type === credit.licenseType);
       if (!source) counts.problems.push(`${src}: unlisted photo source ${credit.sourceUrl}`);
       if (!licence) counts.problems.push(`${src}: unlisted licence ${credit.licenseType}`);
@@ -176,7 +184,7 @@ export function update(markdown, counts) {
       `${references('book')} book and ${references('web')} web references)`,
   );
 
-  for (const { name, row, url } of SOURCES) {
+  for (const { name, row, url } of [...SOURCES, BOOKS]) {
     if (!row) continue;
     const count = photos.get(name) ?? 0;
     const lines = text.split('\n');
@@ -186,7 +194,14 @@ export function update(markdown, counts) {
     else if (at !== -1) lines.splice(at, 1);
     else if (count) {
       const anchor = lines.findIndex((line) => line.startsWith('| [Openverse]('));
-      if (anchor === -1 || !url) problems.push(`${NOTICE} needs a row for ${name} (${stated})`);
+      if (name === BOOKS.name && anchor !== -1) {
+        lines.splice(
+          anchor,
+          0,
+          `${row} | ${stated} | each names its book, edition and maker; a copyrighted one stays the property of its owner, is reproduced at reduced size for reference, and is not offered for reuse |`,
+        );
+      } else if (anchor === -1 || !url)
+        problems.push(`${NOTICE} needs a row for ${name} (${stated})`);
       else {
         lines.splice(anchor, 0, `${row}${url}) | ${stated} | the license recorded on each image |`);
       }
@@ -200,7 +215,8 @@ export function update(markdown, counts) {
     `${number(photoTotal + marks.total)} images carry a credit: ${number(photoTotal)} ` +
       `photographs and ${number(marks.total)} manufacturer marks`,
   );
-  const bySource = SOURCES.filter((s) => photos.has(s.name))
+  const bySource = [...SOURCES, BOOKS]
+    .filter((s) => photos.has(s.name))
     .sort((a, b) => photos.get(b.name) - photos.get(a.name))
     .map((s) => `${s.name} (${number(photos.get(s.name))})`);
   set(

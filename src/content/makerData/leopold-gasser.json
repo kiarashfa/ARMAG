@@ -1,0 +1,20 @@
+{
+  "id": "leopold-gasser",
+  "name": "Leopold Gasser",
+  "country": "austria-hungary",
+  "lastVerified": "2026-12-25",
+  "reviewStatus": "compiled",
+  "references": [
+    {
+      "key": "wp-gasser-m1870",
+      "type": "wikipedia",
+      "title": "Gasser M1870",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1393055580",
+      "lang": "en",
+      "revision": "1393055580",
+      "accessed": "2026-12-25",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

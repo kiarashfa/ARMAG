@@ -36,55 +36,54 @@
     "personal-defence"
   ],
   "massEmpty": {
-    "value": 3.5,
+    "value": null,
     "unit": "kg",
-    "status": "estimated",
-    "source": "wp-mat-49",
-    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1383314535",
-    "sourceNote": "From Wikipedia's infobox and text, which give the weight without a magazine. No manufacturer figure was found."
+    "status": "conflicting-sources",
+    "source": "book-gun-mat-49",
+    "sourceNote": "Gun: A Visual History gives 7¾ lb (3.5 kg). Modern Firearms gives 3.6 kg without a magazine. The two differ, so no figure is given."
   },
   "length": {
-    "value": 720,
+    "value": 660,
     "unit": "mm",
-    "status": "estimated",
-    "source": "wp-mat-49",
-    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1383314535",
-    "sourceNote": "From Wikipedia's infobox and text, for the wire stock extended. No manufacturer figure was found."
+    "status": "verified",
+    "source": "modernfirearms-mat-49",
+    "sourceUrl": "https://modernfirearms.net/en/submachine-guns/france-submachine-guns/mat-49-eng/",
+    "sourceNote": "Printed as 660 mm with the stock open. Wikipedia's infobox gives 720 mm, uncited."
   },
   "lengthFolded": {
-    "value": 460,
+    "value": 404,
     "unit": "mm",
-    "status": "estimated",
-    "source": "wp-mat-49",
-    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1383314535",
-    "sourceNote": "From Wikipedia's infobox, for the wire stock retracted. No manufacturer figure was found."
+    "status": "verified",
+    "source": "modernfirearms-mat-49",
+    "sourceUrl": "https://modernfirearms.net/en/submachine-guns/france-submachine-guns/mat-49-eng/",
+    "sourceNote": "Printed as 404 mm with the stock closed. Wikipedia's infobox gives 460 mm, uncited."
   },
   "barrelLength": {
     "value": 230,
     "unit": "mm",
-    "status": "estimated",
-    "source": "wp-mat-49",
-    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1383314535",
-    "sourceNote": "From Wikipedia's infobox and text. No manufacturer figure was found."
+    "status": "verified",
+    "source": "modernfirearms-mat-49",
+    "sourceUrl": "https://modernfirearms.net/en/submachine-guns/france-submachine-guns/mat-49-eng/",
+    "sourceNote": "Printed as 230 mm. The Standard Catalog of Military Firearms gives 9 in."
   },
   "cyclicRate": {
     "value": 600,
     "unit": "rpm",
-    "status": "estimated",
-    "source": "wp-mat-49",
-    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1383314535",
-    "sourceNote": "From Wikipedia's infobox and text, with no citation for it. No manufacturer figure was found."
+    "status": "verified",
+    "source": "modernfirearms-mat-49",
+    "sourceUrl": "https://modernfirearms.net/en/submachine-guns/france-submachine-guns/mat-49-eng/",
+    "sourceNote": "Printed as 600 rounds per minute. The Standard Catalog of Military Firearms gives the same rate."
   },
   "chamberings": [
     {
       "cartridgeRef": "9x19mm-parabellum",
       "capacity": {
-        "value": null,
+        "value": 32,
         "unit": "",
-        "status": "placeholder",
-        "source": "wp-mat-49",
-        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1383314535",
-        "sourceNote": "The sources give a 20-round single-column magazine for desert use and a 32-round magazine as issued, with no single capacity, so none is recorded."
+        "status": "verified",
+        "source": "book-military-mat-49",
+        "sourceSection": "France, MAT 49",
+        "sourceNote": "Printed as a 32-round magazine."
       },
       "primary": true
     }
@@ -100,21 +99,9 @@
   "fits": [],
   "images": [
     {
-      "src": "images/guns/mat-49/hero.webp",
-      "alt": "A dark submachine gun in profile on a white background, with a box magazine hanging below the pistol grip and a flip-up rear sight on the receiver.",
-      "caption": "A MAT-49 submachine gun, shown on a white background.",
-      "width": 500,
-      "height": 237,
-      "credit": {
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Submachine_gun_MAT_49.jpg",
-        "title": "File:Submachine gun MAT 49.jpg",
-        "licenseType": "public-domain"
-      }
-    },
-    {
       "src": "images/guns/mat-49/museum-display.webp",
-      "alt": "A dark submachine gun with a wire stock extended to the rear, a perforated barrel shroud and a box magazine, displayed on a grey panel beside a German museum label.",
-      "caption": "A MAT-49 with its wire stock extended, in a museum case with a German label reading Maschinenpistole M 1949, 9 mm Para, France.",
+      "alt": "A dark submachine gun with its wire stock retracted, a perforated barrel shroud and a box magazine, displayed on a grey panel beside a German museum label.",
+      "caption": "A MAT-49 with its wire stock retracted, in a museum case with a German label reading Maschinenpistole M 1949, 9 mm Para, France.",
       "width": 1200,
       "height": 900,
       "credit": {
@@ -124,7 +111,8 @@
         "licenseType": "cc-by-sa",
         "licenseVersion": "3.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
-      }
+      },
+      "view": "right"
     },
     {
       "src": "images/guns/mat-49/kolwezi-1978.webp",
@@ -137,10 +125,11 @@
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Deux_légionnaires_parachutistes_armés_de_MAT_49_lors_de_la_bataille_de_Kolwezi_en_1978_devant_un_camion_GMC.jpg",
         "title": "File:Deux légionnaires parachutistes armés de MAT 49 lors de la bataille de Kolwezi en 1978 devant un camion GMC.jpg",
         "licenseType": "public-domain"
-      }
+      },
+      "view": "in-use"
     }
   ],
-  "lastVerified": "2026-12-10",
+  "lastVerified": "2026-12-26",
   "reviewStatus": "draft",
   "references": [
     {
@@ -153,6 +142,44 @@
       "revision": "1383314535",
       "accessed": "2026-12-10",
       "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "modernfirearms-mat-49",
+      "type": "web",
+      "title": "MAT-49 submachine gun",
+      "author": "Maxim Popenker",
+      "publisher": "Modern Firearms",
+      "url": "https://modernfirearms.net/en/submachine-guns/france-submachine-guns/mat-49-eng/",
+      "accessed": "2026-12-26"
+    },
+    {
+      "key": "book-military-mat-49",
+      "type": "book",
+      "title": "Standard Catalog of Military Firearms",
+      "author": "Phillip Peterson",
+      "edition": "9th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2020,
+      "section": "France, MAT 49"
+    },
+    {
+      "key": "book-gun-mat-49",
+      "type": "book",
+      "title": "Gun: A Visual History",
+      "author": "DK Publishing",
+      "edition": "Paperback edition",
+      "publisher": "DK Publishing",
+      "year": 2012,
+      "section": "Submachine guns (cont.), MAT 49",
+      "page": "344"
     }
-  ]
+  ],
+  "effectiveRange": {
+    "value": 100,
+    "unit": "m",
+    "status": "verified",
+    "source": "modernfirearms-mat-49",
+    "sourceUrl": "https://modernfirearms.net/en/submachine-guns/france-submachine-guns/mat-49-eng/",
+    "sourceNote": "Printed as 100 meters."
+  }
 }

@@ -35,7 +35,7 @@
  * **before** anything is downloaded. Fetching first and asking afterwards
  * leaves unusable files on disk that someone later assumes were cleared.
  */
-import { stat } from 'node:fs/promises';
+import { mkdir, readFile, stat, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 
 import {
@@ -359,6 +359,15 @@ async function cmdSheet(name, handles) {
  * taken as one argument rather than two because the two-argument form invites
  * `image.mjs add file ak-47 hero`, which silently writes to the wrong tree.
  */
+/** Keeps the credit as the file page gave it, for `gallery.mjs check` to compare. */
+async function rememberCredit(src, credit) {
+  const file = path.join(REPO_ROOT, '.cache', 'gallery', 'credits.json');
+  const known = JSON.parse(await readFile(file, 'utf8').catch(() => '{}'));
+  known[src.replace(/^\//, '')] = credit;
+  await mkdir(path.dirname(file), { recursive: true });
+  await writeFile(file, `${JSON.stringify(known, null, 2)}\n`);
+}
+
 async function cmdAdd(
   rawFile,
   target,
@@ -405,6 +414,7 @@ async function cmdAdd(
     meta,
   });
 
+  await rememberCredit(imageRef.src, { ...imageRef.credit, description: meta.description });
   const written = (await stat(destination)).size;
   console.error(
     `wrote ${relative.replace(/\\/g, '/')}  ${encoded.width}×${encoded.height}  ${kb(written)} ` +
@@ -479,6 +489,7 @@ async function cmdCredit(slug) {
   if (!data) throw new Error(`no data file for "${slug}" in gunData, cartridgeData or makerData`);
 
   const rows = (data.images ?? []).map((image, index) => {
+    if (image.credit.book) return null; // credited on the picture, by book
     const host = new URL(image.credit.sourceUrl).hostname.replace(/^www\./, '');
     const onCommons = host === 'commons.wikimedia.org';
     return {
@@ -492,7 +503,7 @@ async function cmdCredit(slug) {
       license: image.credit.licenseType,
     };
   });
-  console.log(JSON.stringify(rows, null, 2));
+  console.log(JSON.stringify(rows.filter(Boolean), null, 2));
 }
 
 const argv = process.argv.slice(2);
@@ -516,8 +527,18 @@ try {
   } else if (command === 'dvids') await cmdDvids(args.join(' '));
   else if (command === 'si') await cmdSmithsonian(args.join(' '));
   else if (command === 'licence' || command === 'license') await cmdLicence(args[0]);
-  else if (command === 'add') await cmdAdd(args[0], args[1], args[2], { replace });
-  else if (command === 'logo') await cmdLogo(args[0], args[1], { replace, from });
+  else if (command === 'add') {
+    // Some old file pages name the author in running text, where no API sees it.
+    const at = args.indexOf('--author');
+    const author = at === -1 ? null : args[at + 1];
+    const licence = author
+      ? (meta) => {
+          if (meta.author) throw new Error(`the file page already names "${meta.author}"`);
+          return { author };
+        }
+      : null;
+    await cmdAdd(args[0], args[1], args[2], { replace, licence });
+  } else if (command === 'logo') await cmdLogo(args[0], args[1], { replace, from });
   else if (command === 'sheet') await cmdSheet(args[0], args.slice(1));
   else if (command === 'credit') await cmdCredit(args[0]);
   else {
@@ -525,7 +546,7 @@ try {
       'usage: image.mjs find "Article" | search "words" | cat "Category" | licence "File:X.jpg"\n' +
         '       image.mjs openverse "word" [--match "model"] [--page N] [--source name]\n' +
         '       image.mjs dvids "words"   (US military, in service)   | si "words"  (Smithsonian, CC0)\n' +
-        '       image.mjs add <File:X.jpg | openverse:ID | dvids:image:N | si:IDSID> guns/<slug> <basename> [--replace]\n' +
+        '       image.mjs add <File:X.jpg | openverse:ID | dvids:image:N | si:IDSID> guns/<slug> <basename> [--replace] [--author "as written on the file page"]\n' +
         '       image.mjs logo <maker-slug> <File:X.png | https://…> [--from <page>] [--replace]\n' +
         '       image.mjs sheet <name> <handle> [handle …]   (one tiled sheet, any source)\n' +
         '       image.mjs credit <slug>',

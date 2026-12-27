@@ -20,10 +20,12 @@
  *    it.** `refs` prints the `<ref>` tags attached to a field. Those refs are
  *    usually the manual or manufacturer sheet the figure actually came from —
  *    i.e. a source that can carry `verified`, where Wikipedia alone is a lead.
+ *    `loads` prints them too, because a velocity table's source is often only a
+ *    footnote, and that footnote can show the figures are handloading data.
  */
 import {
   armsInfobox,
-  fieldReferences,
+  citations,
   infoboxFields,
   infoboxName,
   plain,
@@ -152,20 +154,24 @@ function describe(entry) {
   return `${range} ${entry.unit ?? ''}${converted}${qualifier}${flags}`;
 }
 
-function printField(fields, field, box) {
+function printField(fields, field, box, wikitext) {
   const entries = readField(fields, field);
-  if (entries.length === 0) return;
+  const cited = citations(wikitext, box, field);
+  if (entries.length === 0 && cited.length === 0) return;
   const target = MAPS_TO[field];
-  const refs = fieldReferences(box, field);
-  const label = `${field}${target ? '' : ''}`;
-  if (entries.length === 1) {
+  const label = field;
+  if (entries.length === 0) {
+    console.log(`${label.padEnd(20)} (no text, footnote only)`);
+  } else if (entries.length === 1) {
     console.log(`${label.padEnd(20)} ${describe(entries[0])}`);
   } else {
     console.log(`${label.padEnd(20)} (${entries.length} values)`);
     for (const entry of entries) console.log(`${' '.repeat(22)}${describe(entry)}`);
   }
   if (target) console.log(`${' '.repeat(22)}→ ${target}`);
-  for (const url of refs.urls.slice(0, 4)) console.log(`${' '.repeat(22)}cited: ${url}`);
+  for (const url of cited.flatMap((c) => c.urls).slice(0, 4)) {
+    console.log(`${' '.repeat(22)}cited: ${url}`);
+  }
 }
 
 async function cmdInfobox(title, lang) {
@@ -187,12 +193,14 @@ async function cmdInfobox(title, lang) {
   const isCartridge = /cartridge|ammunition/.test(kind ?? '');
   if (isCartridge) console.log(`${unitRegime(fields).banner}\n`);
   const known = isCartridge ? CARTRIDGE_FIELDS : WEAPON_FIELDS;
-  for (const field of known) printField(fields, field, box);
+  for (const field of known) printField(fields, field, box, article.wikitext);
 
-  const other = Object.keys(fields).filter((f) => !known.includes(f) && fields[f]);
+  const other = Object.keys(fields).filter(
+    (f) => !known.includes(f) && (fields[f] || citations(article.wikitext, box, f).length),
+  );
   if (other.length) {
     console.log(`\n--- other fields present in this infobox ---`);
-    for (const field of other) printField(fields, field, box);
+    for (const field of other) printField(fields, field, box, article.wikitext);
   }
 
   if (lang !== 'en' && GLOSSARY[lang]) {
@@ -244,6 +252,34 @@ function unitRegime(fields) {
 }
 
 /**
+ * What the article cites for its ballistics table: `balsrc`, the barrel length
+ * and any footnote on a row, footnote-only fields included.
+ */
+function printBallisticsSources(fields, box, wikitext) {
+  const source = readField(fields, 'balsrc')[0];
+  if (source?.text) console.log(`ballistics source: ${source.text}`);
+
+  const rows = ['balsrc', 'test_barrel_length'];
+  for (let i = 1; i <= 12; i += 1) rows.push(`bw${i}`, `btype${i}`, `vel${i}`, `en${i}`);
+  let count = 0;
+  for (const field of rows) {
+    for (const cite of citations(wikitext, box, field)) {
+      count += 1;
+      const text = cite.text || `ref "${cite.name}" is not defined in this article`;
+      console.log(`cited on ${field}: ${cite.urls.join('  ') || text.slice(0, 300)}`);
+    }
+  }
+  if (count === 0) {
+    if (!source?.text) console.log('ballistics source: NONE cited in the infobox.');
+    return;
+  }
+  console.log(
+    '  Open these before recording a velocity. Where a source is reloading data, its figures\n' +
+      '  are handloads, not the cartridge: record no velocity from them.',
+  );
+}
+
+/**
  * The per-load ballistics table on a cartridge article.
  *
  * Broken out from `infobox` because these fields are numbered (`bw1`, `vel1`,
@@ -286,8 +322,7 @@ async function cmdLoads(title, lang) {
         '  velocity absent — that is an honest load, not an incomplete one.',
     );
   }
-  const source = readField(fields, 'balsrc')[0];
-  if (source) console.log(`ballistics source: ${source.text}`);
+  printBallisticsSources(fields, box, article.wikitext);
   console.log('');
 
   const GRAIN_G = 0.06479891;
@@ -367,20 +402,21 @@ async function cmdRefs(title, field, lang) {
   const article = await fetchArticle(title, lang);
   const box = armsInfobox(article.wikitext);
   if (!box) throw new Error(`no infobox in "${article.title}"`);
-  const refs = fieldReferences(box, field);
-  if (refs.raw.length === 0) {
+  const cited = citations(article.wikitext, box, field);
+  if (cited.length === 0) {
     console.log(`"${field}" carries no inline citation in the infobox of ${article.title}.`);
     console.log('That figure is unsourced ON WIKIPEDIA. It is a lead, not a source.');
     return;
   }
-  for (const [i, raw] of refs.raw.entries()) {
+  for (const [i, cite] of cited.entries()) {
     console.log(`--- ref ${i + 1} ---`);
-    console.log(plain(raw).slice(0, 800));
+    console.log(plain(cite.text).slice(0, 800) || `ref "${cite.name}" is not defined in this article`);
     console.log('');
   }
-  if (refs.urls.length) {
+  const urls = cited.flatMap((c) => c.urls);
+  if (urls.length) {
     console.log('URLs:');
-    for (const url of refs.urls) console.log(`  ${url}`);
+    for (const url of urls) console.log(`  ${url}`);
   }
 }
 

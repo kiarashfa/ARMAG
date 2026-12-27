@@ -105,7 +105,22 @@
       ]
     }
   ],
-  "images": [],
+  "images": [
+    {
+      "src": "images/cartridges/6-5x68mm/hero.webp",
+      "alt": "A black line drawing of a bottlenecked cartridge with its dimensions in millimeters.",
+      "caption": "The 6.5×68mm with its maximum C.I.P. dimensions in millimeters.",
+      "view": "right",
+      "width": 851,
+      "height": 602,
+      "credit": {
+        "author": "Francis Flinch at English Wikipedia",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:6.5_x_68.jpg",
+        "title": "File:6.5 x 68.jpg",
+        "licenseType": "public-domain"
+      }
+    }
+  ],
   "lastVerified": "2026-12-10",
   "reviewStatus": "draft",
   "references": [

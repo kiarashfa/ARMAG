@@ -3,7 +3,11 @@
   "name": ".300 Weatherby Magnum",
   "wikidataId": "Q4545248",
   "aliases": [
-    { "name": ".300 Wby. Mag.", "kind": "commercial", "note": "Weatherby's own abbreviation for the cartridge." }
+    {
+      "name": ".300 Wby. Mag.",
+      "kind": "commercial",
+      "note": "Weatherby's own abbreviation for the cartridge."
+    }
   ],
   "designedBy": "Roy Weatherby",
   "introduced": 1944,
@@ -13,50 +17,50 @@
   "bulletDiameter": {
     "value": 7.82,
     "unit": "mm",
-    "status": "estimated",
-    "source": "wp-300-weatherby-magnum",
-    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1389976489",
-    "sourceNote": "Wikipedia's infobox gives .308 inch; converted to millimetres. No C.I.P. or SAAMI sheet covers this cartridge."
+    "status": "verified",
+    "source": "book-cartridge-dimensional-data-saami-maximum-cartridge",
+    "sourceSection": "Tables, Dimensional Data (SAAMI Maximum Cartridge Data): .17 Hornet to .50 BMG",
+    "sourceNote": "Printed as .308 inch, converted at 25.4 mm to the inch."
   },
   "caseLength": {
-    "value": 71.76,
+    "value": 71.75,
     "unit": "mm",
-    "status": "estimated",
-    "source": "wp-300-weatherby-magnum",
-    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1389976489",
-    "sourceNote": "Wikipedia's infobox gives 2.825 inches; converted to millimetres"
+    "status": "verified",
+    "source": "book-cartridge-dimensional-data-saami-maximum-cartridge",
+    "sourceSection": "Tables, Dimensional Data (SAAMI Maximum Cartridge Data): .17 Hornet to .50 BMG",
+    "sourceNote": "The SAAMI maximum of 2.825 inches as printed in parentheses, converted at 25.4 mm to the inch."
   },
   "overallLength": {
-    "value": 90.47,
+    "value": 90.42,
     "unit": "mm",
-    "status": "estimated",
-    "source": "wp-300-weatherby-magnum",
-    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1389976489",
-    "sourceNote": "Wikipedia's infobox gives 3.562 inches; converted to millimetres"
+    "status": "verified",
+    "source": "book-cartridge-dimensional-data-saami-maximum-cartridge",
+    "sourceSection": "Tables, Dimensional Data (SAAMI Maximum Cartridge Data): .17 Hornet to .50 BMG",
+    "sourceNote": "Printed as 3.56 inches, converted at 25.4 mm to the inch."
   },
   "rimDiameter": {
-    "value": 13.49,
+    "value": 13.46,
     "unit": "mm",
-    "status": "estimated",
-    "source": "wp-300-weatherby-magnum",
-    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1389976489",
-    "sourceNote": "Wikipedia's infobox gives .531 inch; converted to millimetres"
+    "status": "verified",
+    "source": "book-cartridge-dimensional-data-saami-maximum-cartridge",
+    "sourceSection": "Tables, Dimensional Data (SAAMI Maximum Cartridge Data): .17 Hornet to .50 BMG",
+    "sourceNote": "Printed as .530 inch, converted at 25.4 mm to the inch."
   },
   "neckDiameter": {
-    "value": 8.53,
+    "value": 8.56,
     "unit": "mm",
-    "status": "estimated",
-    "source": "wp-300-weatherby-magnum",
-    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1389976489",
-    "sourceNote": "Wikipedia's infobox gives .336 inch; converted to millimetres"
+    "status": "verified",
+    "source": "book-cartridge-dimensional-data-saami-maximum-cartridge",
+    "sourceSection": "Tables, Dimensional Data (SAAMI Maximum Cartridge Data): .17 Hornet to .50 BMG",
+    "sourceNote": "Printed as .337 inch, converted at 25.4 mm to the inch."
   },
   "baseDiameter": {
     "value": 13.0,
     "unit": "mm",
-    "status": "estimated",
-    "source": "wp-300-weatherby-magnum",
-    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1389976489",
-    "sourceNote": "Wikipedia's infobox gives .512 inch; converted to millimetres"
+    "status": "verified",
+    "source": "book-cartridge-dimensional-data-saami-maximum-cartridge",
+    "sourceSection": "Tables, Dimensional Data (SAAMI Maximum Cartridge Data): .17 Hornet to .50 BMG",
+    "sourceNote": "The SAAMI maximum of .5117 inch as printed in parentheses, converted at 25.4 mm to the inch."
   },
   "loads": [
     {
@@ -66,10 +70,10 @@
       "bulletMass": {
         "value": 9.72,
         "unit": "g",
-        "status": "estimated",
-        "source": "wp-300-weatherby-magnum",
-        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1389976489",
-        "sourceNote": "150 gr as given in Wikipedia's ballistic table, which the article attributes to Weatherby"
+        "status": "verified",
+        "source": "book-cartridge-300-weatherby-magnum-factory-ballistics",
+        "sourceSection": "Tables, .300 Weatherby Magnum Factory Ballistics",
+        "sourceNote": "Printed as 150 grains, converted at 0.0648 g to the grain."
       },
       "bulletType": "soft point (SP)",
       "velocityByBarrel": [
@@ -100,10 +104,10 @@
       "bulletMass": {
         "value": 10.69,
         "unit": "g",
-        "status": "estimated",
-        "source": "wp-300-weatherby-magnum",
-        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1389976489",
-        "sourceNote": "165 gr as given in Wikipedia's ballistic table, which the article attributes to Weatherby"
+        "status": "verified",
+        "source": "book-cartridge-300-weatherby-magnum-factory-ballistics",
+        "sourceSection": "Tables, .300 Weatherby Magnum Factory Ballistics",
+        "sourceNote": "Printed as 165 grains, converted at 0.0648 g to the grain."
       },
       "bulletType": "soft point (SP)",
       "velocityByBarrel": [
@@ -134,10 +138,10 @@
       "bulletMass": {
         "value": 11.66,
         "unit": "g",
-        "status": "estimated",
-        "source": "wp-300-weatherby-magnum",
-        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1389976489",
-        "sourceNote": "180 gr as given in Wikipedia's ballistic table, which the article attributes to Weatherby"
+        "status": "verified",
+        "source": "book-cartridge-300-weatherby-magnum-factory-ballistics",
+        "sourceSection": "Tables, .300 Weatherby Magnum Factory Ballistics",
+        "sourceNote": "Printed as 180 grains, converted at 0.0648 g to the grain."
       },
       "velocityByBarrel": [
         {
@@ -201,10 +205,10 @@
       "bulletMass": {
         "value": 14.26,
         "unit": "g",
-        "status": "estimated",
-        "source": "wp-300-weatherby-magnum",
-        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1389976489",
-        "sourceNote": "220 gr as given in Wikipedia's ballistic table, which the article attributes to Weatherby"
+        "status": "verified",
+        "source": "book-cartridge-300-weatherby-magnum-factory-ballistics",
+        "sourceSection": "Tables, .300 Weatherby Magnum Factory Ballistics",
+        "sourceNote": "Printed as 220 grains, converted at 0.0648 g to the grain."
       },
       "velocityByBarrel": [
         {
@@ -245,7 +249,7 @@
       }
     }
   ],
-  "lastVerified": "2026-12-10",
+  "lastVerified": "2026-12-25",
   "reviewStatus": "draft",
   "references": [
     {
@@ -258,6 +262,26 @@
       "revision": "1389976489",
       "accessed": "2026-12-10",
       "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "book-cartridge-dimensional-data-saami-maximum-cartridge",
+      "type": "book",
+      "title": "Cartridges of the World",
+      "author": "Frank C. Barnes, edited by W. Todd Woodard",
+      "edition": "14th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2014,
+      "section": "Tables, Dimensional Data (SAAMI Maximum Cartridge Data): .17 Hornet to .50 BMG"
+    },
+    {
+      "key": "book-cartridge-300-weatherby-magnum-factory-ballistics",
+      "type": "book",
+      "title": "Cartridges of the World",
+      "author": "Frank C. Barnes, edited by W. Todd Woodard",
+      "edition": "14th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2014,
+      "section": "Tables, .300 Weatherby Magnum Factory Ballistics"
     }
   ]
 }

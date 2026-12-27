@@ -10,38 +10,42 @@
   "caseLength": {
     "value": 22.1,
     "unit": "mm",
-    "status": "estimated",
-    "sourceNote": "Converted from .870 in, \"Textbook of Automatic Pistols\", via the Wikipedia infobox. No C.I.P. or SAAMI standard exists for this obsolete pistol round."
+    "status": "verified",
+    "source": "book-cartridge-dimensional-data-2-7mm-kolibri-to-50-rem",
+    "sourceSection": "Tables, Dimensional Data: 2.7mm Kolibri to .50 Remington Army",
+    "sourceNote": "Printed as .87 in a dimension table, converted at 25.4 mm to the inch."
   },
   "overallLength": {
     "value": 31.24,
     "unit": "mm",
-    "status": "estimated",
-    "sourceNote": "Converted from 1.230 in, \"Textbook of Automatic Pistols\", via the Wikipedia infobox."
+    "status": "verified",
+    "source": "book-cartridge-dimensional-data-2-7mm-kolibri-to-50-rem",
+    "sourceSection": "Tables, Dimensional Data: 2.7mm Kolibri to .50 Remington Army",
+    "sourceNote": "Printed as 1.23 in a dimension table, converted at 25.4 mm to the inch."
   },
   "bulletDiameter": {
     "value": 6.6,
     "unit": "mm",
     "status": "estimated",
-    "sourceNote": "Converted from .26 in, \"Textbook of Automatic Pistols\", via the Wikipedia infobox."
+    "sourceNote": "Converted from .26 in, \"Textbook of Automatic Pistols\", via the Wikipedia infobox. A printed dimension table gives .264 in, so the two sources disagree."
   },
   "neckDiameter": {
     "value": 7.24,
     "unit": "mm",
     "status": "estimated",
-    "sourceNote": "Converted from .285 in, \"Textbook of Automatic Pistols\", via the Wikipedia infobox."
+    "sourceNote": "Converted from .285 in, \"Textbook of Automatic Pistols\", via the Wikipedia infobox. A printed dimension table gives .289 in, so the two sources disagree."
   },
   "baseDiameter": {
     "value": 9.35,
     "unit": "mm",
     "status": "estimated",
-    "sourceNote": "Converted from .368 in, \"Textbook of Automatic Pistols\", via the Wikipedia infobox."
+    "sourceNote": "Converted from .368 in, \"Textbook of Automatic Pistols\", via the Wikipedia infobox. A printed dimension table gives .367 in, so the two sources disagree."
   },
   "rimDiameter": {
     "value": 9.45,
     "unit": "mm",
     "status": "estimated",
-    "sourceNote": "Converted from .372 in, \"Textbook of Automatic Pistols\", via the Wikipedia infobox."
+    "sourceNote": "Converted from .372 in, \"Textbook of Automatic Pistols\", via the Wikipedia infobox. A printed dimension table gives .370 in, so the two sources disagree."
   },
   "loads": [
     {
@@ -56,7 +60,24 @@
       "bulletType": "FMJ"
     }
   ],
-  "images": [],
+  "images": [
+    {
+      "src": "images/cartridges/6-5mm-bergmann/hero.webp",
+      "alt": "A black pistol with a long thin barrel, a magazine housing ahead of the trigger and a checkered grip, on pink cloth.",
+      "caption": "A Bergmann Model 1896 pistol in 6.5mm.",
+      "view": "right",
+      "width": 603,
+      "height": 367,
+      "credit": {
+        "author": "Horst Held",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bergmann_Model_1896_6.5.jpg",
+        "title": "File:Bergmann Model 1896 6.5.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    }
+  ],
   "lastVerified": "2026-09-09",
   "reviewStatus": "compiled",
   "references": [
@@ -70,6 +91,16 @@
       "revision": "1263187494",
       "accessed": "2026-09-09",
       "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "book-cartridge-dimensional-data-2-7mm-kolibri-to-50-rem",
+      "type": "book",
+      "title": "Cartridges of the World",
+      "author": "Frank C. Barnes, edited by W. Todd Woodard",
+      "edition": "14th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2014,
+      "section": "Tables, Dimensional Data: 2.7mm Kolibri to .50 Remington Army"
     }
   ]
 }

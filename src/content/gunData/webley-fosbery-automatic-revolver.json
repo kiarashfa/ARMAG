@@ -1,0 +1,129 @@
+{
+  "id": "webley-fosbery-automatic-revolver",
+  "name": "Webley–Fosbery Automatic Revolver",
+  "kind": "model",
+  "wikidataId": "Q1600462",
+  "makerRef": "webley-scott",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [],
+  "lineage": {},
+  "type": "revolver",
+  "action": "self-loading",
+  "operatingSystem": "recoil-operated",
+  "designedIn": "united-kingdom",
+  "producedIn": [
+    "united-kingdom"
+  ],
+  "introduced": 1901,
+  "fireModes": [
+    "semi"
+  ],
+  "feedSystem": [
+    "cylinder"
+  ],
+  "roles": [
+    "duty-sidearm"
+  ],
+  "massEmpty": {
+    "value": 0.85,
+    "unit": "kg",
+    "status": "estimated",
+    "sourceNote": "The catalog gives about 30 ounces for the Model 1914, converted at 28.35 g to the ounce."
+  },
+  "length": {
+    "value": 280,
+    "unit": "mm",
+    "status": "estimated",
+    "sourceNote": "Wikipedia's infobox gives 11 in overall, converted at 25.4 mm to the inch."
+  },
+  "barrelLength": {
+    "value": 152.4,
+    "unit": "mm",
+    "status": "verified",
+    "source": "book-military-webley-fosbery-model-1914",
+    "sourceSection": "Great Britain, Webley-Fosbery Model 1914",
+    "sourceNote": "The catalog gives a 6 in barrel for the Model 1914, converted at 25.4 mm to the inch."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "455-webley",
+      "capacity": {
+        "value": 6,
+        "unit": "",
+        "status": "verified",
+        "source": "book-military-webley-fosbery-model-1914",
+        "sourceSection": "Great Britain, Webley-Fosbery Model 1914",
+        "sourceNote": "The catalog gives a six-round cylinder for the Model 1914."
+      },
+      "primary": true
+    },
+    {
+      "cartridgeRef": "38-acp",
+      "capacity": {
+        "value": 8,
+        "unit": "",
+        "status": "estimated",
+        "sourceNote": "Wikipedia's infobox gives an eight-round cylinder for the .38 ACP version, from its feed line."
+      },
+      "primary": false
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/webley-fosbery-automatic-revolver/hero.webp",
+      "alt": "A blued revolver with a fluted cylinder and a long barrel, seen from its left side with the muzzle pointing left, with walnut-colored checkered grips, set over a faint patent drawing.",
+      "caption": "A Webley–Fosbery revolver, left side view, photographed over a patent drawing for the recoil-operated firearm.",
+      "view": "left",
+      "width": 1024,
+      "height": 597,
+      "credit": {
+        "author": "Hmaag",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Webley-Fosbery_Handgun.jpg",
+        "title": "File:Webley-Fosbery Handgun.jpg",
+        "licenseType": "cc0"
+      }
+    },
+    {
+      "src": "images/guns/webley-fosbery-automatic-revolver/patent.webp",
+      "alt": "A black and white patent drawing with a side view of a revolver, a cutaway of its frame and mechanism, and the lettering G. V. Fosbery, recoil operated firearm, patented June 15, 1897.",
+      "caption": "The 1897 US patent drawing for the recoil-operated firearm by George V. Fosbery, showing the frame and mechanism.",
+      "view": "detail",
+      "width": 1024,
+      "height": 594,
+      "credit": {
+        "author": "Hmaag",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Webley-Fosbery_Patent.jpg",
+        "title": "File:Webley-Fosbery Patent.jpg",
+        "licenseType": "cc0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-25",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-webley-fosbery-automatic-revolver",
+      "type": "wikipedia",
+      "title": "Webley–Fosbery Automatic Revolver",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1361928298",
+      "lang": "en",
+      "revision": "1361928298",
+      "accessed": "2026-12-25",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "book-military-webley-fosbery-model-1914",
+      "type": "book",
+      "title": "Standard Catalog of Military Firearms",
+      "author": "Phillip Peterson",
+      "edition": "9th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2020,
+      "section": "Great Britain, Webley-Fosbery Model 1914"
+    }
+  ]
+}

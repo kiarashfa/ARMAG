@@ -17,16 +17,15 @@
   "standard": "cip",
   "loads": [
     {
-      "id": "60gr-fmj-pistol",
-      "name": "60 gr FMJ, pistol barrel",
-      "bulletType": "FMJ",
+      "id": "60gr-factory-pistol",
+      "name": "60 gr factory load, pistol barrel",
       "bulletMass": {
         "value": 3.89,
         "unit": "g",
-        "status": "estimated",
-        "source": "wp-256-winchester-magnum",
-        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1372654259",
-        "sourceNote": "60 grains from the infobox ballistics table, converted."
+        "status": "verified",
+        "source": "book-cartridge-256-winchester-magnum-factory-ballistics",
+        "sourceSection": "Tables, .256 Winchester Magnum Factory Ballistics",
+        "sourceNote": "Printed as 60 grain, converted at 0.0648 g per grain."
       },
       "velocityByBarrel": [
         {
@@ -36,7 +35,7 @@
             "status": "estimated",
             "source": "wp-256-winchester-magnum",
             "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1372654259",
-            "sourceNote": "The 8.5-inch pistol barrel the article names for this advertised factory load, converted."
+            "sourceNote": "The 8.5-inch pistol barrel named for this advertised factory load, converted."
           },
           "velocity": {
             "value": 716,
@@ -44,7 +43,7 @@
             "status": "estimated",
             "source": "wp-256-winchester-magnum",
             "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1372654259",
-            "sourceNote": "2,350 ft/s as advertised for the Winchester factory load, from the infobox and article text, converted; the article cites a magazine note rather than a factory page, so estimated."
+            "sourceNote": "Advertised as 2,350 ft/s for the 60 grain factory load from the 8.5-inch barrel, converted at 0.3048 m/s per ft/s. Not confirmed by a manufacturer's table, so it is an estimate."
           }
         }
       ]
@@ -56,28 +55,28 @@
       "bulletMass": {
         "value": 3.89,
         "unit": "g",
-        "status": "estimated",
-        "source": "wp-256-winchester-magnum",
-        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1372654259",
-        "sourceNote": "60 grains from the infobox ballistics table, converted."
+        "status": "verified",
+        "source": "book-cartridge-256-winchester-magnum-factory-ballistics",
+        "sourceSection": "Tables, .256 Winchester Magnum Factory Ballistics",
+        "sourceNote": "Printed as 60 grain, converted at 0.0648 g per grain."
       },
       "velocityByBarrel": [
         {
           "barrelLength": {
             "value": 609.6,
             "unit": "mm",
-            "status": "estimated",
-            "source": "wp-256-winchester-magnum",
-            "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1372654259",
-            "sourceNote": "The 24-inch rifle barrel the article names for this factory load, converted."
+            "status": "verified",
+            "source": "book-cartridge-256-winchester-magnum",
+            "sourceSection": "Chapter 2: Obsolete American Rifle Cartridges, .256 Winchester Magnum",
+            "sourceNote": "Printed as a 24-inch rifle barrel, converted at 25.4 mm to the inch. The same passage gives the velocity below from that barrel."
           },
           "velocity": {
             "value": 841,
             "unit": "m/s",
-            "status": "estimated",
-            "source": "wp-256-winchester-magnum",
-            "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1372654259",
-            "sourceNote": "2,760 ft/s for the Winchester factory load from a 24-inch barrel, from the article text, converted; sourced there to a magazine note, so estimated."
+            "status": "verified",
+            "source": "book-cartridge-256-winchester-magnum",
+            "sourceSection": "Chapter 2: Obsolete American Rifle Cartridges, .256 Winchester Magnum",
+            "sourceNote": "Printed as over 2,760 ft/s for the factory 60 grain load, converted at 0.3048 m/s per ft/s. The factory table prints 2,760 ft/s for the same load."
           }
         }
       ]
@@ -101,7 +100,7 @@
     {
       "src": "images/cartridges/256-winchester-magnum/ruger-hawkeye.webp",
       "alt": "A long-barrelled single-shot pistol with a wooden grip lying on a leaflet beside a red Ruger Hawkeye ammunition box",
-      "caption": "A Ruger Hawkeye single-shot pistol chambered for the .256 Winchester Magnum, the first arm to chamber the cartridge.",
+      "caption": "A Ruger Hawkeye single-shot pistol, one of the two principal arms chambered for the .256 Winchester Magnum.",
       "width": 1200,
       "height": 800,
       "credit": {
@@ -114,7 +113,7 @@
       }
     }
   ],
-  "lastVerified": "2026-11-19",
+  "lastVerified": "2026-12-26",
   "reviewStatus": "draft",
   "references": [
     {
@@ -131,11 +130,31 @@
     {
       "key": "cip-256-win-mag",
       "type": "standards-body",
-      "title": "C.I.P. TDCC datasheet — 256 Win. Mag.",
+      "title": "C.I.P. TDCC datasheet: 256 Win. Mag.",
       "publisher": "Commission Internationale Permanente pour l'Épreuve des Armes à Feu Portatives",
       "url": "https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/256-win-mag-en.pdf",
       "revision": "2002-05-15",
       "accessed": "2026-11-19"
+    },
+    {
+      "key": "book-cartridge-256-winchester-magnum",
+      "type": "book",
+      "title": "Cartridges of the World",
+      "author": "Frank C. Barnes, edited by W. Todd Woodard",
+      "edition": "14th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2014,
+      "section": "Chapter 2: Obsolete American Rifle Cartridges, .256 Winchester Magnum"
+    },
+    {
+      "key": "book-cartridge-256-winchester-magnum-factory-ballistics",
+      "type": "book",
+      "title": "Cartridges of the World",
+      "author": "Frank C. Barnes, edited by W. Todd Woodard",
+      "edition": "14th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2014,
+      "section": "Tables, .256 Winchester Magnum Factory Ballistics"
     }
   ],
   "caseLength": {

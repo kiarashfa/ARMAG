@@ -71,7 +71,24 @@
   ],
   "variants": [],
   "fits": [],
-  "images": [],
+  "images": [
+    {
+      "src": "images/guns/asmi/hero.webp",
+      "alt": "A tan and black submachine gun with an optic, a front grip and a folding stock, lying on a marble surface with the muzzle to the left.",
+      "caption": "An ASMI submachine gun.",
+      "view": "left",
+      "width": 1280,
+      "height": 720,
+      "credit": {
+        "author": "Jhontomjim",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Asmi-9mm_machine_pistol.jpg",
+        "title": "File:Asmi-9mm machine pistol.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    }
+  ],
   "lastVerified": "2026-12-17",
   "reviewStatus": "draft",
   "references": [

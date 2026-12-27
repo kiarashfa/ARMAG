@@ -14,44 +14,50 @@
   "bulletDiameter": {
     "value": 9.09,
     "unit": "mm",
-    "status": "estimated",
-    "source": "wp-35-whelen",
-    "sourceNote": "Converted from the Wikipedia infobox's bullet diameter of 0.358 in. No primary source for the cartridge was checked."
+    "status": "verified",
+    "source": "book-cartridge-dimensional-data-saami-maximum-cartridge",
+    "sourceSection": "Tables, Dimensional Data (SAAMI Maximum Cartridge Data): .17 Hornet to .50 BMG",
+    "sourceNote": "Printed as .358 inch, converted at 25.4 mm to the inch."
   },
   "neckDiameter": {
-    "value": 9.78,
+    "value": 9.86,
     "unit": "mm",
-    "status": "estimated",
-    "source": "wp-35-whelen",
-    "sourceNote": "Converted from the Wikipedia infobox's neck diameter of 0.385 in. No primary source for the cartridge was checked."
+    "status": "verified",
+    "source": "book-cartridge-dimensional-data-saami-maximum-cartridge",
+    "sourceSection": "Tables, Dimensional Data (SAAMI Maximum Cartridge Data): .17 Hornet to .50 BMG",
+    "sourceNote": "Printed as .388 inch, converted at 25.4 mm to the inch."
   },
   "baseDiameter": {
-    "value": 11.99,
+    "value": 11.94,
     "unit": "mm",
-    "status": "estimated",
-    "source": "wp-35-whelen",
-    "sourceNote": "Converted from the Wikipedia infobox's base diameter of 0.472 in. No primary source for the cartridge was checked."
+    "status": "verified",
+    "source": "book-cartridge-dimensional-data-saami-maximum-cartridge",
+    "sourceSection": "Tables, Dimensional Data (SAAMI Maximum Cartridge Data): .17 Hornet to .50 BMG",
+    "sourceNote": "Printed as .470 inch, converted at 25.4 mm to the inch."
   },
   "rimDiameter": {
     "value": 12.01,
     "unit": "mm",
-    "status": "estimated",
-    "source": "wp-35-whelen",
-    "sourceNote": "Converted from the Wikipedia infobox's rim diameter of 0.473 in. No primary source for the cartridge was checked."
+    "status": "verified",
+    "source": "book-cartridge-dimensional-data-saami-maximum-cartridge",
+    "sourceSection": "Tables, Dimensional Data (SAAMI Maximum Cartridge Data): .17 Hornet to .50 BMG",
+    "sourceNote": "Printed as .473 inch, converted at 25.4 mm to the inch."
   },
   "caseLength": {
     "value": 63.35,
     "unit": "mm",
-    "status": "estimated",
-    "source": "wp-35-whelen",
-    "sourceNote": "Converted from the Wikipedia infobox's case length of 2.494 in. No primary source for the cartridge was checked."
+    "status": "verified",
+    "source": "book-cartridge-dimensional-data-saami-maximum-cartridge",
+    "sourceSection": "Tables, Dimensional Data (SAAMI Maximum Cartridge Data): .17 Hornet to .50 BMG",
+    "sourceNote": "The SAAMI maximum of 2.494 inches as printed in parentheses, converted at 25.4 mm to the inch."
   },
   "overallLength": {
     "value": 84.84,
     "unit": "mm",
-    "status": "estimated",
-    "source": "wp-35-whelen",
-    "sourceNote": "Converted from the Wikipedia infobox's overall length of 3.340 in. No primary source for the cartridge was checked."
+    "status": "verified",
+    "source": "book-cartridge-dimensional-data-saami-maximum-cartridge",
+    "sourceSection": "Tables, Dimensional Data (SAAMI Maximum Cartridge Data): .17 Hornet to .50 BMG",
+    "sourceNote": "Printed as 3.34 inches, converted at 25.4 mm to the inch."
   },
   "loads": [
     {
@@ -73,9 +79,10 @@
       "bulletMass": {
         "value": 12.96,
         "unit": "g",
-        "status": "estimated",
-        "source": "wp-35-whelen",
-        "sourceNote": "Converted from the 200 grain bullet that the Wikipedia infobox gives, taken from an Accurate Powder load guide."
+        "status": "verified",
+        "source": "book-cartridge-35-whelen-factory-ballistics",
+        "sourceSection": "Tables, .35 Whelen Factory Ballistics",
+        "sourceNote": "Printed as 200 grains, converted at 0.0648 g to the grain."
       },
       "bulletType": "SP",
       "velocityByBarrel": []
@@ -99,9 +106,10 @@
       "bulletMass": {
         "value": 16.2,
         "unit": "g",
-        "status": "estimated",
-        "source": "wp-35-whelen",
-        "sourceNote": "Converted from the 250 grain bullet that the Wikipedia infobox gives, taken from an Accurate Powder load guide."
+        "status": "verified",
+        "source": "book-cartridge-35-whelen-factory-ballistics",
+        "sourceSection": "Tables, .35 Whelen Factory Ballistics",
+        "sourceNote": "Printed as 250 grains, converted at 0.0648 g to the grain."
       },
       "bulletType": "RN",
       "velocityByBarrel": []
@@ -122,7 +130,7 @@
       }
     }
   ],
-  "lastVerified": "2026-12-22",
+  "lastVerified": "2026-12-25",
   "reviewStatus": "draft",
   "references": [
     {
@@ -135,6 +143,26 @@
       "revision": "1377872599",
       "accessed": "2026-12-22",
       "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "book-cartridge-dimensional-data-saami-maximum-cartridge",
+      "type": "book",
+      "title": "Cartridges of the World",
+      "author": "Frank C. Barnes, edited by W. Todd Woodard",
+      "edition": "14th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2014,
+      "section": "Tables, Dimensional Data (SAAMI Maximum Cartridge Data): .17 Hornet to .50 BMG"
+    },
+    {
+      "key": "book-cartridge-35-whelen-factory-ballistics",
+      "type": "book",
+      "title": "Cartridges of the World",
+      "author": "Frank C. Barnes, edited by W. Todd Woodard",
+      "edition": "14th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2014,
+      "section": "Tables, .35 Whelen Factory Ballistics"
     }
   ]
 }

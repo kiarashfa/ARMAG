@@ -89,8 +89,17 @@ export async function get(url, { accept, retries = 3, timeoutMs = 60000, headers
 }
 
 export async function getJson(url, options) {
-  const response = await get(url, { accept: 'application/json', ...options });
-  return response.json();
+  // A busy Wikimedia search answers 200 with an `error` body and no results. Read
+  // as data, that is "no photograph exists", so it is waited out and then thrown.
+  for (let attempt = 0; ; attempt += 1) {
+    const response = await get(url, { accept: 'application/json', ...options });
+    const data = await response.json();
+    if (!data?.error || !/(^|\.)wiki(pedia|media|data)\.org$/.test(new URL(url).host)) return data;
+    const reason = data.error.code ?? data.error.info ?? 'unknown';
+    if (attempt >= 4 || !/busy|ratelimit|maxlag|readonly|internal_api/i.test(reason))
+      throw new Error(`${new URL(url).host} refused the request (${reason}): not an empty result`);
+    await sleep(10000 * (attempt + 1));
+  }
 }
 
 export async function getText(url, options) {

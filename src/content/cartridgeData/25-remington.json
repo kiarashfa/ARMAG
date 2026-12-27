@@ -14,46 +14,49 @@
   "standard": "none",
   "caseType": "rimless",
   "bulletDiameter": {
-    "value": 6.54,
+    "value": 6.53,
     "unit": "mm",
-    "status": "estimated",
-    "source": "wp-25-remington",
-    "sourceNote": "Converted from the Wikipedia infobox's bullet diameter of 0.2575 in. No primary source for the cartridge was checked."
+    "status": "verified",
+    "source": "book-cartridge-dimensional-data-219-zipper-to-70-150-wi",
+    "sourceSection": "Tables, Dimensional Data: .219 Zipper to .70-150 Winchester",
+    "sourceNote": "Printed as .257 inch, converted at 25.4 mm to the inch."
   },
   "neckDiameter": {
-    "value": 7.26,
+    "value": null,
     "unit": "mm",
-    "status": "estimated",
-    "source": "wp-25-remington",
-    "sourceNote": "Converted from the Wikipedia infobox's neck diameter of 0.286 in. No primary source for the cartridge was checked."
+    "status": "conflicting-sources",
+    "source": "book-cartridge-dimensional-data-219-zipper-to-70-150-wi",
+    "sourceNote": "Wikipedia's infobox gives .286 inch; the dimensional table in the reference book gives .280 inch. Neither figure is recorded."
   },
   "baseDiameter": {
-    "value": 10.59,
+    "value": 10.67,
     "unit": "mm",
-    "status": "estimated",
-    "source": "wp-25-remington",
-    "sourceNote": "Converted from the Wikipedia infobox's base diameter of 0.417 in. No primary source for the cartridge was checked."
+    "status": "verified",
+    "source": "book-cartridge-dimensional-data-219-zipper-to-70-150-wi",
+    "sourceSection": "Tables, Dimensional Data: .219 Zipper to .70-150 Winchester",
+    "sourceNote": "Printed as .420 inch, converted at 25.4 mm to the inch."
   },
   "rimDiameter": {
-    "value": 10.64,
+    "value": 10.69,
     "unit": "mm",
-    "status": "estimated",
-    "source": "wp-25-remington",
-    "sourceNote": "Converted from the Wikipedia infobox's rim diameter of 0.419 in. No primary source for the cartridge was checked."
+    "status": "verified",
+    "source": "book-cartridge-dimensional-data-219-zipper-to-70-150-wi",
+    "sourceSection": "Tables, Dimensional Data: .219 Zipper to .70-150 Winchester",
+    "sourceNote": "Printed as .421 inch, converted at 25.4 mm to the inch."
   },
   "caseLength": {
-    "value": 52.07,
+    "value": null,
     "unit": "mm",
-    "status": "estimated",
-    "source": "wp-25-remington",
-    "sourceNote": "Converted from the Wikipedia infobox's case length of 2.05 in. No primary source for the cartridge was checked."
+    "status": "conflicting-sources",
+    "source": "book-cartridge-dimensional-data-219-zipper-to-70-150-wi",
+    "sourceNote": "Wikipedia's infobox gives 2.05 inches; the dimensional table in the reference book gives 2.04 inches. Neither figure is recorded."
   },
   "overallLength": {
-    "value": 64.26,
+    "value": null,
     "unit": "mm",
-    "status": "estimated",
-    "source": "wp-25-remington",
-    "sourceNote": "Converted from the Wikipedia infobox's overall length of 2.53 in. No primary source for the cartridge was checked."
+    "status": "conflicting-sources",
+    "source": "book-cartridge-dimensional-data-219-zipper-to-70-150-wi",
+    "sourceNote": "Wikipedia's infobox gives 2.53 inches; the dimensional table in the reference book gives 2.54 inches. Neither figure is recorded."
   },
   "loads": [
     {
@@ -62,9 +65,10 @@
       "bulletMass": {
         "value": 7.58,
         "unit": "g",
-        "status": "estimated",
-        "source": "wp-25-remington",
-        "sourceNote": "Converted from the 117 grain bullet that the Wikipedia infobox gives, taken from a 1918 rifle book with no free link."
+        "status": "verified",
+        "source": "book-cartridge-25-remington-factory-ballistics",
+        "sourceSection": "Tables, .25 Remington Factory Ballistics",
+        "sourceNote": "Printed as 117 grains, converted at 0.0648 g to the grain."
       },
       "bulletType": "RNSP",
       "velocityByBarrel": []
@@ -124,7 +128,7 @@
       }
     }
   ],
-  "lastVerified": "2026-12-22",
+  "lastVerified": "2026-12-25",
   "reviewStatus": "draft",
   "references": [
     {
@@ -137,6 +141,26 @@
       "revision": "1268770592",
       "accessed": "2026-12-22",
       "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "book-cartridge-dimensional-data-219-zipper-to-70-150-wi",
+      "type": "book",
+      "title": "Cartridges of the World",
+      "author": "Frank C. Barnes, edited by W. Todd Woodard",
+      "edition": "14th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2014,
+      "section": "Tables, Dimensional Data: .219 Zipper to .70-150 Winchester"
+    },
+    {
+      "key": "book-cartridge-25-remington-factory-ballistics",
+      "type": "book",
+      "title": "Cartridges of the World",
+      "author": "Frank C. Barnes, edited by W. Todd Woodard",
+      "edition": "14th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2014,
+      "section": "Tables, .25 Remington Factory Ballistics"
     }
   ]
 }

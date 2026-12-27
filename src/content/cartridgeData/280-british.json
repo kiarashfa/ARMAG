@@ -10,44 +10,56 @@
   "caseLength": {
     "value": 43.43,
     "unit": "mm",
-    "status": "estimated",
-    "sourceNote": "Converted from 1.71 in, Cartridges of the World, via the Wikipedia infobox. No free dimensional standard exists for this experimental British military round; it never reached C.I.P. or SAAMI standardisation."
+    "status": "verified",
+    "source": "book-cartridge-dimensional-data-4-85mm-british-to-14-5x",
+    "sourceSection": "Tables, Dimensional Data: 4.85mm British to 14.5x114mm",
+    "sourceNote": "Printed as 1.71 inches, converted at 25.4 mm to the inch."
   },
   "overallLength": {
     "value": 64.52,
     "unit": "mm",
-    "status": "estimated",
-    "sourceNote": "Converted from 2.54 in, Cartridges of the World, via the Wikipedia infobox."
+    "status": "verified",
+    "source": "book-cartridge-dimensional-data-4-85mm-british-to-14-5x",
+    "sourceSection": "Tables, Dimensional Data: 4.85mm British to 14.5x114mm",
+    "sourceNote": "Printed as 2.54 inches, converted at 25.4 mm to the inch."
   },
   "bulletDiameter": {
-    "value": 7.21,
+    "value": 7.19,
     "unit": "mm",
-    "status": "estimated",
-    "sourceNote": "Converted from .284 in, Cartridges of the World, via the Wikipedia infobox."
+    "status": "verified",
+    "source": "book-cartridge-dimensional-data-4-85mm-british-to-14-5x",
+    "sourceSection": "Tables, Dimensional Data: 4.85mm British to 14.5x114mm",
+    "sourceNote": "Printed as .283 inch, converted at 25.4 mm to the inch."
   },
   "neckDiameter": {
     "value": 7.95,
     "unit": "mm",
-    "status": "estimated",
-    "sourceNote": "Converted from .313 in, Cartridges of the World, via the Wikipedia infobox."
+    "status": "verified",
+    "source": "book-cartridge-dimensional-data-4-85mm-british-to-14-5x",
+    "sourceSection": "Tables, Dimensional Data: 4.85mm British to 14.5x114mm",
+    "sourceNote": "Printed as .313 inch, converted at 25.4 mm to the inch."
   },
   "baseDiameter": {
     "value": 11.94,
     "unit": "mm",
-    "status": "estimated",
-    "sourceNote": "Converted from .470 in, Cartridges of the World, via the Wikipedia infobox."
+    "status": "verified",
+    "source": "book-cartridge-dimensional-data-4-85mm-british-to-14-5x",
+    "sourceSection": "Tables, Dimensional Data: 4.85mm British to 14.5x114mm",
+    "sourceNote": "Printed as .470 inch, converted at 25.4 mm to the inch."
   },
   "rimDiameter": {
     "value": 12.01,
     "unit": "mm",
-    "status": "estimated",
-    "sourceNote": "Converted from .473 in, Cartridges of the World, via the Wikipedia infobox."
+    "status": "verified",
+    "source": "book-cartridge-dimensional-data-4-85mm-british-to-14-5x",
+    "sourceSection": "Tables, Dimensional Data: 4.85mm British to 14.5x114mm",
+    "sourceNote": "Printed as .473 inch, converted at 25.4 mm to the inch."
   },
   "maxPressure": {
     "value": 310.3,
     "unit": "MPa",
     "status": "estimated",
-    "sourceNote": "Converted from a published 45,000 psi figure, Cartridges of the World, via the Wikipedia infobox."
+    "sourceNote": "Converted from a published 45,000 psi figure, via the Wikipedia infobox."
   },
   "pressureStandard": "saami",
   "loads": [
@@ -89,7 +101,7 @@
       }
     }
   ],
-  "lastVerified": "2026-09-09",
+  "lastVerified": "2026-12-25",
   "reviewStatus": "compiled",
   "references": [
     {
@@ -102,6 +114,16 @@
       "revision": "1333125650",
       "accessed": "2026-09-09",
       "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "book-cartridge-dimensional-data-4-85mm-british-to-14-5x",
+      "type": "book",
+      "title": "Cartridges of the World",
+      "author": "Frank C. Barnes, edited by W. Todd Woodard",
+      "edition": "14th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2014,
+      "section": "Tables, Dimensional Data: 4.85mm British to 14.5x114mm"
     }
   ]
 }

@@ -17,54 +17,54 @@
   "bulletDiameter": {
     "value": 7.16,
     "unit": "mm",
-    "status": "estimated",
-    "source": "wp-276-enfield",
-    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1360021941",
-    "sourceNote": "The Wikipedia infobox gives 0.282 in (7.16 mm), with no citation for that figure. This was an experimental round, so no free dimensional standard exists."
+    "status": "verified",
+    "source": "book-cartridge-276-enfield",
+    "sourceSection": "Chapter 6: Military Rifle Cartridges of the World, .276 Enfield",
+    "sourceNote": "Printed as .282 in, converted at 25.4 mm to the inch. The dimension table in the same book prints .284 in."
   },
   "neckDiameter": {
-    "value": 8.2,
+    "value": 8.15,
     "unit": "mm",
-    "status": "estimated",
-    "source": "wp-276-enfield",
-    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1360021941",
-    "sourceNote": "The Wikipedia infobox gives 0.323 in (8.20 mm), with no citation for that figure. This was an experimental round, so no free dimensional standard exists."
+    "status": "verified",
+    "source": "book-cartridge-dimensional-data-4-85mm-british-to-14-5x",
+    "sourceSection": "Tables, Dimensional Data: 4.85mm British to 14.5x114mm",
+    "sourceNote": "Printed as .321 in, converted at 25.4 mm to the inch. Wikipedia's infobox gives .323 in, uncited."
   },
   "baseDiameter": {
     "value": 13.41,
     "unit": "mm",
-    "status": "estimated",
-    "source": "wp-276-enfield",
-    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1360021941",
-    "sourceNote": "The Wikipedia infobox gives 0.528 in (13.41 mm), with no citation for that figure. This was an experimental round, so no free dimensional standard exists."
+    "status": "verified",
+    "source": "book-cartridge-dimensional-data-4-85mm-british-to-14-5x",
+    "sourceSection": "Tables, Dimensional Data: 4.85mm British to 14.5x114mm",
+    "sourceNote": "Printed as .528 in, converted at 25.4 mm to the inch."
   },
   "rimDiameter": {
-    "value": 13.13,
+    "value": 13.23,
     "unit": "mm",
-    "status": "estimated",
-    "source": "wp-276-enfield",
-    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1360021941",
-    "sourceNote": "The Wikipedia infobox gives 0.517 in (13.13 mm), with no citation for that figure. This was an experimental round, so no free dimensional standard exists."
+    "status": "verified",
+    "source": "book-cartridge-dimensional-data-4-85mm-british-to-14-5x",
+    "sourceSection": "Tables, Dimensional Data: 4.85mm British to 14.5x114mm",
+    "sourceNote": "Printed as .521 in, converted at 25.4 mm to the inch. Wikipedia's infobox gives .517 in, uncited."
   },
   "caseLength": {
     "value": 59.69,
     "unit": "mm",
-    "status": "estimated",
-    "source": "wp-276-enfield",
-    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1360021941",
-    "sourceNote": "The Wikipedia infobox gives 2.35 in (59.69 mm), with no citation for that figure. Converted at 1 in = 25.4 mm exactly."
+    "status": "verified",
+    "source": "book-cartridge-dimensional-data-4-85mm-british-to-14-5x",
+    "sourceSection": "Tables, Dimensional Data: 4.85mm British to 14.5x114mm",
+    "sourceNote": "Printed as 2.35 in, converted at 25.4 mm to the inch."
   },
   "overallLength": {
-    "value": 82.04,
+    "value": 82.55,
     "unit": "mm",
-    "status": "estimated",
-    "source": "wp-276-enfield",
-    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1360021941",
-    "sourceNote": "The Wikipedia infobox gives 3.23 in (82.04 mm), with no citation for that figure. Converted at 1 in = 25.4 mm exactly."
+    "status": "verified",
+    "source": "book-cartridge-dimensional-data-4-85mm-british-to-14-5x",
+    "sourceSection": "Tables, Dimensional Data: 4.85mm British to 14.5x114mm",
+    "sourceNote": "Printed as 3.25 in, converted at 25.4 mm to the inch. Wikipedia's infobox gives 3.23 in, uncited."
   },
   "loads": [],
   "images": [],
-  "lastVerified": "2026-12-15",
+  "lastVerified": "2026-12-26",
   "reviewStatus": "draft",
   "references": [
     {
@@ -77,6 +77,26 @@
       "revision": "1360021941",
       "accessed": "2026-12-15",
       "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "book-cartridge-276-enfield",
+      "type": "book",
+      "title": "Cartridges of the World",
+      "author": "Frank C. Barnes, edited by W. Todd Woodard",
+      "edition": "14th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2014,
+      "section": "Chapter 6: Military Rifle Cartridges of the World, .276 Enfield"
+    },
+    {
+      "key": "book-cartridge-dimensional-data-4-85mm-british-to-14-5x",
+      "type": "book",
+      "title": "Cartridges of the World",
+      "author": "Frank C. Barnes, edited by W. Todd Woodard",
+      "edition": "14th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2014,
+      "section": "Tables, Dimensional Data: 4.85mm British to 14.5x114mm"
     }
   ]
 }

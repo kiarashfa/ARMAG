@@ -1,0 +1,177 @@
+{
+  "id": "taurus-pt92",
+  "name": "Taurus PT92",
+  "kind": "model",
+  "wikidataId": "Q3179410",
+  "makerRef": "taurus-armas",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [],
+  "lineage": {},
+  "type": "pistol",
+  "action": "self-loading",
+  "operatingSystem": "recoil-operated",
+  "designedIn": "brazil",
+  "producedIn": [
+    "brazil"
+  ],
+  "introduced": 1983,
+  "fireModes": [
+    "semi"
+  ],
+  "feedSystem": [
+    "detachable-box"
+  ],
+  "roles": [
+    "duty-sidearm"
+  ],
+  "massEmpty": {
+    "value": 0.96,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-taurus-pt92",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1385922008",
+    "sourceNote": "Wikipedia's infobox gives 960 g, without stating whether the magazine is included."
+  },
+  "length": {
+    "value": 216,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-taurus-pt92",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1385922008",
+    "sourceNote": "Wikipedia's infobox gives 216 mm overall."
+  },
+  "barrelLength": {
+    "value": 127,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-taurus-pt92",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1385922008",
+    "sourceNote": "Wikipedia's infobox gives 127 mm for the barrel."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "9x19mm-parabellum",
+      "capacity": {
+        "value": 15,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-taurus-pt92",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1385922008",
+        "sourceNote": "Wikipedia's infobox gives 10, 15 or 17 rounds for 9 mm magazines; the middle size is stored."
+      },
+      "primary": true
+    },
+    {
+      "cartridgeRef": "32-acp",
+      "capacity": {
+        "value": 12,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-taurus-pt92",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1385922008",
+        "sourceNote": "Wikipedia's infobox gives a 12 round magazine for .32 Auto."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "380-acp",
+      "capacity": {
+        "value": 19,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-taurus-pt92",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1385922008",
+        "sourceNote": "Wikipedia's infobox gives a 19 round magazine for .380 ACP."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "40-sw",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "Wikipedia's infobox gives a 10 or 11 round magazine for .40 S&W, and no single figure is recorded."
+      },
+      "primary": false
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/taurus-pt92/hero.webp",
+      "alt": "A pistol with a black polymer grip panel and a polished steel frame and trigger guard, with a black slide marked Taurus Int'l Mfg. Inc. Miami FL, its muzzle pointing left.",
+      "caption": "A Taurus PT92 marked for Taurus International Manufacturing in Miami, Florida, shown from the left side.",
+      "view": "left",
+      "width": 1470,
+      "height": 922,
+      "credit": {
+        "author": "Self",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:TaurusPT92.jpg",
+        "title": "File:TaurusPT92.jpg",
+        "licenseType": "cc-by-sa"
+      }
+    },
+    {
+      "src": "images/guns/taurus-pt92/exhibit.webp",
+      "alt": "A stainless steel pistol with black grip panels and gold-colored controls, its slide marked TAURUS and a serial number on the frame, resting in a clear acrylic stand, muzzle pointing left.",
+      "caption": "A stainless Taurus pistol with gold-finished controls, photographed at a 2012 arms exhibition and captioned as a 9x19 Taurus PT92.",
+      "view": "left",
+      "width": 1200,
+      "height": 773,
+      "credit": {
+        "author": "Vitaly V. Kuzmin",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:ARMS_%26_Hunting_2012_exhibition_(474-17).jpg",
+        "title": "File:ARMS & Hunting 2012 exhibition (474-17).jpg",
+        "licenseType": "cc-by-sa"
+      }
+    },
+    {
+      "src": "images/guns/taurus-pt92/range.webp",
+      "alt": "A soldier in a helmet and dark vest, seen from behind, aims a pistol through a wooden window frame on a shooting range.",
+      "caption": "A Brazilian commando shooting at the Fuerzas Comando competition in Panama, July 2018.",
+      "view": "in-use",
+      "width": 1200,
+      "height": 800,
+      "credit": {
+        "author": "Staff Sgt. Brian Ragin",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fuerzas_Comando_2018_Range_180718-A-WX507-100.jpg",
+        "title": "File:Fuerzas Comando 2018 Range 180718-A-WX507-100.jpg",
+        "licenseType": "public-domain"
+      }
+    },
+    {
+      "src": "images/guns/taurus-pt92/right-profile.webp",
+      "alt": "A silver pistol with gold-colored controls on a clear stand, its open slide and exposed barrel pointing down to the right, the frame marked PT 92 AFD.",
+      "caption": "The right side of a PT 92 AFD at an exhibition in 2012, showing the cut-away slide.",
+      "view": "right",
+      "width": 1200,
+      "height": 800,
+      "credit": {
+        "author": "Vitaly V. Kuzmin",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:ARMS_&_Hunting_2012_exhibition_(474-18).jpg",
+        "title": "File:ARMS & Hunting 2012 exhibition (474-18).jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-25",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-taurus-pt92",
+      "type": "wikipedia",
+      "title": "Taurus PT92",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1385922008",
+      "lang": "en",
+      "revision": "1385922008",
+      "accessed": "2026-12-25",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -102,7 +102,36 @@
   ],
   "variants": [],
   "fits": [],
-  "images": [],
+  "images": [
+    {
+      "src": "images/guns/fb-pm-63/hero.webp",
+      "alt": "A black and white photograph of a young border guard sitting in a boat with a small submachine gun across his knees.",
+      "caption": "A Polish border guard with a PM-63 at Karszno, 1981.",
+      "view": "in-use",
+      "width": 1256,
+      "height": 1567,
+      "credit": {
+        "author": "Żołnierz WOP",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Border_Protection_Forces_in_Karszno-Nowe_Warpno,_1981_01.jpg",
+        "title": "File:Border Protection Forces in Karszno-Nowe Warpno, 1981 01.jpg",
+        "licenseType": "public-domain"
+      }
+    },
+    {
+      "src": "images/guns/fb-pm-63/drawing.webp",
+      "alt": "A black line drawing of a compact submachine gun with a long magazine in its grip, a folding foregrip and a stock swung out behind, with smaller section views around it.",
+      "caption": "A drawing of the PM-63 from 1962, with sections of the magazine and stock.",
+      "view": "detail",
+      "width": 1200,
+      "height": 735,
+      "credit": {
+        "author": "Unknown author",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:001_rak1962.jpg",
+        "title": "File:001 rak1962.jpg",
+        "licenseType": "public-domain"
+      }
+    }
+  ],
   "lastVerified": "2026-12-17",
   "reviewStatus": "draft",
   "references": [

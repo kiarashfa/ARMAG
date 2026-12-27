@@ -1,0 +1,18 @@
+---
+import type { ReferenceEntry } from '../../schemas/primitives.ts';
+
+/** Who wrote a cited book, which edition, and where in it the fact stands. */
+interface Props {
+  reference: ReferenceEntry;
+}
+
+const { author, edition, section, page } = Astro.props.reference;
+const details = [
+  author,
+  edition,
+  section && `“${section}”`,
+  page && (/^[\divxlc]/.test(page) ? `p.\u00a0${page}` : page),
+].filter(Boolean);
+---
+
+{details.length > 0 && <span> · {details.join(' · ')}</span>}

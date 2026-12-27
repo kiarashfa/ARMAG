@@ -15,40 +15,52 @@
   "caseShape": "straight",
   "standard": "none",
   "caseLength": {
-    "value": 22,
+    "value": 22.0,
     "unit": "mm",
-    "status": "estimated",
-    "sourceNote": "Converted from .866 in, Wikipedia infobox. No C.I.P. or SAAMI free dimensional standard was found for this discontinued round."
+    "status": "verified",
+    "source": "book-cartridge-dimensional-data-2-7mm-kolibri-to-50-rem",
+    "sourceSection": "Tables, Dimensional Data: 2.7mm Kolibri to .50 Remington Army",
+    "sourceNote": "Printed as .866 inch, converted at 25.4 mm to the inch."
   },
   "overallLength": {
     "value": 29.72,
     "unit": "mm",
-    "status": "estimated",
-    "sourceNote": "Converted from 1.17 in, Wikipedia infobox."
+    "status": "verified",
+    "source": "book-cartridge-dimensional-data-2-7mm-kolibri-to-50-rem",
+    "sourceSection": "Tables, Dimensional Data: 2.7mm Kolibri to .50 Remington Army",
+    "sourceNote": "Printed as 1.17 inches, converted at 25.4 mm to the inch."
   },
   "bulletDiameter": {
     "value": 10.41,
     "unit": "mm",
-    "status": "estimated",
-    "sourceNote": "Converted from .410 in, Wikipedia infobox."
+    "status": "verified",
+    "source": "book-cartridge-dimensional-data-2-7mm-kolibri-to-50-rem",
+    "sourceSection": "Tables, Dimensional Data: 2.7mm Kolibri to .50 Remington Army",
+    "sourceNote": "Printed as .410 inch, converted at 25.4 mm to the inch."
   },
   "neckDiameter": {
     "value": 11.02,
     "unit": "mm",
-    "status": "estimated",
-    "sourceNote": "Converted from .434 in, Wikipedia infobox."
+    "status": "verified",
+    "source": "book-cartridge-dimensional-data-2-7mm-kolibri-to-50-rem",
+    "sourceSection": "Tables, Dimensional Data: 2.7mm Kolibri to .50 Remington Army",
+    "sourceNote": "Printed as .434 inch, converted at 25.4 mm to the inch."
   },
   "baseDiameter": {
     "value": 11.05,
     "unit": "mm",
-    "status": "estimated",
-    "sourceNote": "Converted from .435 in, Wikipedia infobox."
+    "status": "verified",
+    "source": "book-cartridge-dimensional-data-2-7mm-kolibri-to-50-rem",
+    "sourceSection": "Tables, Dimensional Data: 2.7mm Kolibri to .50 Remington Army",
+    "sourceNote": "Printed as .435 inch, converted at 25.4 mm to the inch."
   },
   "rimDiameter": {
     "value": 10.01,
     "unit": "mm",
-    "status": "estimated",
-    "sourceNote": "Converted from .394 in, Wikipedia infobox. The rim is rebated (narrower than the case base), which is why the case functions in pistols built around the 9×19mm Parabellum's rim diameter."
+    "status": "verified",
+    "source": "book-cartridge-dimensional-data-2-7mm-kolibri-to-50-rem",
+    "sourceSection": "Tables, Dimensional Data: 2.7mm Kolibri to .50 Remington Army",
+    "sourceNote": "Printed as .394 inch, converted at 25.4 mm to the inch. The rim is rebated, narrower than the case base."
   },
   "maxPressure": {
     "value": 241.3,
@@ -76,8 +88,10 @@
       "bulletMass": {
         "value": 11.66,
         "unit": "g",
-        "status": "estimated",
-        "sourceNote": "180 gr bullet, from the same handloading data page, via the Wikipedia infobox. Velocity not recorded for the same reason."
+        "status": "verified",
+        "source": "book-cartridge-41-action-express-factory-ballistics",
+        "sourceSection": "Tables, .41 Action Express Factory Ballistics",
+        "sourceNote": "Printed as 180 grains, converted at 0.0648 g to the grain."
       }
     },
     {
@@ -108,7 +122,7 @@
       }
     }
   ],
-  "lastVerified": "2026-09-24",
+  "lastVerified": "2026-12-25",
   "reviewStatus": "compiled",
   "references": [
     {
@@ -121,6 +135,26 @@
       "revision": "1315042640",
       "accessed": "2026-09-24",
       "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "book-cartridge-dimensional-data-2-7mm-kolibri-to-50-rem",
+      "type": "book",
+      "title": "Cartridges of the World",
+      "author": "Frank C. Barnes, edited by W. Todd Woodard",
+      "edition": "14th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2014,
+      "section": "Tables, Dimensional Data: 2.7mm Kolibri to .50 Remington Army"
+    },
+    {
+      "key": "book-cartridge-41-action-express-factory-ballistics",
+      "type": "book",
+      "title": "Cartridges of the World",
+      "author": "Frank C. Barnes, edited by W. Todd Woodard",
+      "edition": "14th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2014,
+      "section": "Tables, .41 Action Express Factory Ballistics"
     }
   ]
 }

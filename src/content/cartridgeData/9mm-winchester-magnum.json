@@ -14,38 +14,46 @@
   "caseLength": {
     "value": 29.46,
     "unit": "mm",
-    "status": "estimated",
-    "sourceNote": "Converted from 1.160 in, via the Wikipedia infobox. No C.I.P. or SAAMI dimensional drawing has been located for this cartridge."
+    "status": "verified",
+    "source": "book-cartridge-dimensional-data-2-7mm-kolibri-to-50-rem",
+    "sourceSection": "Tables, Dimensional Data: 2.7mm Kolibri to .50 Remington Army",
+    "sourceNote": "Printed as 1.16 in a dimension table, converted at 25.4 mm to the inch."
   },
   "overallLength": {
     "value": 40.01,
     "unit": "mm",
     "status": "estimated",
-    "sourceNote": "Converted from 1.575 in, via the Wikipedia infobox."
+    "sourceNote": "Converted from 1.575 in, via the Wikipedia infobox. A printed dimension table gives 1.545 in, so the two sources disagree."
   },
   "bulletDiameter": {
     "value": 9.02,
     "unit": "mm",
-    "status": "estimated",
-    "sourceNote": "Converted from .355 in, via the Wikipedia infobox."
+    "status": "verified",
+    "source": "book-cartridge-dimensional-data-2-7mm-kolibri-to-50-rem",
+    "sourceSection": "Tables, Dimensional Data: 2.7mm Kolibri to .50 Remington Army",
+    "sourceNote": "Printed as .355 in a dimension table, converted at 25.4 mm to the inch."
   },
   "neckDiameter": {
     "value": 9.63,
     "unit": "mm",
-    "status": "estimated",
-    "sourceNote": "Converted from .379 in, via the Wikipedia infobox."
+    "status": "verified",
+    "source": "book-cartridge-dimensional-data-2-7mm-kolibri-to-50-rem",
+    "sourceSection": "Tables, Dimensional Data: 2.7mm Kolibri to .50 Remington Army",
+    "sourceNote": "Printed as .379 in a dimension table, converted at 25.4 mm to the inch."
   },
   "rimDiameter": {
     "value": 10.01,
     "unit": "mm",
-    "status": "estimated",
-    "sourceNote": "Converted from .394 in, via the Wikipedia infobox."
+    "status": "verified",
+    "source": "book-cartridge-dimensional-data-2-7mm-kolibri-to-50-rem",
+    "sourceSection": "Tables, Dimensional Data: 2.7mm Kolibri to .50 Remington Army",
+    "sourceNote": "Printed as .394 in a dimension table, converted at 25.4 mm to the inch."
   },
   "baseDiameter": {
     "value": 9.93,
     "unit": "mm",
     "status": "estimated",
-    "sourceNote": "Converted from .391 in, via the Wikipedia infobox."
+    "sourceNote": "Converted from .391 in, via the Wikipedia infobox. A printed dimension table gives .392 in, so the two sources disagree."
   },
   "loads": [
     {
@@ -54,8 +62,10 @@
       "bulletMass": {
         "value": 7.45,
         "unit": "g",
-        "status": "estimated",
-        "sourceNote": "115 gr, converted from the grain weight in the Wikipedia infobox. The infobox gives a velocity but no test barrel, so no velocity is recorded."
+        "status": "verified",
+        "source": "book-cartridge-9mm-winchester-magnum-factory-ballistics",
+        "sourceSection": "Tables, 9mm Winchester Magnum Factory Ballistics",
+        "sourceNote": "The 115 grain full metal jacket factory load, printed in grains, converted to grams."
       }
     }
   ],
@@ -73,6 +83,26 @@
       "revision": "1205560406",
       "license": "CC BY-SA 4.0",
       "accessed": "2026-12-15"
+    },
+    {
+      "key": "book-cartridge-dimensional-data-2-7mm-kolibri-to-50-rem",
+      "type": "book",
+      "title": "Cartridges of the World",
+      "author": "Frank C. Barnes, edited by W. Todd Woodard",
+      "edition": "14th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2014,
+      "section": "Tables, Dimensional Data: 2.7mm Kolibri to .50 Remington Army"
+    },
+    {
+      "key": "book-cartridge-9mm-winchester-magnum-factory-ballistics",
+      "type": "book",
+      "title": "Cartridges of the World",
+      "author": "Frank C. Barnes, edited by W. Todd Woodard",
+      "edition": "14th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2014,
+      "section": "Tables, 9mm Winchester Magnum Factory Ballistics"
     }
   ]
 }

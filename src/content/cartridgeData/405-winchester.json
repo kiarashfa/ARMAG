@@ -1,0 +1,129 @@
+{
+  "id": "405-winchester",
+  "name": ".405 Winchester",
+  "wikidataId": "Q4545330",
+  "aliases": [],
+  "designedBy": "Winchester Repeating Arms Company",
+  "introduced": 1904,
+  "standard": "none",
+  "caseType": "rimmed",
+  "caseShape": "straight",
+  "bulletDiameter": {
+    "value": 10.45,
+    "unit": "mm",
+    "status": "estimated",
+    "sourceNote": "Wikipedia's infobox gives 0.4115 in, converted at 25.4 mm to the inch. No dimensional standard was found to confirm it."
+  },
+  "neckDiameter": {
+    "value": 11.07,
+    "unit": "mm",
+    "status": "estimated",
+    "sourceNote": "Wikipedia's infobox gives 0.436 in, converted at 25.4 mm to the inch. No dimensional standard was found to confirm it."
+  },
+  "baseDiameter": {
+    "value": 11.71,
+    "unit": "mm",
+    "status": "estimated",
+    "sourceNote": "Wikipedia's infobox gives 0.461 in, converted at 25.4 mm to the inch. No dimensional standard was found to confirm it."
+  },
+  "rimDiameter": {
+    "value": 13.79,
+    "unit": "mm",
+    "status": "estimated",
+    "sourceNote": "Wikipedia's infobox gives 0.543 in, converted at 25.4 mm to the inch. No dimensional standard was found to confirm it."
+  },
+  "caseLength": {
+    "value": 65.61,
+    "unit": "mm",
+    "status": "estimated",
+    "sourceNote": "Wikipedia's infobox gives 2.583 in, converted at 25.4 mm to the inch. No dimensional standard was found to confirm it."
+  },
+  "overallLength": {
+    "value": 80.65,
+    "unit": "mm",
+    "status": "estimated",
+    "sourceNote": "Wikipedia's infobox gives 3.175 in, converted at 25.4 mm to the inch. No dimensional standard was found to confirm it."
+  },
+  "loads": [
+    {
+      "id": "300gr-soft-point-winchester",
+      "name": "300 gr soft point (Winchester factory load)",
+      "manufacturer": "Winchester",
+      "bulletMass": {
+        "value": 19.44,
+        "unit": "g",
+        "status": "verified",
+        "source": "book-cartridge-405-winchester-factory-ballistics",
+        "sourceSection": "Tables, .405 Winchester Factory Ballistics",
+        "sourceNote": "The book's factory-load table gives a 300-grain soft-point bullet, converted at 0.0648 g to the grain."
+      },
+      "bulletType": "soft point",
+      "velocityByBarrel": []
+    }
+  ],
+  "images": [
+    {
+      "src": "images/cartridges/405-winchester/hero.webp",
+      "alt": "A line illustration of a rimmed cartridge with the lettering .405 WINCHESTER SOFT POINT printed across its body, its bullet tip pointing right.",
+      "caption": "An illustration of a .405 Winchester Center-Fire soft-point cartridge.",
+      "view": "right",
+      "width": 1120,
+      "height": 300,
+      "credit": {
+        "author": "Townsend Whelen",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:.405WinchesterCenterFire.jpg",
+        "title": "File:.405WinchesterCenterFire.jpg",
+        "licenseType": "public-domain"
+      }
+    },
+    {
+      "src": "images/cartridges/405-winchester/dimensions.webp",
+      "alt": "A plain line drawing of a tall cartridge in profile, with a rimmed base, a shoulderless body and a rounded bullet, with dimension leaders marked at the bullet, neck, base, rim and overall length.",
+      "caption": "A line drawing of the .405 Winchester cartridge with its dimensions marked in millimeters.",
+      "view": "detail",
+      "width": 420,
+      "height": 700,
+      "credit": {
+        "author": "Undefined",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:405_Winchester_cartridge_dimensions_mm.jpg",
+        "title": "File:405 Winchester cartridge dimensions mm.jpg",
+        "licenseType": "public-domain"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-25",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-405-winchester",
+      "type": "wikipedia",
+      "title": ".405 Winchester",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1292502910",
+      "lang": "en",
+      "revision": "1292502910",
+      "accessed": "2026-12-25",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "book-cartridge-405-winchester",
+      "type": "book",
+      "title": "Cartridges of the World",
+      "author": "Frank C. Barnes, edited by W. Todd Woodard",
+      "edition": "14th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2014,
+      "section": "Chapter 2: Obsolete American Rifle Cartridges, .405 Winchester"
+    },
+    {
+      "key": "book-cartridge-405-winchester-factory-ballistics",
+      "type": "book",
+      "title": "Cartridges of the World",
+      "author": "Frank C. Barnes, edited by W. Todd Woodard",
+      "edition": "14th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2014,
+      "section": "Tables, .405 Winchester Factory Ballistics"
+    }
+  ]
+}

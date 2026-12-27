@@ -27,7 +27,24 @@
     "sourceNote": "No free source publishes a loaded length for a 10 gauge shell, and the figure varies with the crimp and the payload."
   },
   "loads": [],
-  "images": [],
+  "images": [
+    {
+      "src": "images/cartridges/10-gauge/hero.webp",
+      "alt": "A brown 10 gauge shotgun shell with a brass base standing beside a US quarter dollar for scale.",
+      "caption": "A 10 gauge shell beside a quarter dollar.",
+      "view": "detail",
+      "width": 1421,
+      "height": 1600,
+      "credit": {
+        "author": "Surv1v4l1st",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:10_Gauge_Shell.jpg",
+        "title": "File:10 Gauge Shell.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    }
+  ],
   "lastVerified": "2026-12-22",
   "reviewStatus": "draft",
   "references": [

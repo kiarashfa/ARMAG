@@ -40,14 +40,14 @@
         "status": "estimated",
         "source": "wp-type-80-pistol",
         "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1383533964",
-        "sourceNote": "The infobox and article give 10- or 20-round magazines, uncited there; 20 rounds recorded as the larger."
+        "sourceNote": "The Standard Catalog of Military Firearms gives 10- or 20-round detachable magazines; 20 rounds is recorded as the larger."
       }
     }
   ],
   "variants": [],
   "fits": [],
   "images": [],
-  "lastVerified": "2026-11-19",
+  "lastVerified": "2026-12-26",
   "reviewStatus": "draft",
   "references": [
     {
@@ -60,6 +60,16 @@
       "revision": "1383533964",
       "accessed": "2026-11-19",
       "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "book-military-type-80",
+      "type": "book",
+      "title": "Standard Catalog of Military Firearms",
+      "author": "Phillip Peterson",
+      "edition": "9th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2020,
+      "section": "China/People’s Republic of China, Type 80"
     }
   ],
   "massEmpty": {
@@ -68,7 +78,7 @@
     "status": "estimated",
     "source": "wp-type-80-pistol",
     "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1383533964",
-    "sourceNote": "Unloaded, from the infobox, uncited there."
+    "sourceNote": "Wikipedia's infobox gives 1160 g unloaded, uncited there. The Standard Catalog of Military Firearms gives approximately 40 oz, about 1.13 kg."
   },
   "length": {
     "value": 300,
@@ -79,12 +89,12 @@
     "sourceNote": "From the infobox, uncited there."
   },
   "barrelLength": {
-    "value": 140,
+    "value": 177.8,
     "unit": "mm",
-    "status": "estimated",
-    "source": "wp-type-80-pistol",
-    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1383533964",
-    "sourceNote": "From the infobox, uncited there."
+    "status": "verified",
+    "source": "book-military-type-80",
+    "sourceSection": "China/People’s Republic of China, Type 80",
+    "sourceNote": "Printed as a 7-inch barrel, converted at 25.4 mm to the inch. Wikipedia's infobox gives 140 mm, uncited."
   },
   "cyclicRate": {
     "value": 850,

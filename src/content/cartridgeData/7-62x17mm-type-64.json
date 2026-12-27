@@ -22,7 +22,24 @@
     "sourceNote": "No published bullet diameter for this round was found in the sources read for this entry."
   },
   "loads": [],
-  "images": [],
+  "images": [
+    {
+      "src": "images/cartridges/7-62x17mm-type-64/hero.webp",
+      "alt": "A small black pistol lying on dark stone with a museum tag in Chinese hanging from it.",
+      "caption": "A Type 64 pistol, the first to fire the cartridge, in the Beijing Police Museum.",
+      "view": "detail",
+      "width": 1600,
+      "height": 900,
+      "credit": {
+        "author": "Zheng Zhou",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Type_64_pistol_on_display_at_the_Beijing_Police_Museum_(cropped).jpg",
+        "title": "File:Type 64 pistol on display at the Beijing Police Museum (cropped).jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    }
+  ],
   "lastVerified": "2026-12-17",
   "reviewStatus": "draft",
   "references": [

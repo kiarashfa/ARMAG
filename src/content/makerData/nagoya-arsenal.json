@@ -1,0 +1,32 @@
+{
+  "id": "nagoya-arsenal",
+  "name": "Nagoya Arsenal",
+  "wikidataId": "Q6958943",
+  "country": "japan",
+  "lastVerified": "2026-12-25",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-nagoya-arsenal",
+      "type": "wikipedia",
+      "title": "Nagoya Arsenal",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1355786591",
+      "lang": "en",
+      "revision": "1355786591",
+      "accessed": "2026-12-25",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "wp-tera-rifle",
+      "type": "wikipedia",
+      "title": "TERA rifle",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1363985485",
+      "lang": "en",
+      "revision": "1363985485",
+      "accessed": "2026-12-25",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

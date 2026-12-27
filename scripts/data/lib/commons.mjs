@@ -15,6 +15,9 @@ const EN = 'https://en.wikipedia.org/w/api.php';
 const COMMONS = 'https://commons.wikimedia.org/w/api.php';
 const WIKIDATA = 'https://www.wikidata.org/w/api.php';
 
+/** The unknown-author template prints its words twice, once hidden: keep one. */
+const once = (name) => name?.replace(/^(.+?) \1$/, '$1');
+
 const stripHtml = (html) =>
   (html ?? '')
     .replace(/<[^>]+>/g, ' ')
@@ -158,7 +161,7 @@ export async function fileMetadata(titles) {
         originalHeight: info.height,
         licenseShortName: meta.LicenseShortName?.value ?? null,
         licenseUrl: meta.LicenseUrl?.value ?? null,
-        author: stripHtml(meta.Artist?.value) || null,
+        author: once(stripHtml(meta.Artist?.value)) || null,
         objectName: stripHtml(meta.ObjectName?.value) || null,
         // this is the field that tells you the "Type 56"
         // photograph is a Type 56-1. Two of the first thirty-four captions had to

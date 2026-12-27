@@ -41,6 +41,11 @@ const hasValue = value !== null && value !== undefined;
           source
         </a>
       )}
+      {hasValue && !value.sourceUrl && value.sourceSection && (
+        <a href={`#ref-${value.source}`} class="type-data text-xs text-ui-accent">
+          book
+        </a>
+      )}
     </div>
     {(note ?? (hasValue ? value.sourceNote : null)) && (
       <p class="type-data mt-0.5 text-xs text-ink-muted">{note ?? value!.sourceNote}</p>

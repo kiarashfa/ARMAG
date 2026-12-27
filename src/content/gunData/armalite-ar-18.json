@@ -12,18 +12,27 @@
   "action": "self-loading",
   "operatingSystem": "gas-short-stroke",
   "designedIn": "united-states",
-  "producedIn": ["united-states"],
+  "producedIn": [
+    "united-states"
+  ],
   "introduced": 1969,
-  "fireModes": ["semi", "automatic"],
-  "feedSystem": ["detachable-box"],
-  "roles": ["assault-rifle"],
+  "fireModes": [
+    "semi",
+    "automatic"
+  ],
+  "feedSystem": [
+    "detachable-box"
+  ],
+  "roles": [
+    "assault-rifle"
+  ],
   "massEmpty": {
     "value": 3.04,
     "unit": "kg",
     "status": "estimated",
     "source": "wp-armalite-ar-18",
     "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1369819561",
-    "sourceNote": "Converted from 6.7 lb, empty, from the infobox; no inline citation is given there."
+    "sourceNote": "Converted from 6.7 lb empty, per Wikipedia's infobox."
   },
   "length": {
     "value": 965.2,
@@ -31,15 +40,15 @@
     "status": "estimated",
     "source": "wp-armalite-ar-18",
     "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1369819561",
-    "sourceNote": "Converted from 38 in, from the infobox; no inline citation is given there."
+    "sourceNote": "Converted from 38 in, per Wikipedia's infobox."
   },
   "barrelLength": {
     "value": 463.55,
     "unit": "mm",
-    "status": "estimated",
-    "source": "wp-armalite-ar-18",
-    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1369819561",
-    "sourceNote": "Converted from 18.25 in, from the infobox; no inline citation is given there."
+    "status": "verified",
+    "source": "book-military-armalite-ar-18",
+    "sourceSection": "United States, Armalite AR-18",
+    "sourceNote": "Printed as 18.25 in, converted at 25.4 mm to the inch."
   },
   "cyclicRate": {
     "value": 750,
@@ -47,7 +56,7 @@
     "status": "estimated",
     "source": "wp-armalite-ar-18",
     "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1369819561",
-    "sourceNote": "from the infobox, uncited there."
+    "sourceNote": "Wikipedia's infobox gives 750 rounds per minute, uncited there. The Standard Catalog of Military Firearms gives about 800."
   },
   "chamberings": [
     {
@@ -69,7 +78,9 @@
       "name": "AR-180",
       "summary": "The semi-automatic-only civilian version of the AR-18, sold in far greater numbers (around 21,000) than the select-fire military rifle itself, with the same gas system, cartridge and magazines but restricted to semi-automatic fire.",
       "overrides": {
-        "fireModes": ["semi"]
+        "fireModes": [
+          "semi"
+        ]
       }
     }
   ],
@@ -77,21 +88,22 @@
   "images": [
     {
       "src": "images/guns/armalite-ar-18/hero.webp",
-      "alt": "A rifle with a plain tubular receiver, a folding wire stock, a curved box magazine and a slotted flash suppressor at the muzzle.",
+      "alt": "A dark rifle with a tubular receiver, a folding stock, a curved box magazine and a slotted flash suppressor at the muzzle, seen from the left on a black ground.",
       "caption": "An ArmaLite AR-18 rifle, showing its stamped-steel receiver and folding wire stock, on display at the Parachute Regiment and Airborne Forces Museum.",
       "width": 1600,
       "height": 453,
       "credit": {
-        "author": "https://commons.wikimedia.org/wiki/User:Rama",
+        "author": "Rama",
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Armalite_AR18-IMG_6519_noBG.png",
         "title": "File:Armalite AR18-IMG 6519 noBG.png",
         "licenseType": "cc-by-sa",
         "licenseVersion": "4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-      }
+      },
+      "view": "left"
     }
   ],
-  "lastVerified": "2026-09-09",
+  "lastVerified": "2026-12-26",
   "reviewStatus": "compiled",
   "references": [
     {
@@ -104,6 +116,16 @@
       "revision": "1369819561",
       "accessed": "2026-09-09",
       "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "book-military-armalite-ar-18",
+      "type": "book",
+      "title": "Standard Catalog of Military Firearms",
+      "author": "Phillip Peterson",
+      "edition": "9th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2020,
+      "section": "United States, Armalite AR-18"
     }
   ]
 }

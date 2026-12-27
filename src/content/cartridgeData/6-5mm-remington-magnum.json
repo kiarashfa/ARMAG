@@ -11,44 +11,48 @@
   "bulletDiameter": {
     "value": 6.71,
     "unit": "mm",
-    "status": "estimated",
-    "source": "wp-6-5mm-remington-magnum",
-    "sourceNote": "The bullet diameter in the encyclopedia article's cartridge infobox, .264 inch, converted to millimetres. No dimension drawing or standards sheet is cited for it."
+    "status": "verified",
+    "source": "book-cartridge-dimensional-data-219-zipper-to-70-150-wi",
+    "sourceSection": "Tables, Dimensional Data: .219 Zipper to .70-150 Winchester",
+    "sourceNote": "Printed as .264 in a dimension table, converted at 25.4 mm to the inch."
   },
   "caseLength": {
     "value": 55.12,
     "unit": "mm",
-    "status": "estimated",
-    "source": "wp-6-5mm-remington-magnum",
-    "sourceNote": "The case length in the encyclopedia article's cartridge infobox, 2.170 inches, converted to millimetres. No dimension drawing or standards sheet is cited for it."
+    "status": "verified",
+    "source": "book-cartridge-dimensional-data-219-zipper-to-70-150-wi",
+    "sourceSection": "Tables, Dimensional Data: .219 Zipper to .70-150 Winchester",
+    "sourceNote": "Printed as 2.17 in a dimension table, converted at 25.4 mm to the inch."
   },
   "overallLength": {
     "value": 71.12,
     "unit": "mm",
-    "status": "estimated",
-    "source": "wp-6-5mm-remington-magnum",
-    "sourceNote": "The overall length in the encyclopedia article's cartridge infobox, 2.800 inches, converted to millimetres. No dimension drawing or standards sheet is cited for it."
+    "status": "verified",
+    "source": "book-cartridge-dimensional-data-219-zipper-to-70-150-wi",
+    "sourceSection": "Tables, Dimensional Data: .219 Zipper to .70-150 Winchester",
+    "sourceNote": "Printed as 2.80 in a dimension table, converted at 25.4 mm to the inch."
   },
   "neckDiameter": {
     "value": 7.57,
     "unit": "mm",
     "status": "estimated",
     "source": "wp-6-5mm-remington-magnum",
-    "sourceNote": "The neck diameter in the encyclopedia article's cartridge infobox, .298 inch, converted to millimetres. No dimension drawing or standards sheet is cited for it."
+    "sourceNote": "The neck diameter in the encyclopedia article's cartridge infobox, .298 inch, converted to millimetres. No dimension drawing or standards sheet is cited for it. A printed dimension table gives .300 in, so the two sources disagree."
   },
   "baseDiameter": {
     "value": 13.51,
     "unit": "mm",
     "status": "estimated",
     "source": "wp-6-5mm-remington-magnum",
-    "sourceNote": "The base diameter in the encyclopedia article's cartridge infobox. No dimension drawing or standards sheet is cited for it."
+    "sourceNote": "The base diameter in the encyclopedia article's cartridge infobox. No dimension drawing or standards sheet is cited for it. The value is .532 in, while a printed dimension table gives .512 in, so the two sources disagree."
   },
   "rimDiameter": {
     "value": 13.51,
     "unit": "mm",
-    "status": "estimated",
-    "source": "wp-6-5mm-remington-magnum",
-    "sourceNote": "The rim diameter in the encyclopedia article's cartridge infobox, .532 inch, converted to millimetres. No dimension drawing or standards sheet is cited for it."
+    "status": "verified",
+    "source": "book-cartridge-dimensional-data-219-zipper-to-70-150-wi",
+    "sourceSection": "Tables, Dimensional Data: .219 Zipper to .70-150 Winchester",
+    "sourceNote": "Printed as .532 in a dimension table, converted at 25.4 mm to the inch."
   },
   "loads": [
     {
@@ -58,9 +62,10 @@
       "bulletMass": {
         "value": 7.78,
         "unit": "g",
-        "status": "estimated",
-        "source": "wp-6-5mm-remington-magnum",
-        "sourceNote": "The 120 grain bullet in the encyclopedia article's ballistics table, converted to grams. The article gives no test barrel for the load, so no velocity is recorded."
+        "status": "verified",
+        "source": "book-cartridge-6-5mm-remington-magnum-factory-ballistic",
+        "sourceSection": "Tables, 6.5mm Remington Magnum Factory Ballistics",
+        "sourceNote": "The 120 grain factory load, printed in grains, converted to grams."
       },
       "bulletType": "pointed soft point (PSP-CL)",
       "velocityByBarrel": []
@@ -94,6 +99,26 @@
       "revision": "1368987398",
       "accessed": "2026-12-17",
       "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "book-cartridge-dimensional-data-219-zipper-to-70-150-wi",
+      "type": "book",
+      "title": "Cartridges of the World",
+      "author": "Frank C. Barnes, edited by W. Todd Woodard",
+      "edition": "14th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2014,
+      "section": "Tables, Dimensional Data: .219 Zipper to .70-150 Winchester"
+    },
+    {
+      "key": "book-cartridge-6-5mm-remington-magnum-factory-ballistic",
+      "type": "book",
+      "title": "Cartridges of the World",
+      "author": "Frank C. Barnes, edited by W. Todd Woodard",
+      "edition": "14th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2014,
+      "section": "Tables, 6.5mm Remington Magnum Factory Ballistics"
     }
   ]
 }

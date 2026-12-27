@@ -1,0 +1,125 @@
+{
+  "id": "heckler-koch-sl8",
+  "name": "Heckler & Koch SL8",
+  "kind": "model",
+  "wikidataId": "Q1207867",
+  "makerRef": "heckler-koch",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    {
+      "name": "Selbstladegewehr 1998",
+      "kind": "native",
+      "note": "The name's expansion, self-loading rifle of 1998."
+    }
+  ],
+  "lineage": {},
+  "type": "rifle",
+  "action": "self-loading",
+  "operatingSystem": "gas-short-stroke",
+  "designedIn": "germany",
+  "producedIn": [
+    "germany"
+  ],
+  "introduced": 1998,
+  "fireModes": [
+    "semi"
+  ],
+  "feedSystem": [
+    "detachable-box"
+  ],
+  "roles": [
+    "dmr"
+  ],
+  "massEmpty": {
+    "value": null,
+    "unit": "kg",
+    "status": "placeholder",
+    "sourceNote": "Wikipedia's infobox gives 3.9 kg with a magazine, and no figure without one is published."
+  },
+  "length": {
+    "value": 980,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-heckler-koch-sl8",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1331170292",
+    "sourceNote": "Wikipedia's infobox gives 980 mm overall, with a magazine fitted."
+  },
+  "barrelLength": {
+    "value": 510,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-heckler-koch-sl8",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1331170292",
+    "sourceNote": "Wikipedia's infobox gives 510 mm for the barrel."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "5-56x45mm-nato",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "Wikipedia's infobox gives a 10-round single-stack and a 30-round double-stack magazine, and the figure depends on the variant."
+      },
+      "primary": true
+    },
+    {
+      "cartridgeRef": "223-remington",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "Wikipedia's infobox gives a 10-round single-stack and a 30-round double-stack magazine, and the figure depends on the variant."
+      },
+      "primary": false
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/heckler-koch-sl8/hero.webp",
+      "alt": "A black rifle with a long top rail, a ventilated handguard and a fixed thumbhole stock, with a magazine in place, shown from its left side with the muzzle pointing left on a tan background; a pair of shooting glasses lies beside it.",
+      "caption": "A Heckler & Koch SL8 rifle, left side view, with its magazine fitted.",
+      "view": "left",
+      "width": 990,
+      "height": 386,
+      "credit": {
+        "author": "Liandrei",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:H%26K-SL8.jpg",
+        "title": "File:H&K-SL8.jpg",
+        "licenseType": "public-domain"
+      }
+    },
+    {
+      "src": "images/guns/heckler-koch-sl8/scale.webp",
+      "alt": "A black rifle with a long top rail and a barrel shroud, laid out on a brown surface beside a black pistol, two magazines, a pair of ear defenders and a pair of shooting glasses.",
+      "caption": "An SL8 rifle laid out beside a Glock 17 pistol and magazines, for scale.",
+      "view": "left",
+      "width": 909,
+      "height": 682,
+      "credit": {
+        "author": "Rude",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Glock17-H%26K-SL8.jpg",
+        "title": "File:Glock17-H&K-SL8.jpg",
+        "licenseType": "cc-by-sa"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-25",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-heckler-koch-sl8",
+      "type": "wikipedia",
+      "title": "Heckler & Koch SL8",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1331170292",
+      "lang": "en",
+      "revision": "1331170292",
+      "accessed": "2026-12-25",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

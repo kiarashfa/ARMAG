@@ -18,42 +18,42 @@
     "unit": "mm",
     "status": "estimated",
     "source": "wp-276-pedersen",
-    "sourceNote": "The bullet diameter in the encyclopedia article's cartridge infobox, .2842 inch, which the article's text gives as 7.22 mm. No dimension drawing or standards sheet is cited for it."
+    "sourceNote": "Wikipedia's infobox gives .2842 in, converted at 25.4 mm to the inch."
   },
   "caseLength": {
     "value": 51.38,
     "unit": "mm",
     "status": "estimated",
     "source": "wp-276-pedersen",
-    "sourceNote": "The case length in the encyclopedia article's cartridge infobox, 2.023 inches, converted to millimetres. No dimension drawing or standards sheet is cited for it."
+    "sourceNote": "Wikipedia's infobox gives 2.023 in, converted at 25.4 mm to the inch."
   },
   "overallLength": {
     "value": 72.52,
     "unit": "mm",
     "status": "estimated",
     "source": "wp-276-pedersen",
-    "sourceNote": "The overall length in the encyclopedia article's cartridge infobox, 2.855 inches, converted to millimetres. No dimension drawing or standards sheet is cited for it."
+    "sourceNote": "Wikipedia's infobox gives 2.855 in, converted at 25.4 mm to the inch."
   },
   "neckDiameter": {
     "value": 7.95,
     "unit": "mm",
     "status": "estimated",
     "source": "wp-276-pedersen",
-    "sourceNote": "The neck diameter in the encyclopedia article's cartridge infobox, .313 inch, converted to millimetres. No dimension drawing or standards sheet is cited for it."
+    "sourceNote": "Wikipedia's infobox gives .313 in, converted at 25.4 mm to the inch."
   },
   "baseDiameter": {
     "value": 11.43,
     "unit": "mm",
     "status": "estimated",
     "source": "wp-276-pedersen",
-    "sourceNote": "The base diameter in the encyclopedia article's cartridge infobox, .450 inch, converted to millimetres. No dimension drawing or standards sheet is cited for it."
+    "sourceNote": "Wikipedia's infobox gives .450 in, converted at 25.4 mm to the inch."
   },
   "rimDiameter": {
     "value": 11.43,
     "unit": "mm",
     "status": "estimated",
     "source": "wp-276-pedersen",
-    "sourceNote": "The rim diameter in the encyclopedia article's cartridge infobox, .450 inch, converted to millimetres. The round is rimless, so this is the diameter of the case head."
+    "sourceNote": "Wikipedia's infobox gives .450 in in its rim field, converted at 25.4 mm to the inch. The round is rimless, so the figure is the same as the base diameter."
   },
   "loads": [
     {
@@ -64,7 +64,7 @@
         "unit": "g",
         "status": "conflicting-sources",
         "source": "wp-276-pedersen",
-        "sourceNote": "Wikipedia's infobox gives 125 grains, and its text gives 140 or 150 grains. The two disagree, so no mass is recorded."
+        "sourceNote": "Wikipedia's infobox gives 125 grains and its text gives 140 or 150 grains. Cartridges of the World gives test bullets from 120 to 150 grains. The figures differ, so no mass is recorded."
       },
       "velocityByBarrel": []
     }
@@ -73,7 +73,7 @@
     {
       "src": "images/cartridges/276-pedersen/hero.webp",
       "alt": "Five cartridges standing upright in a row on a metal strip against a pale background, with brass and green-grey cases and reddish, pointed bullets of differing lengths",
-      "caption": "Five cartridges on a metal clip. The file is titled as a comparison that includes the .276 Pedersen, alongside the 6.5 Carcano, the 6.5 Grendel, the 7.62×39mm and the 7.62×45mm.",
+      "caption": "A comparison of five cartridges, including the .276 Pedersen beside the 6.5 Carcano, the 6.5 Grendel, the 7.62×39mm and the 7.62×45mm.",
       "width": 1249,
       "height": 1600,
       "credit": {
@@ -99,7 +99,7 @@
       }
     }
   ],
-  "lastVerified": "2026-12-17",
+  "lastVerified": "2026-12-26",
   "reviewStatus": "draft",
   "references": [
     {
@@ -112,6 +112,16 @@
       "revision": "1390939957",
       "accessed": "2026-12-17",
       "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "book-cartridge-276-pedersen",
+      "type": "book",
+      "title": "Cartridges of the World",
+      "author": "Frank C. Barnes, edited by W. Todd Woodard",
+      "edition": "14th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2014,
+      "section": "Chapter 6: Military Rifle Cartridges of the World, .276 Pedersen"
     }
   ]
 }

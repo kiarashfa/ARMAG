@@ -8,9 +8,9 @@ import test from 'node:test';
 
 import {
   armsInfobox,
+  citations,
   extractBareQuantity,
   extractConvert,
-  fieldReferences,
   fieldValues,
   infoboxName,
   infoboxFields,
@@ -97,20 +97,33 @@ test('the cartridge infobox is found, not just the weapon one', () => {
 });
 
 test('field references survive the ref-stripping that cleans the value', () => {
-  // The point of `fieldReferences`: the citation attached to an infobox line is
+  // The point of `citations`: the citation attached to an infobox line is
   // usually the manual the figure came from, and stripping it to clean the
   // value throws away the only source that could carry `verified`.
   const box =
     '{{Infobox weapon\n|weight= {{convert|3.4|kg}}<ref>{{cite book|title=FM 3-22.9|url=https://example.org/fm}}</ref>\n}}';
   assert.equal(infoboxFields(box).weight, '{{convert|3.4|kg}}');
-  const refs = fieldReferences(box, 'weight');
-  assert.deepEqual(refs.urls, ['https://example.org/fm']);
-  assert.deepEqual(refs.titles, ['FM 3-22.9']);
+  const [cite] = citations(box, box, 'weight');
+  assert.deepEqual(cite.urls, ['https://example.org/fm']);
+  assert.match(cite.text, /title=FM 3-22\.9/);
 });
 
-test('a named ref resolves to nothing rather than to an invented citation', () => {
-  const box = '{{Infobox weapon\n|number= ~75 million<ref name="k3" />\n}}';
-  assert.deepEqual(fieldReferences(box, 'number').urls, []);
+test('a footnote-only field still reports its source', () => {
+  // `.375 Ruger`: the source of the whole ballistics table is one footnote, so
+  // the stripped value is empty and nothing else shows where the figures came from.
+  const box =
+    '{{Infobox firearm cartridge\n|balsrc= <ref>[https://example.org/a.pdf Reloading data]</ref><ref name=b />\n}}';
+  const article = `${box}\nText.<ref name="b">{{cite web|url=https://example.org/b|title=B}}</ref>`;
+  assert.equal(infoboxFields(box).balsrc, '');
+  assert.deepEqual(
+    citations(article, box, 'balsrc').flatMap((c) => c.urls),
+    ['https://example.org/a.pdf', 'https://example.org/b'],
+  );
+});
+
+test('an undefined named ref is reported as cited, with no invented text', () => {
+  const box = '{{Infobox weapon\n|number= 5<ref name="k3" />\n}}';
+  assert.deepEqual(citations(box, box, 'number'), [{ name: 'k3', text: '', urls: [] }]);
 });
 
 test('an unbulleted list is several values, not one string', () => {

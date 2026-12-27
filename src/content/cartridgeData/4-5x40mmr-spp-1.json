@@ -25,7 +25,40 @@
     "sourceNote": "No published overall length for this round was found."
   },
   "loads": [],
-  "images": [],
+  "images": [
+    {
+      "src": "images/cartridges/4-5x40mmr-spp-1/pistol.webp",
+      "alt": "A gray four-barreled pistol broken open at the breech, with a wide trigger guard and black grips, on a wooden surface.",
+      "caption": "An SPP-1M underwater pistol, broken open to load its four rounds.",
+      "view": "detail",
+      "width": 1200,
+      "height": 800,
+      "credit": {
+        "author": "Vitaly V. Kuzmin",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:4,5-мм_подводный_пистолет_СПП-1М_-_70-летию_победы_в_Сталинградской_битве_на_территории_ФГУП_\"ЦНИИТОЧМАШ\"_03.jpg",
+        "title": "File:4,5-мм подводный пистолет СПП-1М - 70-летию победы в Сталинградской битве на территории ФГУП \"ЦНИИТОЧМАШ\" 03.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "src": "images/cartridges/4-5x40mmr-spp-1/hero.webp",
+      "alt": "A blue display case holding a rifle with a large curved magazine above a small pistol, with thin darts laid beside labels.",
+      "caption": "An SPP-1M pistol, below, with an APS underwater rifle and their dart rounds, at a 2013 exhibition.",
+      "view": "variant",
+      "width": 1600,
+      "height": 1200,
+      "credit": {
+        "author": "Mztourist",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:APS_and_SPP-1m_with_flechettes_at_IDEX_2013.jpg",
+        "title": "File:APS and SPP-1m with flechettes at IDEX 2013.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    }
+  ],
   "lastVerified": "2026-12-22",
   "reviewStatus": "draft",
   "references": [

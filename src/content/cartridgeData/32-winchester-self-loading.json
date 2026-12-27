@@ -91,7 +91,36 @@
       ]
     }
   ],
-  "images": [],
+  "images": [
+    {
+      "src": "images/cartridges/32-winchester-self-loading/hero.webp",
+      "alt": "A short, straight-walled cartridge with a gray flat-nosed bullet, beside a view of its brass base.",
+      "caption": "A drawing of the .32 Winchester Self-Loading, with its base.",
+      "view": "detail",
+      "width": 510,
+      "height": 860,
+      "credit": {
+        "author": "Undefined",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:32_Win_SLR_metallic_effect_vertical.jpg",
+        "title": "File:32 Win SLR metallic effect vertical.jpg",
+        "licenseType": "public-domain"
+      }
+    },
+    {
+      "src": "images/cartridges/32-winchester-self-loading/dimensions.webp",
+      "alt": "A yellow outline of the cartridge with its dimensions in inches and millimeters.",
+      "caption": "The .32 Winchester Self-Loading with its dimensions in inches and millimeters.",
+      "view": "detail",
+      "width": 670,
+      "height": 450,
+      "credit": {
+        "author": "Undefined",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:32_Winchester_Self-Loading_dimensions_in_&_mm.jpg",
+        "title": "File:32 Winchester Self-Loading dimensions in & mm.jpg",
+        "licenseType": "public-domain"
+      }
+    }
+  ],
   "lastVerified": "2026-12-07",
   "reviewStatus": "draft",
   "references": [

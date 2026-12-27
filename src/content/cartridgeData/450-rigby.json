@@ -1,0 +1,184 @@
+{
+  "id": "450-rigby",
+  "name": ".450 Rigby",
+  "wikidataId": "Q4545357",
+  "aliases": [],
+  "designedBy": "Paul Roberts",
+  "introduced": 1995,
+  "standard": "cip",
+  "caseType": "rimless",
+  "caseShape": "bottleneck",
+  "bulletDiameter": {
+    "value": 11.66,
+    "unit": "mm",
+    "status": "verified",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/450-rigby-en.pdf",
+    "source": "cip-450-rigby"
+  },
+  "neckDiameter": {
+    "value": 12.38,
+    "unit": "mm",
+    "status": "verified",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/450-rigby-en.pdf",
+    "source": "cip-450-rigby"
+  },
+  "baseDiameter": {
+    "value": 14.96,
+    "unit": "mm",
+    "status": "verified",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/450-rigby-en.pdf",
+    "source": "cip-450-rigby"
+  },
+  "rimDiameter": {
+    "value": 14.99,
+    "unit": "mm",
+    "status": "verified",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/450-rigby-en.pdf",
+    "source": "cip-450-rigby"
+  },
+  "caseLength": {
+    "value": 73.5,
+    "unit": "mm",
+    "status": "verified",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/450-rigby-en.pdf",
+    "source": "cip-450-rigby"
+  },
+  "overallLength": {
+    "value": 95.25,
+    "unit": "mm",
+    "status": "verified",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/450-rigby-en.pdf",
+    "source": "cip-450-rigby"
+  },
+  "maxPressure": {
+    "value": 400.0,
+    "unit": "MPa",
+    "status": "verified",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/450-rigby-en.pdf",
+    "source": "cip-450-rigby"
+  },
+  "pressureStandard": "cip",
+  "loads": [
+    {
+      "id": "480gr-woodleigh-soft-nose",
+      "name": "480 gr Woodleigh soft-nose",
+      "manufacturer": "Woodleigh",
+      "bulletMass": {
+        "value": 31.1,
+        "unit": "g",
+        "status": "verified",
+        "source": "book-cartridge-450-rigby",
+        "sourceSection": "Chapter 7: British Sporting Rifle Cartridges, .450 Rigby",
+        "sourceNote": "The book gives the standard factory loading as a 480-grain bullet from Woodleigh, converted at 0.0648 g to the grain."
+      },
+      "bulletType": "soft-nose",
+      "velocityByBarrel": []
+    },
+    {
+      "id": "500gr-nosler-partition",
+      "name": "500 gr Nosler Partition",
+      "manufacturer": "Nosler",
+      "bulletMass": {
+        "value": 32.4,
+        "unit": "g",
+        "status": "estimated",
+        "sourceNote": "Wikipedia's infobox gives a 500-grain bullet for this load, converted at 0.0648 g to the grain."
+      },
+      "bulletType": "Nosler Partition",
+      "velocityByBarrel": [
+        {
+          "barrelLength": {
+            "value": 660.4,
+            "unit": "mm",
+            "status": "estimated",
+            "sourceNote": "Wikipedia's infobox gives a 26 in test barrel for this cartridge's loads, converted at 25.4 mm to the inch."
+          },
+          "velocity": {
+            "value": 716.3,
+            "unit": "m/s",
+            "status": "estimated",
+            "sourceNote": "Wikipedia's infobox gives 2,350 ft/s for this load, converted at 0.3048 m to the foot. The manufacturer's own page was not found to confirm it."
+          }
+        }
+      ]
+    }
+  ],
+  "images": [
+    {
+      "src": "images/cartridges/450-rigby/hero.webp",
+      "alt": "A cutaway drawing of a rimless bottleneck cartridge with its bullet pointing right, the case and bullet drawn in section so that the inside of the round shows.",
+      "caption": "A cutaway drawing of a .450 Rigby cartridge with a 480 grain bonded bullet, from the file's title.",
+      "view": "right",
+      "width": 1300,
+      "height": 340,
+      "credit": {
+        "author": "Undefined",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:450-Rigby-480gr-DGX-Bonded.png",
+        "title": "File:450-Rigby-480gr-DGX-Bonded.png",
+        "licenseType": "public-domain"
+      }
+    },
+    {
+      "src": "images/cartridges/450-rigby/dimensions.webp",
+      "alt": "A line drawing of the .450 Rigby cartridge in profile, with its dimensions marked in inches on a white ground.",
+      "caption": "A line drawing of the .450 Rigby cartridge with its dimensions in inches.",
+      "view": "detail",
+      "width": 1100,
+      "height": 500,
+      "credit": {
+        "author": "Undefined",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:450_Rigby_cartridge_%C3%ACnches_dimensions.jpg",
+        "title": "File:450 Rigby cartridge ìnches dimensions.jpg",
+        "licenseType": "public-domain"
+      }
+    },
+    {
+      "src": "images/cartridges/450-rigby/drawing.webp",
+      "alt": "A line drawing of the .450 Rigby cartridge in profile with its case, neck and bullet dimensions marked in millimeters and inches.",
+      "caption": "A line drawing of the .450 Rigby cartridge with its dimensions in millimeters and inches.",
+      "view": "detail",
+      "width": 960,
+      "height": 511,
+      "credit": {
+        "author": "Undefined",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:450_Rigby_Rimless_Magnum_dimensions.png",
+        "title": "File:450 Rigby Rimless Magnum dimensions.png",
+        "licenseType": "public-domain"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-25",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-450-rigby",
+      "type": "wikipedia",
+      "title": ".450 Rigby",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1364988259",
+      "lang": "en",
+      "revision": "1364988259",
+      "accessed": "2026-12-25",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "cip-450-rigby",
+      "type": "standards-body",
+      "title": "C.I.P. TDCC datasheet: 450 Rigby",
+      "publisher": "Commission Internationale Permanente pour l'Epreuve des Armes a Feu Portatives",
+      "url": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/450-rigby-en.pdf",
+      "revision": "2007-05-14",
+      "accessed": "2026-12-25"
+    },
+    {
+      "key": "book-cartridge-450-rigby",
+      "type": "book",
+      "title": "Cartridges of the World",
+      "author": "Frank C. Barnes, edited by W. Todd Woodard",
+      "edition": "14th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2014,
+      "section": "Chapter 7: British Sporting Rifle Cartridges, .450 Rigby"
+    }
+  ]
+}

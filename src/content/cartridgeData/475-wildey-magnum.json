@@ -11,37 +11,43 @@
     "value": 30.43,
     "unit": "mm",
     "status": "estimated",
-    "sourceNote": "Converted from 1.198 in, via the Wikipedia infobox. No C.I.P. or SAAMI dimensional drawing has been located for this cartridge."
+    "sourceNote": "Converted from 1.198 in, via the Wikipedia infobox. No C.I.P. or SAAMI dimensional drawing has been located for this cartridge. Cartridges of the World gives 1.295 in in its dimension table and 1.395 in in its text, so the sources disagree."
   },
   "overallLength": {
     "value": 40.13,
     "unit": "mm",
-    "status": "estimated",
-    "sourceNote": "Converted from 1.580 in, via the Wikipedia infobox."
+    "status": "verified",
+    "source": "book-cartridge-dimensional-data-10-eichelberger-lr-to-7",
+    "sourceSection": "Tables, Dimensional Data: .10 Eichelberger LR to .729 Jongmans",
+    "sourceNote": "Printed as 1.58 in a dimension table, converted at 25.4 mm to the inch."
   },
   "bulletDiameter": {
     "value": 12.07,
     "unit": "mm",
-    "status": "estimated",
-    "sourceNote": "Converted from .475 in, via the Wikipedia infobox."
+    "status": "verified",
+    "source": "book-cartridge-475-wildey-magnum",
+    "sourceSection": "Chapter 3: Wildcat Cartridges, .475 Wildey Magnum",
+    "sourceNote": "Printed as .475-inch bullets in the entry text, converted at 25.4 mm to the inch."
   },
   "neckDiameter": {
     "value": 12.52,
     "unit": "mm",
     "status": "estimated",
-    "sourceNote": "Converted from .493 in, via the Wikipedia infobox."
+    "sourceNote": "Converted from .493 in, via the Wikipedia infobox. A printed dimension table gives .497 in, so the two sources disagree."
   },
   "rimDiameter": {
     "value": 12.01,
     "unit": "mm",
-    "status": "estimated",
-    "sourceNote": "Converted from .473 in, via the Wikipedia infobox."
+    "status": "verified",
+    "source": "book-cartridge-dimensional-data-10-eichelberger-lr-to-7",
+    "sourceSection": "Tables, Dimensional Data: .10 Eichelberger LR to .729 Jongmans",
+    "sourceNote": "Printed as .473 in a dimension table, converted at 25.4 mm to the inch."
   },
   "baseDiameter": {
     "value": 12.73,
     "unit": "mm",
     "status": "estimated",
-    "sourceNote": "Converted from .501 in, via the Wikipedia infobox."
+    "sourceNote": "Converted from .501 in, via the Wikipedia infobox. A printed dimension table gives .500 in, so the two sources disagree."
   },
   "loads": [
     {
@@ -61,8 +67,10 @@
       "bulletMass": {
         "value": 19.44,
         "unit": "g",
-        "status": "estimated",
-        "sourceNote": "300 gr, converted from the grain weight in the Wikipedia infobox. The infobox gives a velocity but no test barrel for this load, so no velocity is recorded."
+        "status": "verified",
+        "source": "book-cartridge-475-wildey-magnum",
+        "sourceSection": "Chapter 3: Wildcat Cartridges, .475 Wildey Magnum",
+        "sourceNote": "The 300 grain bullet, printed in grains, converted to grams."
       },
       "bulletType": "SP"
     }
@@ -97,6 +105,26 @@
       "revision": "1302420987",
       "license": "CC BY-SA 4.0",
       "accessed": "2026-12-15"
+    },
+    {
+      "key": "book-cartridge-475-wildey-magnum",
+      "type": "book",
+      "title": "Cartridges of the World",
+      "author": "Frank C. Barnes, edited by W. Todd Woodard",
+      "edition": "14th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2014,
+      "section": "Chapter 3: Wildcat Cartridges, .475 Wildey Magnum"
+    },
+    {
+      "key": "book-cartridge-dimensional-data-10-eichelberger-lr-to-7",
+      "type": "book",
+      "title": "Cartridges of the World",
+      "author": "Frank C. Barnes, edited by W. Todd Woodard",
+      "edition": "14th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2014,
+      "section": "Tables, Dimensional Data: .10 Eichelberger LR to .729 Jongmans"
     }
   ]
 }

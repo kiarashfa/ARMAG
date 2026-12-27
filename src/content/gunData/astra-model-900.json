@@ -31,10 +31,10 @@
       "capacity": {
         "value": 10,
         "unit": "",
-        "status": "estimated",
-        "source": "wp-astra-model-900",
-        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1377417906",
-        "sourceNote": "The article gives the standard model the same magazine capacity as the Mauser C96; the infobox lists 10- and 20-round box magazines across the series, uncited there."
+        "status": "verified",
+        "source": "book-military-astra-model-900",
+        "sourceSection": "Spain, Astra Model 900",
+        "sourceNote": "The military catalog prints a ten-round box magazine for the standard model."
       }
     }
   ],
@@ -59,13 +59,45 @@
             "capacity": {
               "value": 10,
               "unit": "",
-              "status": "estimated",
-              "source": "wp-astra-model-900",
-              "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1377417906",
-              "sourceNote": "The article gives a magazine capacity of 10 cartridges for the 901."
+              "status": "verified",
+              "source": "mf-astra-900",
+              "sourceUrl": "https://modernfirearms.net/en/handguns/handguns-en/spain-semi-automatic-pistols/astra-900-2/",
+              "sourceNote": "Printed as 10 rounds for the Astra 901 column of the table."
             }
           }
-        ]
+        ],
+        "length": {
+          "value": 290,
+          "unit": "mm",
+          "status": "verified",
+          "source": "mf-astra-900",
+          "sourceUrl": "https://modernfirearms.net/en/handguns/handguns-en/spain-semi-automatic-pistols/astra-900-2/",
+          "sourceNote": "Printed as 290 mm for the Astra 901 column of the table."
+        },
+        "barrelLength": {
+          "value": 140,
+          "unit": "mm",
+          "status": "verified",
+          "source": "mf-astra-900",
+          "sourceUrl": "https://modernfirearms.net/en/handguns/handguns-en/spain-semi-automatic-pistols/astra-900-2/",
+          "sourceNote": "Printed as 140 mm for the Astra 901 column of the table."
+        },
+        "massEmpty": {
+          "value": 1.26,
+          "unit": "kg",
+          "status": "verified",
+          "source": "mf-astra-900",
+          "sourceUrl": "https://modernfirearms.net/en/handguns/handguns-en/spain-semi-automatic-pistols/astra-900-2/",
+          "sourceNote": "Printed as 1.26 kg, empty, for the Astra 901 column of the table."
+        },
+        "cyclicRate": {
+          "value": 900,
+          "unit": "rpm",
+          "status": "verified",
+          "source": "mf-astra-900",
+          "sourceUrl": "https://modernfirearms.net/en/handguns/handguns-en/spain-semi-automatic-pistols/astra-900-2/",
+          "sourceNote": "Printed as 900 rounds per minute for the Astra 901 column of the table."
+        }
       },
       "configurations": []
     },
@@ -89,13 +121,45 @@
             "capacity": {
               "value": 20,
               "unit": "",
-              "status": "estimated",
-              "source": "wp-astra-model-900",
-              "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1377417906",
-              "sourceNote": "The article gives the 902 a fixed magazine of 20 cartridges."
+              "status": "verified",
+              "source": "mf-astra-900",
+              "sourceUrl": "https://modernfirearms.net/en/handguns/handguns-en/spain-semi-automatic-pistols/astra-900-2/",
+              "sourceNote": "Printed as 20 rounds for the Astra 902 column of the table."
             }
           }
-        ]
+        ],
+        "length": {
+          "value": 330,
+          "unit": "mm",
+          "status": "verified",
+          "source": "mf-astra-900",
+          "sourceUrl": "https://modernfirearms.net/en/handguns/handguns-en/spain-semi-automatic-pistols/astra-900-2/",
+          "sourceNote": "Printed as 330 mm for the Astra 902 column of the table."
+        },
+        "barrelLength": {
+          "value": 180,
+          "unit": "mm",
+          "status": "verified",
+          "source": "mf-astra-900",
+          "sourceUrl": "https://modernfirearms.net/en/handguns/handguns-en/spain-semi-automatic-pistols/astra-900-2/",
+          "sourceNote": "Printed as 180 mm for the Astra 902 column of the table."
+        },
+        "massEmpty": {
+          "value": 1.53,
+          "unit": "kg",
+          "status": "verified",
+          "source": "mf-astra-900",
+          "sourceUrl": "https://modernfirearms.net/en/handguns/handguns-en/spain-semi-automatic-pistols/astra-900-2/",
+          "sourceNote": "Printed as 1.53 kg, empty, for the Astra 902 column of the table."
+        },
+        "cyclicRate": {
+          "value": 900,
+          "unit": "rpm",
+          "status": "verified",
+          "source": "mf-astra-900",
+          "sourceUrl": "https://modernfirearms.net/en/handguns/handguns-en/spain-semi-automatic-pistols/astra-900-2/",
+          "sourceNote": "Printed as 900 rounds per minute for the Astra 902 column of the table."
+        }
       },
       "configurations": []
     },
@@ -121,7 +185,7 @@
           "status": "estimated",
           "source": "wp-astra-model-900",
           "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1377417906",
-          "sourceNote": "Infobox figure, labelled there as the Astra 903; whether it includes a magazine is not stated."
+          "sourceNote": "Infobox figure, labelled there as the Astra 903; whether it includes a magazine is not stated. Modern Firearms gives 1.45 kg, empty, for the Astra 903, so the two sources disagree."
         },
         "length": {
           "value": 308,
@@ -129,15 +193,23 @@
           "status": "estimated",
           "source": "wp-astra-model-900",
           "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1377417906",
-          "sourceNote": "Infobox figure, labelled there as the Astra 903, uncited there."
+          "sourceNote": "Infobox figure, labelled there as the Astra 903, uncited there. Modern Firearms gives 310 mm for the Astra 903, so the two sources disagree."
         },
         "barrelLength": {
           "value": 160,
           "unit": "mm",
-          "status": "estimated",
-          "source": "wp-astra-model-900",
-          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1377417906",
-          "sourceNote": "Infobox figure, labelled there as the Astra 903, uncited there."
+          "status": "verified",
+          "source": "mf-astra-900",
+          "sourceUrl": "https://modernfirearms.net/en/handguns/handguns-en/spain-semi-automatic-pistols/astra-900-2/",
+          "sourceNote": "Printed as 160 mm for the Astra 903 column of the table."
+        },
+        "cyclicRate": {
+          "value": 900,
+          "unit": "rpm",
+          "status": "verified",
+          "source": "mf-astra-900",
+          "sourceUrl": "https://modernfirearms.net/en/handguns/handguns-en/spain-semi-automatic-pistols/astra-900-2/",
+          "sourceNote": "Printed as 900 rounds per minute for the Astra 903 column of the table."
         }
       },
       "configurations": []
@@ -204,11 +276,12 @@
         "licenseType": "cc-by-sa",
         "licenseVersion": "4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-      }
+      },
+      "view": "left"
     },
     {
       "src": "images/guns/astra-model-900/model-903.webp",
-      "alt": "Left side of a dark steel Mauser-pattern pistol with a long barrel, box magazine ahead of the trigger guard and a checkered wooden grip, against a pale ground",
+      "alt": "In profile with the muzzle to the right, a dark steel Mauser-pattern pistol with a long barrel, a box magazine ahead of the trigger guard and a black ribbed grip, on a white cloth.",
       "caption": "An Astra 903, the variant with a removable magazine.",
       "width": 758,
       "height": 408,
@@ -219,11 +292,12 @@
         "licenseType": "cc-by-sa",
         "licenseVersion": "3.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
-      }
+      },
+      "view": "variant"
     },
     {
       "src": "images/guns/astra-model-900/museum-specimen.webp",
-      "alt": "Close view of the receiver of a Mauser-pattern pistol with a rear sight, trigger and wooden grip on a white cloth",
+      "alt": "A dark Mauser-pattern pistol with a long barrel and a checkered wooden grip, shown in side view on a pale ground.",
       "caption": "An Astra pistol in 7.63 mm, from a Norwegian handgun collection; the exact model is not stated.",
       "width": 1200,
       "height": 797,
@@ -234,6 +308,23 @@
         "licenseType": "cc-by",
         "licenseVersion": "2.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+      },
+      "view": "left"
+    },
+    {
+      "src": "images/guns/astra-model-900/legion-side-stock.webp",
+      "alt": "A Mauser-pattern pistol with a long barrel and a detachable wooden shoulder stock fitted to its grip, mounted on a white wall with a museum label beneath it.",
+      "caption": "A Model 900 Astra pistol in 7.63 mm with its shoulder stock fitted, in the Legion collection museum at Almeria, Spain. The museum label reads Pistola Mod. 900 Astra, 7,63 mm, Espana, 1928.",
+      "view": "right",
+      "width": 1200,
+      "height": 905,
+      "credit": {
+        "author": "Ismael Olea",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Colección_Museográfica_de_la_Legión_en_Almería_062.jpg",
+        "title": "File:Colección Museográfica de la Legión en Almería 062.jpg",
+        "licenseType": "cc-by",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
       }
     }
   ],
@@ -250,7 +341,50 @@
       "revision": "1377417906",
       "accessed": "2026-11-19",
       "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "book-military-astra-model-900",
+      "type": "book",
+      "title": "Standard Catalog of Military Firearms",
+      "author": "Phillip Peterson",
+      "edition": "9th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2020,
+      "section": "Spain, Astra Model 900"
+    },
+    {
+      "key": "mf-astra-900",
+      "type": "web",
+      "title": "Astra 900",
+      "publisher": "Modern Firearms",
+      "url": "https://modernfirearms.net/en/handguns/handguns-en/spain-semi-automatic-pistols/astra-900-2/",
+      "lang": "en",
+      "accessed": "2026-12-25"
     }
   ],
-  "introduced": 1927
+  "introduced": 1927,
+  "barrelLength": {
+    "value": 139.7,
+    "unit": "mm",
+    "status": "verified",
+    "source": "book-military-astra-model-900",
+    "sourceSection": "Spain, Astra Model 900",
+    "sourceNote": "Printed as a 5.5 inch barrel on the standard model, converted at 25.4 mm to the inch."
+  },
+  "massEmpty": {
+    "value": 1.26,
+    "unit": "kg",
+    "status": "verified",
+    "source": "mf-astra-900",
+    "sourceUrl": "https://modernfirearms.net/en/handguns/handguns-en/spain-semi-automatic-pistols/astra-900-2/",
+    "sourceNote": "Printed as 1.26 kg, empty, for the Astra 900 column. A printed catalog gives about 40 oz (roughly 1.13 kg), so the two sources disagree."
+  },
+  "length": {
+    "value": 290,
+    "unit": "mm",
+    "status": "verified",
+    "source": "mf-astra-900",
+    "sourceUrl": "https://modernfirearms.net/en/handguns/handguns-en/spain-semi-automatic-pistols/astra-900-2/",
+    "sourceNote": "Printed as 290 mm for the Astra 900 column of the table."
+  }
 }

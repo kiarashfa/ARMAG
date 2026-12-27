@@ -66,7 +66,40 @@
       "velocityByBarrel": []
     }
   ],
-  "images": [],
+  "images": [
+    {
+      "src": "images/cartridges/43-spanish/hero.webp",
+      "alt": "A long brass cartridge with a gray lead bullet, beside a view of its base.",
+      "caption": "A .43 Spanish ball round made in the United States by the Union Metallic Cartridge Company.",
+      "view": "detail",
+      "width": 939,
+      "height": 1600,
+      "credit": {
+        "author": "Jim Miles",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:11mm_Spanish_Remington-UMC.jpg",
+        "title": "File:11mm Spanish Remington-UMC.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "src": "images/cartridges/43-spanish/reformado.webp",
+      "alt": "A long brass cartridge with a brass-colored bullet, beside a view of its base with raised markings.",
+      "caption": "The later Reformado loading of the 1871/89 pattern, made in Spain.",
+      "view": "variant",
+      "width": 716,
+      "height": 1200,
+      "credit": {
+        "author": "Jim Miles",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:11mm_Spanish_Reformado.jpg",
+        "title": "File:11mm Spanish Reformado.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    }
+  ],
   "lastVerified": "2026-12-22",
   "reviewStatus": "draft",
   "references": [

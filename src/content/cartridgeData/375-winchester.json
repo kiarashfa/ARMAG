@@ -5,57 +5,59 @@
   "aliases": [],
   "designedBy": "Winchester Repeating Arms Company",
   "introduced": 1978,
-  "productionYears": { "start": 1978, "end": null },
+  "productionYears": {
+    "start": 1978,
+    "end": null
+  },
   "standard": "none",
   "caseType": "rimmed",
   "caseShape": "straight",
   "bulletDiameter": {
     "value": 9.53,
     "unit": "mm",
-    "status": "estimated",
-    "source": "wp-375-winchester",
-    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1302346169",
-    "sourceNote": "converted from the infobox's .375 in, uncited on Wikipedia and with no free C.I.P. or SAAMI datasheet found"
+    "status": "verified",
+    "source": "book-cartridge-cartridge-identification-by-measurement",
+    "sourceSection": "Tables, Cartridge Identification by Measurement",
+    "sourceNote": "Printed as .375 inch, converted at 25.4 mm to the inch."
   },
   "caseLength": {
     "value": 51.31,
     "unit": "mm",
-    "status": "estimated",
-    "source": "wp-375-winchester",
-    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1302346169",
-    "sourceNote": "converted from the infobox's 2.020 in, uncited on Wikipedia and with no free C.I.P. or SAAMI datasheet found"
+    "status": "verified",
+    "source": "book-cartridge-cartridge-identification-by-measurement",
+    "sourceSection": "Tables, Cartridge Identification by Measurement",
+    "sourceNote": "Printed as 2.02 inches, converted at 25.4 mm to the inch."
   },
   "overallLength": {
     "value": 65.02,
     "unit": "mm",
-    "status": "estimated",
-    "source": "wp-375-winchester",
-    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1302346169",
-    "sourceNote": "converted from the infobox's 2.560 in, uncited on Wikipedia and with no free C.I.P. or SAAMI datasheet found"
+    "status": "verified",
+    "source": "book-cartridge-cartridge-identification-by-measurement",
+    "sourceSection": "Tables, Cartridge Identification by Measurement",
+    "sourceNote": "Printed as 2.56 inches, converted at 25.4 mm to the inch."
   },
   "rimDiameter": {
-    "value": 12.85,
+    "value": null,
     "unit": "mm",
-    "status": "estimated",
-    "source": "wp-375-winchester",
-    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1302346169",
-    "sourceNote": "converted from the infobox's .506 in, uncited on Wikipedia and with no free C.I.P. or SAAMI datasheet found"
+    "status": "conflicting-sources",
+    "source": "book-cartridge-cartridge-identification-by-measurement",
+    "sourceNote": "Wikipedia's infobox gives .506 inch; the dimensional table in the reference book gives .502 inch. Neither figure is recorded."
   },
   "neckDiameter": {
     "value": 10.16,
     "unit": "mm",
-    "status": "estimated",
-    "source": "wp-375-winchester",
-    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1302346169",
-    "sourceNote": "converted from the infobox's .400 in, uncited on Wikipedia and with no free C.I.P. or SAAMI datasheet found"
+    "status": "verified",
+    "source": "book-cartridge-cartridge-identification-by-measurement",
+    "sourceSection": "Tables, Cartridge Identification by Measurement",
+    "sourceNote": "Printed as .400 inch, converted at 25.4 mm to the inch."
   },
   "baseDiameter": {
-    "value": 10.67,
+    "value": 10.66,
     "unit": "mm",
-    "status": "estimated",
-    "source": "wp-375-winchester",
-    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1302346169",
-    "sourceNote": "converted from the infobox's .420 in, uncited on Wikipedia and with no free C.I.P. or SAAMI datasheet found"
+    "status": "verified",
+    "source": "book-cartridge-cartridge-identification-by-measurement",
+    "sourceSection": "Tables, Cartridge Identification by Measurement",
+    "sourceNote": "The SAAMI maximum of .4198 inch as printed in parentheses, converted at 25.4 mm to the inch."
   },
   "maxPressure": {
     "value": 379.2,
@@ -73,10 +75,10 @@
       "bulletMass": {
         "value": 12.96,
         "unit": "g",
-        "status": "estimated",
-        "source": "wp-375-winchester",
-        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1302346169",
-        "sourceNote": "200 gr jacketed flat-point, from Hodgdon's handloading data as reproduced in the infobox; velocity omitted because the only figures published are handloading results, not a factory load, and Hodgdon states no test-barrel length"
+        "status": "verified",
+        "source": "book-cartridge-375-winchester-factory-ballistics",
+        "sourceSection": "Tables, .375 Winchester Factory Ballistics",
+        "sourceNote": "Printed as 200 grains, converted at 0.0648 g to the grain."
       },
       "bulletType": "JFP",
       "velocityByBarrel": []
@@ -93,6 +95,20 @@
         "sourceNote": "220 gr jacketed flat-point, from Hodgdon's handloading data as reproduced in the infobox; velocity omitted because the only figures published are handloading results, not a factory load, and Hodgdon states no test-barrel length"
       },
       "bulletType": "JFP",
+      "velocityByBarrel": []
+    },
+    {
+      "id": "250gr-sp",
+      "name": "250 gr SP",
+      "bulletMass": {
+        "value": 16.2,
+        "unit": "g",
+        "status": "verified",
+        "source": "book-cartridge-375-winchester-factory-ballistics",
+        "sourceSection": "Tables, .375 Winchester Factory Ballistics",
+        "sourceNote": "Printed as 250 grains, converted at 0.0648 g to the grain."
+      },
+      "bulletType": "SP",
       "velocityByBarrel": []
     }
   ],
@@ -111,7 +127,7 @@
       }
     }
   ],
-  "lastVerified": "2026-09-04",
+  "lastVerified": "2026-12-25",
   "reviewStatus": "draft",
   "references": [
     {
@@ -124,6 +140,26 @@
       "revision": "1302346169",
       "accessed": "2026-09-04",
       "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "book-cartridge-cartridge-identification-by-measurement",
+      "type": "book",
+      "title": "Cartridges of the World",
+      "author": "Frank C. Barnes, edited by W. Todd Woodard",
+      "edition": "14th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2014,
+      "section": "Tables, Cartridge Identification by Measurement"
+    },
+    {
+      "key": "book-cartridge-375-winchester-factory-ballistics",
+      "type": "book",
+      "title": "Cartridges of the World",
+      "author": "Frank C. Barnes, edited by W. Todd Woodard",
+      "edition": "14th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2014,
+      "section": "Tables, .375 Winchester Factory Ballistics"
     }
   ]
 }

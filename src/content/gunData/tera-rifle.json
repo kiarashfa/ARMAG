@@ -1,0 +1,174 @@
+{
+  "id": "tera-rifle",
+  "name": "TERA rifle",
+  "kind": "model",
+  "wikidataId": "Q2368879",
+  "makerRef": "nagoya-arsenal",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "nativeName": "挺進落下傘小銃",
+  "aliases": [
+    {
+      "name": "Type 2 paratroop rifle",
+      "kind": "military"
+    },
+    {
+      "name": "挺身落下傘小銃",
+      "kind": "native"
+    }
+  ],
+  "lineage": {},
+  "type": "rifle",
+  "action": "bolt",
+  "operatingSystem": "manual",
+  "designedIn": "japan",
+  "producedIn": [
+    "japan"
+  ],
+  "introduced": 1943,
+  "productionYears": {
+    "start": 1943,
+    "end": 1945
+  },
+  "fireModes": [],
+  "feedSystem": [
+    "stripper",
+    "fixed-box"
+  ],
+  "roles": [
+    "service-rifle"
+  ],
+  "productionTotal": {
+    "value": 20500,
+    "unit": "",
+    "status": "estimated",
+    "source": "wp-tera-rifle",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1363985485",
+    "sourceNote": "The article gives 19,000 to 22,000 rifles built at the Toriimatsu factory of the Nagoya Arsenal. This records the midpoint of that range, and the range is given here."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "7-7x58mm-arisaka",
+      "capacity": {
+        "value": 5,
+        "unit": "",
+        "status": "verified",
+        "source": "web-nambuworld-type-2",
+        "sourceUrl": "https://www.nambuworld.com/type2paratrooppix.htm",
+        "sourceNote": "The magazine capacity the site gives for the Type 2, and the five-round stripper clip the article's summary box gives."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [
+    {
+      "id": "type-100",
+      "name": "Type 100",
+      "summary": "The first takedown prototype, modified from the Type 99 rifle. It broke down at an interrupted-thread joint between barrel and receiver, and its locking was judged inadequate, so it was not put into mass production. About 500 were made.",
+      "overrides": {
+        "barrelLength": {
+          "value": 641.35,
+          "unit": "mm",
+          "status": "verified",
+          "source": "book-military-type-100-paratroop-rifle",
+          "sourceSection": "Japan, Type 100 Paratroop Rifle",
+          "sourceNote": "The 25 1/4 inch barrel in the reference book, converted to millimetres."
+        }
+      },
+      "configurations": []
+    }
+  ],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/tera-rifle/hero.webp",
+      "view": "right",
+      "alt": "A bolt-action rifle with a light wooden stock and a dark metal receiver, shown whole in side profile on a white ground.",
+      "caption": "A Type 2 TERA rifle, shown assembled. It is the adopted takedown version, not the Type 100 prototype.",
+      "width": 1000,
+      "height": 313,
+      "credit": {
+        "author": "Chris.w.braun",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Type_2_TERA_rifle.jpg",
+        "title": "File:Type 2 TERA rifle.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "src": "images/guns/tera-rifle/museum-case.webp",
+      "view": "right",
+      "alt": "A museum display case with three Japanese bolt-action rifles mounted on a pale wall, the middle one with a dark wooden stock and a gold plaque beside it labelled in Chinese.",
+      "caption": "A Type 2 TERA rifle in a museum display case beside other Japanese rifles. The plaque is labelled in Chinese, and the source calls the rifle a TERA. The case shot does not clearly show the takedown joint.",
+      "width": 1200,
+      "height": 615,
+      "credit": {
+        "author": "Gary Todd from Xinzheng, China",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:2TRrifle.png",
+        "title": "File:2TRrifle.png",
+        "licenseType": "cc0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-25",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-tera-rifle",
+      "type": "wikipedia",
+      "title": "TERA rifle",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1363985485",
+      "lang": "en",
+      "revision": "1363985485",
+      "accessed": "2026-12-25",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "web-nambuworld-type-2",
+      "type": "web",
+      "title": "Nambu World: Arisaka Type 2 Paratroop Rifle",
+      "publisher": "NambuWorld",
+      "url": "https://www.nambuworld.com/type2paratrooppix.htm",
+      "accessed": "2026-12-25"
+    },
+    {
+      "key": "book-military-type-100-paratroop-rifle",
+      "type": "book",
+      "title": "Standard Catalog of Military Firearms",
+      "author": "Phillip Peterson",
+      "edition": "9th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2020,
+      "section": "Japan, Type 100 Paratroop Rifle"
+    },
+    {
+      "key": "book-military-type-2-paratroop-rifle",
+      "type": "book",
+      "title": "Standard Catalog of Military Firearms",
+      "author": "Phillip Peterson",
+      "edition": "9th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2020,
+      "section": "Japan, Type 2 Paratroop Rifle"
+    }
+  ],
+  "length": {
+    "value": 1120,
+    "unit": "mm",
+    "status": "verified",
+    "source": "web-nambuworld-type-2",
+    "sourceUrl": "https://www.nambuworld.com/type2paratrooppix.htm",
+    "sourceNote": "The overall length the site gives for the Type 2, stated in millimetres."
+  },
+  "barrelLength": {
+    "value": 649,
+    "unit": "mm",
+    "status": "verified",
+    "source": "web-nambuworld-type-2",
+    "sourceUrl": "https://www.nambuworld.com/type2paratrooppix.htm",
+    "sourceNote": "The barrel length the site gives for the Type 2."
+  }
+}

@@ -8,7 +8,11 @@
   "familyRef": null,
   "alsoInFamilies": [],
   "aliases": [
-    { "name": "Automata Módosított Deszantfegyver 1965", "kind": "native", "note": "Hungarian for Automatic Modified Paratrooper Weapon 1965, the name the designation abbreviates" }
+    {
+      "name": "Automata Módosított Deszantfegyver 1965",
+      "kind": "native",
+      "note": "Hungarian for Automatic Modified Paratrooper Weapon 1965, the name the designation abbreviates"
+    }
   ],
   "lineage": {
     "licensedProductionOf": "akm"
@@ -17,41 +21,63 @@
   "action": "self-loading",
   "operatingSystem": "gas-operated",
   "designedIn": "hungary",
-  "producedIn": ["hungary"],
-  "fireModes": ["semi", "automatic"],
-  "feedSystem": ["detachable-box"],
-  "roles": ["assault-rifle"],
+  "producedIn": [
+    "hungary"
+  ],
+  "fireModes": [
+    "semi",
+    "automatic"
+  ],
+  "feedSystem": [
+    "detachable-box"
+  ],
+  "roles": [
+    "assault-rifle"
+  ],
   "introduced": 1967,
-  "productionYears": { "start": 1965, "end": 1980 },
+  "productionYears": {
+    "start": 1965,
+    "end": 1980
+  },
   "massEmpty": {
     "value": 3.2,
     "unit": "kg",
-    "status": "estimated",
-    "sourceNote": "Wikipedia infobox figure of 3.2 kg empty, uncited on Wikipedia itself; a second figure of 3.8 kg in the same infobox is not described and is not used"
+    "status": "verified",
+    "source": "modernfirearms-amd-65",
+    "sourceUrl": "https://modernfirearms.net/en/assault-rifles/hungary-assault-rifles/amd-65-2/",
+    "sourceNote": "Printed as 3.2 kg without the magazine."
   },
   "length": {
     "value": 847,
     "unit": "mm",
-    "status": "estimated",
-    "sourceNote": "Wikipedia infobox figure with the stock extended, uncited on Wikipedia itself; the folded-stock length of 648 mm is recorded as the folded length"
+    "status": "verified",
+    "source": "modernfirearms-amd-65",
+    "sourceUrl": "https://modernfirearms.net/en/assault-rifles/hungary-assault-rifles/amd-65-2/",
+    "sourceNote": "Printed as 847 mm with the stock extended."
   },
   "lengthFolded": {
     "value": 648,
     "unit": "mm",
-    "status": "estimated",
-    "sourceNote": "Wikipedia infobox figure with the stock folded, uncited on Wikipedia itself"
+    "status": "verified",
+    "source": "modernfirearms-amd-65",
+    "sourceUrl": "https://modernfirearms.net/en/assault-rifles/hungary-assault-rifles/amd-65-2/",
+    "sourceNote": "Printed as 648 mm with the stock folded."
   },
   "barrelLength": {
     "value": 317,
     "unit": "mm",
-    "status": "estimated",
-    "sourceNote": "Wikipedia infobox part length figure, uncited on Wikipedia itself"
+    "status": "verified",
+    "source": "modernfirearms-amd-65",
+    "sourceUrl": "https://modernfirearms.net/en/assault-rifles/hungary-assault-rifles/amd-65-2/",
+    "sourceNote": "Printed as 317 mm."
   },
   "cyclicRate": {
-    "value": 650,
+    "value": 600,
     "unit": "rpm",
-    "status": "estimated",
-    "sourceNote": "Wikipedia infobox figure of 650 rounds per minute, uncited on Wikipedia itself; the article does not say whether it is cyclic or practical"
+    "status": "verified",
+    "source": "modernfirearms-amd-65",
+    "sourceUrl": "https://modernfirearms.net/en/assault-rifles/hungary-assault-rifles/amd-65-2/",
+    "sourceNote": "Printed as 600 rounds per minute. The Standard Catalog of Military Firearms gives the same rate. Wikipedia's infobox gives 650, uncited."
   },
   "chamberings": [
     {
@@ -60,7 +86,7 @@
         "value": 30,
         "unit": "",
         "status": "estimated",
-        "sourceNote": "Wikipedia text: the 30-round magazine is the standard magazine in Hungarian service, and a 20-round variant also exists"
+        "sourceNote": "The standard magazine in Hungarian service, per Wikipedia's text. Modern Firearms gives 20 or 30 rounds."
       },
       "primary": true
     }
@@ -69,9 +95,25 @@
   "fits": [],
   "images": [
     {
+      "src": "images/guns/amd-65/side.webp",
+      "alt": "A dark AK-pattern rifle with a slotted handguard and a two-port muzzle brake lies on a speckled grey slab, muzzle to the right, its wire side-folding stock extended to the left.",
+      "caption": "An AMD-65 seen from its right side, with the side-folding metal butt extended.",
+      "width": 1170,
+      "height": 554,
+      "view": "right",
+      "credit": {
+        "author": "Israel Defense Forces",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Amd65.jpg",
+        "title": "File:Amd65.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+      }
+    },
+    {
       "src": "images/guns/amd-65/hero.webp",
       "alt": "A dark AK-pattern rifle with a bipod and a muzzle brake lies on gravel beside an open green ammunition crate holding magazines and cartridge boxes, with spent cases scattered on the ground",
-      "caption": "An AMD-65 with its bipod deployed on a Nevada range, beside an open ammunition crate.",
+      "caption": "An AMD-65 with its bipod deployed on a range in Nevada, beside an open ammunition crate.",
       "width": 1360,
       "height": 907,
       "credit": {
@@ -79,23 +121,25 @@
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:AMD-65_Postie.jpg",
         "title": "File:AMD-65 Postie.jpg",
         "licenseType": "cc-by-sa"
-      }
+      },
+      "view": "variant"
     },
     {
-      "src": "images/guns/amd-65/police-training.webp",
-      "alt": "A woman in a grey-blue police uniform, helmet and body armour aims a black AK-pattern rifle with a perforated handguard and a vertical foregrip on a dry, stony range",
-      "caption": "An Afghan policewoman practises marksmanship with an AK-pattern rifle during training at the Kabul Military Training Center in 2010; the photograph does not name the model.",
+      "src": "images/guns/amd-65/in-use.webp",
+      "alt": "A camouflage-uniformed Marine in sunglasses aims a black AK-pattern rifle with a muzzle brake, in front of a row of seated Afghan police recruits.",
+      "caption": "A US Marine shows Afghan police recruits firing positions with an AMD-65 at Lashkar Gah in 2008.",
       "width": 1200,
-      "height": 797,
+      "height": 789,
+      "view": "in-use",
       "credit": {
-        "author": "NATO Training Mission-Afghanistan",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Afghan_Female_Police_Train_on_Weapons_(5037939235).jpg",
-        "title": "File:Afghan Female Police Train on Weapons (5037939235).jpg",
+        "author": "Lance Cpl. Gene Allen Ainsworth III",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:AMD65training.JPG",
+        "title": "File:AMD65training.JPG",
         "licenseType": "public-domain"
       }
     }
   ],
-  "lastVerified": "2026-12-16",
+  "lastVerified": "2026-12-26",
   "reviewStatus": "draft",
   "references": [
     {
@@ -108,6 +152,25 @@
       "revision": "1389200864",
       "accessed": "2026-12-16",
       "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "modernfirearms-amd-65",
+      "type": "web",
+      "title": "AMD-65 assault rifle",
+      "author": "Maxim Popenker",
+      "publisher": "Modern Firearms",
+      "url": "https://modernfirearms.net/en/assault-rifles/hungary-assault-rifles/amd-65-2/",
+      "accessed": "2026-12-26"
+    },
+    {
+      "key": "book-military-amd-65",
+      "type": "book",
+      "title": "Standard Catalog of Military Firearms",
+      "author": "Phillip Peterson",
+      "edition": "9th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2020,
+      "section": "Hungary, AMD-65"
     }
   ]
 }

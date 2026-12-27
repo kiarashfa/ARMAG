@@ -126,8 +126,10 @@
       "bulletMass": {
         "value": 22.68,
         "unit": "g",
-        "status": "estimated",
-        "sourceNote": "Wikipedia's infobox figure (350 gr), manufacturer not specified in the article."
+        "status": "verified",
+        "source": "book-cartridge-450-marlin-load-data-and-factory-ballist",
+        "sourceSection": "Tables, .450 Marlin Load Data and Factory Ballistics",
+        "sourceNote": "The 350 grain Hornady factory load, converted to grams."
       },
       "bulletType": "JFN",
       "velocityByBarrel": [
@@ -142,10 +144,11 @@
             "value": 640.1,
             "unit": "m/s",
             "status": "estimated",
-            "sourceNote": "Wikipedia's infobox figure (2100 ft/s); ½mv² reproduces the published 3427 ft·lbf almost exactly."
+            "sourceNote": "Wikipedia's infobox figure (2100 ft/s); ½mv² reproduces the published 3427 ft·lbf almost exactly. A printed factory table gives the same 2,100 ft/s for this Hornady load but states no test barrel."
           }
         }
-      ]
+      ],
+      "manufacturer": "Hornady"
     },
     {
       "id": "325gr-ftx-hornady-leverevolution",
@@ -224,7 +227,7 @@
     {
       "key": "cip-450-marlin",
       "type": "standards-body",
-      "title": "C.I.P. TDCC datasheet — 450 Marlin",
+      "title": "C.I.P. TDCC datasheet: 450 Marlin",
       "publisher": "Commission Internationale Permanente pour l'Épreuve des Armes à Feu Portatives",
       "url": "https://bobp.cip-bobp.org/uploads/tdcc/tab-iii/tabiiical-en-page34.pdf",
       "revision": "2009-05-05",
@@ -238,6 +241,16 @@
       "url": "https://www.hornady.com/ammunition/rifle/450-marlin-325-gr-ftx-leverevolution",
       "lang": "en",
       "accessed": "2026-11-19"
+    },
+    {
+      "key": "book-cartridge-450-marlin-load-data-and-factory-ballist",
+      "type": "book",
+      "title": "Cartridges of the World",
+      "author": "Frank C. Barnes, edited by W. Todd Woodard",
+      "edition": "14th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2014,
+      "section": "Tables, .450 Marlin Load Data and Factory Ballistics"
     }
   ]
 }

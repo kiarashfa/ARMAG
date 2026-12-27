@@ -1,0 +1,153 @@
+{
+  "id": "gasser-m1870",
+  "name": "Gasser M1870",
+  "kind": "model",
+  "wikidataId": "Q4391751",
+  "makerRef": "leopold-gasser",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [],
+  "lineage": {},
+  "type": "revolver",
+  "action": "revolver",
+  "operatingSystem": "manual",
+  "designedIn": "austria-hungary",
+  "producedIn": [
+    "austria-hungary"
+  ],
+  "introduced": 1870,
+  "fireModes": [
+    "single-shot"
+  ],
+  "feedSystem": [
+    "cylinder"
+  ],
+  "roles": [
+    "duty-sidearm"
+  ],
+  "massEmpty": {
+    "value": 1.5,
+    "unit": "kg",
+    "status": "estimated",
+    "sourceNote": "The catalog gives about 53 ounces, converted at 28.35 g to the ounce."
+  },
+  "length": {
+    "value": 375,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-gasser-m1870",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1393055580",
+    "sourceNote": "Wikipedia's infobox gives 375 mm overall for the long-barrel version."
+  },
+  "barrelLength": {
+    "value": 185.4,
+    "unit": "mm",
+    "status": "verified",
+    "source": "book-military-model-1870",
+    "sourceSection": "Austria/Hungary & Austria, Model 1870",
+    "sourceNote": "The catalog gives a 7.3 in round barrel for the Model 1870, converted at 25.4 mm to the inch."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "11-3x36mmr",
+      "capacity": {
+        "value": 6,
+        "unit": "",
+        "status": "verified",
+        "source": "book-military-model-1870",
+        "sourceSection": "Austria/Hungary & Austria, Model 1870",
+        "sourceNote": "The catalog gives a six-round cylinder for the Model 1870."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/gasser-m1870/hero.webp",
+      "alt": "A double-action revolver with a long round barrel, a six-chamber cylinder and a checkered wooden grip, lying in a museum case on green felt, seen from the side with the muzzle pointing right; a brass label beside it reads Armeerevolver M 1870, System Gasser, Kal. 11 mm.",
+      "caption": "A Gasser M1870 revolver in a museum case, shown with its museum label.",
+      "view": "right",
+      "width": 1600,
+      "height": 1200,
+      "credit": {
+        "author": "M11rtinb",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gasser_Armeerevolver_M1870.jpg",
+        "title": "File:Gasser Armeerevolver M1870.jpg",
+        "licenseType": "cc-by-sa"
+      }
+    },
+    {
+      "src": "images/guns/gasser-m1870/variant.webp",
+      "alt": "A double-action revolver with a long round barrel and a checkered wooden grip, lying on green felt in a glass case with a brass label that reads Armeerevolver M 1870/74, System Gasser, Kal. 11 mm.",
+      "caption": "A Gasser M1870/74 revolver, a later pattern carrying the same name, pictured in a museum case.",
+      "view": "variant",
+      "width": 1200,
+      "height": 900,
+      "credit": {
+        "author": "M11rtinb",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gasser_Armeerevolver_M1870-74.jpg",
+        "title": "File:Gasser Armeerevolver M1870-74.jpg",
+        "licenseType": "cc-by-sa"
+      }
+    },
+    {
+      "src": "images/guns/gasser-m1870/naval.webp",
+      "alt": "A long-barreled Gasser revolver with a brass-toned cylinder and checkered wooden grip, lying on blue cloth printed with anchors beside a label reading Marinerevolver M 1870.",
+      "caption": "The naval revolver of the M1870 pattern, labeled Marinerevolver M 1870, System Gasser.",
+      "view": "variant",
+      "width": 1200,
+      "height": 598,
+      "credit": {
+        "author": "M11rtinb",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gasser_M1870_Marinerevolver.jpg",
+        "title": "File:Gasser M1870 Marinerevolver.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "src": "images/guns/gasser-m1870/relic.webp",
+      "alt": "A corroded black revolver without its grips, the iron frame and lanyard loop bare, above a museum label reading Gasser, M. 1870.",
+      "caption": "An excavated M1870 in the Kobarid Museum, Slovenia, used on the Italian Front in the First World War.",
+      "view": "right",
+      "width": 960,
+      "height": 720,
+      "credit": {
+        "author": "M11rtinb",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gasser_M1870_Revolver_-_Kobarid_Museum.JPG",
+        "title": "File:Gasser M1870 Revolver - Kobarid Museum.JPG",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-25",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-gasser-m1870",
+      "type": "wikipedia",
+      "title": "Gasser M1870",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1393055580",
+      "lang": "en",
+      "revision": "1393055580",
+      "accessed": "2026-12-25",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "book-military-model-1870",
+      "type": "book",
+      "title": "Standard Catalog of Military Firearms",
+      "author": "Phillip Peterson",
+      "edition": "9th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2020,
+      "section": "Austria/Hungary & Austria, Model 1870"
+    }
+  ]
+}

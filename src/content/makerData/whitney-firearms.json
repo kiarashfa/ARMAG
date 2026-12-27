@@ -1,0 +1,30 @@
+{
+  "id": "whitney-firearms",
+  "name": "Whitney Firearms",
+  "country": "united-states",
+  "lastVerified": "2026-12-25",
+  "reviewStatus": "compiled",
+  "references": [
+    {
+      "key": "wp-whitney-wolverine",
+      "type": "wikipedia",
+      "title": "Whitney Wolverine",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1363542221",
+      "lang": "en",
+      "revision": "1363542221",
+      "accessed": "2026-12-25",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "book-military-w",
+      "type": "book",
+      "title": "Standard Catalog of Military Firearms",
+      "author": "Phillip Peterson",
+      "edition": "9th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2020,
+      "section": "Appendix, W"
+    }
+  ]
+}

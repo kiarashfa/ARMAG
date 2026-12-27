@@ -64,7 +64,24 @@
   },
   "pressureStandard": "cip",
   "loads": [],
-  "images": [],
+  "images": [
+    {
+      "src": "images/cartridges/6-5x65mm-rws/hero.webp",
+      "alt": "A tall, slim brass cartridge case with a short neck, standing upright.",
+      "caption": "A case of the 6.5×65mm RWS.",
+      "view": "detail",
+      "width": 573,
+      "height": 1600,
+      "credit": {
+        "author": "BreTho",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:6,5_x_65_RWS_Hunting.JPG",
+        "title": "File:6,5 x 65 RWS Hunting.JPG",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    }
+  ],
   "lastVerified": "2026-12-10",
   "reviewStatus": "draft",
   "references": [

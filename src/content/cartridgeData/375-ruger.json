@@ -77,25 +77,10 @@
         "value": 15.23,
         "unit": "g",
         "status": "estimated",
-        "sourceNote": "235 gr Speer Hot-Cor factory load, via the Wikipedia infobox (no inline citation given there)."
+        "sourceNote": "235 grain bullet, via the Wikipedia infobox."
       },
       "bulletType": "Speer Hot-Cor",
-      "velocityByBarrel": [
-        {
-          "barrelLength": {
-            "value": 609.6,
-            "unit": "mm",
-            "status": "estimated",
-            "sourceNote": "24 in test barrel, via the Wikipedia infobox."
-          },
-          "velocity": {
-            "value": 968.4,
-            "unit": "m/s",
-            "status": "estimated",
-            "sourceNote": "Factory load figure, via the Wikipedia infobox."
-          }
-        }
-      ]
+      "velocityByBarrel": []
     },
     {
       "id": "270gr-speer-spitzer-btsp",
@@ -104,25 +89,10 @@
         "value": 17.5,
         "unit": "g",
         "status": "estimated",
-        "sourceNote": "270 gr Speer Spitzer BTSP factory load, via the Wikipedia infobox."
+        "sourceNote": "270 grain bullet, via the Wikipedia infobox."
       },
       "bulletType": "Speer Spitzer BTSP",
-      "velocityByBarrel": [
-        {
-          "barrelLength": {
-            "value": 609.6,
-            "unit": "mm",
-            "status": "estimated",
-            "sourceNote": "24 in test barrel, via the Wikipedia infobox."
-          },
-          "velocity": {
-            "value": 915.9,
-            "unit": "m/s",
-            "status": "estimated",
-            "sourceNote": "Factory load figure, via the Wikipedia infobox."
-          }
-        }
-      ]
+      "velocityByBarrel": []
     },
     {
       "id": "285gr-speer-grand-slam",
@@ -131,25 +101,10 @@
         "value": 18.47,
         "unit": "g",
         "status": "estimated",
-        "sourceNote": "285 gr Speer Grand Slam factory load, via the Wikipedia infobox."
+        "sourceNote": "285 grain bullet, via the Wikipedia infobox."
       },
       "bulletType": "Speer Grand Slam",
-      "velocityByBarrel": [
-        {
-          "barrelLength": {
-            "value": 609.6,
-            "unit": "mm",
-            "status": "estimated",
-            "sourceNote": "24 in test barrel, via the Wikipedia infobox."
-          },
-          "velocity": {
-            "value": 897.9,
-            "unit": "m/s",
-            "status": "estimated",
-            "sourceNote": "Factory load figure, via the Wikipedia infobox."
-          }
-        }
-      ]
+      "velocityByBarrel": []
     }
   ],
   "images": [
@@ -169,7 +124,7 @@
       }
     }
   ],
-  "lastVerified": "2026-09-09",
+  "lastVerified": "2026-12-25",
   "reviewStatus": "compiled",
   "references": [
     {

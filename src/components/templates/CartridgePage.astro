@@ -14,6 +14,7 @@
  */
 import { REVIEW_STATUS_LABEL } from '../../schemas/primitives.ts';
 import BaseLayout from '../ui/BaseLayout.astro';
+import BookPlace from '../blocks/BookPlace.astro';
 import Breadcrumbs from '../blocks/Breadcrumbs.astro';
 import ImageFigure from '../blocks/ImageFigure.astro';
 import Section from '../blocks/Section.astro';
@@ -239,6 +240,7 @@ const jsonLd = entryArticle({
               ) : (
                 <span class="text-ink">{reference.title}</span>
               )}
+              {reference.type === 'book' && <BookPlace reference={reference} />}
               {reference.revision && <span> · {reference.revision}</span>}
               {reference.accessed && (
                 <span class="text-ink-muted"> · read {reference.accessed}</span>

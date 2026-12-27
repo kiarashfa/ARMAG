@@ -96,7 +96,22 @@
       }
     }
   ],
-  "images": [],
+  "images": [
+    {
+      "src": "images/cartridges/9-3x64mm-brenneke/hero.webp",
+      "alt": "A drawing in color of a long bottlenecked cartridge with a round-nosed copper bullet and its dimensions in inches.",
+      "caption": "The 9.3×64mm Brenneke with its dimensions in inches.",
+      "view": "right",
+      "width": 1600,
+      "height": 1278,
+      "credit": {
+        "author": "Undefined.",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:9.3×64mm-Brenneke_color.png",
+        "title": "File:9.3×64mm-Brenneke color.png",
+        "licenseType": "public-domain"
+      }
+    }
+  ],
   "lastVerified": "2026-12-10",
   "reviewStatus": "draft",
   "references": [

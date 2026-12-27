@@ -12,37 +12,41 @@
     "value": 27.31,
     "unit": "mm",
     "status": "estimated",
-    "sourceNote": "Converted from 1.075 in, Wikipedia infobox. The C.I.P. datasheet for this round publishes only its maximum pressure, not its dimensions."
+    "sourceNote": "Converted from 1.075 in, Wikipedia infobox. The C.I.P. datasheet for this round publishes only its maximum pressure, not its dimensions. A printed dimension table gives 1.08 in, the same figure to two places."
   },
   "overallLength": {
     "value": 34.29,
     "unit": "mm",
-    "status": "estimated",
-    "sourceNote": "Converted from 1.350 in, Wikipedia infobox."
+    "status": "verified",
+    "source": "book-cartridge-dimensional-data-2-7mm-kolibri-to-50-rem",
+    "sourceSection": "Tables, Dimensional Data: 2.7mm Kolibri to .50 Remington Army",
+    "sourceNote": "Printed as 1.35 in a dimension table, converted at 25.4 mm to the inch."
   },
   "bulletDiameter": {
     "value": 7.92,
     "unit": "mm",
-    "status": "estimated",
-    "sourceNote": "Converted from .312 in, Wikipedia infobox."
+    "status": "verified",
+    "source": "book-cartridge-dimensional-data-2-7mm-kolibri-to-50-rem",
+    "sourceSection": "Tables, Dimensional Data: 2.7mm Kolibri to .50 Remington Army",
+    "sourceNote": "Printed as .312 in a dimension table, converted at 25.4 mm to the inch."
   },
   "neckDiameter": {
     "value": 8.56,
     "unit": "mm",
     "status": "estimated",
-    "sourceNote": "Converted from .337 in, Wikipedia infobox."
+    "sourceNote": "Converted from .337 in, Wikipedia infobox. A printed dimension table gives .333 in, so the two sources disagree."
   },
   "baseDiameter": {
     "value": 8.56,
     "unit": "mm",
     "status": "estimated",
-    "sourceNote": "Converted from .337 in, Wikipedia infobox."
+    "sourceNote": "Converted from .337 in, Wikipedia infobox. A printed dimension table gives .333 in, so the two sources disagree."
   },
   "rimDiameter": {
     "value": 9.53,
     "unit": "mm",
     "status": "estimated",
-    "sourceNote": "Converted from .375 in, Wikipedia infobox."
+    "sourceNote": "Converted from .375 in, Wikipedia infobox. A printed dimension table gives .371 in, so the two sources disagree."
   },
   "maxPressure": {
     "value": 140,
@@ -61,8 +65,10 @@
       "bulletMass": {
         "value": 5.51,
         "unit": "g",
-        "status": "estimated",
-        "sourceNote": "85 gr bullet, from a handloading data page (Hodgdon), via the Wikipedia infobox. The published velocity on that page is a maximum-handload result tied to a specific powder charge, not a factory-ammunition figure, so it is not recorded."
+        "status": "verified",
+        "source": "book-cartridge-32-h-r-magnum-factory-ballistics",
+        "sourceSection": "Tables, .32 H&R Magnum Factory Ballistics",
+        "sourceNote": "The 85 grain jacketed hollow point factory load, converted to grams."
       }
     },
     {
@@ -111,11 +117,31 @@
     {
       "key": "cip-32-h-r-mag",
       "type": "standards-body",
-      "title": "C.I.P. TDCC datasheet — 32 H&R Mag.",
+      "title": "C.I.P. TDCC datasheet: 32 H&R Mag.",
       "publisher": "Commission Internationale Permanente pour l'Épreuve des Armes à Feu Portatives",
       "url": "https://bobp.cip-bobp.org/uploads/tdcc/tab-iv/tabivcal-en-page41.pdf",
       "revision": "2000-06-07",
       "accessed": "2026-09-24"
+    },
+    {
+      "key": "book-cartridge-dimensional-data-2-7mm-kolibri-to-50-rem",
+      "type": "book",
+      "title": "Cartridges of the World",
+      "author": "Frank C. Barnes, edited by W. Todd Woodard",
+      "edition": "14th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2014,
+      "section": "Tables, Dimensional Data: 2.7mm Kolibri to .50 Remington Army"
+    },
+    {
+      "key": "book-cartridge-32-h-r-magnum-factory-ballistics",
+      "type": "book",
+      "title": "Cartridges of the World",
+      "author": "Frank C. Barnes, edited by W. Todd Woodard",
+      "edition": "14th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2014,
+      "section": "Tables, .32 H&R Magnum Factory Ballistics"
     }
   ]
 }

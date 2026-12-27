@@ -121,6 +121,7 @@ interface PropertyValueShape {
   status: ValueStatus;
   source?: string;
   sourceUrl?: string;
+  sourceSection?: string;
   sourceNote?: string;
 }
 
@@ -161,7 +162,8 @@ export function hedgeWordsIn(note: string | undefined): string[] {
 /**
  * The refinements that encode the design, in the order they matter:
  *
- *  - `verified` requires **both** a `source` and a `sourceUrl`. An uncited
+ *  - `verified` requires a `source`, and a `sourceUrl` or, for a printed book,
+ *    the `sourceSection` the figure stands under. An uncited
  *    number is not verified, and a citation that cannot be clicked cannot be
  *    spot-checked — so the second half is not pedantry, it is what makes
  *    review possible at 3,000 entries.
@@ -187,12 +189,12 @@ function propertyValueRules<T extends z.ZodType<PropertyValueShape>>(schema: T) 
             "status 'verified' requires a `source` citation key into this entry's references[]",
         });
       }
-      if (!v.sourceUrl) {
+      if (!v.sourceUrl && !v.sourceSection) {
         ctx.addIssue({
           code: 'custom',
           path: ['sourceUrl'],
           message:
-            "status 'verified' requires a `sourceUrl` — a citation that cannot be clicked cannot be spot-checked",
+            "status 'verified' requires a `sourceUrl`, or for a printed book the `sourceSection` it stands under: a citation nobody can follow cannot be spot-checked",
         });
       }
       const hedges = hedgeWordsIn(v.sourceNote);
@@ -251,6 +253,8 @@ const propertyValueBase = {
   /** Citation key — resolved against this entry's own `references[]`. */
   source: citationKey.optional(),
   sourceUrl: z.url().optional(),
+  /** For a figure printed in a book: the heading it stands under. */
+  sourceSection: z.string().min(1).optional(),
   /** How this figure was arrived at. Required for anything not plainly cited. */
   sourceNote: z.string().min(1).optional(),
 };
@@ -360,8 +364,10 @@ export const imageCredit = z
   .object({
     /** Photographer or uploader as credited by the source. */
     author: z.string().min(1).optional(),
-    /** The page the file came from — a Commons file page, not a raw image URL. */
-    sourceUrl: z.url(),
+    /** The page the file came from, not a raw image URL. Absent only for a book. */
+    sourceUrl: z.url().optional(),
+    /** The book a picture was taken from, as a full citation. */
+    book: z.string().min(1).optional(),
     /** Title of the work as published, where the source gives one. */
     title: z.string().optional(),
     licenseType,
@@ -372,6 +378,13 @@ export const imageCredit = z
     licenseNote: z.string().min(1).optional(),
   })
   .superRefine((c, ctx) => {
+    if (!c.sourceUrl && !c.book) {
+      ctx.addIssue({
+        code: 'custom',
+        path: ['sourceUrl'],
+        message: 'a credit must say where the picture came from: a page, or a book',
+      });
+    }
     if (ATTRIBUTION_REQUIRED.has(c.licenseType) && !c.author) {
       ctx.addIssue({
         code: 'custom',
@@ -406,6 +419,8 @@ export const imageRef = z.object({
   caption: z.string().optional(),
   width: z.number().int().positive().optional(),
   height: z.number().int().positive().optional(),
+  /** What the picture shows, so that a gallery can be checked for variety. */
+  view: z.enum(['left', 'right', 'detail', 'disassembled', 'in-use', 'variant']).optional(),
   credit: imageCredit,
 });
 export type ImageRef = z.infer<typeof imageRef>;
@@ -486,6 +501,14 @@ export const referenceEntry = z
     /** e.g. 'CC BY-SA 4.0', 'public domain'. */
     license: z.string().optional(),
     note: z.string().optional(),
+    /**
+     * For a printed book: its edition, and the heading the fact stands under.
+     * The heading locates it, because an electronic edition has no fixed pages;
+     * `page` is added where the printed one is known.
+     */
+    edition: z.string().min(1).optional(),
+    section: z.string().min(1).optional(),
+    page: z.string().min(1).optional(),
   })
   .superRefine((ref, ctx) => {
     const needsUrl: ReferenceType[] = ['wikipedia', 'wikidata', 'commons', 'web', 'dataset'];

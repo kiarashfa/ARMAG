@@ -194,10 +194,11 @@ const cardTitle = 'type-heading text-xs uppercase tracking-widest text-ink-muted
         </p>
         <p>
           Each figure carries a status. <em>Verified</em> means a cited source states it, and the
-          citation is a link you can click. <em>Estimated</em> means we worked it out, and the panel
-          tells you from what. <em>Sources disagree</em> means the published record itself
-          conflicts, and the note says how. <em>Not recorded</em> means we do not know: an honest
-          gap, never a plausible-looking guess.
+          citation is a link you can click or, for a printed book, the edition and the heading to
+          look under. <em>Estimated</em> means we worked it out, and the panel tells you from what.{' '}
+          <em>Sources disagree</em> means the published record itself conflicts, and the note says
+          how. <em>Not recorded</em> means we do not know: an honest gap, never a plausible-looking
+          guess.
         </p>
         <p>
           Derived figures inherit the worst status of their inputs. Feed an estimate into a
@@ -206,9 +207,9 @@ const cardTitle = 'type-heading text-xs uppercase tracking-widest text-ink-muted
         </p>
         <p>
           None of that is a promise about how carefully the entries were written. It is enforced by
-          the build: a figure marked verified with no link fails it, a source note hedging with
-          "approximately" or "same as" fails it, and two entries whose prose reads too much alike
-          fail it naming both files. The{' '}
+          the build: a figure marked verified with no link and no place in a book fails it, a source
+          note hedging with "approximately" or "same as" fails it, and two entries whose prose reads
+          too much alike fail it naming both files. The{' '}
           <a href={href('methodology')} class="text-ui-accent">
             methodology
           </a>{' '}

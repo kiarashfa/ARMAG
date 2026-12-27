@@ -136,28 +136,28 @@
       "bulletMass": {
         "value": 29.81,
         "unit": "g",
-        "status": "verified",
-        "source": "tii-50ae400",
-        "sourceUrl": "https://tiiarmory.com/50ae400",
-        "sourceNote": "As published on the manufacturer's own current product page."
+        "status": "estimated",
+        "source": "wp-50-action-express",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1371997058",
+        "sourceNote": "Wikipedia's infobox figure (460 gr), attributed there to TII Armory."
       },
       "velocityByBarrel": [
         {
           "barrelLength": {
             "value": 152.4,
             "unit": "mm",
-            "status": "verified",
-            "source": "tii-50ae400",
-            "sourceUrl": "https://tiiarmory.com/50ae400",
-            "sourceNote": "6 in test barrel, as stated on the product page."
+            "status": "estimated",
+            "source": "wp-50-action-express",
+            "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1371997058",
+            "sourceNote": "Wikipedia's infobox states a 6 in test barrel."
           },
           "velocity": {
             "value": 320,
             "unit": "m/s",
-            "status": "verified",
-            "source": "tii-50ae400",
-            "sourceUrl": "https://tiiarmory.com/50ae400",
-            "sourceNote": "1050 ft/s, as published on the manufacturer's own current product page."
+            "status": "estimated",
+            "source": "wp-50-action-express",
+            "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1371997058",
+            "sourceNote": "Wikipedia's infobox figure (1,050 ft/s), attributed there to TII Armory."
           }
         }
       ]
@@ -195,7 +195,7 @@
       }
     }
   ],
-  "lastVerified": "2026-09-24",
+  "lastVerified": "2026-12-26",
   "reviewStatus": "compiled",
   "references": [
     {

@@ -42,12 +42,11 @@
     "end": 1889
   },
   "massEmpty": {
-    "value": 3.83,
+    "value": null,
     "unit": "kg",
-    "status": "estimated",
-    "source": "wp-martini-henry",
-    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1370890676",
-    "sourceNote": "Converted from 8 lb 7 oz, unloaded, from the infobox; no inline citation is given there."
+    "status": "conflicting-sources",
+    "source": "book-gun-martini-henry-rifle",
+    "sourceNote": "Gun: A Visual History gives 10¼ lb (4.7 kg). Wikipedia's infobox gives 8 lb 7 oz unloaded (3.83 kg). The two differ, so no figure is given."
   },
   "length": {
     "value": 1244.6,
@@ -58,12 +57,12 @@
     "sourceNote": "Converted from 49 in, from the infobox; no inline citation is given there."
   },
   "barrelLength": {
-    "value": 843.79,
+    "value": 846.7,
     "unit": "mm",
-    "status": "estimated",
-    "source": "wp-martini-henry",
-    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1370890676",
-    "sourceNote": "Converted from 33.22 in, from the infobox; no inline citation is given there."
+    "status": "verified",
+    "source": "book-gun-martini-henry-rifle",
+    "sourceSection": "Single-shot breechloaders, MARTINI-HENRY RIFLE",
+    "sourceNote": "Printed as 33⅓ in (85 cm), converted at 25.4 mm to the inch. Wikipedia's infobox gives 33.22 in, uncited."
   },
   "effectiveRange": {
     "value": 365.76,
@@ -100,7 +99,7 @@
   "images": [
     {
       "src": "images/guns/martini-henry/hero.webp",
-      "alt": "Two views of a Martini-Henry rifle on a pale background, left and right sides, with a full wooden stock, a curved underlever ahead of the trigger guard, a flat steel receiver and a fixed rear sight ahead of the receiver",
+      "alt": "Two views of a Martini-Henry Mark I rifle on a pale background, one from each side, with a full wooden stock, a curved underlever ahead of the trigger guard, a flat steel receiver and a fixed rear sight ahead of the receiver.",
       "caption": "A Martini-Henry Mark I of 1871 in the collections of the Swedish Army Museum. The underlever doubles as the trigger guard: pulling it down and forward tips the breech block clear of the chamber and draws back the striker spring in one motion.",
       "width": 1600,
       "height": 625,
@@ -109,7 +108,8 @@
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Martini-Henry_m1871_-_England_-_AM.032017.jpg",
         "title": "File:Martini-Henry m1871 - England - AM.032017.jpg",
         "licenseType": "public-domain"
-      }
+      },
+      "view": "left"
     },
     {
       "src": "images/guns/martini-henry/action-parts.webp",
@@ -124,7 +124,8 @@
         "licenseType": "cc-by-sa",
         "licenseVersion": "3.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
-      }
+      },
+      "view": "disassembled"
     },
     {
       "src": "images/guns/martini-henry/specimen-detail.webp",
@@ -139,10 +140,43 @@
         "licenseType": "cc-by",
         "licenseVersion": "2.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+      },
+      "view": "in-use"
+    },
+    {
+      "src": "images/guns/martini-henry/carbine.webp",
+      "width": 1200,
+      "height": 307,
+      "alt": "A dark-barrelled carbine with a chequered wooden stock, an underlever and a rear sight on the barrel, lying on a white ground with its muzzle to the left.",
+      "caption": "A Martini-Henry Heavy Cavalry carbine of 1877, a shorter variant of the rifle, seen from the left.",
+      "view": "variant",
+      "credit": {
+        "author": "Thomas Barnsley & Co.",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rifle_(carbine)_(AM_1931.238-2).jpg",
+        "title": "File:Rifle (carbine) (AM 1931.238-2).jpg",
+        "licenseType": "cc-by",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+      }
+    },
+    {
+      "src": "images/guns/martini-henry/breech.webp",
+      "width": 1200,
+      "height": 699,
+      "alt": "Close view of a carbine breech: a dark steel block with a tear-shaped pin and a round screw, a curved underlever below it, and chequered wood to the left.",
+      "caption": "The breech of a Martini-Henry Heavy Cavalry carbine of 1877, showing the underlever and the block's tear-shaped pin.",
+      "view": "detail",
+      "credit": {
+        "author": "Thomas Barnsley & Co.",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rifle_(carbine)_(AM_1931.238-16).jpg",
+        "title": "File:Rifle (carbine) (AM 1931.238-16).jpg",
+        "licenseType": "cc-by",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
       }
     }
   ],
-  "lastVerified": "2026-09-09",
+  "lastVerified": "2026-12-26",
   "reviewStatus": "compiled",
   "references": [
     {
@@ -155,6 +189,17 @@
       "revision": "1370890676",
       "accessed": "2026-09-09",
       "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "book-gun-martini-henry-rifle",
+      "type": "book",
+      "title": "Gun: A Visual History",
+      "author": "DK Publishing",
+      "edition": "Paperback edition",
+      "publisher": "DK Publishing",
+      "year": 2012,
+      "section": "Single-shot breechloaders, MARTINI-HENRY RIFLE",
+      "page": "166"
     }
   ]
 }

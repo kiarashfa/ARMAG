@@ -1,0 +1,190 @@
+{
+  "id": "colt-m1877",
+  "name": "Colt M1877",
+  "kind": "model",
+  "wikidataId": "Q2984492",
+  "makerRef": "colt",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    {
+      "name": "Colt Model 1877",
+      "kind": "commercial"
+    },
+    {
+      "name": "Lightning",
+      "kind": "nickname",
+      "note": "The unofficial name for the .38 Long Colt model. Colt did not use it."
+    },
+    {
+      "name": "Thunderer",
+      "kind": "nickname",
+      "note": "The unofficial name for the .41 Long Colt model. Colt did not use it."
+    },
+    {
+      "name": "Rainmaker",
+      "kind": "nickname",
+      "note": "The unofficial name for the .32 Long Colt model. Colt did not use it."
+    }
+  ],
+  "lineage": {},
+  "type": "revolver",
+  "action": "revolver",
+  "operatingSystem": "manual",
+  "designedIn": "united-states",
+  "producedIn": [
+    "united-states"
+  ],
+  "introduced": 1877,
+  "productionYears": {
+    "start": 1877,
+    "end": 1909
+  },
+  "fireModes": [
+    "single-shot"
+  ],
+  "feedSystem": [
+    "cylinder"
+  ],
+  "roles": [
+    "personal-defence"
+  ],
+  "length": {
+    "value": 230.1,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-colt-m1877",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1385743094",
+    "sourceNote": "The article summary box gives 9.06 inches, converted to millimetres. The article text gives no overall length, so this figure rests on the box alone."
+  },
+  "massEmpty": {
+    "value": null,
+    "unit": "kg",
+    "status": "conflicting-sources",
+    "source": "wp-colt-m1877",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1385743094",
+    "sourceNote": "The published weights disagree, 24 ounces against 2½ pounds, so neither is recorded."
+  },
+  "barrelLength": {
+    "value": null,
+    "unit": "mm",
+    "status": "conflicting-sources",
+    "source": "wp-colt-m1877",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1385743094",
+    "sourceNote": "The published barrel lengths disagree, about 4.4 inches against 5½ inches, and the article text gives a range of 2½ to 7½ inches, so no single length is recorded."
+  },
+  "productionTotal": {
+    "value": 166849,
+    "unit": "",
+    "status": "estimated",
+    "source": "wp-colt-m1877",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1385743094",
+    "sourceNote": "The article gives 166,849 revolvers across the production run from 1877 to 1909, citing a 2001 reference work. A second reference gives about 166,000 for the run, which agrees."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "41-long-colt",
+      "capacity": {
+        "value": 6,
+        "unit": "",
+        "status": "verified",
+        "source": "wp-colt-m1877",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1385743094",
+        "sourceNote": "The article gives a six-round capacity for all of the models, and a second reference agrees."
+      },
+      "primary": true
+    },
+    {
+      "cartridgeRef": "38-long-colt",
+      "capacity": {
+        "value": 6,
+        "unit": "",
+        "status": "verified",
+        "source": "wp-colt-m1877",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1385743094",
+        "sourceNote": "The article gives a six-round capacity for all of the models, and a second reference agrees."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "32-long-colt",
+      "capacity": {
+        "value": 6,
+        "unit": "",
+        "status": "verified",
+        "source": "wp-colt-m1877",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1385743094",
+        "sourceNote": "The article gives a six-round capacity for all of the models, and a second reference agrees."
+      },
+      "primary": false
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/colt-m1877/hero.webp",
+      "view": "left",
+      "alt": "A nickel-finished double-action revolver with a short barrel, an ejector rod and housing under the barrel, and a checkered black grip with a horse medallion, lying on a pale ground beside two brass cartridges with lead bullets.",
+      "caption": "A nickel-finished Colt Model 1877 Lightning in .38 Long Colt, with two cartridges of that caliber. It is the .38 chambering, not the .41 Thunderer this entry is built around.",
+      "width": 1600,
+      "height": 1051,
+      "credit": {
+        "author": "Hmaag",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Colt_1877_Lightning.JPG",
+        "title": "File:Colt 1877 Lightning.JPG",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    },
+    {
+      "src": "images/guns/colt-m1877/comparison.webp",
+      "view": "variant",
+      "alt": "A blued double-action revolver with dark grips above a nickel-finished single-action revolver with mother-of-pearl grips, both lying on a pale ground.",
+      "caption": "A blued Colt Model 1877 double-action revolver, above a Colt Single Action Army of 1873 with pearl grips, for comparison of size and layout.",
+      "width": 1200,
+      "height": 790,
+      "credit": {
+        "author": "Hmaag",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Colt_DA_1877_Colt_SAA_1873.JPG",
+        "title": "File:Colt DA 1877 Colt SAA 1873.JPG",
+        "licenseType": "public-domain"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-25",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-colt-m1877",
+      "type": "wikipedia",
+      "title": "Colt M1877",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1385743094",
+      "lang": "en",
+      "revision": "1385743094",
+      "accessed": "2026-12-25",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "web-imfdb-colt-lightning",
+      "type": "web",
+      "title": "Colt Lightning",
+      "publisher": "Internet Movie Firearms Database",
+      "url": "https://www.imfdb.org/wiki/Colt_Lightning",
+      "accessed": "2026-12-25"
+    },
+    {
+      "key": "book-gun-brass-cartridge-revolvers",
+      "type": "book",
+      "title": "Gun: A Visual History",
+      "author": "DK Publishing",
+      "edition": "Paperback edition",
+      "publisher": "DK Publishing",
+      "year": 2012,
+      "section": "Brass cartridge revolvers, Colt Navy Conversion",
+      "page": "59"
+    }
+  ]
+}

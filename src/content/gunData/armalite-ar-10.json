@@ -12,11 +12,20 @@
   "action": "self-loading",
   "operatingSystem": "gas-direct-impingement",
   "designedIn": "united-states",
-  "producedIn": ["united-states"],
+  "producedIn": [
+    "united-states"
+  ],
   "introduced": 1956,
-  "fireModes": ["semi", "automatic"],
-  "feedSystem": ["detachable-box"],
-  "roles": ["battle-rifle"],
+  "fireModes": [
+    "semi",
+    "automatic"
+  ],
+  "feedSystem": [
+    "detachable-box"
+  ],
+  "roles": [
+    "battle-rifle"
+  ],
   "massEmpty": {
     "value": 3.67,
     "unit": "kg",
@@ -44,10 +53,10 @@
   "cyclicRate": {
     "value": 700,
     "unit": "rpm",
-    "status": "estimated",
-    "source": "wp-armalite-ar-10",
-    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1367737893",
-    "sourceNote": "fully automatic rate; from the infobox, uncited there."
+    "status": "verified",
+    "source": "book-military-armalite-ar-10",
+    "sourceSection": "United States, Armalite AR-10",
+    "sourceNote": "Printed as 700 rounds per minute for the select-fire rifle. Wikipedia's infobox gives the same rate."
   },
   "effectiveRange": {
     "value": 600,
@@ -63,10 +72,10 @@
       "capacity": {
         "value": 20,
         "unit": "",
-        "status": "estimated",
-        "source": "wp-armalite-ar-10",
-        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1367737893",
-        "sourceNote": "20-round detachable box magazine, from the infobox, uncited there."
+        "status": "verified",
+        "source": "book-military-armalite-ar-10",
+        "sourceSection": "United States, Armalite AR-10",
+        "sourceNote": "Printed as a 20-round magazine."
       },
       "primary": true
     }
@@ -87,6 +96,39 @@
         "licenseType": "cc-by-sa",
         "licenseVersion": "4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "view": "right"
+    },
+    {
+      "src": "images/guns/armalite-ar-10/disassembled.webp",
+      "alt": "An AR-10 field-stripped on a patterned mat: the barrel and upper receiver, the bolt carrier, the lower receiver with its buttstock, and two box magazines laid out beside a cartridge.",
+      "caption": "An AR-10 taken down into its upper and lower receivers, barrel, bolt carrier and two 20-round magazines.",
+      "width": 1200,
+      "height": 900,
+      "view": "disassembled",
+      "credit": {
+        "author": "Le-boulanger",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:AR10_Armalite_vue_démontée.jpg",
+        "title": "File:AR10 Armalite vue démontée.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "src": "images/guns/armalite-ar-10/detail.webp",
+      "alt": "Close view of a dark receiver side with the words ARMALITE and AR10 stamped in raised letters, above a triangular A maker's mark and the words mfd by Nederland.",
+      "caption": "The receiver marking of a Dutch-built AR-10: 'ArmaLite AR10', 'mfd by' a triangular mark, and 'Nederland'.",
+      "width": 1200,
+      "height": 900,
+      "view": "detail",
+      "credit": {
+        "author": "Le-boulanger",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:AR10_Armalite_vue_des_marquages_face_gauche.jpg",
+        "title": "File:AR10 Armalite vue des marquages face gauche.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
       }
     },
     {
@@ -100,7 +142,8 @@
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eugene_Stoner_holding_ArmaLite_AR-10_prototype.jpg",
         "title": "File:Eugene Stoner holding ArmaLite AR-10 prototype.jpg",
         "licenseType": "public-domain"
-      }
+      },
+      "view": "variant"
     },
     {
       "src": "images/guns/armalite-ar-10/dutch-army.webp",
@@ -115,10 +158,11 @@
         "licenseType": "cc-by-sa",
         "licenseVersion": "4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-      }
+      },
+      "view": "left"
     }
   ],
-  "lastVerified": "2026-09-09",
+  "lastVerified": "2026-12-26",
   "reviewStatus": "compiled",
   "references": [
     {
@@ -131,6 +175,16 @@
       "revision": "1367737893",
       "accessed": "2026-09-09",
       "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "book-military-armalite-ar-10",
+      "type": "book",
+      "title": "Standard Catalog of Military Firearms",
+      "author": "Phillip Peterson",
+      "edition": "9th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2020,
+      "section": "United States, Armalite AR-10"
     }
   ]
 }

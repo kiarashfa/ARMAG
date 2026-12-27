@@ -30,7 +30,24 @@
     "sourceNote": "No published overall length for this round was found."
   },
   "loads": [],
-  "images": [],
+  "images": [
+    {
+      "src": "images/cartridges/12-3x22mmr/hero.webp",
+      "alt": "A compact black revolver with a large cylinder and a thick gray grip, on red cloth in a museum case.",
+      "caption": "The Udar-S revolver, which fires the 12.3×22mmR, in the Tula State Arms Museum.",
+      "view": "detail",
+      "width": 1600,
+      "height": 1067,
+      "credit": {
+        "author": "Vitaly V. Kuzmin",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:U-94S_Udar_revolver_in_Tula_State_Arms_Museum_-_2016_01.jpg",
+        "title": "File:U-94S Udar revolver in Tula State Arms Museum - 2016 01.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    }
+  ],
   "lastVerified": "2026-12-07",
   "reviewStatus": "draft",
   "references": [

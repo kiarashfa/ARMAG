@@ -11,61 +11,62 @@
     "status": "estimated",
     "source": "wp-9mm-glisenti",
     "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1375317249",
-    "sourceNote": "Case length from the Wikipedia infobox, which gives no drawing or test source. The article says the round is dimensionally identical to the 9x19mm Parabellum, so the figure is the same as that round's case length."
+    "sourceNote": "Case length from the Wikipedia infobox, which gives no drawing or test source. The article says the round is dimensionally identical to the 9x19mm Parabellum, so the figure is the same as that round's case length. A printed dimension table rounds it to .75 in (19.05 mm)."
   },
   "overallLength": {
     "value": 29.21,
     "unit": "mm",
-    "status": "estimated",
-    "source": "wp-9mm-glisenti",
-    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1375317249",
-    "sourceNote": "Overall length from the Wikipedia infobox, with no drawing or test source cited. It is the same as the 9x19mm Parabellum figure the article gives."
+    "status": "verified",
+    "source": "book-cartridge-dimensional-data-2-7mm-kolibri-to-50-rem",
+    "sourceSection": "Tables, Dimensional Data: 2.7mm Kolibri to .50 Remington Army",
+    "sourceNote": "Printed as 1.15 in a dimension table, converted at 25.4 mm to the inch."
   },
   "bulletDiameter": {
     "value": 9.02,
     "unit": "mm",
-    "status": "estimated",
-    "source": "wp-9mm-glisenti",
-    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1375317249",
-    "sourceNote": "Bullet diameter from the Wikipedia infobox, with no drawing or test source cited."
+    "status": "verified",
+    "source": "book-cartridge-dimensional-data-2-7mm-kolibri-to-50-rem",
+    "sourceSection": "Tables, Dimensional Data: 2.7mm Kolibri to .50 Remington Army",
+    "sourceNote": "Printed as .355 in a dimension table, converted at 25.4 mm to the inch."
   },
   "neckDiameter": {
     "value": 9.65,
     "unit": "mm",
-    "status": "estimated",
-    "source": "wp-9mm-glisenti",
-    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1375317249",
-    "sourceNote": "Neck diameter from the Wikipedia infobox, with no drawing or test source cited."
+    "status": "verified",
+    "source": "book-cartridge-dimensional-data-2-7mm-kolibri-to-50-rem",
+    "sourceSection": "Tables, Dimensional Data: 2.7mm Kolibri to .50 Remington Army",
+    "sourceNote": "Printed as .380 in a dimension table, converted at 25.4 mm to the inch."
   },
   "baseDiameter": {
     "value": 9.96,
     "unit": "mm",
-    "status": "estimated",
-    "source": "wp-9mm-glisenti",
-    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1375317249",
-    "sourceNote": "Base diameter from the Wikipedia infobox, with no drawing or test source cited."
+    "status": "verified",
+    "source": "book-cartridge-dimensional-data-2-7mm-kolibri-to-50-rem",
+    "sourceSection": "Tables, Dimensional Data: 2.7mm Kolibri to .50 Remington Army",
+    "sourceNote": "Printed as .392 in a dimension table, converted at 25.4 mm to the inch."
   },
   "rimDiameter": {
     "value": 9.98,
     "unit": "mm",
-    "status": "estimated",
-    "source": "wp-9mm-glisenti",
-    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1375317249",
-    "sourceNote": "Head diameter from the Wikipedia infobox, which lists the round as rimless, with no drawing or test source cited."
+    "status": "verified",
+    "source": "book-cartridge-dimensional-data-2-7mm-kolibri-to-50-rem",
+    "sourceSection": "Tables, Dimensional Data: 2.7mm Kolibri to .50 Remington Army",
+    "sourceNote": "Printed as .393 in a dimension table, converted at 25.4 mm to the inch."
   },
   "loads": [
     {
       "id": "fmj",
       "name": "FMJ",
       "bulletMass": {
-        "value": 8,
+        "value": 7.97,
         "unit": "g",
-        "status": "estimated",
-        "source": "wp-9mm-glisenti",
-        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1375317249",
-        "sourceNote": "Full-metal-jacket bullet mass from the Wikipedia infobox, with no test source cited. The infobox gives no test barrel, so no velocity is recorded for this load."
+        "status": "verified",
+        "source": "book-cartridge-9mm-glisenti-factory-ballistics",
+        "sourceSection": "Tables, 9mm Glisenti Factory Ballistics",
+        "sourceNote": "The 123 grain full metal jacket factory load, printed in grains, converted to grams."
       },
-      "velocityByBarrel": []
+      "velocityByBarrel": [],
+      "manufacturer": "Fiocchi"
     }
   ],
   "images": [
@@ -98,6 +99,26 @@
       "revision": "1375317249",
       "accessed": "2026-12-07",
       "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "book-cartridge-dimensional-data-2-7mm-kolibri-to-50-rem",
+      "type": "book",
+      "title": "Cartridges of the World",
+      "author": "Frank C. Barnes, edited by W. Todd Woodard",
+      "edition": "14th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2014,
+      "section": "Tables, Dimensional Data: 2.7mm Kolibri to .50 Remington Army"
+    },
+    {
+      "key": "book-cartridge-9mm-glisenti-factory-ballistics",
+      "type": "book",
+      "title": "Cartridges of the World",
+      "author": "Frank C. Barnes, edited by W. Todd Woodard",
+      "edition": "14th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2014,
+      "section": "Tables, 9mm Glisenti Factory Ballistics"
     }
   ]
 }

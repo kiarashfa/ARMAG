@@ -38,31 +38,31 @@
     "status": "estimated",
     "source": "wp-heckler-koch-usp",
     "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1385968266",
-    "sourceNote": "From the Wikipedia infobox, which gives 748 g without a magazine and cites Heckler & Koch's own technical data page, which could not be read for this entry."
+    "sourceNote": "From the Wikipedia infobox, which gives 748 g without a magazine and cites Heckler & Koch's own technical data page, which could not be read for this entry. Gun: A Visual History gives 0.75 kg for its pictured 9 mm pistol. Modern Firearms gives 720 g for the 9x19 version without saying whether a magazine is included, so the sources disagree."
   },
   "length": {
     "value": 194,
     "unit": "mm",
-    "status": "estimated",
-    "source": "wp-heckler-koch-usp",
-    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1385968266",
-    "sourceNote": "From the Wikipedia infobox, which gives no citation for it."
+    "status": "verified",
+    "source": "mf-heckler-koch-usp",
+    "sourceUrl": "https://modernfirearms.net/en/handguns/handguns-en/germany-semi-automatic-pistols/hk-usp-eng/",
+    "sourceNote": "Printed as 194 mm in the table for the 9x19 version."
   },
   "barrelLength": {
     "value": 108,
     "unit": "mm",
-    "status": "estimated",
-    "source": "wp-heckler-koch-usp",
-    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1385968266",
-    "sourceNote": "From the Wikipedia infobox, which gives no citation for it."
+    "status": "verified",
+    "source": "book-gun-heckler-koch-usp",
+    "sourceSection": "Self-loading pistols 1945–, HECKLER & KOCH USP",
+    "sourceNote": "Printed as 4¼ in on a pictured 9 mm example, converted at 25.4 mm to the inch."
   },
   "width": {
     "value": 32,
     "unit": "mm",
-    "status": "estimated",
-    "source": "wp-heckler-koch-usp",
-    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1385968266",
-    "sourceNote": "From the Wikipedia infobox, which gives no citation for it."
+    "status": "verified",
+    "source": "mf-heckler-koch-usp",
+    "sourceUrl": "https://modernfirearms.net/en/handguns/handguns-en/germany-semi-automatic-pistols/hk-usp-eng/",
+    "sourceNote": "Printed as 32 mm in the table for the 9x19 version."
   },
   "height": {
     "value": 135,
@@ -70,7 +70,7 @@
     "status": "estimated",
     "source": "wp-heckler-koch-usp",
     "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1385968266",
-    "sourceNote": "From the Wikipedia infobox, which gives no citation for it."
+    "sourceNote": "From the Wikipedia infobox, which gives no citation for it. Modern Firearms gives 136 mm for the 9x19 version, so the two sources disagree."
   },
   "chamberings": [
     {
@@ -78,10 +78,10 @@
       "capacity": {
         "value": 13,
         "unit": "",
-        "status": "estimated",
-        "source": "wp-heckler-koch-usp",
-        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1385968266",
-        "sourceNote": "The 13-round magazine the Wikipedia infobox gives for .40 S&W, uncited there."
+        "status": "verified",
+        "source": "mf-heckler-koch-usp",
+        "sourceUrl": "https://modernfirearms.net/en/handguns/handguns-en/germany-semi-automatic-pistols/hk-usp-eng/",
+        "sourceNote": "Modern Firearms gives 13 rounds in .40 S&W for the full-size USP."
       },
       "primary": true
     },
@@ -93,7 +93,7 @@
         "status": "estimated",
         "source": "wp-heckler-koch-usp",
         "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1385968266",
-        "sourceNote": "The 15-round magazine the Wikipedia infobox gives for 9mm Parabellum, uncited there."
+        "sourceNote": "The 15-round magazine that the Wikipedia infobox and Modern Firearms give for 9mm Parabellum. Gun: A Visual History captions a ten-round magazine on its pictured 9 mm pistol, so the sources disagree."
       },
       "primary": false
     },
@@ -102,10 +102,10 @@
       "capacity": {
         "value": 12,
         "unit": "",
-        "status": "estimated",
-        "source": "wp-heckler-koch-usp",
-        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1385968266",
-        "sourceNote": "The 12-round magazine the Wikipedia infobox gives for .45 ACP, uncited there."
+        "status": "verified",
+        "source": "mf-heckler-koch-usp",
+        "sourceUrl": "https://modernfirearms.net/en/handguns/handguns-en/germany-semi-automatic-pistols/hk-usp-eng/",
+        "sourceNote": "Modern Firearms gives 12 rounds in .45 ACP for the full-size USP."
       },
       "primary": false
     }
@@ -124,7 +124,8 @@
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:H%26K_USP,_.40_S%26W_(25651476705).jpg",
         "title": "File:H&K USP, .40 S&W (25651476705).jpg",
         "licenseType": "cc0"
-      }
+      },
+      "view": "left"
     },
     {
       "src": "images/guns/heckler-koch-usp/firing-range.webp",
@@ -137,12 +138,13 @@
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Staff_Sgt_Conner_Williams_fires_a_Heckler_%26_Koch_USP_pistol_(8558654).jpg",
         "title": "File:Staff Sgt Conner Williams fires a Heckler & Koch USP pistol (8558654).jpg",
         "licenseType": "public-domain"
-      }
+      },
+      "view": "in-use"
     },
     {
       "src": "images/guns/heckler-koch-usp/usp45.webp",
-      "alt": "A grey-black pistol with a flat-topped slide and a textured grip, lying on a light surface among several brass cartridges.",
-      "caption": "A Heckler & Koch USP chambered in .45 ACP, a calibre variant introduced in 1995.",
+      "alt": "A USP with its slide separated from the frame, lying on a white cloth among several brass cartridges.",
+      "caption": "A Heckler & Koch USP chambered in .45 ACP, a calibre variant introduced in 1995, shown with its slide removed.",
       "width": 1200,
       "height": 750,
       "credit": {
@@ -150,6 +152,22 @@
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:USP_Full_Size_45_caliber.jpg",
         "title": "File:USP Full Size 45 caliber.jpg",
         "licenseType": "public-domain"
+      },
+      "view": "detail"
+    },
+    {
+      "src": "images/guns/heckler-koch-usp/usp-elite-45.webp",
+      "alt": "A black pistol with a long slide and a textured grip, shown from its side on a wooden table against a dark background.",
+      "caption": "A USP Elite in .45 ACP, one of the variants of the USP line, shown from the side.",
+      "view": "variant",
+      "width": 1200,
+      "height": 800,
+      "credit": {
+        "author": "lifesizepotato from San Antonio, TX",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:H&K_USP_Elite_45_(31981312683).jpg",
+        "title": "File:H&K USP Elite 45 (31981312683).jpg",
+        "licenseType": "cc0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
       }
     }
   ],
@@ -166,6 +184,26 @@
       "revision": "1385968266",
       "accessed": "2026-12-10",
       "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "book-gun-heckler-koch-usp",
+      "type": "book",
+      "title": "Gun: A Visual History",
+      "author": "DK Publishing",
+      "edition": "Paperback edition",
+      "publisher": "DK Publishing",
+      "year": 2012,
+      "section": "Self-loading pistols 1945–, HECKLER & KOCH USP",
+      "page": "85"
+    },
+    {
+      "key": "mf-heckler-koch-usp",
+      "type": "web",
+      "title": "HK USP",
+      "publisher": "Modern Firearms",
+      "url": "https://modernfirearms.net/en/handguns/handguns-en/germany-semi-automatic-pistols/hk-usp-eng/",
+      "lang": "en",
+      "accessed": "2026-12-25"
     }
   ]
 }

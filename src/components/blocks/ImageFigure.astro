@@ -47,7 +47,7 @@ const LICENSE_LABEL: Record<string, string> = {
   ogl: 'Open Government Licence',
   'licence-ouverte': 'Licence Ouverte',
   'manufacturer-press-grant': 'Manufacturer press grant',
-  'fair-use-editorial': 'Editorial use',
+  'fair-use-editorial': 'Copyrighted, reproduced for reference',
   'trademark-nominative-use': 'Trademark, nominative use',
 };
 
@@ -69,7 +69,7 @@ const needsAttribution = ATTRIBUTION_REQUIRED.has(credit.licenseType);
     loading={priority ? 'eager' : 'lazy'}
     decoding={priority ? 'sync' : 'async'}
     fetchpriority={priority ? 'high' : 'auto'}
-    class="h-auto w-full rounded bg-surface-2 object-contain"
+    class="h-auto max-h-[36rem] w-full rounded bg-surface-2 object-contain"
   />
 
   <div class="absolute right-2 top-2">
@@ -106,9 +106,12 @@ const needsAttribution = ATTRIBUTION_REQUIRED.has(credit.licenseType);
         </dd>
         <dt class="text-ink-muted">Source</dt>
         <dd class="min-w-0 break-words text-ink">
-          <a href={credit.sourceUrl} rel="nofollow noopener" class="text-ui-accent">
-            {credit.sourceUrl}
-          </a>
+          {credit.book && <span>{credit.book}</span>}{' '}
+          {credit.sourceUrl && (
+            <a href={credit.sourceUrl} rel="nofollow noopener" class="text-ui-accent">
+              {credit.sourceUrl}
+            </a>
+          )}
         </dd>
         {credit.licenseNote && (
           <>

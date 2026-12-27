@@ -1,0 +1,84 @@
+{
+  "id": "whitney-wolverine",
+  "name": "Whitney Wolverine",
+  "kind": "model",
+  "wikidataId": "Q7996754",
+  "makerRef": "whitney-firearms",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [],
+  "lineage": {},
+  "type": "pistol",
+  "action": "self-loading",
+  "operatingSystem": "blowback-simple",
+  "designedIn": "united-states",
+  "producedIn": [
+    "united-states"
+  ],
+  "introduced": 1955,
+  "fireModes": [
+    "semi"
+  ],
+  "feedSystem": [
+    "detachable-box"
+  ],
+  "roles": [],
+  "massEmpty": {
+    "value": 0.652,
+    "unit": "kg",
+    "status": "estimated",
+    "sourceNote": "Wikipedia's infobox gives 23 oz, converted at 28.35 g to the ounce."
+  },
+  "length": {
+    "value": 228.6,
+    "unit": "mm",
+    "status": "estimated",
+    "sourceNote": "Wikipedia's infobox gives 9 in overall, converted at 25.4 mm to the inch."
+  },
+  "barrelLength": {
+    "value": 117.5,
+    "unit": "mm",
+    "status": "estimated",
+    "sourceNote": "Wikipedia's infobox gives 4.625 in, converted at 25.4 mm to the inch."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "22-long-rifle",
+      "capacity": {
+        "value": 10,
+        "unit": "",
+        "status": "estimated",
+        "sourceNote": "Wikipedia's infobox gives a 10-round magazine."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [],
+  "lastVerified": "2026-12-25",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-whitney-wolverine",
+      "type": "wikipedia",
+      "title": "Whitney Wolverine",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1363542221",
+      "lang": "en",
+      "revision": "1363542221",
+      "accessed": "2026-12-25",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "book-military-w",
+      "type": "book",
+      "title": "Standard Catalog of Military Firearms",
+      "author": "Phillip Peterson",
+      "edition": "9th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2020,
+      "section": "Appendix, W"
+    }
+  ]
+}

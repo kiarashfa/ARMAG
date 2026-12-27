@@ -122,7 +122,24 @@
       "velocityByBarrel": []
     }
   ],
-  "images": [],
+  "images": [
+    {
+      "src": "images/cartridges/500-bushwhacker/hero.webp",
+      "alt": "Two straight-walled brass cartridges with black flat-nosed bullets, one much taller than the other.",
+      "caption": "A .500 Bushwhacker, left, beside a .500 S&W Magnum.",
+      "view": "detail",
+      "width": 1600,
+      "height": 1125,
+      "credit": {
+        "author": "Rivercane",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:500bw-swcomp.jpg",
+        "title": "File:500bw-swcomp.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    }
+  ],
   "lastVerified": "2026-12-22",
   "reviewStatus": "draft",
   "references": [

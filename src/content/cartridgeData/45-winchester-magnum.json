@@ -10,38 +10,49 @@
   "caseLength": {
     "value": 30.43,
     "unit": "mm",
-    "status": "estimated",
-    "sourceNote": "Converted from 1.198 in, via the Wikipedia infobox. No C.I.P. or SAAMI dimensional drawing has been located for this cartridge."
+    "status": "verified",
+    "source": "book-cartridge-dimensional-data-2-7mm-kolibri-to-50-rem",
+    "sourceSection": "Tables, Dimensional Data: 2.7mm Kolibri to .50 Remington Army",
+    "sourceNote": "Printed as 1.198 inches, converted at 25.4 mm to the inch."
   },
   "overallLength": {
-    "value": 40.01,
+    "value": null,
     "unit": "mm",
-    "status": "estimated",
-    "sourceNote": "Converted from 1.575 in, via the Wikipedia infobox."
+    "status": "conflicting-sources",
+    "source": "book-cartridge-dimensional-data-2-7mm-kolibri-to-50-rem",
+    "sourceNote": "Wikipedia's infobox gives 1.575 inches; the dimensional table in the reference book gives 1.55 inches. Neither figure is recorded."
   },
   "bulletDiameter": {
-    "value": 11.48,
+    "value": 11.46,
     "unit": "mm",
-    "status": "estimated",
-    "sourceNote": "Converted from .452 in, via the Wikipedia infobox."
+    "status": "verified",
+    "source": "book-cartridge-dimensional-data-2-7mm-kolibri-to-50-rem",
+    "sourceSection": "Tables, Dimensional Data: 2.7mm Kolibri to .50 Remington Army",
+    "sourceNote": "Printed as .451 inch, converted at 25.4 mm to the inch."
   },
   "neckDiameter": {
-    "value": 12.01,
+    "value": 12.07,
     "unit": "mm",
-    "status": "estimated",
-    "sourceNote": "Converted from .473 in, via the Wikipedia infobox."
+    "status": "verified",
+    "source": "book-cartridge-dimensional-data-2-7mm-kolibri-to-50-rem",
+    "sourceSection": "Tables, Dimensional Data: 2.7mm Kolibri to .50 Remington Army",
+    "sourceNote": "Printed as .475 inch, converted at 25.4 mm to the inch."
   },
   "rimDiameter": {
-    "value": 12.19,
+    "value": 12.22,
     "unit": "mm",
-    "status": "estimated",
-    "sourceNote": "Converted from .480 in, via the Wikipedia infobox."
+    "status": "verified",
+    "source": "book-cartridge-dimensional-data-2-7mm-kolibri-to-50-rem",
+    "sourceSection": "Tables, Dimensional Data: 2.7mm Kolibri to .50 Remington Army",
+    "sourceNote": "Printed as .481 inch, converted at 25.4 mm to the inch."
   },
   "baseDiameter": {
-    "value": 12.09,
+    "value": 12.12,
     "unit": "mm",
-    "status": "estimated",
-    "sourceNote": "Converted from .476 in, via the Wikipedia infobox."
+    "status": "verified",
+    "source": "book-cartridge-dimensional-data-2-7mm-kolibri-to-50-rem",
+    "sourceSection": "Tables, Dimensional Data: 2.7mm Kolibri to .50 Remington Army",
+    "sourceNote": "Printed as .477 inch, converted at 25.4 mm to the inch."
   },
   "maxPressure": {
     "value": 286.13,
@@ -58,10 +69,13 @@
       "bulletMass": {
         "value": 14.9,
         "unit": "g",
-        "status": "estimated",
-        "sourceNote": "230 gr, converted from the grain weight in the Wikipedia infobox. The infobox gives a velocity but no test barrel, so no velocity is recorded."
+        "status": "verified",
+        "source": "book-cartridge-45-winchester-magnum-factory-ballistics",
+        "sourceSection": "Tables, .45 Winchester Magnum Factory Ballistics",
+        "sourceNote": "Printed as 230 grains, converted at 0.0648 g to the grain."
       },
-      "bulletType": "JHP"
+      "bulletType": "JHP",
+      "velocityByBarrel": []
     },
     {
       "id": "255gr-hc-fn",
@@ -105,7 +119,7 @@
       }
     }
   ],
-  "lastVerified": "2026-12-15",
+  "lastVerified": "2026-12-25",
   "reviewStatus": "compiled",
   "references": [
     {
@@ -118,6 +132,26 @@
       "revision": "1350257119",
       "license": "CC BY-SA 4.0",
       "accessed": "2026-12-15"
+    },
+    {
+      "key": "book-cartridge-45-winchester-magnum-factory-ballistics",
+      "type": "book",
+      "title": "Cartridges of the World",
+      "author": "Frank C. Barnes, edited by W. Todd Woodard",
+      "edition": "14th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2014,
+      "section": "Tables, .45 Winchester Magnum Factory Ballistics"
+    },
+    {
+      "key": "book-cartridge-dimensional-data-2-7mm-kolibri-to-50-rem",
+      "type": "book",
+      "title": "Cartridges of the World",
+      "author": "Frank C. Barnes, edited by W. Todd Woodard",
+      "edition": "14th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2014,
+      "section": "Tables, Dimensional Data: 2.7mm Kolibri to .50 Remington Army"
     }
   ]
 }

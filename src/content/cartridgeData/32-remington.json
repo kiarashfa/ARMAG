@@ -24,7 +24,22 @@
     "sourceNote": "No published overall length for this round was found."
   },
   "loads": [],
-  "images": [],
+  "images": [
+    {
+      "src": "images/cartridges/32-remington/hero.webp",
+      "alt": "Three cartridges standing side by side on a table: a tall one with a red tip, a middle one with a round lead nose, and a shorter one.",
+      "caption": "A .32 Remington, in the middle, between a .308 Winchester and a .223 Remington.",
+      "view": "detail",
+      "width": 1200,
+      "height": 1600,
+      "credit": {
+        "author": "Derek280",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:.32_Remington.JPG",
+        "title": "File:.32 Remington.JPG",
+        "licenseType": "public-domain"
+      }
+    }
+  ],
   "lastVerified": "2026-12-22",
   "reviewStatus": "draft",
   "references": [

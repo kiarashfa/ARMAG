@@ -1,0 +1,162 @@
+{
+  "id": "heckler-koch-hk4",
+  "name": "Heckler & Koch HK4",
+  "kind": "model",
+  "wikidataId": "Q383837",
+  "makerRef": "heckler-koch",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    {
+      "name": "HK4",
+      "kind": "commercial"
+    }
+  ],
+  "lineage": {},
+  "type": "pistol",
+  "action": "self-loading",
+  "operatingSystem": "blowback-simple",
+  "designedIn": "germany",
+  "producedIn": [
+    "germany"
+  ],
+  "introduced": 1964,
+  "fireModes": [
+    "semi"
+  ],
+  "feedSystem": [
+    "detachable-box"
+  ],
+  "roles": [
+    "personal-defence"
+  ],
+  "massEmpty": {
+    "value": 0.48,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-heckler-koch-hk4",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1360438311",
+    "sourceNote": "Wikipedia's infobox gives 480 g, without stating whether the magazine is included."
+  },
+  "length": {
+    "value": 157,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-heckler-koch-hk4",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1360438311",
+    "sourceNote": "Wikipedia's infobox gives 157 mm overall."
+  },
+  "barrelLength": {
+    "value": 85,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-heckler-koch-hk4",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1360438311",
+    "sourceNote": "Wikipedia's infobox gives 85 mm for the barrel."
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "22-long-rifle",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "Wikipedia's infobox gives a 7 or 8 round magazine, with no figure per chambering."
+      },
+      "primary": true
+    },
+    {
+      "cartridgeRef": "25-acp",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "Wikipedia's infobox gives a 7 or 8 round magazine, with no figure per chambering."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "32-acp",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "Wikipedia's infobox gives a 7 or 8 round magazine, with no figure per chambering."
+      },
+      "primary": false
+    },
+    {
+      "cartridgeRef": "380-acp",
+      "capacity": {
+        "value": null,
+        "unit": "",
+        "status": "placeholder",
+        "sourceNote": "Wikipedia's infobox gives a 7 or 8 round magazine, with no figure per chambering."
+      },
+      "primary": false
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/heckler-koch-hk4/hero.webp",
+      "alt": "A black pistol with a polymer-looking grip panel that has checkered inserts and an HK monogram, shown from its left side with the muzzle pointing to the upper left against a plain white ground; the slide carries the maker's name in small lettering.",
+      "caption": "A Heckler & Koch HK4 pistol, left side view.",
+      "view": "left",
+      "width": 1600,
+      "height": 898,
+      "credit": {
+        "author": "Podlesok86",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:H%26K_HK4_PISTOL_LH.jpg",
+        "title": "File:H&K HK4 PISTOL LH.jpg",
+        "licenseType": "cc0"
+      }
+    },
+    {
+      "src": "images/guns/heckler-koch-hk4/importer.webp",
+      "alt": "A black HK4 pistol with a gold-finished slide nameplate and trigger, photographed at an angle with its muzzle to the left.",
+      "caption": "A commemorative HK4 with gold nameplate and trigger, of the kind made in 1971 and imported by Harrington & Richardson.",
+      "view": "variant",
+      "width": 640,
+      "height": 480,
+      "credit": {
+        "author": "Rohmell at English Wikipedia",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:H%26R_HK4.jpg",
+        "title": "File:H&R HK4.jpg",
+        "licenseType": "public-domain"
+      }
+    },
+    {
+      "src": "images/guns/heckler-koch-hk4/set.webp",
+      "alt": "A black pistol in an open gray box on a wooden floor, beside a tray holding three barrels with their recoil springs, three magazines and a red-handled tool, with a green manual.",
+      "caption": "An HK4 in its box, with the barrels, springs and magazines that change its caliber.",
+      "view": "variant",
+      "width": 1200,
+      "height": 900,
+      "credit": {
+        "author": "Resm",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:HK4_Resm.jpg",
+        "title": "File:HK4 Resm.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-25",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-heckler-koch-hk4",
+      "type": "wikipedia",
+      "title": "Heckler & Koch HK4",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1360438311",
+      "lang": "en",
+      "revision": "1360438311",
+      "accessed": "2026-12-25",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

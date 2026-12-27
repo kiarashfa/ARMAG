@@ -5,7 +5,7 @@
  * `parseLocalisedNumber`) is domain-neutral; what is specific to this site is
  * the unit table, the glossary, the infobox selector, and one addition.
  *
- * **The addition is `fieldReferences()`, and it is the point of this file.**
+ * **The addition is `citations()`, and it is the point of this file.**
  * A Wikipedia infobox is a first pass only, never the last word, and the
  * actually
  * authoritative sources — `FM 3-22.9`, `TM 43-0001-27` — are usually already
@@ -145,32 +145,56 @@ export function infoboxFields(infoboxText) {
 }
 
 /**
- * The citations attached to one infobox field, as URLs and as raw ref text.
+ * Every citation attached to one infobox field, with named refs resolved
+ * against the whole article. Returns `[{ name, text, urls }]`.
  *
- * See the module header. `weight = {{convert|3.47|kg}}<ref>{{cite book …}}</ref>`
- * carries the real source of the figure inside the tag `infoboxFields` throws
- * away, and that source is very often a manual or a manufacturer sheet — i.e.
- * something that can carry a `verified` status, where the Wikipedia article
- * alone is a first pass.
- *
- * Returns `{ urls, titles, raw }`. Named refs (`<ref name="k3" />`) resolve to
- * nothing here on purpose: the definition lives elsewhere in the article and
- * pretending otherwise would invent a citation.
+ * A field can be nothing but a footnote: `balsrc = <ref>…</ref>` strips to an
+ * empty value, and the source of the whole ballistics table disappears with it.
+ * A named ref (`<ref name="k3" />` or `{{r|k3}}`) is looked up where the article
+ * defines it; one that is never defined comes back with empty text, so the
+ * reader still learns that something was cited.
  */
-export function fieldReferences(infoboxText, name) {
-  if (!infoboxText) return { urls: [], titles: [], raw: [] };
+export function citations(wikitext, infoboxText, name) {
+  if (!infoboxText) return [];
   const inner = infoboxText.replace(/^\{\{/, '').replace(/\}\}$/, '');
-  for (const part of splitTopLevel(inner).slice(1)) {
-    const eq = part.indexOf('=');
-    if (eq === -1) continue;
-    if (part.slice(0, eq).trim().toLowerCase() !== name.toLowerCase()) continue;
-    const body = part.slice(eq + 1);
-    const raw = [...body.matchAll(/<ref[^>]*>([\s\S]*?)<\/ref>/gi)].map((m) => m[1].trim());
-    const urls = [...body.matchAll(/\|\s*url\s*=\s*([^|}\s]+)/gi)].map((m) => m[1]);
-    const titles = [...body.matchAll(/\|\s*title\s*=\s*([^|}]+)/gi)].map((m) => m[1].trim());
-    return { urls, titles, raw };
+  const part = splitTopLevel(inner.replace(/<!--[\s\S]*?-->/g, ''))
+    .slice(1)
+    .find((p) => p.slice(0, p.indexOf('=')).trim().toLowerCase() === name.toLowerCase());
+  if (part === undefined) return [];
+  const body = part.slice(part.indexOf('=') + 1);
+  const article = wikitext.replace(/<!--[\s\S]*?-->/g, '');
+
+  const tag = /<ref\b([^>]*?)(?:\/>|>([\s\S]*?)<\/ref>)/gi;
+  const refName = (attributes) =>
+    /\bname\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s"'/>]+))/i
+      .exec(attributes)
+      ?.slice(1)
+      .find((n) => n !== undefined)
+      ?.trim() ?? null;
+  const defined = new Map();
+  for (const [, attributes, content] of article.matchAll(tag)) {
+    const key = refName(attributes);
+    if (key && content?.trim()) defined.set(key, content.trim());
   }
-  return { urls: [], titles: [], raw: [] };
+
+  const found = [...body.matchAll(tag)].map(([, attributes, content]) => {
+    const key = refName(attributes);
+    return { name: key, content: content?.trim() || defined.get(key) || '' };
+  });
+  for (const [, names] of body.matchAll(/\{\{\s*r\s*\|([^{}]*)\}\}/gi)) {
+    for (const key of names.split('|').map((n) => n.trim())) {
+      if (key && !key.includes('=')) found.push({ name: key, content: defined.get(key) ?? '' });
+    }
+  }
+  for (const [template] of body.matchAll(/\{\{\s*sfnp?\s*\|[^{}]*\}\}/gi)) {
+    found.push({ name: null, content: template });
+  }
+
+  return found.map(({ name: key, content }) => ({
+    name: key,
+    text: content.replace(/\s+/g, ' ').trim(),
+    urls: [...new Set([...content.matchAll(/https?:\/\/[^\s|{}\[\]<>"]+/gi)].map((m) => m[0]))],
+  }));
 }
 
 /**
