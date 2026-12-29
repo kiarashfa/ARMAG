@@ -165,6 +165,36 @@
       "publisher": "Accurate Powder (Western Powders, Inc.)",
       "url": "http://www.accuratepowder.com/data/PerCaliber2Guide/Rifle/Standarddata(Rifle)/458Cal(11.63mm)/458%20Winchester%20Magnum%20pages%20339%20and%20340.pdf",
       "accessed": "2026-09-09"
+    },
+    {
+      "key": "book-cartridge-458-winchester-magnum",
+      "type": "book",
+      "title": "Cartridges of the World",
+      "author": "Frank C. Barnes, edited by W. Todd Woodard",
+      "edition": "14th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2014,
+      "section": "Cartridge Information, .458 Winchester Magnum"
+    },
+    {
+      "key": "book-cartridge-the-458-winchester-magnum",
+      "type": "book",
+      "title": "Cartridges of the World",
+      "author": "Frank C. Barnes, edited by W. Todd Woodard",
+      "edition": "14th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2014,
+      "section": "The .458 Winchester Magnum"
+    },
+    {
+      "key": "book-cartridge-dimensional-data-saami-maximum-cartridge",
+      "type": "book",
+      "title": "Cartridges of the World",
+      "author": "Frank C. Barnes, edited by W. Todd Woodard",
+      "edition": "14th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2014,
+      "section": "Tables, Dimensional Data (SAAMI Maximum Cartridge Data): .17 Hornet to .50 BMG"
     }
   ]
 }

@@ -163,7 +163,7 @@ const jsonLd = entryArticle({
     />
 
     {/* ── Hero ─────────────────────────────────────────────────────────── */}
-    <header class="mt-4 grid gap-6 lg:grid-cols-[minmax(0,1fr)_minmax(0,28rem)] lg:items-end">
+    <header class="mt-4 grid grid-cols-[minmax(0,1fr)] gap-6 lg:grid-cols-[minmax(0,1fr)_minmax(0,28rem)] lg:items-end">
       <div>
         <TypeBadge type={gun.type ?? null} />
         <h1 class="type-display mt-3 text-display text-ink">{gun.name}</h1>
@@ -244,7 +244,7 @@ const jsonLd = entryArticle({
       <Section
         id="derived"
         title="Derived figures"
-        standfirst="Computed from the sourced values above. Open ƒ on any figure for the formula, its inputs, and the assumptions it makes."
+        standfirst="Computed from the values above. Open ƒ on any figure for the formula, its inputs, and the assumptions it makes."
       >
         <div class="grid gap-5 rounded-lg border border-line bg-surface-1 p-5 sm:grid-cols-2 lg:grid-cols-3">
           {derivedMetrics.map((metric, i) => (

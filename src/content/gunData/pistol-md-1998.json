@@ -1,0 +1,149 @@
+{
+  "id": "pistol-md-1998",
+  "name": "Pistol Md. 1998",
+  "kind": "model",
+  "wikidataId": "Q7198474",
+  "makerRef": "uzina-mecanica-sadu",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    {
+      "name": "Dracula",
+      "kind": "nickname"
+    }
+  ],
+  "lineage": {},
+  "type": "pistol",
+  "action": "self-loading",
+  "operatingSystem": "blowback-delayed",
+  "designedIn": "romania",
+  "producedIn": [
+    "romania"
+  ],
+  "fireModes": [
+    "semi",
+    "automatic"
+  ],
+  "feedSystem": [
+    "detachable-box"
+  ],
+  "roles": [],
+  "massEmpty": {
+    "value": 1.1,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-ro-md-1998",
+    "sourceNote": "Without a magazine, from the Romanian Wikipedia article. The English infobox gives 1.2 kg.",
+    "sourceUrl": "https://ro.wikipedia.org/w/index.php?oldid=17157310"
+  },
+  "length": {
+    "value": 250,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-ro-md-1998",
+    "sourceNote": "From the Wikipedia infoboxes.",
+    "sourceUrl": "https://ro.wikipedia.org/w/index.php?oldid=17157310"
+  },
+  "barrelLength": {
+    "value": 163,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-ro-md-1998",
+    "sourceNote": "From the Wikipedia infoboxes.",
+    "sourceUrl": "https://ro.wikipedia.org/w/index.php?oldid=17157310"
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "9x19mm-parabellum",
+      "capacity": {
+        "value": 20,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-pistol-md-1998",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1293480507",
+        "sourceNote": "Twenty-round magazine, from the Wikipedia infobox."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/pistol-md-1998/hero.webp",
+      "alt": "A black pistol with a second magazine fixed under the muzzle as a forward handgrip.",
+      "caption": "The Md. 1998 Dracula with a spare magazine used as a forward grip.",
+      "width": 300,
+      "height": 204,
+      "view": "right",
+      "credit": {
+        "author": "DoggoBread",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dracula_md._98.webp",
+        "title": "File:Dracula md. 98.webp",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-29",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-pistol-md-1998",
+      "type": "wikipedia",
+      "title": "Pistol Md. 1998",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1293480507",
+      "lang": "en",
+      "revision": "1293480507",
+      "accessed": "2026-12-29",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "wp-ro-md-1998",
+      "type": "wikipedia",
+      "title": "Pistol Md. 1998",
+      "publisher": "Wikipedia",
+      "url": "https://ro.wikipedia.org/w/index.php?oldid=17157310",
+      "lang": "ro",
+      "revision": "17157310",
+      "accessed": "2026-12-29",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "introduced": 1998,
+  "width": {
+    "value": 30,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-ro-md-1998",
+    "sourceNote": "From the Romanian Wikipedia article.",
+    "sourceUrl": "https://ro.wikipedia.org/w/index.php?oldid=17157310"
+  },
+  "height": {
+    "value": 150,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-ro-md-1998",
+    "sourceNote": "From the Romanian Wikipedia article.",
+    "sourceUrl": "https://ro.wikipedia.org/w/index.php?oldid=17157310"
+  },
+  "riflingGrooves": 4,
+  "cyclicRate": {
+    "value": 650,
+    "unit": "rpm",
+    "status": "estimated",
+    "source": "wp-pistol-md-1998",
+    "sourceNote": "Midpoint of the 600 to 700 rounds per minute in the Wikipedia infobox.",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1293480507"
+  },
+  "effectiveRange": {
+    "value": 50,
+    "unit": "m",
+    "status": "estimated",
+    "source": "wp-pistol-md-1998",
+    "sourceNote": "Range from the Wikipedia infobox; it also gives a maximum of 200 m.",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1293480507"
+  }
+}

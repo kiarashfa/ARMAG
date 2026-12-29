@@ -24,7 +24,8 @@
  * Pure. No DOM, no I/O, no framework import.
  */
 
-export type ValueStatus = 'verified' | 'estimated' | 'placeholder' | 'conflicting-sources';
+export type ValueStatus =
+  'verified' | 'estimated' | 'placeholder' | 'conflicting-sources' | 'guess';
 
 /**
  * Best to worst.
@@ -32,13 +33,15 @@ export type ValueStatus = 'verified' | 'estimated' | 'placeholder' | 'conflictin
  * `conflicting-sources` ranks below `estimated` deliberately. An estimate is
  * one number we chose and can explain; conflicting sources means the published
  * record itself disagrees, which is the stronger warning to a reader and should
- * win when both are in the same calculation. `placeholder` is last because it
- * is not a status so much as the absence of a value.
+ * win when both are in the same calculation. `guess` ranks below both: nothing
+ * published stands behind it at all. `placeholder` is last because it is not a
+ * status so much as the absence of a value.
  */
 export const STATUS_ORDER: readonly ValueStatus[] = [
   'verified',
   'estimated',
   'conflicting-sources',
+  'guess',
   'placeholder',
 ];
 

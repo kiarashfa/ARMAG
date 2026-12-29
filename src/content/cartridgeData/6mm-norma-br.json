@@ -239,6 +239,36 @@
       "publisher": "Nammo Lapua",
       "url": "https://www.lapua.com/product/6-mm-br-norma-target-cartridge-scenar-l-68g-105gr-4316047/",
       "accessed": "2026-09-24"
+    },
+    {
+      "key": "book-cartridge-6mm-norma-br",
+      "type": "book",
+      "title": "Cartridges of the World",
+      "author": "Frank C. Barnes, edited by W. Todd Woodard",
+      "edition": "14th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2014,
+      "section": "Cartridge Information, 6mm Norma BR"
+    },
+    {
+      "key": "book-cartridge-6mm-bench-rest-remington-6mm-br-remingto",
+      "type": "book",
+      "title": "Cartridges of the World",
+      "author": "Frank C. Barnes, edited by W. Todd Woodard",
+      "edition": "14th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2014,
+      "section": "Chapter 2: Obsolete American Rifle Cartridges, 6mm Bench Rest Remington (6mm BR Remington)"
+    },
+    {
+      "key": "book-cartridge-dimensional-data-saami-maximum-cartridge",
+      "type": "book",
+      "title": "Cartridges of the World",
+      "author": "Frank C. Barnes, edited by W. Todd Woodard",
+      "edition": "14th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2014,
+      "section": "Tables, Dimensional Data (SAAMI Maximum Cartridge Data): .17 Hornet to .50 BMG"
     }
   ]
 }

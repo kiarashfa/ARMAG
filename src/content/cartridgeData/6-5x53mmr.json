@@ -67,6 +67,39 @@
         "sourceNote": "159 grains, converted. From the Wikipedia infobox, which gives it from Melvin Johnson's 1944 book Rifles and Machine Guns, not from a manufacturer."
       },
       "velocityByBarrel": []
+    },
+    {
+      "id": "nl-mannlicher-1895-ball",
+      "name": "Dutch M1895 service ball, 162 gr",
+      "bulletType": "Round nose",
+      "bulletMass": {
+        "value": 10.497,
+        "unit": "g",
+        "status": "verified",
+        "source": "eb1911-rifle",
+        "sourceUrl": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Rifle",
+        "sourceNote": "162 gr as printed for the Dutch Mannlicher of 1895, converted to grams."
+      },
+      "velocityByBarrel": [
+        {
+          "barrelLength": {
+            "value": 790.6,
+            "unit": "mm",
+            "status": "verified",
+            "source": "eb1911-rifle",
+            "sourceUrl": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Rifle",
+            "sourceNote": "Barrel length of the Dutch Mannlicher of 1895 as printed: 31.125 inches."
+          },
+          "velocity": {
+            "value": 741.6,
+            "unit": "m/s",
+            "status": "verified",
+            "source": "eb1911-rifle",
+            "sourceUrl": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Rifle",
+            "sourceNote": "2433 ft/s as printed for the Dutch Mannlicher of 1895."
+          }
+        }
+      ]
     }
   ],
   "images": [
@@ -97,7 +130,7 @@
       }
     }
   ],
-  "lastVerified": "2026-12-10",
+  "lastVerified": "2026-12-29",
   "reviewStatus": "draft",
   "references": [
     {
@@ -110,6 +143,15 @@
       "revision": "1373268869",
       "accessed": "2026-12-10",
       "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "eb1911-rifle",
+      "type": "web",
+      "title": "Rifle, table Details of Modern Military Magazine Rifles (1911 Encyclopædia Britannica, from the British Text Book of Small Arms, 1909)",
+      "publisher": "Wikisource",
+      "lang": "en",
+      "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Rifle",
+      "accessed": "2026-12-29"
     }
   ]
 }

@@ -99,6 +99,48 @@
         "sourceNote": "G1 ballistic coefficient as published."
       },
       "velocityByBarrel": []
+    },
+    {
+      "id": "sb223b-55-sp",
+      "name": "Sellier & Bellot 55 gr SP",
+      "manufacturer": "Sellier & Bellot",
+      "bulletType": "Soft point",
+      "bulletMass": {
+        "value": 3.564,
+        "unit": "g",
+        "status": "verified",
+        "source": "sellier-bellot-sb223b-55-sp",
+        "sourceUrl": "https://www.sellierbellot.us/products/rifle-ammunition/rifle-ammunition-sp/detail/181/",
+        "sourceNote": "55 gr as published, converted to grams."
+      },
+      "bcG1": {
+        "value": 0.207,
+        "unit": "",
+        "status": "verified",
+        "source": "sellier-bellot-sb223b-55-sp",
+        "sourceUrl": "https://www.sellierbellot.us/products/rifle-ammunition/rifle-ammunition-sp/detail/181/",
+        "sourceNote": "G1 ballistic coefficient as published."
+      },
+      "velocityByBarrel": [
+        {
+          "barrelLength": {
+            "value": 596.9,
+            "unit": "mm",
+            "status": "verified",
+            "source": "sellier-bellot-sb223b-55-sp",
+            "sourceUrl": "https://www.sellierbellot.us/products/rifle-ammunition/rifle-ammunition-sp/detail/181/",
+            "sourceNote": "Test barrel length as published: 23½ inches."
+          },
+          "velocity": {
+            "value": 1006.1,
+            "unit": "m/s",
+            "status": "verified",
+            "source": "sellier-bellot-sb223b-55-sp",
+            "sourceUrl": "https://www.sellierbellot.us/products/rifle-ammunition/rifle-ammunition-sp/detail/181/",
+            "sourceNote": "3301 fps as published."
+          }
+        }
+      ]
     }
   ],
   "images": [
@@ -118,7 +160,7 @@
       }
     }
   ],
-  "lastVerified": "2026-08-27",
+  "lastVerified": "2026-12-29",
   "reviewStatus": "spot-checked",
   "references": [
     {
@@ -137,6 +179,35 @@
       "publisher": "Federal Ammunition",
       "url": "https://www.federalpremium.com/rifle/american-eagle/american-eagle-rifle/11-AE223.html",
       "accessed": "2026-08-27"
+    },
+    {
+      "key": "wp-223-remington",
+      "type": "wikipedia",
+      "title": ".223 Remington",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1391253672",
+      "lang": "en",
+      "revision": "1391253672",
+      "license": "CC BY-SA 4.0",
+      "accessed": "2026-12-28"
+    },
+    {
+      "key": "book-cartridge-223-remington",
+      "type": "book",
+      "title": "Cartridges of the World",
+      "author": "Frank C. Barnes, edited by W. Todd Woodard",
+      "edition": "14th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2014,
+      "section": "Cartridge Information, .223 Remington (5.56X45mm)"
+    },
+    {
+      "key": "sellier-bellot-sb223b-55-sp",
+      "type": "manufacturer-spec",
+      "title": "223 Rem. SP 55 grs (SB223B)",
+      "publisher": "Sellier & Bellot",
+      "url": "https://www.sellierbellot.us/products/rifle-ammunition/rifle-ammunition-sp/detail/181/",
+      "accessed": "2026-12-29"
     }
   ]
 }

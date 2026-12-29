@@ -54,6 +54,8 @@ export interface VelocityResult {
   caveat?: string;
 }
 
+const isGuess = (point: VelocityPoint): boolean => point.velocity.status === 'guess';
+
 const usable = (point: VelocityPoint): boolean =>
   point.barrelLength.value !== null && point.velocity.value !== null;
 
@@ -96,7 +98,9 @@ export function velocityForBarrel(
       basis: 'sourced',
       atBarrelLengthMm: barrelLengthMm,
       velocity: derive({
-        formula: 'measured at this barrel length',
+        formula: isGuess(exact)
+          ? 'guessed for this barrel length'
+          : 'measured at this barrel length',
         unit: 'm/s',
         inputs: [{ label: 'v', of: exact.velocity, unit: 'm/s' }],
         compute: ([v]) => v!,
@@ -116,13 +120,19 @@ export function velocityForBarrel(
     return {
       basis: 'nearest-sourced',
       atBarrelLengthMm: nearestMm,
-      caveat: `Measured with a ${nearestMm} mm barrel, not this arm's ${barrelLengthMm} mm. Velocity outside the sourced range is not projected.`,
+      caveat: isGuess(nearest)
+        ? `A guess for a ${nearestMm} mm barrel, not this arm's ${barrelLengthMm} mm. No source gives a velocity for this load.`
+        : `Measured with a ${nearestMm} mm barrel, not this arm's ${barrelLengthMm} mm. Velocity outside the sourced range is not projected.`,
       velocity: derive({
-        formula: 'nearest sourced barrel length, no extrapolation',
+        formula: isGuess(nearest)
+          ? 'guessed velocity, not projected to this barrel length'
+          : 'nearest sourced barrel length, no extrapolation',
         unit: 'm/s',
         inputs: [{ label: `v at ${nearestMm} mm`, of: nearest.velocity, unit: 'm/s' }],
         assumptions: [
-          `This figure belongs to a ${nearestMm} mm barrel. It is shown because it is the closest measurement that exists, not because it applies here.`,
+          isGuess(nearest)
+            ? `This is a guess made for a ${nearestMm} mm barrel. Treat it as a rough indication only.`
+            : `This figure belongs to a ${nearestMm} mm barrel. It is shown because it is the closest measurement that exists, not because it applies here.`,
         ],
         compute: ([v]) => v!,
       }),

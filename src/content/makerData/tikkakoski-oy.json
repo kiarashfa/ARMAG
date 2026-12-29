@@ -17,5 +17,17 @@
       "accessed": "2026-12-10",
       "license": "CC BY-SA 4.0"
     }
-  ]
+  ],
+  "logo": {
+    "src": "images/makers/tikkakoski-oy/logo.webp",
+    "alt": "A gold emblem of two bird heads inside a ring, above the word TIKKA between two bars.",
+    "caption": "The Tikka mark used by Tikkakoski, taken from German Wikipedia.",
+    "width": 461,
+    "height": 340,
+    "credit": {
+      "sourceUrl": "https://de.wikipedia.org/wiki/Tikkakoski_(Unternehmen)",
+      "licenseType": "trademark-nominative-use",
+      "licenseNote": "The mark itself is its owner's trademark, reproduced here to identify the manufacturer whose entry it appears on, which is nominative use."
+    }
+  }
 }

@@ -1,0 +1,120 @@
+{
+  "id": "7-62x36mm-p11",
+  "name": "7.62×36mm underwater dart (HK P11)",
+  "aliases": [
+    {
+      "name": "DM101",
+      "kind": "military"
+    }
+  ],
+  "caseType": "barrel-pack",
+  "standard": "none",
+  "caseLength": {
+    "value": 36,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-heckler-koch-p11",
+    "sourceNote": "The 36 mm of the designation 7.62×36mm.",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1384886749"
+  },
+  "overallLength": {
+    "value": null,
+    "unit": "mm",
+    "status": "placeholder",
+    "sourceNote": "No overall length is published for the sealed round."
+  },
+  "bulletDiameter": {
+    "value": 7.62,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-heckler-koch-p11",
+    "sourceNote": "The calibre of the designation and of the Wikipedia infobox; the dart itself is not dimensioned.",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1384886749"
+  },
+  "loads": [
+    {
+      "id": "dm101",
+      "name": "DM101 underwater dart",
+      "bulletMass": {
+        "value": null,
+        "unit": "g",
+        "status": "conflicting-sources",
+        "source": "mf-p11",
+        "sourceUrl": "https://modernfirearms.net/en/handguns/handguns-en/germany-semi-automatic-pistols/hk-p11-podvodnyj-eng/",
+        "sourceNote": "Modern Firearms reports the projectile weight as 10 g in some accounts and 32 g in others."
+      },
+      "velocityByBarrel": []
+    },
+    {
+      "id": "dm91",
+      "name": "DM91 above-water round",
+      "bulletType": "Tungsten-cored, in a sabot",
+      "bulletMass": {
+        "value": 8.6,
+        "unit": "g",
+        "status": "verified",
+        "source": "mf-p11",
+        "sourceUrl": "https://modernfirearms.net/en/handguns/handguns-en/germany-semi-automatic-pistols/hk-p11-podvodnyj-eng/",
+        "sourceNote": "Bullet weight of the DM91 above-water round as Modern Firearms states it."
+      },
+      "velocityByBarrel": [
+        {
+          "barrelLength": {
+            "value": 150,
+            "unit": "mm",
+            "status": "guess",
+            "sourceNote": "No source gives the barrel length of the P11; this is a guess from the size of the pistol."
+          },
+          "velocity": {
+            "value": 190,
+            "unit": "m/s",
+            "status": "guess",
+            "sourceNote": "Modern Firearms gives 190 m/s for the DM91 above-water round, not the underwater dart, without a barrel length."
+          }
+        }
+      ]
+    }
+  ],
+  "images": [
+    {
+      "src": "images/cartridges/7-62x36mm-p11/hero.webp",
+      "alt": "A black pistol standing in an open wooden case, its barrel cluster facing the viewer with five covered muzzles around a red disc.",
+      "caption": "The barrel cluster of the Heckler & Koch P11, which carries this round in five sealed barrels.",
+      "width": 282,
+      "height": 387,
+      "view": "detail",
+      "credit": {
+        "author": "FoxWar81",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:P11front.jpg",
+        "title": "File:P11front.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-29",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-heckler-koch-p11",
+      "type": "wikipedia",
+      "title": "Heckler & Koch P11",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1384886749",
+      "lang": "en",
+      "revision": "1384886749",
+      "accessed": "2026-12-29",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "mf-p11",
+      "type": "web",
+      "title": "HK P11 underwater pistol",
+      "publisher": "Modern Firearms",
+      "url": "https://modernfirearms.net/en/handguns/handguns-en/germany-semi-automatic-pistols/hk-p11-podvodnyj-eng/",
+      "lang": "en",
+      "accessed": "2026-12-29"
+    }
+  ]
+}

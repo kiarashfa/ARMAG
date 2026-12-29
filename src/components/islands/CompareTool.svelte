@@ -199,6 +199,7 @@
     estimated: 'estimated',
     placeholder: 'not recorded',
     'conflicting-sources': 'sources disagree',
+    guess: 'guess',
   };
 
   const STATUS_CLASS: Record<string, string> = {
@@ -206,6 +207,7 @@
     estimated: 'text-status-estimated',
     placeholder: 'text-status-placeholder',
     'conflicting-sources': 'text-status-conflicting',
+    guess: 'text-status-guess',
   };
 
   const money = (cell: Extract<CompareCell, { kind: 'money' }>): string =>

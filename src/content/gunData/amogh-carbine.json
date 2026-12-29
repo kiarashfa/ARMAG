@@ -1,0 +1,158 @@
+{
+  "id": "amogh-carbine",
+  "name": "Amogh carbine",
+  "kind": "model",
+  "wikidataId": "Q26905799",
+  "makerRef": "ordnance-factories-board",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [],
+  "lineage": {},
+  "type": "carbine",
+  "action": "self-loading",
+  "operatingSystem": "gas-long-stroke",
+  "designedIn": "india",
+  "producedIn": [
+    "india"
+  ],
+  "fireModes": [
+    "semi",
+    "automatic"
+  ],
+  "feedSystem": [
+    "detachable-box"
+  ],
+  "roles": [
+    "personal-defence"
+  ],
+  "massEmpty": {
+    "value": 2.95,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-amogh-carbine",
+    "sourceNote": "From the Wikipedia infobox, without a magazine; it cites an Ordnance Factory Board product page.",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1376785027"
+  },
+  "length": {
+    "value": 800,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-amogh-carbine",
+    "sourceNote": "Stock extended, from the Wikipedia infobox.",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1376785027"
+  },
+  "barrelLength": {
+    "value": 330,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-amogh-carbine",
+    "sourceNote": "From the Wikipedia infobox.",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1376785027"
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "5-56x30mm-minsas",
+      "capacity": {
+        "value": 30,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-amogh-carbine",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1376785027",
+        "sourceNote": "30-round polymer magazine, from the Wikipedia article."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/amogh-carbine/hero.webp",
+      "alt": "A compact black carbine with a side-folding skeleton stock extended, a translucent curved magazine and a rail on the top cover, mounted on a white board.",
+      "caption": "The Amogh carbine with its stock extended.",
+      "width": 1600,
+      "height": 547,
+      "view": "left",
+      "credit": {
+        "author": "Abhiak47",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:AMOGH_-_Carbine.JPG",
+        "title": "File:AMOGH - Carbine.JPG",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    },
+    {
+      "src": "images/guns/amogh-carbine/folded.webp",
+      "alt": "The same carbine with the stock folded away, leaving only the pistol grip behind the receiver.",
+      "caption": "The Amogh with its stock folded.",
+      "width": 1200,
+      "height": 592,
+      "view": "variant",
+      "credit": {
+        "author": "Abhiak47",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:AMOGH_-_Carbine.jpg",
+        "title": "File:AMOGH - Carbine.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    },
+    {
+      "src": "images/guns/amogh-carbine/beside-excalibur.webp",
+      "alt": "Two black rifles mounted one above the other on a white wall with small name cards beside them.",
+      "caption": "The Amogh (top) displayed above an Excalibur rifle, from which it derives.",
+      "width": 500,
+      "height": 375,
+      "view": "variant",
+      "credit": {
+        "author": "Supradip01",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Amogh_&_Excalibur.jpg",
+        "title": "File:Amogh & Excalibur.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-29",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-amogh-carbine",
+      "type": "wikipedia",
+      "title": "Amogh carbine",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1376785027",
+      "lang": "en",
+      "revision": "1376785027",
+      "accessed": "2026-12-29",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "introduced": 2008,
+  "lengthFolded": {
+    "value": 575,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-amogh-carbine",
+    "sourceNote": "Stock folded, from the Wikipedia infobox.",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1376785027"
+  },
+  "cyclicRate": {
+    "value": 700,
+    "unit": "rpm",
+    "status": "estimated",
+    "source": "wp-amogh-carbine",
+    "sourceNote": "From the Wikipedia infobox.",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1376785027"
+  },
+  "effectiveRange": {
+    "value": 200,
+    "unit": "m",
+    "status": "estimated",
+    "source": "wp-amogh-carbine",
+    "sourceNote": "Effective range from the Wikipedia infobox.",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1376785027"
+  }
+}

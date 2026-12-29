@@ -74,7 +74,50 @@
     "sourceNote": "C.I.P. Pmax 1100 bar; 1 bar = 0.1 MPa exactly."
   },
   "pressureStandard": "cip",
-  "loads": [],
+  "loads": [
+    {
+      "id": "magtech-4440a-200-lfn",
+      "name": "Magtech 200 gr LFN",
+      "manufacturer": "Magtech",
+      "bulletType": "Lead flat nose",
+      "bulletMass": {
+        "value": 12.96,
+        "unit": "g",
+        "status": "verified",
+        "source": "magtech-4440a",
+        "sourceUrl": "https://magtechammunition.com/datasheet/?id=1552",
+        "sourceNote": "200 gr as published, converted to grams."
+      },
+      "bcG1": {
+        "value": 0.173,
+        "unit": "",
+        "status": "verified",
+        "source": "magtech-4440a",
+        "sourceUrl": "https://magtechammunition.com/datasheet/?id=1552",
+        "sourceNote": "G1 ballistic coefficient as published."
+      },
+      "velocityByBarrel": [
+        {
+          "barrelLength": {
+            "value": 101.6,
+            "unit": "mm",
+            "status": "verified",
+            "source": "magtech-4440a",
+            "sourceUrl": "https://magtechammunition.com/datasheet/?id=1552",
+            "sourceNote": "The datasheet gives a 4 inch vented test barrel."
+          },
+          "velocity": {
+            "value": 256.0,
+            "unit": "m/s",
+            "status": "verified",
+            "source": "magtech-4440a",
+            "sourceUrl": "https://magtechammunition.com/datasheet/?id=1552",
+            "sourceNote": "840 fps as published, symbol 4440A."
+          }
+        }
+      ]
+    }
+  ],
   "references": [
     {
       "key": "cip-44-40-win",
@@ -95,6 +138,14 @@
       "revision": "1351556125",
       "license": "CC BY-SA 4.0",
       "accessed": "2026-08-31"
+    },
+    {
+      "key": "magtech-4440a",
+      "type": "manufacturer-spec",
+      "title": "44-40 Winchester 200 gr LFN datasheet (4440A)",
+      "publisher": "Magtech",
+      "url": "https://magtechammunition.com/datasheet/?id=1552",
+      "accessed": "2026-12-29"
     }
   ],
   "images": [
@@ -112,7 +163,7 @@
       }
     }
   ],
-  "lastVerified": "2026-08-31",
+  "lastVerified": "2026-12-29",
   "reviewStatus": "compiled",
   "wikidataId": "Q158779"
 }

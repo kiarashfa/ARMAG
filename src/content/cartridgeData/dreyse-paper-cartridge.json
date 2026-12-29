@@ -23,7 +23,39 @@
     "status": "placeholder",
     "sourceNote": "No published overall length for this paper cartridge was found."
   },
-  "loads": [],
+  "loads": [
+    {
+      "id": "acorn-lead",
+      "name": "Acorn-shaped lead bullet",
+      "bulletMass": {
+        "value": 30.97,
+        "unit": "g",
+        "status": "estimated",
+        "source": "web-wikisource-britannica-needle-gun",
+        "sourceUrl": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Needle-Gun",
+        "sourceNote": "The 478 grain lead bullet in the 1911 Encyclopædia Britannica as reproduced by Wikisource, converted to grams."
+      },
+      "bulletType": "lead",
+      "velocityByBarrel": [
+        {
+          "barrelLength": {
+            "value": 850.9,
+            "unit": "mm",
+            "status": "guess",
+            "sourceNote": "A guess: one of the two differing published barrel lengths of the Dreyse needle gun, 33.5 inches."
+          },
+          "velocity": {
+            "value": 305,
+            "unit": "m/s",
+            "status": "guess",
+            "source": "web-wikisource-britannica-needle-gun",
+            "sourceUrl": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Needle-Gun",
+            "sourceNote": "Wikisource's text of the 1911 Encyclopædia Britannica gives 1,000 ft/s for the 1841 pattern without a barrel length."
+          }
+        }
+      ]
+    }
+  ],
   "images": [
     {
       "src": "images/cartridges/dreyse-paper-cartridge/hero.webp",
@@ -53,6 +85,15 @@
       "revision": "1391604036",
       "accessed": "2026-12-22",
       "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "web-wikisource-britannica-needle-gun",
+      "type": "web",
+      "title": "1911 Encyclopædia Britannica: Needle-Gun",
+      "publisher": "Wikisource",
+      "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Needle-Gun",
+      "lang": "en",
+      "accessed": "2026-12-29"
     }
   ]
 }

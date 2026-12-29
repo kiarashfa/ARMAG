@@ -92,10 +92,10 @@
           "velocity": {
             "value": 441.96,
             "unit": "m/s",
-            "status": "verified",
+            "status": "estimated",
             "source": "wp-357-sig",
             "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1371419921",
-            "sourceNote": "1450 ft/s as published in the article's ballistics table."
+            "sourceNote": "1450 ft/s as published in the article's ballistics table. Not confirmed against a maker or service document."
           }
         }
       ]
@@ -126,10 +126,10 @@
           "velocity": {
             "value": 487.68,
             "unit": "m/s",
-            "status": "verified",
+            "status": "estimated",
             "source": "wp-357-sig",
             "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1371419921",
-            "sourceNote": "1600 ft/s as published in the article's ballistics table."
+            "sourceNote": "1600 ft/s as published in the article's ballistics table. Not confirmed against a maker or service document."
           }
         }
       ]
@@ -167,7 +167,7 @@
       }
     }
   ],
-  "lastVerified": "2026-09-01",
+  "lastVerified": "2026-12-28",
   "reviewStatus": "compiled",
   "references": [
     {
@@ -189,6 +189,16 @@
       "url": "https://bobp.cip-bobp.org/uploads/tdcc/tab-iv/tabivcal-en-page53.pdf",
       "revision": "2008-09-23",
       "accessed": "2026-09-01"
+    },
+    {
+      "key": "book-cartridge-357-sig",
+      "type": "book",
+      "title": "Cartridges of the World",
+      "author": "Frank C. Barnes, edited by W. Todd Woodard",
+      "edition": "14th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2014,
+      "section": "Chapter 5: Handgun Cartridges of the World, .357 SIG"
     }
   ]
 }

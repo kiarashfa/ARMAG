@@ -103,10 +103,10 @@
           "velocity": {
             "value": 312.4,
             "unit": "m/s",
-            "status": "verified",
+            "status": "estimated",
             "source": "wp-9-23mm-steyr",
             "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1356444708",
-            "sourceNote": "1025 ft/s as published. The table's numbered ballistics sources put Hornady against this row."
+            "sourceNote": "1025 ft/s as published. The table's numbered ballistics sources put Hornady against this row. Not confirmed against a maker or service document."
           }
         }
       ]
@@ -137,10 +137,10 @@
           "velocity": {
             "value": 329.2,
             "unit": "m/s",
-            "status": "verified",
+            "status": "estimated",
             "source": "wp-9-23mm-steyr",
             "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1356444708",
-            "sourceNote": "1080 ft/s as published. The table's numbered ballistics sources put Fiocchi against this row."
+            "sourceNote": "1080 ft/s as published. The table's numbered ballistics sources put Fiocchi against this row. Not confirmed against a maker or service document."
           }
         }
       ]
@@ -171,10 +171,10 @@
           "velocity": {
             "value": 374.9,
             "unit": "m/s",
-            "status": "verified",
+            "status": "estimated",
             "source": "wp-9-23mm-steyr",
             "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1356444708",
-            "sourceNote": "1230 ft/s as published, the fastest of the three rows. The table's numbered ballistics sources put Hirtenberger against it."
+            "sourceNote": "1230 ft/s as published, the fastest of the three rows. The table's numbered ballistics sources put Hirtenberger against it. Not confirmed against a maker or service document."
           }
         }
       ]

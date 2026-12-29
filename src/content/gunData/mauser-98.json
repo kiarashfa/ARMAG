@@ -132,12 +132,11 @@
   ],
   "fits": [],
   "productionTotal": {
-    "value": 9000000,
+    "value": null,
     "unit": "",
-    "status": "estimated",
-    "sourceNote": "The cited article gives more than nine million, attributed to a Bavarian Army Museum catalogue. Imperial production was spread over at least a dozen plants and no consolidated figure was published at the time.",
+    "status": "conflicting-sources",
     "source": "wp-gewehr-98",
-    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1368993010"
+    "sourceNote": "Wikipedia gives more than nine million, citing a Bavarian Army Museum catalogue. The Standard Catalog of Military Firearms gives about 3.5 million built between 1898 and 1918."
   },
   "images": [
     {
@@ -153,22 +152,8 @@
         "title": "Gewehr 98 noBG",
         "licenseVersion": "4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-      }
-    },
-    {
-      "src": "images/guns/mauser-98/right-profile.webp",
-      "alt": "A Gewehr 98 rifle photographed against a grey background, right side",
-      "caption": "The same rifle against a grey field.",
-      "width": 1200,
-      "height": 480,
-      "credit": {
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gewehr_98_greyBG_02.jpg",
-        "licenseType": "cc-by-sa",
-        "author": "Armémuseum (The Swedish Army Museum)",
-        "title": "Gewehr 98 greyBG 02",
-        "licenseVersion": "4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-      }
+      },
+      "view": "right"
     },
     {
       "src": "images/guns/mauser-98/sectioned-model.webp",
@@ -183,10 +168,57 @@
         "title": "Gewehr 98 Schnittmodell",
         "licenseVersion": "3.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+      },
+      "view": "detail"
+    },
+    {
+      "src": "images/guns/mauser-98/factory-ruins.webp",
+      "alt": "German soldiers in spiked helmets lie among rubble and broken brickwork aiming long rifles",
+      "caption": "Imperial German snipers with Gewehr 98 rifles among factory ruins, 1915.",
+      "view": "in-use",
+      "width": 612,
+      "height": 437,
+      "credit": {
+        "author": "Chicago Tribune",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Imperial_German_soldiers_waiting_for_prey_among_factory_ruins_1915.jpg",
+        "title": "File:Imperial German soldiers waiting for prey among factory ruins 1915.jpg",
+        "licenseType": "public-domain"
+      }
+    },
+    {
+      "src": "images/guns/mauser-98/bolt.webp",
+      "alt": "Two bright steel parts on a white ground: a bolt body with a round-knobbed handle, and below it a firing pin with its coil spring and cocking piece",
+      "caption": "A System 98 bolt, with the firing pin assembly taken out.",
+      "view": "disassembled",
+      "width": 800,
+      "height": 600,
+      "credit": {
+        "author": "Shotgun",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:MauserSystem98Verschluss-04.jpg",
+        "title": "File:MauserSystem98Verschluss-04.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    },
+    {
+      "src": "images/guns/mauser-98/rifle-and-carbine.webp",
+      "alt": "Two bolt-action rifles with wooden stocks side on against white, the upper one long with a straight bolt handle and the lower one shorter with a turned-down handle",
+      "caption": "A full-length 1898 rifle above a shorter Mauser carbine, from the Swedish Army Museum.",
+      "view": "variant",
+      "width": 1200,
+      "height": 375,
+      "credit": {
+        "author": "Armémuseum (The Swedish Army Museum)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mauser_1898_rifle_and_carbine.jpg",
+        "title": "File:Mauser 1898 rifle and carbine.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
       }
     }
   ],
-  "lastVerified": "2026-08-27",
+  "lastVerified": "2026-12-28",
   "reviewStatus": "spot-checked",
   "references": [
     {
@@ -198,6 +230,24 @@
       "revision": "1368993010",
       "license": "CC BY-SA 4.0",
       "accessed": "2026-08-27"
+    },
+    {
+      "key": "book-military-model-98-rifle-gewehr-98",
+      "type": "book",
+      "title": "Standard Catalog of Military Firearms",
+      "author": "Phillip Peterson",
+      "edition": "9th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2020,
+      "section": "Germany, Model 98 Rifle (Gewehr 98)"
     }
-  ]
+  ],
+  "sightGraduation": {
+    "value": 2000,
+    "unit": "m",
+    "status": "verified",
+    "source": "book-military-model-98-rifle-gewehr-98",
+    "sourceSection": "Germany, Model 98 Rifle (Gewehr 98)",
+    "sourceNote": "The pre-1915 V-notch Lange Vizier sight is graduated from 400 to 2,000 metres."
+  }
 }

@@ -100,10 +100,10 @@
           "velocity": {
             "value": 359.7,
             "unit": "m/s",
-            "status": "verified",
+            "status": "estimated",
             "source": "wp-44-magnum",
             "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1368987370",
-            "sourceNote": "Published as 1,180 ft/s."
+            "sourceNote": "Published as 1,180 ft/s. Not confirmed against a maker or service document."
           }
         }
       ]

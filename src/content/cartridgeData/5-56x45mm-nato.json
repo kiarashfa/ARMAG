@@ -23,18 +23,20 @@
   "caseType": "rimless",
   "caseShape": "bottleneck",
   "bulletDiameter": {
-    "value": 5.7,
+    "value": 5.69,
     "unit": "mm",
-    "status": "estimated",
-    "sourceNote": "No free NATO dimensional standard is published. The C.I.P. datasheet for the .223 Remington, which shares this bullet, gives a cartridge-maximum bullet diameter of 5.70 mm.",
-    "source": "cip-223",
-    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/223-rem-170406-en.pdf"
+    "status": "verified",
+    "source": "book-cartridge-dimensional-data-4-85mm-british-to-14-5x",
+    "sourceSection": "Tables, Dimensional Data: 4.85mm British to 14.5x114mm",
+    "sourceNote": "0.224 in, as tabled for 5.56x45mm NATO, converted."
   },
   "caseLength": {
-    "value": null,
+    "value": 44.7,
     "unit": "mm",
-    "status": "placeholder",
-    "sourceNote": "STANAG 4172 is not published free of charge, and C.I.P. standardises only the commercial .223 Remington. No case length is recorded here rather than one borrowed from a different cartridge."
+    "status": "verified",
+    "source": "book-cartridge-dimensional-data-4-85mm-british-to-14-5x",
+    "sourceSection": "Tables, Dimensional Data: 4.85mm British to 14.5x114mm",
+    "sourceNote": "1.76 in, as tabled for 5.56x45mm NATO, converted."
   },
   "overallLength": {
     "value": 57.4,
@@ -132,7 +134,7 @@
       }
     }
   ],
-  "lastVerified": "2026-08-27",
+  "lastVerified": "2026-12-28",
   "reviewStatus": "spot-checked",
   "references": [
     {
@@ -159,15 +161,6 @@
       "note": "Table 2-1, Characteristics of the M16-/M4-series weapons."
     },
     {
-      "key": "cip-223",
-      "type": "standards-body",
-      "title": "C.I.P. TDCC datasheet, 223 Rem.",
-      "publisher": "C.I.P.",
-      "url": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/223-rem-170406-en.pdf",
-      "revision": "Tab. I, dated 1984-06-14, revision 2017-05-17",
-      "accessed": "2026-08-27"
-    },
-    {
       "key": "wp-m16",
       "type": "wikipedia",
       "title": "M16 rifle",
@@ -185,6 +178,50 @@
       "url": "https://www.colt.com/wp-content/uploads/2026/04/2026-MLE-Catalog-Q2.pdf",
       "year": 2026,
       "accessed": "2026-08-27"
+    },
+    {
+      "key": "book-cartridge-5-56x45mm-nato",
+      "type": "book",
+      "title": "Cartridges of the World",
+      "author": "Frank C. Barnes, edited by W. Todd Woodard",
+      "edition": "14th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2014,
+      "section": "Chapter 6: Military Rifle Cartridges of the World, 5.56x45mm NATO"
+    },
+    {
+      "key": "book-cartridge-dimensional-data-4-85mm-british-to-14-5x",
+      "type": "book",
+      "title": "Cartridges of the World",
+      "author": "Frank C. Barnes, edited by W. Todd Woodard",
+      "edition": "14th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2014,
+      "section": "Tables, Dimensional Data: 4.85mm British to 14.5x114mm"
     }
-  ]
+  ],
+  "neckDiameter": {
+    "value": 6.32,
+    "unit": "mm",
+    "status": "verified",
+    "source": "book-cartridge-dimensional-data-4-85mm-british-to-14-5x",
+    "sourceSection": "Tables, Dimensional Data: 4.85mm British to 14.5x114mm",
+    "sourceNote": "0.249 in, as tabled for 5.56x45mm NATO, converted."
+  },
+  "baseDiameter": {
+    "value": 9.47,
+    "unit": "mm",
+    "status": "verified",
+    "source": "book-cartridge-dimensional-data-4-85mm-british-to-14-5x",
+    "sourceSection": "Tables, Dimensional Data: 4.85mm British to 14.5x114mm",
+    "sourceNote": "0.373 in, as tabled for 5.56x45mm NATO, converted."
+  },
+  "rimDiameter": {
+    "value": 9.53,
+    "unit": "mm",
+    "status": "verified",
+    "source": "book-cartridge-dimensional-data-4-85mm-british-to-14-5x",
+    "sourceSection": "Tables, Dimensional Data: 4.85mm British to 14.5x114mm",
+    "sourceNote": "0.375 in, as tabled for 5.56x45mm NATO, converted."
+  }
 }

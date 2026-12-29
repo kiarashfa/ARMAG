@@ -7,19 +7,39 @@
   "familyRef": null,
   "alsoInFamilies": [],
   "aliases": [
-    { "name": "Самозарядный карабин Симонова", "kind": "native" },
-    { "name": "SKS-45", "kind": "military", "note": "The 1949 Tula model, with a spike bayonet." }
+    {
+      "name": "Самозарядный карабин Симонова",
+      "kind": "native"
+    },
+    {
+      "name": "SKS-45",
+      "kind": "military",
+      "note": "The 1949 Tula model, with a spike bayonet."
+    }
   ],
   "lineage": {},
   "type": "carbine",
   "action": "self-loading",
   "operatingSystem": "gas-short-stroke",
   "designedIn": "soviet-union",
-  "producedIn": ["soviet-union", "china", "yugoslavia", "romania"],
+  "producedIn": [
+    "soviet-union",
+    "china",
+    "yugoslavia",
+    "romania"
+  ],
   "introduced": 1949,
-  "productionYears": { "start": 1949, "end": 1958 },
-  "fireModes": ["semi"],
-  "feedSystem": ["fixed-box", "stripper"],
+  "productionYears": {
+    "start": 1949,
+    "end": 1958
+  },
+  "fireModes": [
+    "semi"
+  ],
+  "feedSystem": [
+    "fixed-box",
+    "stripper"
+  ],
   "roles": [],
   "massEmpty": {
     "value": 3.8,
@@ -27,7 +47,7 @@
     "status": "verified",
     "source": "sas-simonov-sks",
     "sourceUrl": "https://www.smallarmssurvey.org/sites/default/files/SAS-weapons-rifles-Simonov-SKS.pdf",
-    "sourceNote": "Unloaded weight, as the Small Arms Survey weapon identification sheet gives it."
+    "sourceNote": "Unloaded weight, as the Small Arms Survey weapon identification sheet gives it. The Standard Catalog of Military Firearms gives about 8.5 lb."
   },
   "length": {
     "value": 1023,
@@ -43,7 +63,7 @@
     "status": "verified",
     "source": "sas-simonov-sks",
     "sourceUrl": "https://www.smallarmssurvey.org/sites/default/files/SAS-weapons-rifles-Simonov-SKS.pdf",
-    "sourceNote": "Barrel length, as the Small Arms Survey weapon identification sheet gives it."
+    "sourceNote": "Barrel length, as the Small Arms Survey weapon identification sheet gives it. The Standard Catalog of Military Firearms prints 20.5 in."
   },
   "chamberings": [
     {
@@ -73,7 +93,8 @@
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:SKS_-_Ryssland_-_AM.045810.jpg",
         "title": "File:SKS - Ryssland - AM.045810.jpg",
         "licenseType": "public-domain"
-      }
+      },
+      "view": "variant"
     },
     {
       "src": "images/guns/sks/field-strip.webp",
@@ -86,10 +107,53 @@
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:SKS_field_strip.jpg",
         "title": "File:SKS field strip.jpg",
         "licenseType": "public-domain"
-      }
+      },
+      "view": "disassembled"
+    },
+    {
+      "src": "images/guns/sks/right-side.webp",
+      "alt": "An SKS carbine with a wooden stock seen from the right on white, muzzle to the right, with the bayonet folded back under the barrel",
+      "caption": "An SKS-45 from the right with its bayonet folded.",
+      "width": 1200,
+      "height": 400,
+      "credit": {
+        "author": "Original uploader BigBattles , cropped and retouched by Atirador",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Simonov-SKS-45.JPG",
+        "title": "File:Simonov-SKS-45.JPG",
+        "licenseType": "public-domain"
+      },
+      "view": "right"
+    },
+    {
+      "src": "images/guns/sks/bayonet.webp",
+      "alt": "Two close views of a muzzle on a tan ground: above, the blade bayonet folded back under the barrel; below, the bayonet swung out ahead of the muzzle",
+      "caption": "The folding blade bayonet of the Soviet SKS, stowed and fixed.",
+      "width": 1200,
+      "height": 709,
+      "credit": {
+        "author": "Vinny",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:SKS_bayonet.JPG",
+        "title": "File:SKS bayonet.JPG",
+        "licenseType": "public-domain"
+      },
+      "view": "detail"
+    },
+    {
+      "src": "images/guns/sks/in-use.webp",
+      "alt": "A man in dark clothes and a helmet crouches in a rock-walled bunker holding a carbine with its bayonet extended",
+      "caption": "A Viet Cong soldier in a bunker with an SKS, a US National Archives photograph.",
+      "width": 817,
+      "height": 1200,
+      "credit": {
+        "author": "Unknown author Unknown author or not provided",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_Viet_Cong_soldier_crouches_in_a_bunker_with_an_SKS_rifle._-_NARA_-_530624.tif",
+        "title": "File:A Viet Cong soldier crouches in a bunker with an SKS rifle. - NARA - 530624.tif",
+        "licenseType": "public-domain"
+      },
+      "view": "in-use"
     }
   ],
-  "lastVerified": "2026-12-07",
+  "lastVerified": "2026-12-28",
   "reviewStatus": "draft",
   "references": [
     {
@@ -111,6 +175,26 @@
       "url": "https://www.smallarmssurvey.org/sites/default/files/SAS-weapons-rifles-Simonov-SKS.pdf",
       "lang": "en",
       "accessed": "2026-12-07"
+    },
+    {
+      "key": "book-military-sks",
+      "type": "book",
+      "title": "Standard Catalog of Military Firearms",
+      "author": "Phillip Peterson",
+      "edition": "9th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2020,
+      "section": "Russia, SKS"
+    },
+    {
+      "key": "book-military-simonov",
+      "type": "book",
+      "title": "Standard Catalog of Military Firearms",
+      "author": "Phillip Peterson",
+      "edition": "9th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2020,
+      "section": "Russia, SIMONOV"
     }
   ]
 }

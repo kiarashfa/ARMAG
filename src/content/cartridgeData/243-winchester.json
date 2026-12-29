@@ -101,10 +101,10 @@
           "velocity": {
             "value": 1196.0,
             "unit": "m/s",
-            "status": "verified",
+            "status": "estimated",
             "source": "wp-243-winchester",
             "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1368413860",
-            "sourceNote": "3925 ft/s as published. The table names Barnes, Federal and Hornady factory specifications among its sources."
+            "sourceNote": "3925 ft/s as published. The table names Barnes, Federal and Hornady factory specifications among its sources. Not confirmed against a maker or service document."
           }
         }
       ]
@@ -135,10 +135,10 @@
           "velocity": {
             "value": 975.4,
             "unit": "m/s",
-            "status": "verified",
+            "status": "estimated",
             "source": "wp-243-winchester",
             "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1368413860",
-            "sourceNote": "3200 ft/s as published."
+            "sourceNote": "3200 ft/s as published. Not confirmed against a maker or service document."
           }
         }
       ]
@@ -168,10 +168,10 @@
           "velocity": {
             "value": 902.2,
             "unit": "m/s",
-            "status": "verified",
+            "status": "estimated",
             "source": "wp-243-winchester",
             "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1368413860",
-            "sourceNote": "2960 ft/s as published."
+            "sourceNote": "2960 ft/s as published. Not confirmed against a maker or service document."
           }
         }
       ]
@@ -207,7 +207,7 @@
       }
     }
   ],
-  "lastVerified": "2026-09-01",
+  "lastVerified": "2026-12-28",
   "reviewStatus": "compiled",
   "references": [
     {
@@ -229,6 +229,16 @@
       "revision": "1368413860",
       "accessed": "2026-09-01",
       "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "book-cartridge-243-winchester",
+      "type": "book",
+      "title": "Cartridges of the World",
+      "author": "Frank C. Barnes, edited by W. Todd Woodard",
+      "edition": "14th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2014,
+      "section": "Cartridge Information, .243 Winchester"
     }
   ]
 }

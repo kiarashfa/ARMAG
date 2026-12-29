@@ -20,5 +20,17 @@
       "license": "CC BY-SA 4.0",
       "accessed": "2026-08-31"
     }
-  ]
+  ],
+  "logo": {
+    "src": "images/makers/erma-werke/logo.webp",
+    "alt": "A purple diamond with the letters ERMA arranged in a circle at its centre.",
+    "caption": "The ERMA diamond, taken from the Internet Movie Firearms Database.",
+    "width": 295,
+    "height": 291,
+    "credit": {
+      "sourceUrl": "https://www.imfdb.org/wiki/Erma_Werke",
+      "licenseType": "trademark-nominative-use",
+      "licenseNote": "The mark itself is its owner's trademark, reproduced here to identify the manufacturer whose entry it appears on, which is nominative use."
+    }
+  }
 }

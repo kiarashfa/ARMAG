@@ -57,12 +57,12 @@
     "sourceNote": "Converted from 49 in, from the infobox; no inline citation is given there."
   },
   "barrelLength": {
-    "value": 846.7,
+    "value": 850.9,
     "unit": "mm",
     "status": "verified",
     "source": "book-gun-martini-henry-rifle",
     "sourceSection": "Single-shot breechloaders, MARTINI-HENRY RIFLE",
-    "sourceNote": "Printed as 33⅓ in (85 cm), converted at 25.4 mm to the inch. Wikipedia's infobox gives 33.22 in, uncited."
+    "sourceNote": "Printed as 33½ in (85 cm), converted at 25.4 mm to the inch. Wikipedia's infobox gives 33.22 in, uncited."
   },
   "effectiveRange": {
     "value": 365.76,

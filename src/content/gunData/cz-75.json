@@ -33,7 +33,7 @@
         "status": "verified",
         "source": "wp-cz-75",
         "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1369040393",
-        "sourceNote": "The article gives 10–26 rounds depending on version and calibre; 16 is the standard full-size magazine."
+        "sourceNote": "The article gives 10–26 rounds depending on version and calibre; 16 is the standard full-size magazine. The Standard Catalog of Military Firearms gives 15 rounds."
       },
       "primary": true
     }
@@ -43,7 +43,7 @@
   "images": [
     {
       "src": "images/guns/cz-75/hero.webp",
-      "alt": "A CZ 75 pistol isolated on white, seen from the left, with “MODEL 75 CAL. 9 PARA” and “MADE IN CZECHOSLOVAKIA” stamped on the slide and chequered black grips",
+      "alt": "A CZ 75 pistol cut out from its background, seen from the left, with “MODEL 75 CAL. 9 PARA” and “MADE IN CZECHOSLOVAKIA” stamped on the slide and chequered black grips",
       "caption": "An original 1977 CZ 75, a first-generation “short rail” gun. The slide sits inside the frame rails rather than outside them, which is the design’s defining feature.",
       "width": 1600,
       "height": 1077,
@@ -54,7 +54,86 @@
         "licenseType": "cc-by-sa",
         "licenseVersion": "3.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
-      }
+      },
+      "view": "left"
+    },
+    {
+      "src": "images/guns/cz-75/field-stripped.webp",
+      "alt": "A CZ 75 taken apart on white: slide stamped CZ 75, recoil spring on its guide, barrel, slide stop, magazine and frame with chequered black grip",
+      "caption": "A CZ 75 field-stripped into its main assemblies.",
+      "width": 946,
+      "height": 702,
+      "credit": {
+        "author": "MatthiasKabel at German Wikipedia",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pistole_cz75_hauptbaugruppen.jpg",
+        "title": "File:Pistole cz75 hauptbaugruppen.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      "view": "disassembled"
+    },
+    {
+      "src": "images/guns/cz-75/right-side.webp",
+      "alt": "A black CZ 75BD pistol lying on a beige surface, muzzle to the right, with a chequered black grip and a spurred round hammer",
+      "caption": "The right side of a CZ 75BD, the version with a decocking lever in place of the manual safety.",
+      "width": 1200,
+      "height": 800,
+      "credit": {
+        "author": "Vitaly V. Kuzmin",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:CZ_75BD_-_ОСН_Сатурн_01.jpg",
+        "title": "File:CZ 75BD - ОСН Сатурн 01.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "view": "right"
+    },
+    {
+      "src": "images/guns/cz-75/automatic.webp",
+      "alt": "A black pistol seen from the left with a compensator ahead of the slide and a spare magazine fixed under the frame in front of the trigger guard",
+      "caption": "The CZ 75 Automatic, the selective-fire version, with its spare magazine mounted as a forward grip.",
+      "width": 1200,
+      "height": 794,
+      "credit": {
+        "author": "Land68",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:CZ_75_AUTOMATIC.jpg",
+        "title": "File:CZ 75 AUTOMATIC.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "view": "variant"
+    },
+    {
+      "src": "images/guns/cz-75/in-use.webp",
+      "alt": "A man in a black helmet and fingerless gloves aims a pistol in both hands aboard a warship, with more black-clad team members behind him",
+      "caption": "A Chilean naval boarding team member trains with a pistol aboard the frigate Blanco Encalada in 2006; only the rear of the gun is in frame.",
+      "width": 1200,
+      "height": 797,
+      "credit": {
+        "author": "U.S. Navy photo by Mass Communication Specialist 2nd Class Christopher Perez",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:US_Navy_060826-N-8298P-026_A_Chilean_Naval_Coast_Guard's_Visit_Board_Search_and_Seizure_(VBSS)_team_conducts_training_aboard_the_Chilean_M-class_frigate_Blanco_Encalada_(FF_15),_during_exercise_PANAMAX_2006.jpg",
+        "title": "File:US Navy 060826-N-8298P-026 A Chilean Naval Coast Guard's Visit Board Search and Seizure (VBSS) team conducts training aboard the Chilean M-class frigate Blanco Encalada (FF 15), during exercise PANAMAX 2006.jpg",
+        "licenseType": "public-domain"
+      },
+      "view": "in-use"
+    },
+    {
+      "src": "images/guns/cz-75/barrel-detail.webp",
+      "alt": "Close view of a fouled pistol barrel removed from the gun and resting on the slide and frame, showing the chamber end and the lug beneath it",
+      "caption": "The barrel of a CZ 75B after shooting, with the cam lug under the chamber that draws it down to unlock.",
+      "width": 1200,
+      "height": 797,
+      "credit": {
+        "author": "ArtBrom",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dirty_Barrel_-_CZ-75B_9mm.jpg",
+        "title": "File:Dirty Barrel - CZ-75B 9mm.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+      },
+      "view": "detail"
     }
   ],
   "id": "cz-75",
@@ -72,9 +151,10 @@
   "massEmpty": {
     "value": 1.12,
     "unit": "kg",
-    "status": "verified",
+    "status": "estimated",
     "source": "wp-cz-75",
-    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1369040393"
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1369040393",
+    "sourceNote": "From the cited article. Not matched by a second source: Modern Firearms gives 1,000 g with an empty magazine."
   },
   "length": {
     "value": 206.3,
@@ -102,7 +182,8 @@
     "unit": "mm",
     "status": "verified",
     "source": "wp-cz-75",
-    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1369040393"
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1369040393",
+    "sourceNote": "The Standard Catalog of Military Firearms prints 4.5 in."
   },
   "effectiveRange": {
     "value": 100,
@@ -130,6 +211,16 @@
       "revision": "1369040393",
       "license": "CC BY-SA 4.0",
       "accessed": "2026-08-31"
+    },
+    {
+      "key": "book-military-cz-75",
+      "type": "book",
+      "title": "Standard Catalog of Military Firearms",
+      "author": "Phillip Peterson",
+      "edition": "9th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2020,
+      "section": "Czechoslovakia, CZ 75"
     }
   ],
   "lastVerified": "2026-08-31",

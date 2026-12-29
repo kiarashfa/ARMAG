@@ -95,10 +95,10 @@
           "velocity": {
             "value": 807.7,
             "unit": "m/s",
-            "status": "verified",
+            "status": "estimated",
             "source": "wp-308-winchester",
             "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1362890330",
-            "sourceNote": "Published as 2,650 ft/s; 1 ft/s = 0.3048 m/s exactly."
+            "sourceNote": "Published as 2,650 ft/s; 1 ft/s = 0.3048 m/s exactly. Not confirmed against a maker or service document."
           }
         }
       ]
@@ -128,10 +128,10 @@
           "velocity": {
             "value": 859.5,
             "unit": "m/s",
-            "status": "verified",
+            "status": "estimated",
             "source": "wp-308-winchester",
             "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1362890330",
-            "sourceNote": "Published as 2,820 ft/s."
+            "sourceNote": "Published as 2,820 ft/s. Not confirmed against a maker or service document."
           }
         }
       ]

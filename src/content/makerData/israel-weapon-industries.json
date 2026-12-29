@@ -21,5 +21,17 @@
       "license": "CC BY-SA 4.0",
       "accessed": "2026-08-31"
     }
-  ]
+  ],
+  "logo": {
+    "src": "images/makers/israel-weapon-industries/logo.webp",
+    "alt": "Red spearhead shapes rising from the dark blue letters IWI.",
+    "caption": "The IWI logo, taken from Wikipedia.",
+    "width": 1200,
+    "height": 955,
+    "credit": {
+      "sourceUrl": "https://en.wikipedia.org/wiki/Israel_Weapon_Industries",
+      "licenseType": "trademark-nominative-use",
+      "licenseNote": "The mark itself is its owner's trademark, reproduced here to identify the manufacturer whose entry it appears on, which is nominative use."
+    }
+  }
 }

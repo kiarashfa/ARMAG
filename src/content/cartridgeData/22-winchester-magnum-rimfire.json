@@ -114,10 +114,10 @@
           "velocity": {
             "value": 701.0,
             "unit": "m/s",
-            "status": "verified",
+            "status": "estimated",
             "source": "wp-22-winchester-magnum-rimfire",
             "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1369626875",
-            "sourceNote": "2300 ft/s as published. The unit was resolved by reproducing the published energy of 352 ft·lbf from mass and velocity."
+            "sourceNote": "2300 ft/s as published. The unit was resolved by reproducing the published energy of 352 ft·lbf from mass and velocity. Not confirmed against a maker or service document."
           }
         }
       ]
@@ -147,10 +147,10 @@
           "velocity": {
             "value": 571.5,
             "unit": "m/s",
-            "status": "verified",
+            "status": "estimated",
             "source": "wp-22-winchester-magnum-rimfire",
             "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1369626875",
-            "sourceNote": "1875 ft/s as published. The unit was resolved by reproducing the published energy of 312 ft·lbf from mass and velocity."
+            "sourceNote": "1875 ft/s as published. The unit was resolved by reproducing the published energy of 312 ft·lbf from mass and velocity. Not confirmed against a maker or service document."
           }
         }
       ]
@@ -180,10 +180,10 @@
           "velocity": {
             "value": 466.3,
             "unit": "m/s",
-            "status": "verified",
+            "status": "estimated",
             "source": "wp-22-winchester-magnum-rimfire",
             "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1369626875",
-            "sourceNote": "1530 ft/s as published. The unit was resolved by reproducing the published energy of 260 ft·lbf from mass and velocity."
+            "sourceNote": "1530 ft/s as published. The unit was resolved by reproducing the published energy of 260 ft·lbf from mass and velocity. Not confirmed against a maker or service document."
           }
         }
       ]

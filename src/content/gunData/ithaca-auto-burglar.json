@@ -60,10 +60,10 @@
   "massEmpty": {
     "value": 2,
     "unit": "kg",
-    "status": "verified",
+    "status": "estimated",
     "source": "wp-ithaca-auto-burglar",
     "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1293391475",
-    "sourceNote": "Published as 2 kg, with 4.5 lb given alongside it."
+    "sourceNote": "Published as 2 kg, with 4.5 lb given alongside it. Not matched by a second source."
   },
   "length": {
     "value": 406,

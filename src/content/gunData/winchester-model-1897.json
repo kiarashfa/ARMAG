@@ -30,28 +30,28 @@
     "personal-defence"
   ],
   "massEmpty": {
-    "value": 3.63,
+    "value": 3.6,
     "unit": "kg",
-    "status": "estimated",
-    "source": "wp-winchester-model-1897",
-    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1390526866",
-    "sourceNote": "The Wikipedia infobox gives 8 lb (3.6 kg) with no citation for that figure, and does not say whether a magazine is included."
+    "status": "verified",
+    "source": "mf-winchester-1897",
+    "sourceUrl": "https://modernfirearms.net/en/shotguns/u-s-a-shotguns/winchester-1897-2/",
+    "sourceNote": "Modern Firearms gives 3.6 kg empty for the 12-gauge gun. Wikipedia's infobox gives 8 lb (3.6 kg), uncited, and agrees."
   },
   "length": {
     "value": 997,
     "unit": "mm",
-    "status": "estimated",
-    "source": "wp-winchester-model-1897",
-    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1390526866",
-    "sourceNote": "The Wikipedia infobox gives an overall length of 39.25 inches with no citation for that figure. It pairs with the 20-inch barrel recorded below."
+    "status": "verified",
+    "source": "mf-winchester-1897",
+    "sourceUrl": "https://modernfirearms.net/en/shotguns/u-s-a-shotguns/winchester-1897-2/",
+    "sourceNote": "Modern Firearms gives an overall length of 997 mm for the 12-gauge gun, the same figure as Wikipedia's infobox (39.25 inches)."
   },
   "barrelLength": {
-    "value": 508,
+    "value": 511,
     "unit": "mm",
-    "status": "estimated",
-    "source": "wp-winchester-model-1897",
-    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1390526866",
-    "sourceNote": "The Wikipedia infobox gives a 20-inch barrel, which the article names as the shortest special-order length. The article gives 30 inches, or 762 mm, as the standard 12-gauge barrel."
+    "status": "verified",
+    "source": "mf-winchester-1897",
+    "sourceUrl": "https://modernfirearms.net/en/shotguns/u-s-a-shotguns/winchester-1897-2/",
+    "sourceNote": "Modern Firearms gives 511 mm with the 997 mm overall length, the short 20-inch configuration. The standard sporting 12-gauge barrel was 30 inches (762 mm)."
   },
   "chamberings": [
     {
@@ -59,10 +59,10 @@
       "capacity": {
         "value": 5,
         "unit": "",
-        "status": "estimated",
-        "source": "wp-winchester-model-1897",
-        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1390526866",
-        "sourceNote": "The Wikipedia infobox gives a five-round tubular magazine, with one more round in the chamber for six in total. The count recorded here is the tube only."
+        "status": "verified",
+        "source": "mf-winchester-1897",
+        "sourceUrl": "https://modernfirearms.net/en/shotguns/u-s-a-shotguns/winchester-1897-2/",
+        "sourceNote": "Modern Firearms gives a magazine capacity of 5 rounds, matching the five-round tube in Wikipedia's infobox. The count is the tube only, with one more round in the chamber. Gun: A Visual History labels the tube of a military example as holding six rounds."
       },
       "primary": true
     },
@@ -91,7 +91,8 @@
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:12_gauge_shotgun,_pump_type,_model_1897_Winchester;_Exposed_hammer;_reddish_hardwood_(possibly_cherry)_butt_stock;_pump_handle_(e5a4ca9b-5577-4977-9e81-821214b9c52d).jpg",
         "title": "File:12 gauge shotgun, pump type, model 1897 Winchester; Exposed hammer; reddish hardwood (possibly cherry) butt stock; pump handle (e5a4ca9b-5577-4977-9e81-821214b9c52d).jpg",
         "licenseType": "public-domain"
-      }
+      },
+      "view": "right"
     },
     {
       "src": "images/guns/winchester-model-1897/bayonet-mount.webp",
@@ -103,6 +104,35 @@
         "author": "Rubyt38",
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bayonet_Mount.JPG",
         "title": "File:Bayonet Mount.JPG",
+        "licenseType": "public-domain"
+      },
+      "view": "detail"
+    },
+    {
+      "src": "images/guns/winchester-model-1897/action.webp",
+      "alt": "A pump-action shotgun lying on a pale cloth with its slide drawn back, showing the open action, the wooden fore-end and the wooden butt.",
+      "caption": "The action of a Winchester Model 1897 pump shotgun with the slide drawn back, photographed on a cloth.",
+      "width": 1200,
+      "height": 900,
+      "view": "detail",
+      "credit": {
+        "author": "Rubyt38",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Action_open.JPG",
+        "title": "File:Action open.JPG",
+        "licenseType": "public-domain"
+      }
+    },
+    {
+      "src": "images/guns/winchester-model-1897/norinco.webp",
+      "alt": "Two pump shotguns lying one above the other on a pale cloth, both with wooden stocks and ribbed wooden fore-ends.",
+      "caption": "A Winchester Model 1897 shown beside a Norinco copy of the gun, the Chinese-made version described in the text.",
+      "width": 1200,
+      "height": 900,
+      "view": "variant",
+      "credit": {
+        "author": "Rubyt38",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:97_and_Norinco.JPG",
+        "title": "File:97 and Norinco.JPG",
         "licenseType": "public-domain"
       }
     }
@@ -120,6 +150,26 @@
       "revision": "1390526866",
       "accessed": "2026-12-10",
       "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "mf-winchester-1897",
+      "type": "web",
+      "title": "Winchester 1897 shotgun (USA)",
+      "publisher": "Modern Firearms",
+      "url": "https://modernfirearms.net/en/shotguns/u-s-a-shotguns/winchester-1897-2/",
+      "lang": "en",
+      "accessed": "2026-12-28"
+    },
+    {
+      "key": "book-gun-early-combat-shotguns",
+      "type": "book",
+      "title": "Gun: A Visual History",
+      "author": "DK Publishing",
+      "edition": "Paperback edition",
+      "publisher": "DK Publishing",
+      "year": 2012,
+      "section": "Early combat shotguns",
+      "page": "251"
     }
   ]
 }

@@ -189,8 +189,8 @@
   "images": [
     {
       "src": "images/guns/glock-17/hero.webp",
-      "alt": "A Glock 17 pistol photographed from the right side on a plain surface",
-      "caption": "A Glock 17, right side.",
+      "alt": "A Glock 17 pistol photographed from the left side on a plain surface",
+      "caption": "A Glock 17, left side.",
       "width": 1600,
       "height": 1063,
       "credit": {
@@ -200,7 +200,8 @@
         "title": "Glock 17 (6825676904)",
         "licenseVersion": "2.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
-      }
+      },
+      "view": "left"
     },
     {
       "src": "images/guns/glock-17/size-comparison.webp",
@@ -215,11 +216,12 @@
         "title": "GLOCK 171926E",
         "licenseVersion": "4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-      }
+      },
+      "view": "variant"
     },
     {
       "src": "images/guns/glock-17/atf-right-profile.webp",
-      "alt": "A Glock 17 pistol isolated against a white background, right side profile",
+      "alt": "A Glock 17 pistol isolated against a white background, left side profile",
       "caption": "A studio profile released by the US Bureau of Alcohol, Tobacco, Firearms and Explosives.",
       "width": 1200,
       "height": 600,
@@ -228,7 +230,8 @@
         "licenseType": "public-domain",
         "author": "U.S. Bureau of Alcohol, Tobacco, Firearms and Explosives",
         "title": "Glock 17 (transparent background)"
-      }
+      },
+      "view": "left"
     },
     {
       "src": "images/guns/glock-17/tampere-police-museum.webp",
@@ -243,10 +246,39 @@
         "title": "Glock pistols",
         "licenseVersion": "3.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "view": "variant"
+    },
+    {
+      "src": "images/guns/glock-17/firing.webp",
+      "alt": "A soldier in a helmet, seen from behind through a wire screen, aims a pistol with both hands down an outdoor shooting range",
+      "caption": "US Army Reserve Capt. Joy Petway firing a Glock 17 at a shooting competition near Helsinki.",
+      "view": "in-use",
+      "width": 1200,
+      "height": 798,
+      "credit": {
+        "author": "U.S. Army USARC by Calvin Reimold",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Army_Reserve_Capt_Joy_Petway_fires_a_Glock_17_pistol_(7883259).jpg",
+        "title": "File:Army Reserve Capt Joy Petway fires a Glock 17 pistol (7883259).jpg",
+        "licenseType": "public-domain"
+      }
+    },
+    {
+      "src": "images/guns/glock-17/magazine.webp",
+      "alt": "A black double-stack pistol magazine stood upright, showing numbered witness holes down its back and a cartridge at the top",
+      "caption": "A Glock 17 magazine loaded with cartridges, showing the numbered witness holes.",
+      "view": "detail",
+      "width": 625,
+      "height": 1200,
+      "credit": {
+        "author": "MoserB",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Glock_17_magazine.JPG",
+        "title": "File:Glock 17 magazine.JPG",
+        "licenseType": "public-domain"
       }
     }
   ],
-  "lastVerified": "2026-08-27",
+  "lastVerified": "2026-12-28",
   "reviewStatus": "spot-checked",
   "references": [
     {
@@ -266,6 +298,16 @@
       "revision": "1371474807",
       "license": "CC BY-SA 4.0",
       "accessed": "2026-08-27"
+    },
+    {
+      "key": "book-military-glock-17",
+      "type": "book",
+      "title": "Standard Catalog of Military Firearms",
+      "author": "Phillip Peterson",
+      "edition": "9th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2020,
+      "section": "Austria/Hungary & Austria, Glock 17"
     }
   ]
 }

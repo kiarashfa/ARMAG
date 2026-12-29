@@ -19,6 +19,7 @@ import Breadcrumbs from '../blocks/Breadcrumbs.astro';
 import ImageFigure from '../blocks/ImageFigure.astro';
 import Section from '../blocks/Section.astro';
 import SpecRow from '../blocks/SpecRow.astro';
+import StatusBadge from '../blocks/StatusBadge.astro';
 import SpecTable from '../blocks/SpecTable.astro';
 import UnitValue from '../blocks/UnitValue.astro';
 
@@ -123,7 +124,7 @@ const jsonLd = entryArticle({
       standfirst={
         identityOnly
           ? undefined
-          : 'Velocity is recorded per barrel length as published. A gun page interpolates between these points and never projects beyond them.'
+          : 'Velocity is recorded per barrel length. A gun page interpolates between these points and never projects beyond them. A figure marked as a guess comes from no source.'
       }
     >
       {identityOnly ? (
@@ -152,7 +153,7 @@ const jsonLd = entryArticle({
                 <div class="mt-4 overflow-x-auto">
                   <table class="type-data w-full min-w-[20rem] text-sm">
                     <caption class="type-data pb-2 text-left text-xs text-ink-muted">
-                      Sourced velocity by barrel length
+                      Velocity by barrel length
                     </caption>
                     <thead>
                       <tr class="border-b border-line-strong text-left text-ink-muted">
@@ -169,9 +170,11 @@ const jsonLd = entryArticle({
                         <tr class="border-b border-line">
                           <td class="p-2 text-ink-secondary">
                             <UnitValue value={point.barrelLength.value} unit="mm" />
+                            <StatusBadge status={point.barrelLength.status} />
                           </td>
                           <td class="p-2 text-ink">
                             <UnitValue value={point.velocity.value} unit="m/s" />
+                            <StatusBadge status={point.velocity.status} />
                           </td>
                         </tr>
                       ))}

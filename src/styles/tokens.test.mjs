@@ -129,6 +129,7 @@ const TEXT_TOKENS = [
   '--color-status-estimated',
   '--color-status-placeholder',
   '--color-status-conflicting',
+  '--color-status-guess',
   ...TYPES.map((t) => `--color-type-${t}`),
 ];
 

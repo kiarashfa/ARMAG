@@ -36,6 +36,39 @@
         "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1380510200",
         "sourceNote": "196 grains from the infobox, converted. No test barrel is stated, so no velocity is recorded."
       }
+    },
+    {
+      "id": "dk-krag-1889-ball",
+      "name": "Danish M1889 service ball, 237 gr",
+      "bulletType": "Round nose",
+      "bulletMass": {
+        "value": 15.357,
+        "unit": "g",
+        "status": "verified",
+        "source": "eb1911-rifle",
+        "sourceUrl": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Rifle",
+        "sourceNote": "237 gr as printed for the Danish Krag-Jorgensen of 1889, converted to grams."
+      },
+      "velocityByBarrel": [
+        {
+          "barrelLength": {
+            "value": 835.7,
+            "unit": "mm",
+            "status": "verified",
+            "source": "eb1911-rifle",
+            "sourceUrl": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Rifle",
+            "sourceNote": "Barrel length of the Danish Krag-Jorgensen of 1889 as printed: 32.9 inches."
+          },
+          "velocity": {
+            "value": 599.8,
+            "unit": "m/s",
+            "status": "verified",
+            "source": "eb1911-rifle",
+            "sourceUrl": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Rifle",
+            "sourceNote": "1968 ft/s as printed for the Danish Krag-Jorgensen of 1889."
+          }
+        }
+      ]
     }
   ],
   "images": [
@@ -81,7 +114,7 @@
       }
     }
   ],
-  "lastVerified": "2026-11-19",
+  "lastVerified": "2026-12-29",
   "reviewStatus": "draft",
   "references": [
     {
@@ -94,6 +127,15 @@
       "revision": "1380510200",
       "accessed": "2026-11-19",
       "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "eb1911-rifle",
+      "type": "web",
+      "title": "Rifle, table Details of Modern Military Magazine Rifles (1911 Encyclopædia Britannica, from the British Text Book of Small Arms, 1909)",
+      "publisher": "Wikisource",
+      "lang": "en",
+      "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Rifle",
+      "accessed": "2026-12-29"
     }
   ],
   "pressureStandard": "cip",

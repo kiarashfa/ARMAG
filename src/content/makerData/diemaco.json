@@ -20,5 +20,17 @@
       "accessed": "2026-09-04",
       "license": "CC BY-SA 4.0"
     }
-  ]
+  ],
+  "logo": {
+    "src": "images/makers/diemaco/logo.webp",
+    "alt": "A black side view of a rifle upper receiver and barrel with the word DIEMACO set in the handguard.",
+    "caption": "The Diemaco mark, as reproduced by Calibre magazine.",
+    "width": 750,
+    "height": 400,
+    "credit": {
+      "sourceUrl": "https://calibremag.ca/colt-bankruptcy-what-it-means-for-colt-canada/",
+      "licenseType": "trademark-nominative-use",
+      "licenseNote": "The mark itself is its owner's trademark, reproduced here to identify the manufacturer whose entry it appears on, which is nominative use."
+    }
+  }
 }

@@ -410,7 +410,9 @@ async function cmdRefs(title, field, lang) {
   }
   for (const [i, cite] of cited.entries()) {
     console.log(`--- ref ${i + 1} ---`);
-    console.log(plain(cite.text).slice(0, 800) || `ref "${cite.name}" is not defined in this article`);
+    console.log(
+      plain(cite.text).slice(0, 800) || `ref "${cite.name}" is not defined in this article`,
+    );
     console.log('');
   }
   const urls = cited.flatMap((c) => c.urls);

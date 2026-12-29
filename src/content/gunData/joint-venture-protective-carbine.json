@@ -1,0 +1,171 @@
+{
+  "id": "joint-venture-protective-carbine",
+  "name": "Joint Venture Protective Carbine",
+  "kind": "model",
+  "wikidataId": "Q6888883",
+  "makerRef": "ordnance-factories-board",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    {
+      "name": "JVPC",
+      "kind": "military"
+    },
+    {
+      "name": "Modern Sub Machine Carbine",
+      "kind": "military"
+    },
+    {
+      "name": "MSMC",
+      "kind": "military"
+    }
+  ],
+  "lineage": {},
+  "type": "carbine",
+  "action": "self-loading",
+  "operatingSystem": "gas-long-stroke",
+  "designedIn": "india",
+  "producedIn": [
+    "india"
+  ],
+  "fireModes": [
+    "semi",
+    "automatic"
+  ],
+  "feedSystem": [
+    "detachable-box"
+  ],
+  "roles": [
+    "personal-defence"
+  ],
+  "massEmpty": {
+    "value": 2.98,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "wp-joint-venture-protective-carbine",
+    "sourceNote": "Empty weight from the Wikipedia infobox. Modern Firearms gives the same figure for the earlier MSMC form.",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1368204145"
+  },
+  "length": {
+    "value": 745,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-joint-venture-protective-carbine",
+    "sourceNote": "Stock extended, from the Wikipedia article, which credits DRDO's Technology Focus.",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1368204145"
+  },
+  "barrelLength": {
+    "value": 300,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-joint-venture-protective-carbine",
+    "sourceNote": "From the Wikipedia article, which credits DRDO's Technology Focus.",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1368204145"
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "5-56x30mm-minsas",
+      "capacity": {
+        "value": 30,
+        "unit": "",
+        "status": "estimated",
+        "source": "wp-joint-venture-protective-carbine",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1368204145",
+        "sourceNote": "30-round magazine, from the Wikipedia infobox."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/joint-venture-protective-carbine/hero.webp",
+      "alt": "A black compact carbine with a reflex sight, a vertical foregrip, a curved magazine in the pistol grip and a telescoping stock, on a plain gray background.",
+      "caption": "The JVPC with a reflex sight and a vertical foregrip.",
+      "width": 1600,
+      "height": 963,
+      "view": "right",
+      "credit": {
+        "author": "FoxtAl",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:DRDOJVPC.png",
+        "title": "File:DRDOJVPC.png",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "src": "images/guns/joint-venture-protective-carbine/exhibit.webp",
+      "alt": "A black carbine with a wire stock and a reflex sight standing on a display table in front of rifles and a placard.",
+      "caption": "A Modern Sub Machine Carbine on exhibition, the form that preceded the JVPC name.",
+      "width": 1200,
+      "height": 651,
+      "view": "variant",
+      "credit": {
+        "author": "Abhiak47",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:MSMC_-_Modern_Sub_Machine_Carbine.jpg",
+        "title": "File:MSMC - Modern Sub Machine Carbine.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    },
+    {
+      "src": "images/guns/joint-venture-protective-carbine/show-stand.webp",
+      "alt": "A tall view of an exhibition stand with a compact black carbine on a shelf above a belt-fed machine gun and a printed boat poster.",
+      "caption": "The MSMC, above, shown beside a 7.62×51mm machine gun on an exhibition stand.",
+      "width": 540,
+      "height": 1200,
+      "view": "variant",
+      "credit": {
+        "author": "BbQqHh",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:MSMC_&_7.62x51_machine_gun.jpg",
+        "title": "File:MSMC & 7.62x51 machine gun.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-29",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-joint-venture-protective-carbine",
+      "type": "wikipedia",
+      "title": "Joint Venture Protective Carbine",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1368204145",
+      "lang": "en",
+      "revision": "1368204145",
+      "accessed": "2026-12-29",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "introduced": 2017,
+  "lengthFolded": {
+    "value": 552,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-joint-venture-protective-carbine",
+    "sourceNote": "Stock collapsed, from the Wikipedia article, which credits DRDO's Technology Focus.",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1368204145"
+  },
+  "cyclicRate": {
+    "value": 850,
+    "unit": "rpm",
+    "status": "estimated",
+    "source": "wp-joint-venture-protective-carbine",
+    "sourceNote": "Midpoint of the 800 to 900 rounds per minute in the Wikipedia infobox.",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1368204145"
+  },
+  "effectiveRange": {
+    "value": 200,
+    "unit": "m",
+    "status": "estimated",
+    "source": "wp-joint-venture-protective-carbine",
+    "sourceNote": "The lower end of the 200 to 300 m in the Wikipedia infobox.",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1368204145"
+  }
+}

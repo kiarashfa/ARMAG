@@ -75,6 +75,11 @@
       "id": "revolver",
       "label": "Revolver action",
       "description": "A hand- or trigger-rotated cylinder indexes the next chamber."
+    },
+    {
+      "id": "barrel-cluster",
+      "label": "Barrel cluster",
+      "description": "Several fixed barrels loaded together as a sealed pack and fired one at a time."
     }
   ]
 }

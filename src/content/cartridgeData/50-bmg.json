@@ -64,7 +64,42 @@
     "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1364906082",
     "sourceNote": "C.I.P. does not list 12.7×99mm and the NATO standard is not free, so this is the uncited infobox figure of the article named, converted from inches. It is a lead, not a standard."
   },
-  "loads": [],
+  "loads": [
+    {
+      "id": "hornady-750-amax",
+      "name": "Hornady Match 750 gr A-MAX",
+      "manufacturer": "Hornady",
+      "bulletType": "A-MAX",
+      "bulletMass": {
+        "value": 48.599,
+        "unit": "g",
+        "status": "verified",
+        "source": "hornady-50bmg-amax",
+        "sourceUrl": "https://www.hornady.com/ammunition/rifle/50-bmg-750-gr-a-max-match",
+        "sourceNote": "750 gr as published, converted to grams."
+      },
+      "velocityByBarrel": [
+        {
+          "barrelLength": {
+            "value": 914.4,
+            "unit": "mm",
+            "status": "verified",
+            "source": "hornady-50bmg-amax",
+            "sourceUrl": "https://www.hornady.com/ammunition/rifle/50-bmg-750-gr-a-max-match",
+            "sourceNote": "Test barrel length as published: 36 inches."
+          },
+          "velocity": {
+            "value": 858.0,
+            "unit": "m/s",
+            "status": "verified",
+            "source": "hornady-50bmg-amax",
+            "sourceUrl": "https://www.hornady.com/ammunition/rifle/50-bmg-750-gr-a-max-match",
+            "sourceNote": "2815 fps as published."
+          }
+        }
+      ]
+    }
+  ],
   "references": [
     {
       "key": "wp-50-bmg",
@@ -76,6 +111,14 @@
       "revision": "1364906082",
       "license": "CC BY-SA 4.0",
       "accessed": "2026-08-31"
+    },
+    {
+      "key": "hornady-50bmg-amax",
+      "type": "manufacturer-spec",
+      "title": "50 BMG 750 gr A-MAX Match",
+      "publisher": "Hornady",
+      "url": "https://www.hornady.com/ammunition/rifle/50-bmg-750-gr-a-max-match",
+      "accessed": "2026-12-29"
     }
   ],
   "images": [
@@ -95,7 +138,7 @@
       }
     }
   ],
-  "lastVerified": "2026-08-31",
+  "lastVerified": "2026-12-29",
   "reviewStatus": "compiled",
   "wikidataId": "Q171628"
 }

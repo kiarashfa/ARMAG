@@ -51,7 +51,24 @@
         "sourceUrl": "https://www.forgottenweapons.com/early-automatic-pistols/bergmann-simplex/",
         "sourceNote": "A 71 grain bullet as stated in the Forgotten Weapons article, converted to grams."
       },
-      "velocityByBarrel": []
+      "velocityByBarrel": [
+        {
+          "barrelLength": {
+            "value": 89,
+            "unit": "mm",
+            "status": "guess",
+            "sourceNote": "The barrel length of the Bergmann Simplex pistol, picked to go with the velocity. No source says what barrel the velocity was measured from."
+          },
+          "velocity": {
+            "value": 240.8,
+            "unit": "m/s",
+            "status": "guess",
+            "source": "web-forgotten-weapons-simplex",
+            "sourceUrl": "https://www.forgottenweapons.com/early-automatic-pistols/bergmann-simplex/",
+            "sourceNote": "Forgotten Weapons gives 790 ft/s for this loading without saying what barrel it was measured from."
+          }
+        }
+      ]
     }
   ],
   "images": [],

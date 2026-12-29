@@ -237,6 +237,7 @@ const AXES: Record<string, string> = {
  * exemption quietly suppressing a row that ought to have appeared.
  */
 const GUN_SKIP: Record<string, string> = {
+  introducedUnrecorded: 'a note to the build that no year exists, not a fact about the arm',
   id: 'the slug, not a fact about the arm',
   name: 'the column heading itself',
   nativeName: 'rendered in the hero, under the display name',

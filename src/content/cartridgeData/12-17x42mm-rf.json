@@ -59,6 +59,41 @@
     "status": "placeholder",
     "sourceNote": "The Wikipedia infobox gives a range, 89.63 to 103.42 MPa, and does not say which form each value belongs to, so no single figure is recorded."
   },
+  "loads": [
+    {
+      "id": "swedish-service-lead",
+      "name": "Swedish service lead bullet",
+      "bulletMass": {
+        "value": 24,
+        "unit": "g",
+        "status": "estimated",
+        "source": "wp-12-17x42mm-rf",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1365267294",
+        "sourceNote": "Wikipedia gives a 24 g lead bullet for the Swedish service cartridge."
+      },
+      "bulletType": "lead",
+      "velocityByBarrel": [
+        {
+          "barrelLength": {
+            "value": 955,
+            "unit": "mm",
+            "status": "estimated",
+            "source": "wp-12-17x42mm-rf",
+            "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1365267294",
+            "sourceNote": "The rifle barrel length Wikipedia states for the Swedish service velocity."
+          },
+          "velocity": {
+            "value": 386,
+            "unit": "m/s",
+            "status": "estimated",
+            "source": "wp-12-17x42mm-rf",
+            "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1365267294",
+            "sourceNote": "Wikipedia gives 386 m/s for the Swedish service cartridge through a 955 mm rifle barrel."
+          }
+        }
+      ]
+    }
+  ],
   "images": [
     {
       "src": "images/cartridges/12-17x42mm-rf/hero.webp",

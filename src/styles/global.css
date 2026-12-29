@@ -146,6 +146,7 @@
   --color-status-estimated: oklch(80% 0.14 88);
   --color-status-placeholder: oklch(68% 0.008 255);
   --color-status-conflicting: oklch(72% 0.16 22);
+  --color-status-guess: oklch(75% 0.14 320);
 
   /*
    * Content accents, per firearm TYPE — never per manufacturer.
@@ -212,6 +213,7 @@
   --color-status-estimated: oklch(46% 0.13 88);
   --color-status-placeholder: oklch(48% 0.01 255);
   --color-status-conflicting: oklch(46% 0.17 22);
+  --color-status-guess: oklch(46% 0.16 320);
 
   --color-type-handgun: oklch(46% 0.1 72);
   --color-type-handgun-surface: oklch(93% 0.045 72);

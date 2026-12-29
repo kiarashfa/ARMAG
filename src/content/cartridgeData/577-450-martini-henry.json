@@ -63,9 +63,27 @@
         "value": 31.1,
         "unit": "g",
         "status": "estimated",
-        "sourceNote": "480 gr lead-alloy bullet, Cartridges of the World, via the Wikipedia infobox. No test-barrel length is stated for the load's published velocity, so velocity is not recorded."
+        "sourceNote": "480 gr lead-alloy bullet, from Cartridges of the World by way of the Wikipedia infobox."
       },
-      "bulletType": "lead alloy"
+      "bulletType": "lead alloy",
+      "velocityByBarrel": [
+        {
+          "barrelLength": {
+            "value": 850.9,
+            "unit": "mm",
+            "status": "guess",
+            "sourceNote": "The barrel length of the Martini-Henry rifle, picked to go with the velocity. No source says what barrel the velocity was measured from."
+          },
+          "velocity": {
+            "value": 411.5,
+            "unit": "m/s",
+            "status": "guess",
+            "source": "wp-577-450-martini-henry",
+            "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1366237810",
+            "sourceNote": "Wikipedia lists 1,300 to 1,350 ft/s for the 480 grain bullet without a barrel length. The upper figure is used."
+          }
+        }
+      ]
     }
   ],
   "images": [

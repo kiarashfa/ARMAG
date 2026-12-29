@@ -114,10 +114,10 @@
           "velocity": {
             "value": 770.0,
             "unit": "m/s",
-            "status": "verified",
+            "status": "estimated",
             "source": "wp-6-5-50mmsr-arisaka",
             "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1368569657",
-            "sourceNote": "770 m/s as published, in an infobox that declares SI ballistics."
+            "sourceNote": "770 m/s as published, in an infobox that declares SI ballistics. Not confirmed against a maker or service document."
           }
         }
       ]

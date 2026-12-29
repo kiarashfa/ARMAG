@@ -106,10 +106,10 @@
           "velocity": {
             "value": 920.5,
             "unit": "m/s",
-            "status": "verified",
+            "status": "estimated",
             "source": "wp-6-5mm-creedmoor",
             "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1357301146",
-            "sourceNote": "3020 ft/s as published. The table's stated ballistics sources are Hornady, SAAMI and C.I.P."
+            "sourceNote": "3020 ft/s as published. The table's stated ballistics sources are Hornady, SAAMI and C.I.P. Not confirmed against a maker or service document."
           }
         }
       ]
@@ -140,10 +140,10 @@
           "velocity": {
             "value": 826.0,
             "unit": "m/s",
-            "status": "verified",
+            "status": "estimated",
             "source": "wp-6-5mm-creedmoor",
             "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1357301146",
-            "sourceNote": "2710 ft/s as published."
+            "sourceNote": "2710 ft/s as published. Not confirmed against a maker or service document."
           }
         }
       ]

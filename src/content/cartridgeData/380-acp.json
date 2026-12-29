@@ -106,10 +106,10 @@
           "velocity": {
             "value": 298.7,
             "unit": "m/s",
-            "status": "verified",
+            "status": "estimated",
             "source": "wp-380-acp",
             "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1363481298",
-            "sourceNote": "Published as 980 ft/s."
+            "sourceNote": "Published as 980 ft/s. Not confirmed against a maker or service document."
           }
         }
       ]

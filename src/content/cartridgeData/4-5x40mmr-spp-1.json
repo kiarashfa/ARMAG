@@ -24,7 +24,39 @@
     "status": "placeholder",
     "sourceNote": "No published overall length for this round was found."
   },
-  "loads": [],
+  "loads": [
+    {
+      "id": "sps-dart",
+      "name": "SPS dart",
+      "bulletMass": {
+        "value": 12.81,
+        "unit": "g",
+        "status": "estimated",
+        "source": "book-cartridge-new4-5x39rmm-sps",
+        "sourceSection": "Chapter 5: Handgun Cartridges of the World, NEW4.5x39Rmm SPS",
+        "sourceNote": "The book Cartridges of the World gives the dart as .452 ounce, converted to grams."
+      },
+      "bulletType": "steel dart",
+      "velocityByBarrel": [
+        {
+          "barrelLength": {
+            "value": 203,
+            "unit": "mm",
+            "status": "guess",
+            "sourceNote": "A guess at the barrel length of the SPP-1 pistol. No source found gives it."
+          },
+          "velocity": {
+            "value": 245,
+            "unit": "m/s",
+            "status": "guess",
+            "source": "wp-spp-1-underwater-pistol",
+            "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1381385927",
+            "sourceNote": "Wikipedia lists 240 to 250 m/s in air for the SPP-1 without a barrel length. The middle of that range is used."
+          }
+        }
+      ]
+    }
+  ],
   "images": [
     {
       "src": "images/cartridges/4-5x40mmr-spp-1/pistol.webp",
@@ -72,6 +104,16 @@
       "revision": "1381385927",
       "accessed": "2026-12-22",
       "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "book-cartridge-new4-5x39rmm-sps",
+      "type": "book",
+      "title": "Cartridges of the World",
+      "author": "Frank C. Barnes, edited by W. Todd Woodard",
+      "edition": "14th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2014,
+      "section": "Chapter 5: Handgun Cartridges of the World, NEW4.5x39Rmm SPS"
     }
   ]
 }

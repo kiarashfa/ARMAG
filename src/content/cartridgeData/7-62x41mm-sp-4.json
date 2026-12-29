@@ -70,7 +70,24 @@
         "sourceUrl": "http://worldweapon.info/patron-762x415-sp-4",
         "sourceNote": "Projectile mass as listed in the dimension table."
       },
-      "velocityByBarrel": []
+      "velocityByBarrel": [
+        {
+          "barrelLength": {
+            "value": 35,
+            "unit": "mm",
+            "status": "guess",
+            "sourceNote": "A guess at the short barrel of the PSS pistol. No source found gives its length."
+          },
+          "velocity": {
+            "value": 200,
+            "unit": "m/s",
+            "status": "guess",
+            "source": "wp-pss-silent-pistol",
+            "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1384874898",
+            "sourceNote": "Wikipedia lists 200 m/s for the round without a barrel length."
+          }
+        }
+      ]
     }
   ],
   "images": [

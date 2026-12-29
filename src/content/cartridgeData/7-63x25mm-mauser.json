@@ -72,6 +72,40 @@
       },
       "bulletType": "FMJ",
       "velocityByBarrel": []
+    },
+    {
+      "id": "ppu-85-fmj",
+      "name": "PPU 85 gr FMJ",
+      "manufacturer": "Prvi Partizan",
+      "bulletType": "FMJ",
+      "bulletMass": {
+        "value": 5.5,
+        "unit": "g",
+        "status": "verified",
+        "source": "ppu-catalogue-2023",
+        "sourceUrl": "https://www.prvipartizan.com/download/PPU_2023.pdf",
+        "sourceNote": "5,5 g (85 gr) as printed in the catalogue. Listed there as 7,63 Mauser."
+      },
+      "velocityByBarrel": [
+        {
+          "barrelLength": {
+            "value": 150,
+            "unit": "mm",
+            "status": "verified",
+            "source": "ppu-catalogue-2023",
+            "sourceUrl": "https://www.prvipartizan.com/download/PPU_2023.pdf",
+            "sourceNote": "Test barrel length as printed: 150 mm."
+          },
+          "velocity": {
+            "value": 460,
+            "unit": "m/s",
+            "status": "verified",
+            "source": "ppu-catalogue-2023",
+            "sourceUrl": "https://www.prvipartizan.com/download/PPU_2023.pdf",
+            "sourceNote": "460 m/s as printed."
+          }
+        }
+      ]
     }
   ],
   "images": [
@@ -106,7 +140,7 @@
       }
     }
   ],
-  "lastVerified": "2026-09-02",
+  "lastVerified": "2026-12-29",
   "reviewStatus": "compiled",
   "references": [
     {
@@ -128,6 +162,14 @@
       "url": "https://bobp.cip-bobp.org/uploads/tdcc/tab-iv/7-63-mauser-en.pdf",
       "revision": "2006-09-19",
       "accessed": "2026-09-02"
+    },
+    {
+      "key": "ppu-catalogue-2023",
+      "type": "manufacturer-spec",
+      "title": "PPU ammunition catalogue 2023",
+      "publisher": "Prvi Partizan",
+      "url": "https://www.prvipartizan.com/download/PPU_2023.pdf",
+      "accessed": "2026-12-29"
     }
   ]
 }

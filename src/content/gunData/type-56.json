@@ -105,9 +105,10 @@
         "massEmpty": {
           "value": 3.7,
           "unit": "kg",
-          "status": "verified",
+          "status": "estimated",
           "source": "wp-type-56",
-          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1367792794"
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1367792794",
+          "sourceNote": "From the cited article. Not matched by a second source."
         },
         "length": {
           "value": 874,
@@ -136,9 +137,10 @@
         "massEmpty": {
           "value": 3.9,
           "unit": "kg",
-          "status": "verified",
+          "status": "estimated",
           "source": "wp-type-56",
-          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1367792794"
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1367792794",
+          "sourceNote": "From the cited article. Not matched by a second source."
         }
       },
       "configurations": []

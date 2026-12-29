@@ -102,7 +102,41 @@
             "value": 902.2,
             "unit": "m/s",
             "status": "estimated",
-            "sourceNote": "2,960 ft/s as a retailer's listing prints it, converted. The manufacturer's own product page gives no ballistics."
+            "sourceNote": "2,960 ft/s as a retailer's listing prints it, converted. The manufacturer's own product page gives no ballistics. Cartridges of the World also lists 2,960 ft/s for a 200-grain soft point, without a barrel length."
+          }
+        }
+      ]
+    },
+    {
+      "id": "hornady-225gr-sst-superformance",
+      "name": "Hornady Superformance 225 gr SST",
+      "manufacturer": "Hornady",
+      "bulletType": "SST",
+      "bulletMass": {
+        "value": 14.58,
+        "unit": "g",
+        "status": "verified",
+        "source": "hornady-338-wm-sf-225",
+        "sourceUrl": "https://www.hornady.com/ammunition/rifle/338-win-mag-225-gr-sst-superformance",
+        "sourceNote": "225 grains as Hornady lists it, converted."
+      },
+      "velocityByBarrel": [
+        {
+          "barrelLength": {
+            "value": 609.6,
+            "unit": "mm",
+            "status": "verified",
+            "source": "hornady-338-wm-sf-225",
+            "sourceUrl": "https://www.hornady.com/ammunition/rifle/338-win-mag-225-gr-sst-superformance",
+            "sourceNote": "24 in test barrel, as Hornady states."
+          },
+          "velocity": {
+            "value": 865.6,
+            "unit": "m/s",
+            "status": "verified",
+            "source": "hornady-338-wm-sf-225",
+            "sourceUrl": "https://www.hornady.com/ammunition/rifle/338-win-mag-225-gr-sst-superformance",
+            "sourceNote": "2,840 ft/s as Hornady lists it, converted."
           }
         }
       ]
@@ -138,7 +172,7 @@
       }
     }
   ],
-  "lastVerified": "2026-12-10",
+  "lastVerified": "2026-12-28",
   "reviewStatus": "draft",
   "references": [
     {
@@ -168,6 +202,44 @@
       "publisher": "Winchester",
       "url": "https://winchester.com/Products/Ammunition/Rifle/Power-Point",
       "accessed": "2026-12-10"
+    },
+    {
+      "key": "hornady-338-wm-sf-225",
+      "type": "manufacturer-spec",
+      "title": "338 Win Mag 225 gr SST Superformance",
+      "publisher": "Hornady",
+      "url": "https://www.hornady.com/ammunition/rifle/338-win-mag-225-gr-sst-superformance",
+      "accessed": "2026-12-28"
+    },
+    {
+      "key": "book-cartridge-338-winchester-magnum",
+      "type": "book",
+      "title": "Cartridges of the World",
+      "author": "Frank C. Barnes, edited by W. Todd Woodard",
+      "edition": "14th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2014,
+      "section": "Cartridge Information, .338 Winchester Magnum"
+    },
+    {
+      "key": "book-cartridge-338-winchester-magnum-factory-ballistics",
+      "type": "book",
+      "title": "Cartridges of the World",
+      "author": "Frank C. Barnes, edited by W. Todd Woodard",
+      "edition": "14th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2014,
+      "section": "Tables, .338 Winchester Magnum Factory Ballistics"
+    },
+    {
+      "key": "book-cartridge-dimensional-data-saami-maximum-cartridge",
+      "type": "book",
+      "title": "Cartridges of the World",
+      "author": "Frank C. Barnes, edited by W. Todd Woodard",
+      "edition": "14th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2014,
+      "section": "Tables, Dimensional Data (SAAMI Maximum Cartridge Data): .17 Hornet to .50 BMG"
     }
   ]
 }

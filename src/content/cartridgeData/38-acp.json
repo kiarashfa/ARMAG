@@ -3,8 +3,14 @@
   "name": ".38 ACP",
   "wikidataId": "Q2660322",
   "aliases": [
-    { "name": ".38 Automatic Colt Pistol", "kind": "commercial" },
-    { "name": ".38 Auto", "kind": "nickname" }
+    {
+      "name": ".38 Automatic Colt Pistol",
+      "kind": "commercial"
+    },
+    {
+      "name": ".38 Auto",
+      "kind": "nickname"
+    }
   ],
   "designedBy": "John Browning",
   "introduced": 1900,
@@ -62,7 +68,7 @@
         "value": 7.452,
         "unit": "g",
         "status": "estimated",
-        "sourceNote": "Wikipedia's infobox figure (115 gr), citing the book Cartridges of the World, which cannot carry a `verified` status without a clickable source."
+        "sourceNote": "Wikipedia's infobox figure (115 gr), citing the book Cartridges of the World."
       },
       "bulletType": "FMJ",
       "velocityByBarrel": []
@@ -74,7 +80,7 @@
         "value": 8.1,
         "unit": "g",
         "status": "estimated",
-        "sourceNote": "Wikipedia's infobox figure (125 gr), citing the book Cartridges of the World, which cannot carry a `verified` status without a clickable source."
+        "sourceNote": "Wikipedia's infobox figure (125 gr), citing the book Cartridges of the World."
       },
       "bulletType": "JHP",
       "velocityByBarrel": []
@@ -86,10 +92,27 @@
         "value": 8.424,
         "unit": "g",
         "status": "estimated",
-        "sourceNote": "Wikipedia's infobox figure (130 gr), citing the book Cartridges of the World, which cannot carry a `verified` status without a clickable source."
+        "sourceNote": "Wikipedia's infobox figure (130 gr), citing the book Cartridges of the World."
       },
       "bulletType": "FMJ",
-      "velocityByBarrel": []
+      "velocityByBarrel": [
+        {
+          "barrelLength": {
+            "value": 152.4,
+            "unit": "mm",
+            "status": "guess",
+            "sourceNote": "The barrel length of the Colt Model 1902, picked to go with the velocity. No source says what barrel the velocity was measured from."
+          },
+          "velocity": {
+            "value": 317,
+            "unit": "m/s",
+            "status": "guess",
+            "source": "wp-38-acp",
+            "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1265342493",
+            "sourceNote": "Wikipedia lists 1,040 ft/s for a 130 grain load without a barrel length."
+          }
+        }
+      ]
     }
   ],
   "images": [

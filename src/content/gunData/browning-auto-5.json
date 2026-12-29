@@ -93,9 +93,10 @@
   "massEmpty": {
     "value": 4.1,
     "unit": "kg",
-    "status": "verified",
+    "status": "estimated",
     "source": "wp-browning-auto-5",
-    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1370005160"
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1370005160",
+    "sourceNote": "From the cited article. Not matched by a second source; the weight varies with the model."
   },
   "length": {
     "value": 1270,

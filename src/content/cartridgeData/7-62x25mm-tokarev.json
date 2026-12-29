@@ -18,7 +18,7 @@
     "status": "verified",
     "source": "cip-7-62-x-25-tokarev",
     "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-iv/tabivcal-en-page9.pdf",
-    "sourceNote": "C.I.P. L3, maximum case length."
+    "sourceNote": "C.I.P. L3, maximum case length. Cartridges of the World prints 0.97 in."
   },
   "overallLength": {
     "value": 35.2,
@@ -26,7 +26,7 @@
     "status": "verified",
     "source": "cip-7-62-x-25-tokarev",
     "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-iv/tabivcal-en-page9.pdf",
-    "sourceNote": "C.I.P. L6, maximum cartridge overall length."
+    "sourceNote": "C.I.P. L6, maximum cartridge overall length. Cartridges of the World prints 1.35 in."
   },
   "bulletDiameter": {
     "value": 7.9,
@@ -34,7 +34,7 @@
     "status": "verified",
     "source": "cip-7-62-x-25-tokarev",
     "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-iv/tabivcal-en-page9.pdf",
-    "sourceNote": "C.I.P. G1, maximum bullet diameter."
+    "sourceNote": "C.I.P. G1, maximum bullet diameter. Cartridges of the World prints 0.307 in."
   },
   "rimDiameter": {
     "value": 9.95,
@@ -50,7 +50,7 @@
     "status": "verified",
     "source": "cip-7-62-x-25-tokarev",
     "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-iv/tabivcal-en-page9.pdf",
-    "sourceNote": "C.I.P. P1."
+    "sourceNote": "C.I.P. P1. Cartridges of the World prints 0.380 in."
   },
   "neckDiameter": {
     "value": 8.49,
@@ -58,7 +58,7 @@
     "status": "verified",
     "source": "cip-7-62-x-25-tokarev",
     "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-iv/tabivcal-en-page9.pdf",
-    "sourceNote": "C.I.P. H2."
+    "sourceNote": "C.I.P. H2. Cartridges of the World prints 0.330 in."
   },
   "maxPressure": {
     "value": 250,
@@ -95,10 +95,10 @@
           "velocity": {
             "value": 469,
             "unit": "m/s",
-            "status": "verified",
+            "status": "estimated",
             "source": "wp-7-62-25mm-tokarev",
             "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1368766875",
-            "sourceNote": "Ballistics table of the cited article."
+            "sourceNote": "Ballistics table of the cited article. Not confirmed against a maker or service document."
           }
         }
       ]
@@ -124,6 +124,26 @@
       "revision": "1368766875",
       "license": "CC BY-SA 4.0",
       "accessed": "2026-08-31"
+    },
+    {
+      "key": "book-cartridge-7-62x25mm-russian-tokarev",
+      "type": "book",
+      "title": "Cartridges of the World",
+      "author": "Frank C. Barnes, edited by W. Todd Woodard",
+      "edition": "14th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2014,
+      "section": "Chapter 5: Handgun Cartridges of the World, 7.62x25mm Russian Tokarev"
+    },
+    {
+      "key": "book-cartridge-dimensional-data-2-7mm-kolibri-to-50-rem",
+      "type": "book",
+      "title": "Cartridges of the World",
+      "author": "Frank C. Barnes, edited by W. Todd Woodard",
+      "edition": "14th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2014,
+      "section": "Tables, Dimensional Data: 2.7mm Kolibri to .50 Remington Army"
     }
   ],
   "images": [

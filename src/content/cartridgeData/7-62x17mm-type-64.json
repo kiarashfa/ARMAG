@@ -21,7 +21,41 @@
     "status": "placeholder",
     "sourceNote": "No published bullet diameter for this round was found in the sources read for this entry."
   },
-  "loads": [],
+  "loads": [
+    {
+      "id": "type-64-ball",
+      "name": "Type 64 ball",
+      "bulletType": "Ball",
+      "bulletMass": {
+        "value": 4.8,
+        "unit": "g",
+        "status": "verified",
+        "source": "mf-type-64-silenced",
+        "sourceUrl": "https://modernfirearms.net/en/handguns/handguns-en/china-semi-automatic-pistols/tip-64-besshumnyj-eng/",
+        "sourceNote": "4.8 g as stated for the Type 64 ball cartridge."
+      },
+      "velocityByBarrel": [
+        {
+          "barrelLength": {
+            "value": 95,
+            "unit": "mm",
+            "status": "verified",
+            "source": "mf-type-64-silenced",
+            "sourceUrl": "https://modernfirearms.net/en/handguns/handguns-en/china-semi-automatic-pistols/tip-64-besshumnyj-eng/",
+            "sourceNote": "Barrel length of the Type 64 silenced pistol as tabled: 95 mm."
+          },
+          "velocity": {
+            "value": 240,
+            "unit": "m/s",
+            "status": "verified",
+            "source": "mf-type-64-silenced",
+            "sourceUrl": "https://modernfirearms.net/en/handguns/handguns-en/china-semi-automatic-pistols/tip-64-besshumnyj-eng/",
+            "sourceNote": "240 m/s as stated, fired from the Type 64 silenced pistol."
+          }
+        }
+      ]
+    }
+  ],
   "images": [
     {
       "src": "images/cartridges/7-62x17mm-type-64/hero.webp",
@@ -40,7 +74,7 @@
       }
     }
   ],
-  "lastVerified": "2026-12-17",
+  "lastVerified": "2026-12-29",
   "reviewStatus": "draft",
   "references": [
     {
@@ -53,6 +87,15 @@
       "revision": "1389780620",
       "accessed": "2026-12-17",
       "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "mf-type-64-silenced",
+      "type": "web",
+      "title": "Type 64 silenced pistol",
+      "publisher": "Modern Firearms",
+      "lang": "en",
+      "url": "https://modernfirearms.net/en/handguns/handguns-en/china-semi-automatic-pistols/tip-64-besshumnyj-eng/",
+      "accessed": "2026-12-29"
     }
   ]
 }

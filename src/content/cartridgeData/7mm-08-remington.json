@@ -92,10 +92,10 @@
           "velocity": {
             "value": 853.44,
             "unit": "m/s",
-            "status": "verified",
+            "status": "estimated",
             "source": "wp-7mm-08-remington",
             "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1368969714",
-            "sourceNote": "2800 ft/s as published in the article's ballistics table."
+            "sourceNote": "2800 ft/s as published in the article's ballistics table. Not confirmed against a maker or service document."
           }
         }
       ]
@@ -126,10 +126,10 @@
           "velocity": {
             "value": 807.72,
             "unit": "m/s",
-            "status": "verified",
+            "status": "estimated",
             "source": "wp-7mm-08-remington",
             "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1368969714",
-            "sourceNote": "2650 ft/s as published in the article's ballistics table."
+            "sourceNote": "2650 ft/s as published in the article's ballistics table. Not confirmed against a maker or service document."
           }
         }
       ]
@@ -202,6 +202,26 @@
       "url": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page35.pdf",
       "revision": "2002-05-15",
       "accessed": "2026-09-01"
+    },
+    {
+      "key": "book-cartridge-7mm-08-remington",
+      "type": "book",
+      "title": "Cartridges of the World",
+      "author": "Frank C. Barnes, edited by W. Todd Woodard",
+      "edition": "14th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2014,
+      "section": "Cartridge Information, 7mm-08 Remington"
+    },
+    {
+      "key": "book-cartridge-dimensional-data-saami-maximum-cartridge",
+      "type": "book",
+      "title": "Cartridges of the World",
+      "author": "Frank C. Barnes, edited by W. Todd Woodard",
+      "edition": "14th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2014,
+      "section": "Tables, Dimensional Data (SAAMI Maximum Cartridge Data): .17 Hornet to .50 BMG"
     }
   ]
 }

@@ -16,5 +16,17 @@
       "accessed": "2026-12-22",
       "license": "CC BY-SA 4.0"
     }
-  ]
+  ],
+  "logo": {
+    "src": "images/makers/arsenal-firearms/logo.webp",
+    "alt": "A dark grey shield bearing the letters A and F above a hammer, an arrow and two gloved hands.",
+    "caption": "The Arsenal Firearms shield, from the company’s Italian website.",
+    "width": 209,
+    "height": 250,
+    "credit": {
+      "sourceUrl": "https://arsenalfirearmsitalia.it/",
+      "licenseType": "trademark-nominative-use",
+      "licenseNote": "The mark itself is its owner's trademark, reproduced here to identify the manufacturer whose entry it appears on, which is nominative use."
+    }
+  }
 }

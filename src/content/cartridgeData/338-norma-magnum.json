@@ -116,7 +116,7 @@
       }
     }
   ],
-  "lastVerified": "2026-09-24",
+  "lastVerified": "2026-12-28",
   "reviewStatus": "compiled",
   "references": [
     {
@@ -146,6 +146,16 @@
       "publisher": "Black Hills Ammunition",
       "url": "https://www.black-hills.com/shop/new-rifle-ammo/338-norma-magnum/",
       "accessed": "2026-09-24"
+    },
+    {
+      "key": "book-cartridge-338-norma-magnum",
+      "type": "book",
+      "title": "Cartridges of the World",
+      "author": "Frank C. Barnes, edited by W. Todd Woodard",
+      "edition": "14th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2014,
+      "section": "Chapter 8: European Sporting Rifle Cartridges, .338 Norma Magnum"
     }
   ]
 }

@@ -99,10 +99,10 @@
           "velocity": {
             "value": 853,
             "unit": "m/s",
-            "status": "verified",
+            "status": "estimated",
             "source": "wp-7-62-51mm-nato",
             "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1372335181",
-            "sourceNote": "Ballistics table of the cited article."
+            "sourceNote": "Ballistics table of the cited article. Not confirmed against a maker or service document."
           }
         }
       ]
@@ -132,10 +132,10 @@
           "velocity": {
             "value": 930,
             "unit": "m/s",
-            "status": "verified",
+            "status": "estimated",
             "source": "wp-7-62-51mm-nato",
             "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1372335181",
-            "sourceNote": "Ballistics table of the cited article."
+            "sourceNote": "Ballistics table of the cited article. Not confirmed against a maker or service document."
           }
         }
       ]
@@ -165,10 +165,10 @@
           "velocity": {
             "value": 792,
             "unit": "m/s",
-            "status": "verified",
+            "status": "estimated",
             "source": "wp-7-62-51mm-nato",
             "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1372335181",
-            "sourceNote": "Ballistics table of the cited article."
+            "sourceNote": "Ballistics table of the cited article. Not confirmed against a maker or service document."
           }
         }
       ]

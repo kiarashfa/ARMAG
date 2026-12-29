@@ -119,6 +119,48 @@
         "sourceNote": "Published as a single figure. No G7 coefficient given."
       },
       "velocityByBarrel": []
+    },
+    {
+      "id": "sb300b-180-spce",
+      "name": "Sellier & Bellot 180 gr SPCE",
+      "manufacturer": "Sellier & Bellot",
+      "bulletType": "Soft point cutting edge",
+      "bulletMass": {
+        "value": 11.664,
+        "unit": "g",
+        "status": "verified",
+        "source": "sellier-bellot-sb300b-180-spce",
+        "sourceUrl": "https://www.sellierbellot.us/products/rifle-ammunition/rifle-ammunition-spce/detail/845/",
+        "sourceNote": "180 gr as published, converted to grams."
+      },
+      "bcG1": {
+        "value": 0.353,
+        "unit": "",
+        "status": "verified",
+        "source": "sellier-bellot-sb300b-180-spce",
+        "sourceUrl": "https://www.sellierbellot.us/products/rifle-ammunition/rifle-ammunition-spce/detail/845/",
+        "sourceNote": "G1 ballistic coefficient as published."
+      },
+      "velocityByBarrel": [
+        {
+          "barrelLength": {
+            "value": 596.9,
+            "unit": "mm",
+            "status": "verified",
+            "source": "sellier-bellot-sb300b-180-spce",
+            "sourceUrl": "https://www.sellierbellot.us/products/rifle-ammunition/rifle-ammunition-spce/detail/845/",
+            "sourceNote": "Test barrel length as published: 23½ inches."
+          },
+          "velocity": {
+            "value": 894.9,
+            "unit": "m/s",
+            "status": "verified",
+            "source": "sellier-bellot-sb300b-180-spce",
+            "sourceUrl": "https://www.sellierbellot.us/products/rifle-ammunition/rifle-ammunition-spce/detail/845/",
+            "sourceNote": "2936 fps as published."
+          }
+        }
+      ]
     }
   ],
   "images": [
@@ -165,7 +207,7 @@
       }
     }
   ],
-  "lastVerified": "2026-09-01",
+  "lastVerified": "2026-12-29",
   "reviewStatus": "compiled",
   "references": [
     {
@@ -211,6 +253,24 @@
       "publisher": "DVIDS / U.S. Army",
       "url": "https://www.dvidshub.net/image/6212009/1-8-cav-sniper-training",
       "accessed": "2026-09-01"
+    },
+    {
+      "key": "book-cartridge-300-winchester-magnum",
+      "type": "book",
+      "title": "Cartridges of the World",
+      "author": "Frank C. Barnes, edited by W. Todd Woodard",
+      "edition": "14th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2014,
+      "section": "Cartridge Information, .300 Winchester Magnum"
+    },
+    {
+      "key": "sellier-bellot-sb300b-180-spce",
+      "type": "manufacturer-spec",
+      "title": "300 Win. Mag. SPCE 180 grs (SB300B)",
+      "publisher": "Sellier & Bellot",
+      "url": "https://www.sellierbellot.us/products/rifle-ammunition/rifle-ammunition-spce/detail/845/",
+      "accessed": "2026-12-29"
     }
   ]
 }

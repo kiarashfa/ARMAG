@@ -42,6 +42,39 @@
     "status": "placeholder",
     "sourceNote": "No published source gives the overall length of the round."
   },
+  "loads": [
+    {
+      "id": "service-lead",
+      "name": "Service lead bullet",
+      "bulletMass": {
+        "value": 25.01,
+        "unit": "g",
+        "status": "estimated",
+        "source": "web-russianwarrior-berdan",
+        "sourceUrl": "https://russianwarrior.com/1870AmmoBerdan.htm",
+        "sourceNote": "RussianWarrior gives a bullet of about 386 grains, converted to grams."
+      },
+      "bulletType": "lead",
+      "velocityByBarrel": [
+        {
+          "barrelLength": {
+            "value": 830,
+            "unit": "mm",
+            "status": "guess",
+            "sourceNote": "The barrel length of the Berdan infantry rifle, picked to go with the velocity. No source says what barrel the velocity was measured from."
+          },
+          "velocity": {
+            "value": 437,
+            "unit": "m/s",
+            "status": "guess",
+            "source": "wp-berdan-rifle",
+            "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1391886929",
+            "sourceNote": "Wikipedia lists 437 m/s for the Berdan rifle without a barrel length."
+          }
+        }
+      ]
+    }
+  ],
   "images": [
     {
       "src": "images/cartridges/10-75x58mmr-berdan/hero.webp",
@@ -70,6 +103,15 @@
       "revision": "1391886929",
       "accessed": "2026-12-22",
       "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "web-russianwarrior-berdan",
+      "type": "web",
+      "title": "The 10.75 x 58R (.42 caliber)",
+      "publisher": "RussianWarrior",
+      "url": "https://russianwarrior.com/1870AmmoBerdan.htm",
+      "lang": "en",
+      "accessed": "2026-12-29"
     }
   ]
 }

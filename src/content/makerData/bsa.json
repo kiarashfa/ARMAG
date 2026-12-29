@@ -19,5 +19,17 @@
       "accessed": "2026-09-24",
       "license": "CC BY-SA 4.0"
     }
-  ]
+  ],
+  "logo": {
+    "src": "images/makers/bsa/logo.webp",
+    "alt": "Three rifles stacked in a pyramid above the letters B.S.A.",
+    "caption": "The BSA piled-arms mark, taken from Wikimedia Commons.",
+    "width": 350,
+    "height": 625,
+    "credit": {
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:BSA_piled_rifles.png",
+      "licenseType": "trademark-nominative-use",
+      "licenseNote": "The mark itself is its owner's trademark, reproduced here to identify the manufacturer whose entry it appears on, which is nominative use."
+    }
+  }
 }

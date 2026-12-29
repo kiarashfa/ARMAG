@@ -39,16 +39,16 @@
     "value": 6.1,
     "unit": "kg",
     "status": "verified",
-    "source": "wilk2010-amr",
-    "sourceUrl": "https://web.archive.org/web/20110707174915/http://www.asianmilitaryreview.com/CurrentIssue/dl.php?filename=201003140001071.pdf",
-    "sourceNote": "Empty, for the complete rifle-and-launcher unit; this entry covers the rifle (KE) section only."
+    "source": "popenker-modernfirearms",
+    "sourceUrl": "https://web.archive.org/web/20100717124505/http://world.guns.ru/assault/as98-e.htm",
+    "sourceNote": "With optics and battery and without magazines, for the complete rifle and launcher unit; this entry covers the rifle (KE) section only."
   },
   "length": {
     "value": 860,
     "unit": "mm",
     "status": "verified",
-    "source": "wilk2010-amr",
-    "sourceUrl": "https://web.archive.org/web/20110707174915/http://www.asianmilitaryreview.com/CurrentIssue/dl.php?filename=201003140001071.pdf",
+    "source": "popenker-modernfirearms",
+    "sourceUrl": "https://web.archive.org/web/20100717124505/http://world.guns.ru/assault/as98-e.htm",
     "sourceNote": "Overall length of the complete bullpup unit."
   },
   "barrelLength": {
@@ -56,8 +56,8 @@
     "unit": "mm",
     "status": "verified",
     "source": "popenker-modernfirearms",
-    "sourceUrl": "https://web.archive.org/web/20161203113456/http://world.guns.ru/assault/as98-e.htm/",
-    "sourceNote": "The 5.56×45mm (KE) barrel; the 20×30mm grenade-launcher barrel is stated separately at 405 mm."
+    "sourceUrl": "https://web.archive.org/web/20100717124505/http://world.guns.ru/assault/as98-e.htm",
+    "sourceNote": "The 5.56×45mm (KE) barrel; the grenade-launcher barrel is stated separately at 405 mm."
   },
   "cyclicRate": {
     "value": 700,
@@ -143,7 +143,7 @@
       "title": "K11 / XK11 (South Korea)",
       "author": "Max Popenker",
       "publisher": "Modern Firearms (world.guns.ru)",
-      "url": "https://web.archive.org/web/20161203113456/http://world.guns.ru/assault/as98-e.htm/",
+      "url": "https://web.archive.org/web/20100717124505/http://world.guns.ru/assault/as98-e.htm",
       "accessed": "2026-09-24"
     },
     {

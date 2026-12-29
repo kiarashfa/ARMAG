@@ -142,7 +142,7 @@
       }
     }
   ],
-  "lastVerified": "2026-12-10",
+  "lastVerified": "2026-12-28",
   "reviewStatus": "draft",
   "references": [
     {
@@ -172,6 +172,16 @@
       "publisher": "Hornady",
       "url": "https://www.hornady.com/ammunition/rifle/204-ruger-40-gr-v-max-superformance",
       "accessed": "2026-12-10"
+    },
+    {
+      "key": "book-cartridge-204-ruger",
+      "type": "book",
+      "title": "Cartridges of the World",
+      "author": "Frank C. Barnes, edited by W. Todd Woodard",
+      "edition": "14th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2014,
+      "section": "Cartridge Information, .204 Ruger"
     }
   ]
 }

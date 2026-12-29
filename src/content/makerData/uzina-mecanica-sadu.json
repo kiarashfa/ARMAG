@@ -1,0 +1,22 @@
+{
+  "id": "uzina-mecanica-sadu",
+  "name": "Uzina Mecanică Sadu",
+  "country": "romania",
+  "founded": 1939,
+  "dissolved": null,
+  "lastVerified": "2026-12-29",
+  "reviewStatus": "compiled",
+  "references": [
+    {
+      "key": "wp-ro-sadu",
+      "type": "wikipedia",
+      "title": "Uzina Mecanică Sadu",
+      "publisher": "Wikipedia",
+      "url": "https://ro.wikipedia.org/w/index.php?oldid=18116025",
+      "lang": "ro",
+      "revision": "18116025",
+      "accessed": "2026-12-29",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

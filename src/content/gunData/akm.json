@@ -19,11 +19,21 @@
   "action": "self-loading",
   "operatingSystem": "gas-long-stroke",
   "designedIn": "soviet-union",
-  "producedIn": ["soviet-union"],
+  "producedIn": [
+    "soviet-union"
+  ],
   "introduced": 1959,
-  "fireModes": ["semi", "automatic"],
-  "feedSystem": ["detachable-box"],
-  "roles": ["service-rifle", "assault-rifle"],
+  "fireModes": [
+    "semi",
+    "automatic"
+  ],
+  "feedSystem": [
+    "detachable-box"
+  ],
+  "roles": [
+    "service-rifle",
+    "assault-rifle"
+  ],
   "massEmpty": {
     "value": 3.06,
     "unit": "kg",
@@ -43,10 +53,10 @@
   "barrelLength": {
     "value": 415,
     "unit": "mm",
-    "status": "estimated",
-    "source": "wp-akm",
-    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1390186168",
-    "sourceNote": "From the Wikipedia infobox, which cites the manufacturer's own page for it; that page no longer resolves. The identification sheet's 436 mm is measured from muzzle to bolt face rather than as the barrel, so it is not used."
+    "status": "verified",
+    "source": "mf-akm",
+    "sourceUrl": "https://modernfirearms.net/en/assault-rifles/russia-assault-rifles/akm-2/",
+    "sourceNote": "As Modern Firearms tables the AKM."
   },
   "cyclicRate": {
     "value": 600,
@@ -118,7 +128,8 @@
         "licenseType": "cc-by",
         "licenseVersion": "4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
-      }
+      },
+      "view": "right"
     },
     {
       "src": "images/guns/akm/izhevsk-1960.webp",
@@ -131,7 +142,8 @@
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:AKM_Izhevsk_1960.jpg",
         "title": "File:AKM Izhevsk 1960.jpg",
         "licenseType": "public-domain"
-      }
+      },
+      "view": "right"
     },
     {
       "src": "images/guns/akm/desert-storm-bmp.webp",
@@ -144,10 +156,54 @@
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_charred_AKM_assault_rifle_and_a_flare_pistol_lie_on_the_hull_of_a_destroyed_Iraqi_BMP-1_mechanized_infantry_combat_vehicle_during_the_ground_phase_of_Operation_Desert_Storm.jpg",
         "title": "File:A charred AKM assault rifle and a flare pistol lie on the hull of a destroyed Iraqi BMP-1 mechanized infantry combat vehicle during the ground phase of Operation Desert Storm.jpg",
         "licenseType": "public-domain"
+      },
+      "view": "in-use"
+    },
+    {
+      "src": "images/guns/akm/akms.webp",
+      "alt": "Two views of a rifle with a folding metal stock opened out, wooden grip and handguard, and no magazine",
+      "caption": "The AKMS, the folding-stock variant, shown from both sides without a magazine.",
+      "view": "variant",
+      "width": 1200,
+      "height": 632,
+      "credit": {
+        "author": "Armémuseum (The Swedish Army Museum)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:AKMS_-_7,62x39mm_-_Armémuseum.jpg",
+        "title": "File:AKMS - 7,62x39mm - Armémuseum.jpg",
+        "licenseType": "public-domain"
+      }
+    },
+    {
+      "src": "images/guns/akm/firing.webp",
+      "alt": "A man in desert camouflage aims a rifle with a wooden stock and curved magazine on a firing range while another man behind him holds a submachine gun",
+      "caption": "An AKM being fired at a range at Baghdad International Airport, with an MP5K behind.",
+      "view": "in-use",
+      "width": 1200,
+      "height": 780,
+      "credit": {
+        "author": "SSGT STACY L. PEARSALL, USAF",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:AKM_and_MP5K.JPEG",
+        "title": "File:AKM and MP5K.JPEG",
+        "licenseType": "public-domain"
+      }
+    },
+    {
+      "src": "images/guns/akm/sights.webp",
+      "alt": "View from behind a soldier in winter camouflage as he aims a rifle with a wooden stock, showing the receiver top, rear sight and front sight over snowy ground",
+      "caption": "A soldier looking down the sights of an AKM during training near Yavoriv, Ukraine, in January 2017.",
+      "view": "detail",
+      "width": 1200,
+      "height": 800,
+      "credit": {
+        "author": "Sgt. Anthony Jones",
+        "sourceUrl": "https://www.dvidshub.net/image/3120023/thunderbirds-operate-foreign-weapons",
+        "title": "Thunderbirds Operate Foreign Weapons",
+        "licenseType": "public-domain",
+        "licenseNote": "Work of the United States Government, uncopyrighted under 17 U.S.C. §105: photographed for the Army (45th Infantry Brigade Combat Team), VIRIN 170119-A-RH707-083. DVIDS states no separate licence per asset."
       }
     }
   ],
-  "lastVerified": "2026-12-10",
+  "lastVerified": "2026-12-28",
   "reviewStatus": "compiled",
   "references": [
     {
@@ -169,6 +225,32 @@
       "url": "https://www.smallarmssurvey.org/sites/default/files/SAS-weapons-assault-rifles-Kalashnikov-AKM.pdf",
       "lang": "en",
       "accessed": "2026-12-10"
+    },
+    {
+      "key": "mf-akm",
+      "type": "web",
+      "title": "AKM",
+      "publisher": "Modern Firearms",
+      "url": "https://modernfirearms.net/en/assault-rifles/russia-assault-rifles/akm-2/",
+      "accessed": "2026-12-28"
+    },
+    {
+      "key": "book-military-akm",
+      "type": "book",
+      "title": "Standard Catalog of Military Firearms",
+      "author": "Phillip Peterson",
+      "edition": "9th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2020,
+      "section": "Russia, AKM"
     }
-  ]
+  ],
+  "sightGraduation": {
+    "value": 1000,
+    "unit": "m",
+    "status": "verified",
+    "source": "book-military-akm",
+    "sourceSection": "Russia, AKM",
+    "sourceNote": "The rear sight of the AKM is graduated to 1,000 metres."
+  }
 }

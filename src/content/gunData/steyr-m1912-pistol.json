@@ -48,12 +48,10 @@
     "duty-sidearm"
   ],
   "massEmpty": {
-    "value": 1.2,
+    "value": 1.02,
     "unit": "kg",
-    "status": "verified",
-    "source": "wp-steyr-m1912-pistol",
-    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1367358841",
-    "sourceNote": "1.2 kg, credited in the infobox to Jane's. The magazine is integral, so an empty-versus-loaded distinction does not arise the way it does on a pistol with a detachable one."
+    "status": "estimated",
+    "sourceNote": "Gun: A Visual History prints 2¼ lb for this pistol, and the Standard Catalog of Military Firearms about 30 oz (0.85 kg). The 1.2 kg often quoted is higher than both, so the larger printed book figure is shown."
   },
   "length": {
     "value": 216,

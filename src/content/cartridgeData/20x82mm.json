@@ -1,0 +1,119 @@
+{
+  "id": "20x82mm",
+  "name": "20×82mm",
+  "wikidataId": "Q28668929",
+  "aliases": [
+    {
+      "name": "20×82mm Mauser",
+      "kind": "metric"
+    }
+  ],
+  "caseType": "rimless",
+  "standard": "none",
+  "caseLength": {
+    "value": 83.52,
+    "unit": "mm",
+    "status": "verified",
+    "source": "ordtech-20x82",
+    "sourceUrl": "https://ordtech-industries.com/wp-content/uploads/2023/09/OMI-20X82mm.pdf",
+    "sourceNote": "Dimensioned on the drawing in Ordtech's ammunition sheet. The metric designation rounds the case to 82 mm."
+  },
+  "overallLength": {
+    "value": 146.5,
+    "unit": "mm",
+    "status": "verified",
+    "source": "ordtech-20x82",
+    "sourceUrl": "https://ordtech-industries.com/wp-content/uploads/2023/09/OMI-20X82mm.pdf",
+    "sourceNote": "Dimensioned on the drawing in Ordtech's ammunition sheet, whose table rounds it to 146 mm."
+  },
+  "bulletDiameter": {
+    "value": 19.93,
+    "unit": "mm",
+    "status": "verified",
+    "source": "ordtech-20x82",
+    "sourceUrl": "https://ordtech-industries.com/wp-content/uploads/2023/09/OMI-20X82mm.pdf",
+    "sourceNote": "Projectile diameter on the dimensioned drawing in Ordtech's ammunition sheet."
+  },
+  "loads": [
+    {
+      "id": "ordtech-low-recoil",
+      "name": "Ordtech low-recoil round, 110 g",
+      "manufacturer": "Ordtech Industries",
+      "bulletMass": {
+        "value": 110,
+        "unit": "g",
+        "status": "verified",
+        "source": "ordtech-20x82",
+        "sourceUrl": "https://ordtech-industries.com/wp-content/uploads/2023/09/OMI-20X82mm.pdf",
+        "sourceNote": "Projectile mass in Ordtech's specification table."
+      },
+      "velocityByBarrel": [
+        {
+          "barrelLength": {
+            "value": 1000,
+            "unit": "mm",
+            "status": "guess",
+            "sourceNote": "The barrel of the NTW-20 in this calibre, 1,000 mm, taken as the barrel for this figure."
+          },
+          "velocity": {
+            "value": 720,
+            "unit": "m/s",
+            "status": "guess",
+            "sourceNote": "Wikipedia lists 720 m/s for the NTW-20 in this calibre without saying which projectile; it is paired here with Ordtech’s 110 g round."
+          }
+        }
+      ]
+    }
+  ],
+  "images": [
+    {
+      "src": "images/cartridges/20x82mm/hero.webp",
+      "alt": "A museum display with a large yellow-banded shell lying below three smaller machine gun cartridges, a bilingual label and a photograph of a Finnish fighter.",
+      "caption": "A 20 mm MG 151 explosive round (bottom) beside 13 mm MG 131 cartridges in the Aviation Museum of Central Finland.",
+      "width": 1600,
+      "height": 891,
+      "credit": {
+        "author": "MKFI",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:13_mm_MG_131_20_mm_MG_151-20_ammunition_Keski-Suomen_ilmailumuseo.JPG",
+        "title": "File:13 mm MG 131 20 mm MG 151-20 ammunition Keski-Suomen ilmailumuseo.JPG",
+        "licenseType": "public-domain"
+      },
+      "view": "detail"
+    }
+  ],
+  "lastVerified": "2026-12-29",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-20-82mm",
+      "type": "wikipedia",
+      "title": "20×82mm",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1392353958",
+      "lang": "en",
+      "revision": "1392353958",
+      "accessed": "2026-12-29",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "ordtech-20x82",
+      "type": "web",
+      "title": "Ordtech Industries 20x82 mm ammunition",
+      "publisher": "Ordtech Industries",
+      "url": "https://ordtech-industries.com/wp-content/uploads/2023/09/OMI-20X82mm.pdf",
+      "lang": "en",
+      "accessed": "2026-12-29"
+    }
+  ],
+  "designedBy": "Mauser",
+  "introduced": 1941,
+  "caseShape": "bottleneck",
+  "rimDiameter": {
+    "value": 25.05,
+    "unit": "mm",
+    "status": "verified",
+    "source": "ordtech-20x82",
+    "sourceUrl": "https://ordtech-industries.com/wp-content/uploads/2023/09/OMI-20X82mm.pdf",
+    "sourceNote": "Dimensioned on the drawing in Ordtech's ammunition sheet."
+  }
+}

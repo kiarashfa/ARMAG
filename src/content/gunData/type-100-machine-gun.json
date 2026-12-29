@@ -1,0 +1,143 @@
+{
+  "id": "type-100-machine-gun",
+  "name": "Type 100 machine gun",
+  "kind": "model",
+  "wikidataId": "Q7860664",
+  "makerRef": null,
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [],
+  "lineage": {},
+  "type": "machine-gun",
+  "action": "self-loading",
+  "operatingSystem": "gas-operated",
+  "designedIn": "japan",
+  "producedIn": [
+    "japan"
+  ],
+  "fireModes": [
+    "automatic"
+  ],
+  "feedSystem": [
+    "drum"
+  ],
+  "roles": [],
+  "massEmpty": {
+    "value": 16.33,
+    "unit": "kg",
+    "status": "verified",
+    "source": "ls-type-100",
+    "sourceNote": "The wartime ordnance report gives 36 lb for the gun, converted.",
+    "sourceUrl": "https://www.lonesentry.com/ordnance/2010/01/17/double-barrel-flexible-aircraft-machine-guns-model-100-and-model-1/"
+  },
+  "length": {
+    "value": 952.5,
+    "unit": "mm",
+    "status": "verified",
+    "source": "ls-type-100",
+    "sourceNote": "Overall length, 37.5 in in the wartime ordnance report, converted.",
+    "sourceUrl": "https://www.lonesentry.com/ordnance/2010/01/17/double-barrel-flexible-aircraft-machine-guns-model-100-and-model-1/"
+  },
+  "barrelLength": {
+    "value": 622.3,
+    "unit": "mm",
+    "status": "verified",
+    "source": "ls-type-100",
+    "sourceNote": "Barrel length, 24.5 in in the wartime ordnance report, converted.",
+    "sourceUrl": "https://www.lonesentry.com/ordnance/2010/01/17/double-barrel-flexible-aircraft-machine-guns-model-100-and-model-1/"
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "7-92x57mm-mauser",
+      "capacity": {
+        "value": 100,
+        "unit": "",
+        "status": "verified",
+        "source": "ls-type-100",
+        "sourceUrl": "https://www.lonesentry.com/ordnance/2010/01/17/double-barrel-flexible-aircraft-machine-guns-model-100-and-model-1/",
+        "sourceNote": "Saddle drum of 100 rounds, 50 feeding each barrel, from the wartime ordnance report."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/type-100-machine-gun/hero.webp",
+      "alt": "A black twin-barreled machine gun resting on a stand on a red museum floor cover, with other weapons behind it.",
+      "caption": "A twin gun of the Type 100 and Type 1 pattern displayed at the Satriamandala Museum in Jakarta.",
+      "width": 1600,
+      "height": 900,
+      "view": "left",
+      "credit": {
+        "author": "Jauhsekali",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Type_100_machine_gun_at_Satriamandala.jpg",
+        "title": "File:Type 100 machine gun at Satriamandala.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "src": "images/guns/type-100-machine-gun/type-1.webp",
+      "alt": "A black and white plate with two drawings of a gun, a side view above and a top view below showing two barrels and a central magazine.",
+      "caption": "The Type 1, the later form of the twin gun, as pictured in a United States study of Japanese equipment.",
+      "width": 1156,
+      "height": 534,
+      "view": "variant",
+      "credit": {
+        "author": "U.S. Strategic Bombing Survey",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:一式旋回機関銃_テ3.jpg",
+        "title": "File:一式旋回機関銃 テ3.jpg",
+        "licenseType": "public-domain"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-29",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-type-100-machine-gun",
+      "type": "wikipedia",
+      "title": "Type 100 machine gun",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1317344752",
+      "lang": "en",
+      "revision": "1317344752",
+      "accessed": "2026-12-29",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "ls-type-100",
+      "type": "web",
+      "title": "Double Barrel Flexible Aircraft Machine Guns Model 100 and Model 1",
+      "publisher": "Lone Sentry",
+      "url": "https://www.lonesentry.com/ordnance/2010/01/17/double-barrel-flexible-aircraft-machine-guns-model-100-and-model-1/",
+      "lang": "en",
+      "accessed": "2026-12-29"
+    },
+    {
+      "key": "wp-ja-designations",
+      "type": "wikipedia",
+      "title": "Japanese military aircraft designation systems",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1392667728",
+      "lang": "en",
+      "revision": "1392667728",
+      "accessed": "2026-12-29",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "introduced": 1940,
+  "riflingGrooves": 4,
+  "twistDirection": "right",
+  "cyclicRate": {
+    "value": 500,
+    "unit": "rpm",
+    "status": "estimated",
+    "source": "ls-type-100",
+    "sourceNote": "Midpoint of the 400 to 600 rounds per minute that the wartime report estimates.",
+    "sourceUrl": "https://www.lonesentry.com/ordnance/2010/01/17/double-barrel-flexible-aircraft-machine-guns-model-100-and-model-1/"
+  }
+}

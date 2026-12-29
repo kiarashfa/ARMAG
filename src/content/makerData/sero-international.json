@@ -16,5 +16,17 @@
       "license": "CC BY-SA 4.0",
       "accessed": "2026-12-17"
     }
-  ]
+  ],
+  "logo": {
+    "src": "images/makers/sero-international/logo.webp",
+    "alt": "The black letters SERO, the last of them set inside a rifle-sight crosshair.",
+    "caption": "The SERO logo, as reproduced on a distributor’s brand page.",
+    "width": 700,
+    "height": 342,
+    "credit": {
+      "sourceUrl": "https://resource-industries.com/en/brands/sero-international-ltd.html",
+      "licenseType": "trademark-nominative-use",
+      "licenseNote": "The mark itself is its owner's trademark, reproduced here to identify the manufacturer whose entry it appears on, which is nominative use."
+    }
+  }
 }

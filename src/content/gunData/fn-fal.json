@@ -56,7 +56,7 @@
     {
       "src": "images/guns/fn-fal/hero.webp",
       "alt": "An FN FAL rifle isolated on a grey background, seen from the left, with a black synthetic stock, a carrying handle folded up over the receiver, a long handguard and a straight 20-round magazine",
-      "caption": "A Century Arms–assembled FAL, not a Fabrique Nationale rifle. The pattern is correct; the parts are a commercial build, and no freely licensed photograph of an FN-made rifle was available.",
+      "caption": "A commercial FAL-pattern rifle assembled by Century Arms, not a Fabrique Nationale product.",
       "width": 1600,
       "height": 491,
       "credit": {
@@ -66,6 +66,83 @@
         "licenseType": "cc-by-sa",
         "licenseVersion": "3.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "view": "right"
+    },
+    {
+      "src": "images/guns/fn-fal/belgian-army.webp",
+      "alt": "Left side of a long rifle with a wooden stock and handguard, black receiver, pistol grip and straight box magazine, on a white background",
+      "caption": "An FN FAL of the Belgian Army pattern from the Swedish Army Museum, left side.",
+      "view": "left",
+      "width": 1198,
+      "height": 306,
+      "credit": {
+        "author": "Armémuseum (Swedish Army Museum)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:FN_FAL_Belgian_Army_model_001-2.jpg",
+        "title": "File:FN FAL Belgian Army model 001-2.jpg",
+        "licenseType": "cc-by",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+      }
+    },
+    {
+      "src": "images/guns/fn-fal/para.webp",
+      "alt": "Right side of a black rifle with a short barrel and an open tubular folding stock, with a straight box magazine",
+      "caption": "The paratroop version with a folding stock and short barrel.",
+      "view": "variant",
+      "width": 1200,
+      "height": 376,
+      "credit": {
+        "author": "FN Herstal",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:FN_FAL_PARA_Right_Side.jpg",
+        "title": "File:FN FAL PARA Right Side.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+      }
+    },
+    {
+      "src": "images/guns/fn-fal/components.webp",
+      "alt": "Close view of a rifle receiver beside separated parts laid on cloth, with printed labels and arrows naming the gas piston, slide, breech block and receiver",
+      "caption": "The receiver, gas piston, slide and tilting breech block of an L1A1, the British version, labelled.",
+      "view": "detail",
+      "width": 1200,
+      "height": 628,
+      "credit": {
+        "author": "Adapted from Jan Hrdonka",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:L1A1_receiver_and_components.jpg",
+        "title": "File:L1A1 receiver and components.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "src": "images/guns/fn-fal/field-stripped.webp",
+      "alt": "A rifle opened at the receiver with its piston rod, bolt carrier, cover and other parts laid out above it on white cloth",
+      "caption": "An L1A1, the British version, field-stripped.",
+      "view": "disassembled",
+      "width": 1200,
+      "height": 502,
+      "credit": {
+        "author": "Jan Hrdonka",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:L1A1_FIELD_STRIPPED.jpg",
+        "title": "File:L1A1 FIELD STRIPPED.jpg",
+        "licenseType": "public-domain"
+      }
+    },
+    {
+      "src": "images/guns/fn-fal/firing.webp",
+      "alt": "A soldier in desert camouflage and a bush hat fires a long black rifle from the shoulder on a sandy range",
+      "caption": "A US Marine firing a British L1A1 during training at Abu Hydra Range in Operation Desert Shield.",
+      "view": "in-use",
+      "width": 1200,
+      "height": 799,
+      "credit": {
+        "author": "SSGT. J.R. RUARK",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:L1A1_DM-ST-91-12005.jpg",
+        "title": "File:L1A1 DM-ST-91-12005.jpg",
+        "licenseType": "public-domain"
       }
     }
   ],
@@ -137,9 +214,20 @@
       "revision": "1369793805",
       "license": "CC BY-SA 4.0",
       "accessed": "2026-08-31"
+    },
+    {
+      "key": "book-gun-prototype-guns",
+      "type": "book",
+      "title": "Gun: A Visual History",
+      "author": "DK Publishing",
+      "edition": "Paperback edition",
+      "publisher": "DK Publishing",
+      "year": 2012,
+      "section": "Prototype guns",
+      "page": "306"
     }
   ],
-  "lastVerified": "2026-08-31",
+  "lastVerified": "2026-12-28",
   "reviewStatus": "compiled",
   "wikidataId": "Q329844"
 }

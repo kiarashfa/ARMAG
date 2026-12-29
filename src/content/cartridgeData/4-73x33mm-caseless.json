@@ -1,0 +1,112 @@
+{
+  "id": "4-73x33mm-caseless",
+  "name": "4.73×33mm caseless",
+  "aliases": [
+    {
+      "name": "DM11",
+      "kind": "military"
+    }
+  ],
+  "caseType": "caseless",
+  "standard": "none",
+  "caseLength": {
+    "value": null,
+    "unit": "mm",
+    "status": "placeholder",
+    "sourceNote": "The round has no case, so there is no case length."
+  },
+  "overallLength": {
+    "value": 32.83,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-heckler-koch-g11",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1391056037",
+    "sourceNote": "Length of the complete round in the Wikipedia infobox for the cartridge."
+  },
+  "bulletDiameter": {
+    "value": 4.92,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-heckler-koch-g11",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1391056037",
+    "sourceNote": "Projectile diameter from the Wikipedia article. The 4.73 mm of the designation is a bore measurement."
+  },
+  "loads": [
+    {
+      "id": "dm11",
+      "name": "DM11",
+      "bulletType": "FMJ boat-tail",
+      "bulletMass": {
+        "value": 3.25,
+        "unit": "g",
+        "status": "verified",
+        "source": "mf-g11",
+        "sourceUrl": "https://modernfirearms.net/en/assault-rifles/germany-assault-rifles/hk-g11-eng/",
+        "sourceNote": "Modern Firearms gives 3.25 g for the DM11 bullet. The Wikipedia infobox prints 3.33 g."
+      },
+      "velocityByBarrel": [
+        {
+          "barrelLength": {
+            "value": 540,
+            "unit": "mm",
+            "status": "estimated",
+            "source": "wp-heckler-koch-g11",
+            "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1391056037",
+            "sourceNote": "Test barrel named in the Wikipedia infobox."
+          },
+          "velocity": {
+            "value": 925,
+            "unit": "m/s",
+            "status": "estimated",
+            "source": "wp-heckler-koch-g11",
+            "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1391056037",
+            "sourceNote": "Wikipedia infobox figure for a 540 mm barrel. Modern Firearms gives 930 to 960 m/s."
+          }
+        }
+      ]
+    }
+  ],
+  "images": [
+    {
+      "src": "images/cartridges/4-73x33mm-caseless/hero.webp",
+      "alt": "A brown square-sided body with a small round insert, a blue pointed bullet and a white plastic cap laid out in a row on brown card.",
+      "caption": "A G11 round taken apart: body, primer, bullet and plastic cap.",
+      "width": 1024,
+      "height": 768,
+      "view": "disassembled",
+      "credit": {
+        "author": "Drake00 at English Wikipedia",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:4.73x33_Caseless.jpg",
+        "title": "File:4.73x33 Caseless.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-29",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-heckler-koch-g11",
+      "type": "wikipedia",
+      "title": "Heckler & Koch G11",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1391056037",
+      "lang": "en",
+      "revision": "1391056037",
+      "accessed": "2026-12-29",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "mf-g11",
+      "type": "web",
+      "title": "Heckler und Koch G11",
+      "publisher": "Modern Firearms",
+      "url": "https://modernfirearms.net/en/assault-rifles/germany-assault-rifles/hk-g11-eng/",
+      "lang": "en",
+      "accessed": "2026-12-29"
+    }
+  ],
+  "designedBy": "Dynamit Nobel and Heckler & Koch"
+}

@@ -16,5 +16,17 @@
       "accessed": "2026-12-22",
       "license": "CC BY-SA 4.0"
     }
-  ]
+  ],
+  "logo": {
+    "src": "images/makers/floro-international/logo.webp",
+    "alt": "A blue circular mark enclosing the letter f, beside the words floro International Corporation.",
+    "caption": "The Floro International logo, from the company’s website.",
+    "width": 1200,
+    "height": 502,
+    "credit": {
+      "sourceUrl": "https://www.florointl.com/",
+      "licenseType": "trademark-nominative-use",
+      "licenseNote": "The mark itself is its owner's trademark, reproduced here to identify the manufacturer whose entry it appears on, which is nominative use."
+    }
+  }
 }

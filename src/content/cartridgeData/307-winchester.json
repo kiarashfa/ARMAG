@@ -113,7 +113,7 @@
       }
     }
   ],
-  "lastVerified": "2026-12-10",
+  "lastVerified": "2026-12-28",
   "reviewStatus": "draft",
   "references": [
     {
@@ -143,6 +143,16 @@
       "publisher": "Winchester Ammunition",
       "url": "https://winchester.com/Products/Ammunition/Rifle/Super-X/X3076",
       "accessed": "2026-12-10"
+    },
+    {
+      "key": "book-cartridge-307-winchester",
+      "type": "book",
+      "title": "Cartridges of the World",
+      "author": "Frank C. Barnes, edited by W. Todd Woodard",
+      "edition": "14th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2014,
+      "section": "Cartridge Information, .307 Winchester"
     }
   ]
 }

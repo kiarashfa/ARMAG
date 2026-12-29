@@ -19,5 +19,17 @@
       "license": "CC BY-SA 4.0",
       "accessed": "2026-12-10"
     }
-  ]
+  ],
+  "logo": {
+    "src": "images/makers/hotchkiss-et-cie/logo.webp",
+    "alt": "A round yellow and black badge with two crossed cannons and a flaming grenade, lettered HOTCHKISS.",
+    "caption": "The Hotchkiss crossed-cannons badge, taken from French Wikipedia.",
+    "width": 500,
+    "height": 642,
+    "credit": {
+      "sourceUrl": "https://fr.wikipedia.org/wiki/Hotchkiss",
+      "licenseType": "trademark-nominative-use",
+      "licenseNote": "The mark itself is its owner's trademark, reproduced here to identify the manufacturer whose entry it appears on, which is nominative use."
+    }
+  }
 }

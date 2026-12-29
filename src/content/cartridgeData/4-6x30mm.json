@@ -17,7 +17,7 @@
     "unit": "mm",
     "status": "verified",
     "source": "cip-4-6-x-30",
-    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/4-6-x-30-250313-en.pdf",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/4-6-x-30-250313-fr.pdf",
     "sourceNote": "C.I.P. L3, maximum case length."
   },
   "overallLength": {
@@ -25,7 +25,7 @@
     "unit": "mm",
     "status": "verified",
     "source": "cip-4-6-x-30",
-    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/4-6-x-30-250313-en.pdf",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/4-6-x-30-250313-fr.pdf",
     "sourceNote": "C.I.P. L6, maximum cartridge overall length."
   },
   "bulletDiameter": {
@@ -33,7 +33,7 @@
     "unit": "mm",
     "status": "verified",
     "source": "cip-4-6-x-30",
-    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/4-6-x-30-250313-en.pdf",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/4-6-x-30-250313-fr.pdf",
     "sourceNote": "C.I.P. G1, maximum bullet diameter."
   },
   "rimDiameter": {
@@ -41,7 +41,7 @@
     "unit": "mm",
     "status": "verified",
     "source": "cip-4-6-x-30",
-    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/4-6-x-30-250313-en.pdf",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/4-6-x-30-250313-fr.pdf",
     "sourceNote": "C.I.P. R1."
   },
   "baseDiameter": {
@@ -49,7 +49,7 @@
     "unit": "mm",
     "status": "verified",
     "source": "cip-4-6-x-30",
-    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/4-6-x-30-250313-en.pdf",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/4-6-x-30-250313-fr.pdf",
     "sourceNote": "C.I.P. P1."
   },
   "neckDiameter": {
@@ -57,7 +57,7 @@
     "unit": "mm",
     "status": "verified",
     "source": "cip-4-6-x-30",
-    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/4-6-x-30-250313-en.pdf",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/4-6-x-30-250313-fr.pdf",
     "sourceNote": "C.I.P. H2."
   },
   "maxPressure": {
@@ -65,7 +65,7 @@
     "unit": "MPa",
     "status": "verified",
     "source": "cip-4-6-x-30",
-    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/4-6-x-30-250313-en.pdf",
+    "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/4-6-x-30-250313-fr.pdf",
     "sourceNote": "C.I.P. Pmax 4000 bar; 1 bar = 0.1 MPa exactly."
   },
   "pressureStandard": "cip",
@@ -96,10 +96,10 @@
           "velocity": {
             "value": 720,
             "unit": "m/s",
-            "status": "verified",
+            "status": "estimated",
             "source": "wp-hk-4-6-30mm",
             "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1347648528",
-            "sourceNote": "Ballistics table of the cited article."
+            "sourceNote": "Ballistics table of the cited article. Not confirmed against a maker or service document."
           }
         }
       ]
@@ -129,10 +129,10 @@
           "velocity": {
             "value": 600,
             "unit": "m/s",
-            "status": "verified",
+            "status": "estimated",
             "source": "wp-hk-4-6-30mm",
             "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1347648528",
-            "sourceNote": "Ballistics table of the cited article."
+            "sourceNote": "Ballistics table of the cited article. Not confirmed against a maker or service document."
           }
         }
       ]
@@ -144,7 +144,7 @@
       "type": "standards-body",
       "title": "C.I.P. TDCC datasheet — 4,6 x 30",
       "publisher": "Commission Internationale Permanente pour l’Épreuve des Armes à Feu Portatives",
-      "url": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/4-6-x-30-250313-en.pdf",
+      "url": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/4-6-x-30-250313-fr.pdf",
       "revision": "2025-05-13",
       "accessed": "2026-08-31"
     },

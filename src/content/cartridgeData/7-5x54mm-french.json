@@ -88,6 +88,40 @@
         "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1365947114",
         "sourceNote": "Cited article's ballistics table, sourced there to SurplusRifle.com and Cartridges of the World rather than a factory page; the article lists two test barrels (574 mm and 600 mm) without stating which this row used, so no velocity is recorded."
       }
+    },
+    {
+      "id": "ppu-139-fmj",
+      "name": "PPU 139 gr FMJ",
+      "manufacturer": "Prvi Partizan",
+      "bulletType": "FMJ",
+      "bulletMass": {
+        "value": 9.0,
+        "unit": "g",
+        "status": "verified",
+        "source": "ppu-catalogue-2023",
+        "sourceUrl": "https://www.prvipartizan.com/download/PPU_2023.pdf",
+        "sourceNote": "9,0 g (139 gr) as printed in the catalogue. Listed there as 7,5 x 54 MAS."
+      },
+      "velocityByBarrel": [
+        {
+          "barrelLength": {
+            "value": 610,
+            "unit": "mm",
+            "status": "verified",
+            "source": "ppu-catalogue-2023",
+            "sourceUrl": "https://www.prvipartizan.com/download/PPU_2023.pdf",
+            "sourceNote": "Test barrel length as printed: 610 mm."
+          },
+          "velocity": {
+            "value": 830,
+            "unit": "m/s",
+            "status": "verified",
+            "source": "ppu-catalogue-2023",
+            "sourceUrl": "https://www.prvipartizan.com/download/PPU_2023.pdf",
+            "sourceNote": "830 m/s as printed."
+          }
+        }
+      ]
     }
   ],
   "images": [
@@ -107,7 +141,7 @@
       }
     }
   ],
-  "lastVerified": "2026-09-01",
+  "lastVerified": "2026-12-29",
   "reviewStatus": "compiled",
   "references": [
     {
@@ -129,6 +163,14 @@
       "url": "https://bobp.cip-bobp.org/en/tdcc_public?page=1&cartridge_type_id=1",
       "revision": "2021-04-07",
       "accessed": "2026-09-01"
+    },
+    {
+      "key": "ppu-catalogue-2023",
+      "type": "manufacturer-spec",
+      "title": "PPU ammunition catalogue 2023",
+      "publisher": "Prvi Partizan",
+      "url": "https://www.prvipartizan.com/download/PPU_2023.pdf",
+      "accessed": "2026-12-29"
     }
   ]
 }

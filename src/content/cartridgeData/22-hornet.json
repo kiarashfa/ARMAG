@@ -132,6 +132,48 @@
         "sourceNote": "55 gr as published in the article's ballistics table, converted to grams. It is the heaviest bullet the table lists."
       },
       "velocityByBarrel": []
+    },
+    {
+      "id": "sb22hb-45-sp",
+      "name": "Sellier & Bellot 45 gr SP",
+      "manufacturer": "Sellier & Bellot",
+      "bulletType": "Soft point",
+      "bulletMass": {
+        "value": 2.916,
+        "unit": "g",
+        "status": "verified",
+        "source": "sellier-bellot-sb22hb-45-sp",
+        "sourceUrl": "https://www.sellierbellot.us/products/rifle-ammunition/rifle-ammunition-sp/detail/185/",
+        "sourceNote": "45 gr as published, converted to grams."
+      },
+      "bcG1": {
+        "value": 0.138,
+        "unit": "",
+        "status": "verified",
+        "source": "sellier-bellot-sb22hb-45-sp",
+        "sourceUrl": "https://www.sellierbellot.us/products/rifle-ammunition/rifle-ammunition-sp/detail/185/",
+        "sourceNote": "G1 ballistic coefficient as published."
+      },
+      "velocityByBarrel": [
+        {
+          "barrelLength": {
+            "value": 596.9,
+            "unit": "mm",
+            "status": "verified",
+            "source": "sellier-bellot-sb22hb-45-sp",
+            "sourceUrl": "https://www.sellierbellot.us/products/rifle-ammunition/rifle-ammunition-sp/detail/185/",
+            "sourceNote": "Test barrel length as published: 23½ inches."
+          },
+          "velocity": {
+            "value": 715.1,
+            "unit": "m/s",
+            "status": "verified",
+            "source": "sellier-bellot-sb22hb-45-sp",
+            "sourceUrl": "https://www.sellierbellot.us/products/rifle-ammunition/rifle-ammunition-sp/detail/185/",
+            "sourceNote": "2346 fps as published."
+          }
+        }
+      ]
     }
   ],
   "images": [
@@ -166,7 +208,7 @@
       }
     }
   ],
-  "lastVerified": "2026-09-01",
+  "lastVerified": "2026-12-29",
   "reviewStatus": "compiled",
   "references": [
     {
@@ -188,6 +230,14 @@
       "revision": "1332690682",
       "accessed": "2026-09-01",
       "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "sellier-bellot-sb22hb-45-sp",
+      "type": "manufacturer-spec",
+      "title": "22 Hornet SP 45 grs (SB22HB)",
+      "publisher": "Sellier & Bellot",
+      "url": "https://www.sellierbellot.us/products/rifle-ammunition/rifle-ammunition-sp/detail/185/",
+      "accessed": "2026-12-29"
     }
   ]
 }

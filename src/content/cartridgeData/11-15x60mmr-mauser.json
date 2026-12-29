@@ -94,10 +94,27 @@
         "unit": "g",
         "status": "estimated",
         "source": "wp-11-60mm-mauser",
-        "sourceNote": "The 370 grain lead bullet in the encyclopedia article's infobox, converted to grams. The article gives no test barrel for the load, so no velocity is recorded."
+        "sourceNote": "The 370 grain lead bullet in the encyclopedia article's infobox, converted to grams."
       },
       "bulletType": "lead",
-      "velocityByBarrel": []
+      "velocityByBarrel": [
+        {
+          "barrelLength": {
+            "value": 855,
+            "unit": "mm",
+            "status": "guess",
+            "sourceNote": "The barrel length of the Mauser Model 1871 rifle, picked to go with the velocity. No source says what barrel the velocity was measured from."
+          },
+          "velocity": {
+            "value": 435,
+            "unit": "m/s",
+            "status": "guess",
+            "source": "wp-11-60mm-mauser",
+            "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1325548610",
+            "sourceNote": "Wikipedia lists 435 m/s for the 370 grain load without a barrel length."
+          }
+        }
+      ]
     }
   ],
   "images": [

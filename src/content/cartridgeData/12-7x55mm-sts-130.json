@@ -3,11 +3,21 @@
   "name": "12.7×55mm STs-130",
   "wikidataId": "Q4548051",
   "aliases": [
-    { "name": "12.7x55mm", "kind": "metric" },
-    { "name": "СЦ-130", "kind": "native", "note": "Cyrillic rendering of STs-130" }
+    {
+      "name": "12.7x55mm",
+      "kind": "metric"
+    },
+    {
+      "name": "СЦ-130",
+      "kind": "native",
+      "note": "Cyrillic rendering of STs-130"
+    }
   ],
   "introduced": 2002,
-  "productionYears": { "start": 2002, "end": null },
+  "productionYears": {
+    "start": 2002,
+    "end": null
+  },
   "standard": "none",
   "caseType": "rimless",
   "caseShape": "bottleneck",
@@ -43,9 +53,27 @@
         "value": 59,
         "unit": "g",
         "status": "estimated",
-        "sourceNote": "Wikipedia infobox, uncited on Wikipedia itself; no barrel length is published anywhere for this cartridge, so no velocity point is recorded"
+        "sourceNote": "Wikipedia infobox, uncited on Wikipedia itself."
       },
-      "bulletType": "sniper, increased accuracy"
+      "bulletType": "sniper, increased accuracy",
+      "velocityByBarrel": [
+        {
+          "barrelLength": {
+            "value": 450,
+            "unit": "mm",
+            "status": "guess",
+            "sourceNote": "The barrel length of the VKS rifle, picked to go with the velocity. No source says what barrel the velocity was measured from."
+          },
+          "velocity": {
+            "value": 295,
+            "unit": "m/s",
+            "status": "guess",
+            "source": "wp-12-7-55mm-sts-130",
+            "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1353154653",
+            "sourceNote": "Wikipedia lists 295 m/s for the STs-130PT load without a barrel length."
+          }
+        }
+      ]
     },
     {
       "id": "sts130pt2",
@@ -54,7 +82,7 @@
         "value": 48.2,
         "unit": "g",
         "status": "estimated",
-        "sourceNote": "Wikipedia infobox, uncited on Wikipedia itself; no barrel length is published anywhere for this cartridge, so no velocity point is recorded"
+        "sourceNote": "Wikipedia infobox, uncited on Wikipedia itself."
       },
       "bulletType": "sniper, solid bronze bullet"
     },
@@ -65,7 +93,7 @@
         "value": 76,
         "unit": "g",
         "status": "estimated",
-        "sourceNote": "Wikipedia infobox, uncited on Wikipedia itself; no barrel length is published anywhere for this cartridge, so no velocity point is recorded"
+        "sourceNote": "Wikipedia infobox, uncited on Wikipedia itself."
       },
       "bulletType": "high penetration / armour piercing"
     },
@@ -76,7 +104,7 @@
         "value": 33,
         "unit": "g",
         "status": "estimated",
-        "sourceNote": "Wikipedia infobox, uncited on Wikipedia itself; this is the shorter ShAK-12/RSh-12 loading, not interchangeable with the VKS's STs-130 loads despite the shared case; no barrel length is published, so no velocity point is recorded"
+        "sourceNote": "Wikipedia infobox, uncited on Wikipedia itself. This is the shorter ShAK-12 and RSh-12 loading, which the VKS rifle cannot use."
       },
       "bulletType": "ShAK-12 / RSh-12 loading"
     },
@@ -87,7 +115,7 @@
         "value": 17.94,
         "unit": "g",
         "status": "estimated",
-        "sourceNote": "Wikipedia infobox, uncited on Wikipedia itself; this is the shorter ShAK-12/RSh-12 loading, not interchangeable with the VKS's STs-130 loads despite the shared case; no barrel length is published, so no velocity point is recorded"
+        "sourceNote": "Wikipedia infobox, uncited on Wikipedia itself. This is the shorter ShAK-12 and RSh-12 loading, which the VKS rifle cannot use."
       },
       "bulletType": "ShAK-12 / RSh-12 loading"
     }

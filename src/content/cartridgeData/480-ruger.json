@@ -57,7 +57,8 @@
     "unit": "mm",
     "status": "verified",
     "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-iv/480-ruger-en.pdf",
-    "source": "cip-480-ruger"
+    "source": "cip-480-ruger",
+    "sourceNote": "C.I.P. figure. Cartridges of the World prints 0.540 in for the base and for the rim."
   },
   "maxPressure": {
     "value": 330.0,
@@ -165,6 +166,36 @@
       "publisher": "Hornady Manufacturing, Inc.",
       "url": "https://www.hornady.com/ammunition/handgun/480-ruger-325-gr-xtp-mag",
       "accessed": "2026-09-24"
+    },
+    {
+      "key": "book-cartridge-480-ruger",
+      "type": "book",
+      "title": "Cartridges of the World",
+      "author": "Frank C. Barnes, edited by W. Todd Woodard",
+      "edition": "14th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2014,
+      "section": "Chapter 5: Handgun Cartridges of the World, .480 Ruger"
+    },
+    {
+      "key": "book-cartridge-480-ruger-factory-ballistics",
+      "type": "book",
+      "title": "Cartridges of the World",
+      "author": "Frank C. Barnes, edited by W. Todd Woodard",
+      "edition": "14th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2014,
+      "section": "Tables, .480 Ruger Factory Ballistics"
+    },
+    {
+      "key": "book-cartridge-dimensional-data-2-7mm-kolibri-to-50-rem",
+      "type": "book",
+      "title": "Cartridges of the World",
+      "author": "Frank C. Barnes, edited by W. Todd Woodard",
+      "edition": "14th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2014,
+      "section": "Tables, Dimensional Data: 2.7mm Kolibri to .50 Remington Army"
     }
   ]
 }

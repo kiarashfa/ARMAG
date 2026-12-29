@@ -75,7 +75,24 @@
         "sourceNote": "Printed as 230 grains, converted at 0.0648 g to the grain."
       },
       "bulletType": "JHP",
-      "velocityByBarrel": []
+      "velocityByBarrel": [
+        {
+          "barrelLength": {
+            "value": 203.2,
+            "unit": "mm",
+            "status": "guess",
+            "sourceNote": "A guess at an eight inch barrel on the Wildey pistol. No source says what barrel the velocity was measured from."
+          },
+          "velocity": {
+            "value": 487.7,
+            "unit": "m/s",
+            "status": "guess",
+            "source": "wp-45-winchester-magnum",
+            "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1350257119",
+            "sourceNote": "Wikipedia lists 1,600 ft/s for Underwood's 230 grain load without a barrel length."
+          }
+        }
+      ]
     },
     {
       "id": "255gr-hc-fn",
@@ -85,7 +102,7 @@
         "value": 16.52,
         "unit": "g",
         "status": "estimated",
-        "sourceNote": "255 gr, converted from the grain weight in the Wikipedia infobox. The infobox gives a velocity but no test barrel, so no velocity is recorded."
+        "sourceNote": "255 gr, converted from the grain weight in the Wikipedia infobox."
       },
       "bulletType": "HC FN"
     },
@@ -97,7 +114,7 @@
         "value": 16.85,
         "unit": "g",
         "status": "estimated",
-        "sourceNote": "260 gr, converted from the grain weight in the Wikipedia infobox. The infobox gives a velocity but no test barrel, so no velocity is recorded."
+        "sourceNote": "260 gr, converted from the grain weight in the Wikipedia infobox."
       },
       "bulletType": "Power-Point"
     }

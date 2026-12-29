@@ -62,9 +62,22 @@ export type GunFigureKey = (typeof GUN_FIGURES)[number]['key'];
 const orMissing = (value: PropertyValue | undefined | null, unit: string): ValueLike =>
   value ?? { value: null, unit, status: 'placeholder' };
 
-/** The load a page should compute from: the first one with a bullet mass. */
-export const primaryLoad = (cartridge?: CartridgeData | null): CartridgeLoad | null =>
-  cartridge?.loads.find((load) => load.bulletMass.value !== null) ?? null;
+/**
+ * The load a page should compute from: the first one with a bullet mass and a
+ * velocity, so a mass-only load listed above it does not blank the figures.
+ * A sourced velocity is preferred to a guessed one. With no velocity anywhere,
+ * the first one with a bullet mass.
+ */
+export const primaryLoad = (cartridge?: CartridgeData | null): CartridgeLoad | null => {
+  const weighed = cartridge?.loads.filter((load) => load.bulletMass.value !== null) ?? [];
+  const withVelocity = weighed.filter((load) =>
+    load.velocityByBarrel.some((point) => point.velocity.value !== null),
+  );
+  const sourced = withVelocity.find((load) =>
+    load.velocityByBarrel.some((point) => point.velocity.status !== 'guess'),
+  );
+  return sourced ?? withVelocity[0] ?? weighed[0] ?? null;
+};
 
 export interface GunFigures {
   /** The five-number strip, in the order the design gives it. */

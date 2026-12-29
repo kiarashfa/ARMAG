@@ -84,6 +84,40 @@
         "sourceNote": "Published as 31 gr; 1 gr = 0.06479891 g exactly."
       },
       "velocityByBarrel": []
+    },
+    {
+      "id": "federal-ae5728a-40-fmj",
+      "name": "American Eagle 40 gr FMJ",
+      "manufacturer": "Federal",
+      "bulletType": "FMJ",
+      "bulletMass": {
+        "value": 2.592,
+        "unit": "g",
+        "status": "verified",
+        "source": "federal-ae5728a",
+        "sourceUrl": "https://www.federalpremium.com/handgun/american-eagle-handgun/11-AE5728A.html",
+        "sourceNote": "40 gr as published, converted to grams."
+      },
+      "velocityByBarrel": [
+        {
+          "barrelLength": {
+            "value": 121.9,
+            "unit": "mm",
+            "status": "verified",
+            "source": "federal-ae5728a",
+            "sourceUrl": "https://www.federalpremium.com/handgun/american-eagle-handgun/11-AE5728A.html",
+            "sourceNote": "Test barrel length as published: 4.8 inches."
+          },
+          "velocity": {
+            "value": 504.4,
+            "unit": "m/s",
+            "status": "verified",
+            "source": "federal-ae5728a",
+            "sourceUrl": "https://www.federalpremium.com/handgun/american-eagle-handgun/11-AE5728A.html",
+            "sourceNote": "1655 fps as published."
+          }
+        }
+      ]
     }
   ],
   "references": [
@@ -106,6 +140,14 @@
       "revision": "1367519979",
       "license": "CC BY-SA 4.0",
       "accessed": "2026-08-31"
+    },
+    {
+      "key": "federal-ae5728a",
+      "type": "manufacturer-spec",
+      "title": "American Eagle 5.7x28mm 40 grain FMJ (AE5728A)",
+      "publisher": "Federal Ammunition",
+      "url": "https://www.federalpremium.com/handgun/american-eagle-handgun/11-AE5728A.html",
+      "accessed": "2026-12-29"
     }
   ],
   "images": [
@@ -125,7 +167,7 @@
       }
     }
   ],
-  "lastVerified": "2026-08-31",
+  "lastVerified": "2026-12-29",
   "reviewStatus": "compiled",
   "wikidataId": "Q238461"
 }

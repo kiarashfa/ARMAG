@@ -69,8 +69,26 @@
         "status": "estimated",
         "source": "wp-9x23mm-largo",
         "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1359624418",
-        "sourceNote": "Cited article's ballistics table, with no source credited for the row and no test barrel length stated anywhere in the article, so no velocity is recorded."
-      }
+        "sourceNote": "The cited article's ballistics table, which credits no source for the row."
+      },
+      "velocityByBarrel": [
+        {
+          "barrelLength": {
+            "value": 150,
+            "unit": "mm",
+            "status": "guess",
+            "sourceNote": "The barrel length of the Astra 400, picked to go with the velocity. No source says what barrel the velocity was measured from."
+          },
+          "velocity": {
+            "value": 400,
+            "unit": "m/s",
+            "status": "guess",
+            "source": "wp-9x23mm-largo",
+            "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1359624418",
+            "sourceNote": "Wikipedia lists 400 m/s for Spanish military loads without a barrel length."
+          }
+        }
+      ]
     }
   ],
   "images": [

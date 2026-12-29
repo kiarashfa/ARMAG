@@ -80,6 +80,39 @@
         "sourceNote": "The bullet mass the Wikipedia infobox gives for the load it names AP mod. 39, which takes it from technical manuals for the round."
       },
       "velocityByBarrel": []
+    },
+    {
+      "id": "it-ball-35-fiat35",
+      "name": "Ball mod. 35, from the Fiat 35 machine gun",
+      "bulletType": "Ball",
+      "bulletMass": {
+        "value": 13.4,
+        "unit": "g",
+        "status": "verified",
+        "source": "fiat-35-manual-1941",
+        "sourceUrl": "https://www.forgottenweapons.com/wp-content/uploads/Fiat%20Revelli/Fiat-Revelli%201935%20Manual%20(Italian,%201941).pdf",
+        "sourceNote": "13,40 g as printed for the mod. 35 ball bullet."
+      },
+      "velocityByBarrel": [
+        {
+          "barrelLength": {
+            "value": 650,
+            "unit": "mm",
+            "status": "verified",
+            "source": "fiat-35-manual-1941",
+            "sourceUrl": "https://www.forgottenweapons.com/wp-content/uploads/Fiat%20Revelli/Fiat-Revelli%201935%20Manual%20(Italian,%201941).pdf",
+            "sourceNote": "Barrel length without flash hider as printed: 650 mm."
+          },
+          "velocity": {
+            "value": 750,
+            "unit": "m/s",
+            "status": "verified",
+            "source": "fiat-35-manual-1941",
+            "sourceUrl": "https://www.forgottenweapons.com/wp-content/uploads/Fiat%20Revelli/Fiat-Revelli%201935%20Manual%20(Italian,%201941).pdf",
+            "sourceNote": "750 m/s initial velocity as printed, Tavola 3."
+          }
+        }
+      ]
     }
   ],
   "images": [
@@ -99,7 +132,7 @@
       }
     }
   ],
-  "lastVerified": "2026-12-22",
+  "lastVerified": "2026-12-29",
   "reviewStatus": "draft",
   "references": [
     {
@@ -112,6 +145,15 @@
       "revision": "1298177606",
       "accessed": "2026-12-22",
       "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "fiat-35-manual-1941",
+      "type": "web",
+      "title": "Istruzione sulla mitragliatrice Fiat 35 (1941), scan",
+      "publisher": "Forgotten Weapons (manual of the Italian Ministry of War)",
+      "lang": "it",
+      "url": "https://www.forgottenweapons.com/wp-content/uploads/Fiat%20Revelli/Fiat-Revelli%201935%20Manual%20(Italian,%201941).pdf",
+      "accessed": "2026-12-29"
     }
   ]
 }

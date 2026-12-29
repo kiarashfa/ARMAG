@@ -23,7 +23,7 @@
     "status": "verified",
     "source": "cip-22-lr",
     "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-v/22-lr-en.pdf",
-    "sourceNote": "C.I.P. L3, maximum case length."
+    "sourceNote": "C.I.P. L3, maximum case length. Cartridges of the World prints 0.595 in."
   },
   "overallLength": {
     "value": 25.4,
@@ -31,7 +31,7 @@
     "status": "verified",
     "source": "cip-22-lr",
     "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-v/22-lr-en.pdf",
-    "sourceNote": "C.I.P. L6, maximum cartridge overall length."
+    "sourceNote": "C.I.P. L6, maximum cartridge overall length. Cartridges of the World prints 0.975 in."
   },
   "bulletDiameter": {
     "value": 5.72,
@@ -74,7 +74,78 @@
     "sourceNote": "C.I.P. Pmax 1700 bar; 1 bar = 0.1 MPa exactly."
   },
   "pressureStandard": "cip",
-  "loads": [],
+  "loads": [
+    {
+      "id": "solid-40",
+      "name": "40 gr solid",
+      "bulletType": "Lead solid",
+      "bulletMass": {
+        "value": 2.59,
+        "unit": "g",
+        "status": "verified",
+        "source": "book-cartridge-22-long-rifle",
+        "sourceSection": "Chapter 9: American Rimfire Cartridges, .22 Long Rifle",
+        "sourceNote": "Printed as 40 grains, converted at 0.06479891 g to the grain."
+      },
+      "velocityByBarrel": []
+    },
+    {
+      "id": "hp-36",
+      "name": "36 gr hollow point",
+      "bulletType": "Hollow point",
+      "bulletMass": {
+        "value": 2.33,
+        "unit": "g",
+        "status": "verified",
+        "source": "book-cartridge-22-long-rifle",
+        "sourceSection": "Chapter 9: American Rimfire Cartridges, .22 Long Rifle",
+        "sourceNote": "Printed as 36 grains, converted at 0.06479891 g to the grain."
+      },
+      "velocityByBarrel": []
+    },
+    {
+      "id": "sb-22lr-club-40",
+      "name": "Sellier & Bellot Club 40 gr",
+      "manufacturer": "Sellier & Bellot",
+      "bulletType": "Lead",
+      "bulletMass": {
+        "value": 2.592,
+        "unit": "g",
+        "status": "verified",
+        "source": "sellier-bellot-sb-22lr-club-40",
+        "sourceUrl": "https://www.sellierbellot.us/products/rimfire-ammunition/detail/102/",
+        "sourceNote": "40 gr as published, converted to grams."
+      },
+      "bcG1": {
+        "value": 0.11,
+        "unit": "",
+        "status": "verified",
+        "source": "sellier-bellot-sb-22lr-club-40",
+        "sourceUrl": "https://www.sellierbellot.us/products/rimfire-ammunition/detail/102/",
+        "sourceNote": "G1 ballistic coefficient as published."
+      },
+      "velocityByBarrel": [
+        {
+          "barrelLength": {
+            "value": 698.5,
+            "unit": "mm",
+            "status": "verified",
+            "source": "sellier-bellot-sb-22lr-club-40",
+            "sourceUrl": "https://www.sellierbellot.us/products/rimfire-ammunition/detail/102/",
+            "sourceNote": "Test barrel length as published: 27½ inches."
+          },
+          "velocity": {
+            "value": 326.1,
+            "unit": "m/s",
+            "status": "verified",
+            "source": "sellier-bellot-sb-22lr-club-40",
+            "sourceUrl": "https://www.sellierbellot.us/products/rimfire-ammunition/detail/102/",
+            "sourceNote": "1070 fps as published."
+          }
+        }
+      ]
+    }
+  ],
   "references": [
     {
       "key": "cip-22-lr",
@@ -95,6 +166,34 @@
       "revision": "1362240264",
       "license": "CC BY-SA 4.0",
       "accessed": "2026-08-31"
+    },
+    {
+      "key": "book-cartridge-22-long-rifle",
+      "type": "book",
+      "title": "Cartridges of the World",
+      "author": "Frank C. Barnes, edited by W. Todd Woodard",
+      "edition": "14th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2014,
+      "section": "Chapter 9: American Rimfire Cartridges, .22 Long Rifle"
+    },
+    {
+      "key": "book-cartridge-cartridge-identification-by-measurement",
+      "type": "book",
+      "title": "Cartridges of the World",
+      "author": "Frank C. Barnes, edited by W. Todd Woodard",
+      "edition": "14th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2014,
+      "section": "Tables, Cartridge Identification by Measurement"
+    },
+    {
+      "key": "sellier-bellot-sb-22lr-club-40",
+      "type": "manufacturer-spec",
+      "title": "22 Long Rifle Club, 40 gr",
+      "publisher": "Sellier & Bellot",
+      "url": "https://www.sellierbellot.us/products/rimfire-ammunition/detail/102/",
+      "accessed": "2026-12-29"
     }
   ],
   "images": [
@@ -112,7 +211,7 @@
       }
     }
   ],
-  "lastVerified": "2026-08-31",
+  "lastVerified": "2026-12-29",
   "reviewStatus": "compiled",
   "wikidataId": "Q158715"
 }

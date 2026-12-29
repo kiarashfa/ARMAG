@@ -71,7 +71,7 @@
         "status": "verified",
         "source": "mf-spas-15",
         "sourceUrl": "https://modernfirearms.net/en/shotguns/italy-shotguns/franchi-spas-15-eng/",
-        "sourceNote": "The 6-round detachable box magazine. The Wikipedia infobox also lists a 3-round box, which is not recorded here."
+        "sourceNote": "The 6-round detachable box magazine. A 3-round box is also listed."
       },
       "primary": true
     }
@@ -81,8 +81,8 @@
   "images": [
     {
       "src": "images/guns/franchi-spas-15/hero.webp",
-      "alt": "A grey-toned side view of a SPAS-15 shotgun on a white ground, with a carrying handle over the receiver, a pistol grip, a detachable box magazine below the action and a ribbed fore-end.",
-      "caption": "A SPAS-15 in side profile with its detachable box magazine. The image is small, and the photograph does not settle which stock position is shown.",
+      "alt": "A SPAS-15 shotgun seen from the right on a white ground, with an extended metal stock, a carrying handle over the receiver, a pistol grip, a box magazine below the action and a ribbed fore-end",
+      "caption": "A SPAS-15 with its metal stock extended and box magazine fitted.",
       "width": 447,
       "height": 148,
       "credit": {
@@ -92,10 +92,11 @@
         "licenseType": "cc-by",
         "licenseVersion": "2.5",
         "licenseUrl": "https://creativecommons.org/licenses/by/2.5"
-      }
+      },
+      "view": "right"
     }
   ],
-  "lastVerified": "2026-12-16",
+  "lastVerified": "2026-12-28",
   "reviewStatus": "draft",
   "references": [
     {
@@ -117,6 +118,16 @@
       "publisher": "Modern Firearms",
       "url": "https://modernfirearms.net/en/shotguns/italy-shotguns/franchi-spas-15-eng/",
       "accessed": "2026-12-16"
+    },
+    {
+      "key": "book-military-franchi-spas-15",
+      "type": "book",
+      "title": "Standard Catalog of Military Firearms",
+      "author": "Phillip Peterson",
+      "edition": "9th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2020,
+      "section": "Italy, Franchi SPAS 15"
     }
   ]
 }

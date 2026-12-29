@@ -49,7 +49,22 @@
         "sourceNote": "The mass of the steel dart that the Russian Wikipedia article on the cartridge gives as 20 g. No primary source was checked."
       },
       "bulletType": "steel dart",
-      "velocityByBarrel": []
+      "velocityByBarrel": [
+        {
+          "barrelLength": {
+            "value": 300,
+            "unit": "mm",
+            "status": "guess",
+            "sourceNote": "The barrel length of the APS underwater rifle, picked to go with the velocity. No source says what barrel the velocity was measured from."
+          },
+          "velocity": {
+            "value": 250,
+            "unit": "m/s",
+            "status": "guess",
+            "sourceNote": "The Russian Wikipedia article on the cartridge has given 250 m/s with no barrel length and without saying whether it was measured in air."
+          }
+        }
+      ]
     }
   ],
   "images": [],

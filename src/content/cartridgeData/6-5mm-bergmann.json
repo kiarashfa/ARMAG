@@ -55,9 +55,27 @@
         "value": 4.92,
         "unit": "g",
         "status": "estimated",
-        "sourceNote": "76 gr FMJ bullet, \"Textbook of Automatic Pistols\", via the Wikipedia infobox. No test-barrel length is stated for the load's published velocity, so velocity is not recorded."
+        "sourceNote": "76 gr FMJ bullet, from the Textbook of Automatic Pistols by way of the Wikipedia infobox."
       },
-      "bulletType": "FMJ"
+      "bulletType": "FMJ",
+      "velocityByBarrel": [
+        {
+          "barrelLength": {
+            "value": 102,
+            "unit": "mm",
+            "status": "guess",
+            "sourceNote": "The barrel length of the Bergmann 1896 pistol, picked to go with the velocity. No source says what barrel the velocity was measured from."
+          },
+          "velocity": {
+            "value": 216.4,
+            "unit": "m/s",
+            "status": "guess",
+            "source": "wp-6-5mm-bergmann",
+            "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1263187494",
+            "sourceNote": "Wikipedia lists 710 ft/s for a 76 grain load without a barrel length."
+          }
+        }
+      ]
     }
   ],
   "images": [

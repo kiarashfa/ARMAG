@@ -71,7 +71,24 @@
         "sourceNote": "Printed as 117 grains, converted at 0.0648 g to the grain."
       },
       "bulletType": "RNSP",
-      "velocityByBarrel": []
+      "velocityByBarrel": [
+        {
+          "barrelLength": {
+            "value": 558.8,
+            "unit": "mm",
+            "status": "guess",
+            "sourceNote": "The barrel length of the Remington Model 8 rifle, picked to go with the velocity. No source says what barrel the velocity was measured from."
+          },
+          "velocity": {
+            "value": 648.3,
+            "unit": "m/s",
+            "status": "guess",
+            "source": "wp-25-remington",
+            "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1268770592",
+            "sourceNote": "Wikipedia lists 2,127 ft/s for a 117 grain round-nose load without a barrel length."
+          }
+        }
+      ]
     },
     {
       "id": "fmj-101-gr",

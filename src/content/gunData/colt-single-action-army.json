@@ -112,10 +112,10 @@
   "massEmpty": {
     "value": 1.048,
     "unit": "kg",
-    "status": "verified",
+    "status": "estimated",
     "source": "wp-colt-single-action-army",
     "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1368913051",
-    "sourceNote": "Published as 2.31 lb; 1 lb = 0.45359237 kg exactly. With the 7.5-inch barrel."
+    "sourceNote": "Published as 2.31 lb; 1 lb = 0.45359237 kg exactly. With the 7.5-inch barrel. Not matched by a second source."
   },
   "length": {
     "value": 330.2,

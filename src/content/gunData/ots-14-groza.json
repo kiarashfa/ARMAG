@@ -51,10 +51,10 @@
   "massEmpty": {
     "value": 2.93,
     "unit": "kg",
-    "status": "verified",
+    "status": "estimated",
     "source": "wp-ots-14-groza",
     "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1372065167",
-    "sourceNote": "OTs-14-4A-01, the rifle configuration with the vertical foregrip fitted in place of the grenade launcher. With the launcher instead, the same source gives 3.97 kg."
+    "sourceNote": "OTs-14-4A-01, the rifle configuration with the vertical foregrip fitted in place of the grenade launcher. With the launcher instead, the same source gives 3.97 kg. Not matched by a second source: Modern Firearms gives 2.7 kg for the lightest configuration."
   },
   "length": {
     "value": 565,

@@ -1,0 +1,139 @@
+{
+  "id": "keltec-plr-16",
+  "name": "KelTec PLR-16",
+  "kind": "model",
+  "wikidataId": "Q4248118",
+  "makerRef": "kel-tec",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [],
+  "lineage": {},
+  "type": "pistol",
+  "action": "self-loading",
+  "operatingSystem": "gas-operated",
+  "designedIn": "united-states",
+  "producedIn": [
+    "united-states"
+  ],
+  "fireModes": [
+    "semi"
+  ],
+  "feedSystem": [
+    "detachable-box"
+  ],
+  "roles": [],
+  "massEmpty": {
+    "value": null,
+    "unit": "kg",
+    "status": "conflicting-sources",
+    "source": "gunblast-plr16",
+    "sourceUrl": "https://www.gunblast.com/Kel-Tec_PLR-16.htm",
+    "sourceNote": "Gunblast gives 3.25 lb empty; the Wikipedia infobox gives 3.42 lb."
+  },
+  "length": {
+    "value": 469.9,
+    "unit": "mm",
+    "status": "verified",
+    "source": "gunblast-plr16",
+    "sourceNote": "Gunblast gives 18.5 in, converted.",
+    "sourceUrl": "https://www.gunblast.com/Kel-Tec_PLR-16.htm"
+  },
+  "barrelLength": {
+    "value": 233.7,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-keltec-plr-16",
+    "sourceNote": "9.2 in from the Wikipedia infobox, converted. Gunblast measures just under 9.25 in.",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1303446459"
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "5-56x45mm-nato",
+      "capacity": {
+        "value": 10,
+        "unit": "",
+        "status": "verified",
+        "source": "gunblast-plr16",
+        "sourceUrl": "https://www.gunblast.com/Kel-Tec_PLR-16.htm",
+        "sourceNote": "The pistol is supplied with one ten-round magazine and also accepts AR-15 magazines of 20 and 30 rounds, per Gunblast."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/keltec-plr-16/hero.webp",
+      "alt": "A black pistol with a ribbed forend, a threaded muzzle with a long cylindrical device, a top rail and a curved magazine ahead of the pistol grip.",
+      "caption": "A PLR-16 with a 30-round magazine and an accessory forend.",
+      "width": 1600,
+      "height": 794,
+      "view": "right",
+      "credit": {
+        "author": "DickClarkMises",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kel-Tec_PLR-16.jpg",
+        "title": "File:Kel-Tec PLR-16.jpg",
+        "licenseType": "public-domain"
+      }
+    },
+    {
+      "src": "images/guns/keltec-plr-16/accessorised.webp",
+      "alt": "The same type of pistol with a small reflex sight on top, a sling, a light under the forend and a pink paper tag hanging by the grip.",
+      "caption": "A PLR-16 fitted with an optical sight, a sling and a light.",
+      "width": 1024,
+      "height": 683,
+      "view": "variant",
+      "credit": {
+        "author": "Izord",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:PLR-16.JPG",
+        "title": "File:PLR-16.JPG",
+        "licenseType": "cc-by",
+        "licenseVersion": "3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+      }
+    },
+    {
+      "src": "images/guns/keltec-plr-16/range.webp",
+      "alt": "A person wearing blue hearing protection aims a black pistol two handed at an indoor range.",
+      "caption": "A PLR-16 being fired at an indoor range.",
+      "width": 1023,
+      "height": 687,
+      "view": "in-use",
+      "credit": {
+        "author": "CitizenClark",
+        "sourceUrl": "https://www.flickr.com/photos/15234424@N04/6585605963",
+        "title": "PLR-16",
+        "licenseType": "cc-by",
+        "licenseVersion": "2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "licenseNote": "Found through Openverse; the licence is the one stated on the source page."
+      }
+    }
+  ],
+  "lastVerified": "2026-12-29",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-keltec-plr-16",
+      "type": "wikipedia",
+      "title": "KelTec PLR-16",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1303446459",
+      "lang": "en",
+      "revision": "1303446459",
+      "accessed": "2026-12-29",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "gunblast-plr16",
+      "type": "web",
+      "title": "Kel-Tec PLR-16 5.56mm Semi-Auto Pistol",
+      "publisher": "Gunblast",
+      "url": "https://www.gunblast.com/Kel-Tec_PLR-16.htm",
+      "lang": "en",
+      "accessed": "2026-12-29"
+    }
+  ],
+  "introduced": 2006
+}

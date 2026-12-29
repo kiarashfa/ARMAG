@@ -142,7 +142,7 @@
       }
     }
   ],
-  "lastVerified": "2026-12-10",
+  "lastVerified": "2026-12-28",
   "reviewStatus": "draft",
   "references": [
     {
@@ -172,6 +172,16 @@
       "publisher": "Hornady",
       "url": "https://www.hornady.com/ammunition/rifle/416-remington-300-gr-dgx-bonded",
       "accessed": "2026-12-10"
+    },
+    {
+      "key": "book-cartridge-416-remington-magnum",
+      "type": "book",
+      "title": "Cartridges of the World",
+      "author": "Frank C. Barnes, edited by W. Todd Woodard",
+      "edition": "14th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2014,
+      "section": "Cartridge Information, .416 Remington Magnum"
     }
   ]
 }

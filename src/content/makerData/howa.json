@@ -20,5 +20,17 @@
       "license": "CC BY-SA 4.0",
       "accessed": "2026-09-09"
     }
-  ]
+  ],
+  "logo": {
+    "src": "images/makers/howa/logo.webp",
+    "alt": "The word Howa in slanted red letters.",
+    "caption": "The Howa logo, taken from Wikimedia Commons.",
+    "width": 1200,
+    "height": 324,
+    "credit": {
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Howa_logo.svg",
+      "licenseType": "trademark-nominative-use",
+      "licenseNote": "The mark itself is its owner's trademark, reproduced here to identify the manufacturer whose entry it appears on, which is nominative use."
+    }
+  }
 }

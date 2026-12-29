@@ -54,7 +54,7 @@
     {
       "src": "images/guns/mosin-nagant/hero.webp",
       "alt": "Two views of a Mosin–Nagant rifle on a grey background, left and right sides, with a long light-coloured wooden stock, a bolt handle projecting straight out and a small protruding magazine",
-      "caption": "A Model 1891 infantry rifle from the Swedish Army Museum. The dimensions on this page are the later M91/30, which is shorter.",
+      "caption": "A Model 1891 infantry rifle from the Swedish Army Museum, shown from both sides. The M91/30 of 1930 is shorter.",
       "width": 1600,
       "height": 588,
       "credit": {
@@ -62,7 +62,68 @@
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mosin-Nagant_M1891_-_Ryssland_-_AM.032971.jpg",
         "title": "File:Mosin-Nagant M1891 - Ryssland - AM.032971.jpg",
         "licenseType": "public-domain"
-      }
+      },
+      "view": "variant"
+    },
+    {
+      "src": "images/guns/mosin-nagant/left-side.webp",
+      "alt": "A long bolt-action rifle with a pale wooden stock lying on grass, seen from the left with the muzzle to the left",
+      "caption": "An M91/30 from the left.",
+      "width": 858,
+      "height": 153,
+      "credit": {
+        "author": "??, crop user:Nemo5576",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mosin_1891_30_left.jpg",
+        "title": "File:Mosin 1891 30 left.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      "view": "left"
+    },
+    {
+      "src": "images/guns/mosin-nagant/disassembled.webp",
+      "alt": "A rifle taken apart on a carpet: the bolt, the barrel with its receiver and the wooden stock with magazine and trigger guard laid side by side",
+      "caption": "A Mosin-Nagant taken down into bolt, barrelled action and stock.",
+      "width": 1024,
+      "height": 768,
+      "credit": {
+        "author": "Josiah Purtlebaugh from Seattle, WA, USA",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mosin-disassembly.jpg",
+        "title": "File:Mosin-disassembly.jpg",
+        "licenseType": "cc-by",
+        "licenseVersion": "2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+      },
+      "view": "disassembled"
+    },
+    {
+      "src": "images/guns/mosin-nagant/sight.webp",
+      "alt": "Close view from above of a ladder rear sight on a wooden-stocked rifle barrel, with rows of small numbers along its leaf",
+      "caption": "A Mosin-Nagant rear sight, its leaf numbered from 1 to 20.",
+      "width": 900,
+      "height": 1200,
+      "credit": {
+        "author": "BigBattles",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mosin_sight.JPG",
+        "title": "File:Mosin sight.JPG",
+        "licenseType": "public-domain"
+      },
+      "view": "detail"
+    },
+    {
+      "src": "images/guns/mosin-nagant/in-use.webp",
+      "alt": "A black-and-white photograph of a soldier in a field cap aiming a long rifle from behind a snow bank",
+      "caption": "A Finnish soldier with a Mosin-Nagant pattern rifle on the Karelian border.",
+      "width": 954,
+      "height": 620,
+      "credit": {
+        "author": "Unknown photographer",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:A-Finnish-soldier-guarding-the-Karelian-border-142353729731.jpg",
+        "title": "File:A-Finnish-soldier-guarding-the-Karelian-border-142353729731.jpg",
+        "licenseType": "public-domain"
+      },
+      "view": "in-use"
     }
   ],
   "id": "mosin-nagant",
@@ -84,7 +145,7 @@
     "status": "verified",
     "source": "wp-mosin-nagant",
     "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1371939456",
-    "sourceNote": "M91/30. The M38 carbine is published at 3.4 kg and the M44 at 4.1 kg."
+    "sourceNote": "M91/30. The M38 carbine is published at 3.4 kg and the M44 at 4.1 kg. Gun: A Visual History gives 3.9 kg for the M1944."
   },
   "length": {
     "value": 1232,
@@ -100,7 +161,7 @@
     "status": "verified",
     "source": "wp-mosin-nagant",
     "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1371939456",
-    "sourceNote": "M91/30; the carbines are 514 mm."
+    "sourceNote": "M91/30; the carbines are 514 mm. Gun: A Visual History gives 80.2 cm for the original M1891 and 51.7 cm for the M1944."
   },
   "sightGraduation": {
     "value": 2000,
@@ -129,9 +190,52 @@
       "revision": "1371939456",
       "license": "CC BY-SA 4.0",
       "accessed": "2026-08-31"
+    },
+    {
+      "key": "book-military-mosin-nagant",
+      "type": "book",
+      "title": "Standard Catalog of Military Firearms",
+      "author": "Phillip Peterson",
+      "edition": "9th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2020,
+      "section": "Russia, MOSIN-NAGANT"
+    },
+    {
+      "key": "book-gun-manual-repeater-rifles-1890-1900",
+      "type": "book",
+      "title": "Gun: A Visual History",
+      "author": "DK Publishing",
+      "edition": "Paperback edition",
+      "publisher": "DK Publishing",
+      "year": 2012,
+      "section": "Manual repeater rifles 1890–1900",
+      "page": "186"
+    },
+    {
+      "key": "book-gun-mosin-nagant-m1891-remington",
+      "type": "book",
+      "title": "Gun: A Visual History",
+      "author": "DK Publishing",
+      "edition": "Paperback edition",
+      "publisher": "DK Publishing",
+      "year": 2012,
+      "section": "Manual repeater rifles 1890–1900, MOSIN-NAGANT M1891 REMINGTON",
+      "page": "187"
+    },
+    {
+      "key": "book-gun-mauser-kar98k",
+      "type": "book",
+      "title": "Gun: A Visual History",
+      "author": "DK Publishing",
+      "edition": "Paperback edition",
+      "publisher": "DK Publishing",
+      "year": 2012,
+      "section": "Manual repeater rifles 1900–1945, MAUSER KAR98K",
+      "page": "201"
     }
   ],
-  "lastVerified": "2026-08-31",
+  "lastVerified": "2026-12-28",
   "reviewStatus": "compiled",
   "wikidataId": "Q154321"
 }

@@ -132,10 +132,10 @@
           "velocity": {
             "value": 725.0,
             "unit": "m/s",
-            "status": "verified",
+            "status": "estimated",
             "source": "wp-6-5x55mm-swedish",
             "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1367932175",
-            "sourceNote": "725 m/s as published, from a 739 mm barrel."
+            "sourceNote": "725 m/s as published, from a 739 mm barrel. Not confirmed against a maker or service document."
           }
         }
       ]
@@ -166,10 +166,10 @@
           "velocity": {
             "value": 800.0,
             "unit": "m/s",
-            "status": "verified",
+            "status": "estimated",
             "source": "wp-6-5x55mm-swedish",
             "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1367932175",
-            "sourceNote": "800 m/s as published, from a 739 mm barrel. The article cites Gotavapen's Swedish Military Rifles 1894-1995 for the figure."
+            "sourceNote": "800 m/s as published, from a 739 mm barrel. The article cites Gotavapen's Swedish Military Rifles 1894-1995 for the figure. Not confirmed against a maker or service document."
           }
         }
       ]

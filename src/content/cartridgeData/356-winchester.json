@@ -81,6 +81,40 @@
         "sourceNote": "200 grain as printed on Winchester's own product page"
       },
       "bulletType": "Power-Point, strategic notching, alloyed lead core"
+    },
+    {
+      "id": "factory-200gr-sp",
+      "name": "200 gr soft point factory load",
+      "manufacturer": "Winchester",
+      "bulletMass": {
+        "value": 12.96,
+        "unit": "g",
+        "status": "verified",
+        "source": "book-cartridge-356-winchester",
+        "sourceSection": "Cartridge Information, .356 Winchester",
+        "sourceNote": "200 grains, converted."
+      },
+      "bulletType": "Soft point",
+      "velocityByBarrel": [
+        {
+          "barrelLength": {
+            "value": 609.6,
+            "unit": "mm",
+            "status": "verified",
+            "source": "book-cartridge-356-winchester",
+            "sourceSection": "Cartridge Information, .356 Winchester",
+            "sourceNote": "Stated as a 24-inch barrel for the factory figure."
+          },
+          "velocity": {
+            "value": 749.8,
+            "unit": "m/s",
+            "status": "verified",
+            "source": "book-cartridge-356-winchester",
+            "sourceSection": "Cartridge Information, .356 Winchester",
+            "sourceNote": "Factory-published 2,460 ft/s for the 200 grain bullet, converted."
+          }
+        }
+      ]
     }
   ],
   "images": [
@@ -98,7 +132,7 @@
       }
     }
   ],
-  "lastVerified": "2026-12-10",
+  "lastVerified": "2026-12-28",
   "reviewStatus": "draft",
   "references": [
     {
@@ -128,6 +162,16 @@
       "publisher": "Winchester Ammunition",
       "url": "https://winchester.com/Products/Ammunition/Rifle/Super%20X/X3561",
       "accessed": "2026-12-10"
+    },
+    {
+      "key": "book-cartridge-356-winchester",
+      "type": "book",
+      "title": "Cartridges of the World",
+      "author": "Frank C. Barnes, edited by W. Todd Woodard",
+      "edition": "14th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2014,
+      "section": "Cartridge Information, .356 Winchester"
     }
   ]
 }

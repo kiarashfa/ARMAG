@@ -33,7 +33,7 @@
     "status": "verified",
     "source": "cip-264-win-mag",
     "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-iii/264-win-mag-220214-en.pdf",
-    "sourceNote": "Dimension H2."
+    "sourceNote": "Dimension H2. Cartridges of the World prints 0.289 in."
   },
   "baseDiameter": {
     "value": 13.03,
@@ -57,7 +57,7 @@
     "status": "verified",
     "source": "cip-264-win-mag",
     "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-iii/264-win-mag-220214-en.pdf",
-    "sourceNote": "Cartridge maximum, dimension L3."
+    "sourceNote": "Cartridge maximum, dimension L3. Cartridges of the World prints 2.52 in."
   },
   "overallLength": {
     "value": 84.84,
@@ -65,7 +65,7 @@
     "status": "verified",
     "source": "cip-264-win-mag",
     "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-iii/264-win-mag-220214-en.pdf",
-    "sourceNote": "Cartridge maximum, dimension L6."
+    "sourceNote": "Cartridge maximum, dimension L6. Cartridges of the World prints 3.29 in."
   },
   "maxPressure": {
     "value": 430,
@@ -180,6 +180,26 @@
       "publisher": "Remington",
       "url": "https://www.remington.com/rifle/shop-by-caliber/shop-all-calibers/29-29493.html",
       "accessed": "2026-12-10"
+    },
+    {
+      "key": "book-cartridge-264-winchester-magnum",
+      "type": "book",
+      "title": "Cartridges of the World",
+      "author": "Frank C. Barnes, edited by W. Todd Woodard",
+      "edition": "14th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2014,
+      "section": "Cartridge Information, .264 Winchester Magnum"
+    },
+    {
+      "key": "book-cartridge-dimensional-data-saami-maximum-cartridge",
+      "type": "book",
+      "title": "Cartridges of the World",
+      "author": "Frank C. Barnes, edited by W. Todd Woodard",
+      "edition": "14th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2014,
+      "section": "Tables, Dimensional Data (SAAMI Maximum Cartridge Data): .17 Hornet to .50 BMG"
     }
   ]
 }

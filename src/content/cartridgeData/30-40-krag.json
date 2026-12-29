@@ -107,6 +107,20 @@
           }
         }
       ]
+    },
+    {
+      "id": "military-220gr-fmj",
+      "name": "220 gr original military loading",
+      "bulletMass": {
+        "value": 14.26,
+        "unit": "g",
+        "status": "verified",
+        "source": "book-cartridge-30-army-30-40-krag",
+        "sourceSection": "Chapter 6: Military Rifle Cartridges of the World, .30 Army (.30-40 Krag)",
+        "sourceNote": "220 grains, the bullet of the original US service loading, converted."
+      },
+      "bulletType": "Full metal jacket, round nose",
+      "velocityByBarrel": []
     }
   ],
   "images": [
@@ -126,7 +140,7 @@
       }
     }
   ],
-  "lastVerified": "2026-09-01",
+  "lastVerified": "2026-12-28",
   "reviewStatus": "compiled",
   "references": [
     {
@@ -156,6 +170,26 @@
       "publisher": "Hornady Manufacturing",
       "url": "https://www.hornady.com/ammunition/rifle/30-40-krag-180-gr-spire-point-custom",
       "accessed": "2026-09-01"
+    },
+    {
+      "key": "book-cartridge-30-40-krag-30-army",
+      "type": "book",
+      "title": "Cartridges of the World",
+      "author": "Frank C. Barnes, edited by W. Todd Woodard",
+      "edition": "14th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2014,
+      "section": "Cartridge Information, .30-40 Krag (.30 Army)"
+    },
+    {
+      "key": "book-cartridge-30-army-30-40-krag",
+      "type": "book",
+      "title": "Cartridges of the World",
+      "author": "Frank C. Barnes, edited by W. Todd Woodard",
+      "edition": "14th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2014,
+      "section": "Chapter 6: Military Rifle Cartridges of the World, .30 Army (.30-40 Krag)"
     }
   ]
 }

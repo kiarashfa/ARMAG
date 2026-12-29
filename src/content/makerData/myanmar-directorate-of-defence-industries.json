@@ -19,5 +19,17 @@
       "accessed": "2026-12-10",
       "license": "CC BY-SA 4.0"
     }
-  ]
+  ],
+  "logo": {
+    "src": "images/makers/myanmar-directorate-of-defence-industries/logo.webp",
+    "alt": "A red flag bearing a red and yellow shield with a blue cog wheel.",
+    "caption": "The flag of the Directorate of Defence Industries, taken from Wikimedia Commons.",
+    "width": 960,
+    "height": 534,
+    "credit": {
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Myanmar_Directorate_of_Defence_Industries_Flag.svg",
+      "licenseType": "trademark-nominative-use",
+      "licenseNote": "The mark itself is its owner's trademark, reproduced here to identify the manufacturer whose entry it appears on, which is nominative use."
+    }
+  }
 }

@@ -234,7 +234,7 @@
       }
     }
   ],
-  "lastVerified": "2026-12-26",
+  "lastVerified": "2026-12-28",
   "reviewStatus": "compiled",
   "references": [
     {
@@ -264,6 +264,16 @@
       "publisher": "ballisticsbytheinch.com",
       "url": "http://ballisticsbytheinch.com/41mag.html",
       "accessed": "2026-09-02"
+    },
+    {
+      "key": "book-cartridge-41-remington-magnum",
+      "type": "book",
+      "title": "Cartridges of the World",
+      "author": "Frank C. Barnes, edited by W. Todd Woodard",
+      "edition": "14th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2014,
+      "section": "Chapter 5: Handgun Cartridges of the World, .41 Remington Magnum"
     }
   ]
 }

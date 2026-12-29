@@ -30,7 +30,7 @@
     "unit": "mm",
     "status": "verified",
     "source": "bt-ag-mp9",
-    "sourceUrl": "https://www.bt-ag.ch/en/mp9",
+    "sourceUrl": "https://web.archive.org/web/20260715194521/https://bt-ag.ch/en/product/bt-weapons/bt-mp-tp/bt-mp9-tp9/mp9-n/",
     "sourceNote": "Manufacturer's own product page, stock extended (\"Length min./max. 303 / 523 mm\")."
   },
   "lengthFolded": {
@@ -38,7 +38,7 @@
     "unit": "mm",
     "status": "verified",
     "source": "bt-ag-mp9",
-    "sourceUrl": "https://www.bt-ag.ch/en/mp9",
+    "sourceUrl": "https://web.archive.org/web/20260715194521/https://bt-ag.ch/en/product/bt-weapons/bt-mp-tp/bt-mp9-tp9/mp9-n/",
     "sourceNote": "Manufacturer's own product page, stock collapsed."
   },
   "barrelLength": {
@@ -46,7 +46,7 @@
     "unit": "mm",
     "status": "verified",
     "source": "bt-ag-mp9",
-    "sourceUrl": "https://www.bt-ag.ch/en/mp9",
+    "sourceUrl": "https://web.archive.org/web/20260715194521/https://bt-ag.ch/en/product/bt-weapons/bt-mp-tp/bt-mp9-tp9/mp9-n/",
     "sourceNote": "Manufacturer's own product page."
   },
   "width": {
@@ -89,7 +89,7 @@
         "unit": "",
         "status": "verified",
         "source": "bt-ag-mp9",
-        "sourceUrl": "https://www.bt-ag.ch/en/mp9",
+        "sourceUrl": "https://web.archive.org/web/20260715194521/https://bt-ag.ch/en/product/bt-weapons/bt-mp-tp/bt-mp9-tp9/mp9-n/",
         "sourceNote": "Manufacturer's own product page lists 20- or 30-round B&T magazines; 30 rounds recorded here as the larger option."
       },
       "primary": true
@@ -145,7 +145,7 @@
       "type": "manufacturer-spec",
       "title": "MP9 submachine gun",
       "publisher": "Brügger & Thomet AG",
-      "url": "https://www.bt-ag.ch/en/mp9",
+      "url": "https://web.archive.org/web/20260715194521/https://bt-ag.ch/en/product/bt-weapons/bt-mp-tp/bt-mp9-tp9/mp9-n/",
       "accessed": "2026-09-09"
     }
   ]

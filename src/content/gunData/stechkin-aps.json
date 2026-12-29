@@ -48,12 +48,12 @@
     "personal-defence"
   ],
   "massEmpty": {
-    "value": 1.22,
+    "value": 1.02,
     "unit": "kg",
     "status": "verified",
-    "source": "wp-stechkin-automatic-pistol",
-    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1367714458",
-    "sourceNote": "1.22 kg. The article does not say whether the wooden holster-stock is included; the figure is roughly twice a Makarov pistol's."
+    "source": "mf-stechkin",
+    "sourceUrl": "https://modernfirearms.net/en/handguns/handguns-en/russia-semi-automatic-pistols/stechkin-aps-selective-fire-eng/",
+    "sourceNote": "With an empty magazine. Loaded with 20 rounds it is 1.22 kg."
   },
   "length": {
     "value": 225,
@@ -68,7 +68,8 @@
     "unit": "mm",
     "status": "verified",
     "source": "wp-stechkin-automatic-pistol",
-    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1367714458"
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1367714458",
+    "sourceNote": "Gun: A Visual History gives 12.7 cm; the Standard Catalog of Military Firearms gives 5.5 in."
   },
   "cyclicRate": {
     "value": 750,
@@ -114,7 +115,7 @@
     {
       "src": "images/guns/stechkin-aps/hero.webp",
       "alt": "A blued Soviet pistol lying on a plywood bench, seen from the left at an angle. It is unusually long-slided for a pistol, with a chequered brown grip, a slide-mounted selector lever and a large box magazine standing proud of the butt. Attached to the rear of the grip is a hollow wooden holster used as a shoulder stock, longer than the pistol itself.",
-      "caption": "A Stechkin APS with its wooden holster clipped to the butt as a shoulder stock. The lever on the slide is the combined safety, decocker and fire selector; the arsenal mark and year are stamped on the frame above the trigger.",
+      "caption": "A Stechkin APS with its wooden holster clipped to the butt as a shoulder stock. The lever on the slide is the combined safety, decocker and fire selector; the arsenal mark and year are stamped on the slide above the trigger.",
       "width": 1600,
       "height": 1067,
       "credit": {
@@ -124,7 +125,8 @@
         "licenseType": "cc-by-sa",
         "licenseVersion": "4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-      }
+      },
+      "view": "left"
     },
     {
       "src": "images/guns/stechkin-aps/in-service.webp",
@@ -139,10 +141,59 @@
         "licenseType": "cc-by-sa",
         "licenseVersion": "4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-      }
+      },
+      "view": "in-use"
+    },
+    {
+      "src": "images/guns/stechkin-aps/left-side.webp",
+      "alt": "A long-slided black pistol seen from the left on white, muzzle to the left, with a ribbed brown grip and a selector lever on the slide",
+      "caption": "An APS from the left, without its holster-stock.",
+      "width": 1200,
+      "height": 737,
+      "credit": {
+        "author": "Andrey Butko",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stechkin-APS.jpg",
+        "title": "File:Stechkin-APS.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "view": "left"
+    },
+    {
+      "src": "images/guns/stechkin-aps/muzzle.webp",
+      "alt": "A pistol with a brown grip lying on an orange cloth, seen at an angle with the muzzle towards the lower right",
+      "caption": "An APS lying on a cloth, seen from its muzzle end and right side.",
+      "width": 1200,
+      "height": 800,
+      "credit": {
+        "author": "Vitaly V. Kuzmin allow to use this picture in Copyright Policy",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stechkin_APS_03.jpg",
+        "title": "File:Stechkin APS 03.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "view": "right"
+    },
+    {
+      "src": "images/guns/stechkin-aps/apb.webp",
+      "alt": "A black pistol with a long cylindrical suppressor on its muzzle, lying on concrete beside an empty magazine",
+      "caption": "The APB, the suppressed version of the Stechkin.",
+      "width": 1200,
+      "height": 772,
+      "credit": {
+        "author": "Vitaly V. Kuzmin",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:APB_pistol_(543-28).jpg",
+        "title": "File:APB pistol (543-28).jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "view": "variant"
     }
   ],
-  "lastVerified": "2026-09-01",
+  "lastVerified": "2026-12-28",
   "reviewStatus": "compiled",
   "references": [
     {
@@ -155,6 +206,37 @@
       "revision": "1367714458",
       "accessed": "2026-09-01",
       "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "mf-stechkin",
+      "type": "web",
+      "title": "Stechkin APS pistol",
+      "author": "Maxim Popenker",
+      "publisher": "Modern Firearms",
+      "url": "https://modernfirearms.net/en/handguns/handguns-en/russia-semi-automatic-pistols/stechkin-aps-selective-fire-eng/",
+      "lang": "en",
+      "accessed": "2026-12-28"
+    },
+    {
+      "key": "book-military-stechkin",
+      "type": "book",
+      "title": "Standard Catalog of Military Firearms",
+      "author": "Phillip Peterson",
+      "edition": "9th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2020,
+      "section": "Russia, Stechkin"
+    },
+    {
+      "key": "book-gun-self-loading-pistols-1945",
+      "type": "book",
+      "title": "Gun: A Visual History",
+      "author": "DK Publishing",
+      "edition": "Paperback edition",
+      "publisher": "DK Publishing",
+      "year": 2012,
+      "section": "Self-loading pistols 1945–",
+      "page": "82"
     }
   ]
 }

@@ -118,7 +118,7 @@
       }
     }
   ],
-  "lastVerified": "2026-09-01",
+  "lastVerified": "2026-12-28",
   "reviewStatus": "compiled",
   "references": [
     {
@@ -148,6 +148,16 @@
       "publisher": "Hornady Manufacturing, Inc.",
       "url": "https://www.hornady.com/ammunition/rifle/218-bee-45-gr-hp",
       "accessed": "2026-09-01"
+    },
+    {
+      "key": "book-cartridge-218-bee",
+      "type": "book",
+      "title": "Cartridges of the World",
+      "author": "Frank C. Barnes, edited by W. Todd Woodard",
+      "edition": "14th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2014,
+      "section": "Cartridge Information, .218 Bee"
     }
   ]
 }

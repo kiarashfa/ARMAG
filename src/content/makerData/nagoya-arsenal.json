@@ -28,5 +28,17 @@
       "accessed": "2026-12-25",
       "license": "CC BY-SA 4.0"
     }
-  ]
+  ],
+  "logo": {
+    "src": "images/makers/nagoya-arsenal/logo.webp",
+    "alt": "A large black circle containing two smaller circles stacked one above the other, drawn in outline.",
+    "caption": "The Nagoya Arsenal mark stamped on its arms, drawing from Wikimedia Commons.",
+    "width": 380,
+    "height": 360,
+    "credit": {
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nagoya_arsenal_symbol.jpg",
+      "licenseType": "trademark-nominative-use",
+      "licenseNote": "The mark itself is its owner's trademark, reproduced here to identify the manufacturer whose entry it appears on, which is nominative use."
+    }
+  }
 }

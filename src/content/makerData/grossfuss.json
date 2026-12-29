@@ -16,5 +16,17 @@
       "accessed": "2026-12-10",
       "license": "CC BY-SA 4.0"
     }
-  ]
+  ],
+  "logo": {
+    "src": "images/makers/grossfuss/logo.webp",
+    "alt": "The word DOBLINA in heavy black capitals over three concentric rings.",
+    "caption": "Döblina, the company’s own brand mark, taken from German Wikipedia.",
+    "width": 250,
+    "height": 213,
+    "credit": {
+      "sourceUrl": "https://de.wikipedia.org/wiki/Metall-_und_Lackwarenfabrik_Johannes_Gro%C3%9Ffu%C3%9F",
+      "licenseType": "trademark-nominative-use",
+      "licenseNote": "The mark itself is its owner's trademark, reproduced here to identify the manufacturer whose entry it appears on, which is nominative use."
+    }
+  }
 }

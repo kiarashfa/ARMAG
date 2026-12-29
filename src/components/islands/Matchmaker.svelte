@@ -256,7 +256,11 @@
               {:else}
                 <span class="type-title text-base text-ink">{result.candidate.name}</span>
               {/if}
-              {#if statusOf(result.candidate.id) !== 'verified'}
+              {#if statusOf(result.candidate.id) === 'guess'}
+                <span class="type-data text-xs text-status-guess">
+                  its mass or recoil figure rests on a guessed input
+                </span>
+              {:else if statusOf(result.candidate.id) !== 'verified'}
                 <span class="type-data text-xs text-status-estimated">
                   its mass or recoil figure rests on an estimated input
                 </span>

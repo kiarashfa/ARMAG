@@ -59,7 +59,37 @@
     "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1263653589",
     "sourceNote": "Rim diameter from the Wikipedia infobox, which credits Frank C. Barnes's Cartridges of the World (1972). The book is not checked here."
   },
-  "loads": [],
+  "loads": [
+    {
+      "id": "gasser-lead",
+      "name": "Lead bullet",
+      "bulletMass": {
+        "value": 19.28,
+        "unit": "g",
+        "status": "estimated",
+        "source": "book-cartridge-11-75mm-montenegrin-revolver-11mm-austri",
+        "sourceSection": "Chapter 5: Handgun Cartridges of the World, 11.75mm Montenegrin Revolver/ 11mm Austrian Gasser/ 11.25x36mm Montenegrin",
+        "sourceNote": "The middle of the 282 to 313 grain range in the book Cartridges of the World, converted to grams."
+      },
+      "bulletType": "lead",
+      "velocityByBarrel": [
+        {
+          "barrelLength": {
+            "value": 185.4,
+            "unit": "mm",
+            "status": "guess",
+            "sourceNote": "The barrel length of the Gasser M1870 revolver, picked to go with the velocity. No source says what barrel the velocity was measured from."
+          },
+          "velocity": {
+            "value": 230,
+            "unit": "m/s",
+            "status": "guess",
+            "sourceNote": "A guess from comparable heavy revolver rounds of the period. Wikipedia lists 326 m/s for the long-barrelled Gasser M1870, which looks high for so heavy a bullet."
+          }
+        }
+      ]
+    }
+  ],
   "images": [],
   "lastVerified": "2026-12-07",
   "reviewStatus": "draft",
@@ -74,6 +104,16 @@
       "revision": "1263653589",
       "accessed": "2026-12-07",
       "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "book-cartridge-11-75mm-montenegrin-revolver-11mm-austri",
+      "type": "book",
+      "title": "Cartridges of the World",
+      "author": "Frank C. Barnes, edited by W. Todd Woodard",
+      "edition": "14th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2014,
+      "section": "Chapter 5: Handgun Cartridges of the World, 11.75mm Montenegrin Revolver/ 11mm Austrian Gasser/ 11.25x36mm Montenegrin"
     }
   ]
 }

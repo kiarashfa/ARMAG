@@ -58,9 +58,26 @@
         "value": 31.1,
         "unit": "g",
         "status": "estimated",
-        "sourceNote": "From Wikipedia's lead sentence, uncited there (480 gr). A separate infobox figure gives 450 gr for a different loading; no source pairs either bullet weight with a stated test barrel length, so no velocity is recorded for this cartridge."
+        "sourceNote": "480 gr, from the opening sentence of the Wikipedia article, which cites nothing for it. Its infobox gives 450 gr for another loading."
       },
-      "velocityByBarrel": []
+      "velocityByBarrel": [
+        {
+          "barrelLength": {
+            "value": 927.1,
+            "unit": "mm",
+            "status": "guess",
+            "sourceNote": "The barrel length of the long Snider-Enfield rifle, picked to go with the velocity. No source says what barrel the velocity was measured from."
+          },
+          "velocity": {
+            "value": 396.2,
+            "unit": "m/s",
+            "status": "guess",
+            "source": "wp-577-snider",
+            "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1374588267",
+            "sourceNote": "Wikipedia lists 1,300 ft/s for a 450 grain load without a barrel length. The same figure is used here for the 480 grain bullet."
+          }
+        }
+      ]
     }
   ],
   "images": [

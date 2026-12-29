@@ -20,5 +20,17 @@
       "accessed": "2026-12-16",
       "license": "CC BY-SA 4.0"
     }
-  ]
+  ],
+  "logo": {
+    "src": "images/makers/kimber/logo.webp",
+    "alt": "The word Kimber in flowing black script.",
+    "caption": "The Kimber logo, taken from German Wikipedia.",
+    "width": 960,
+    "height": 457,
+    "credit": {
+      "sourceUrl": "https://de.wikipedia.org/wiki/Datei:Kimber-Manufacturing-Logo.svg",
+      "licenseType": "trademark-nominative-use",
+      "licenseNote": "The mark itself is its owner's trademark, reproduced here to identify the manufacturer whose entry it appears on, which is nominative use."
+    }
+  }
 }

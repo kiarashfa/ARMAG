@@ -22,7 +22,34 @@
     "status": "placeholder",
     "sourceNote": "No published overall length for this round was found."
   },
-  "loads": [],
+  "loads": [
+    {
+      "id": "full-power-bullet",
+      "name": "Full-length bullet load",
+      "bulletMass": {
+        "value": 13.4,
+        "unit": "g",
+        "status": "guess",
+        "sourceNote": "Taken from the 13.4 g bullet that Russian Wikipedia gives for the shorter 12.3x22R service round. No mass is published for the full-length round."
+      },
+      "velocityByBarrel": [
+        {
+          "barrelLength": {
+            "value": 80,
+            "unit": "mm",
+            "status": "guess",
+            "sourceNote": "A guess for a compact revolver. No source gives the barrel length of the UDAR."
+          },
+          "velocity": {
+            "value": 300,
+            "unit": "m/s",
+            "status": "guess",
+            "sourceNote": "A guess: set well above the 198 m/s that Russian Wikipedia gives for the shortened, reduced-power 12.3x22R service round."
+          }
+        }
+      ]
+    }
+  ],
   "lastVerified": "2026-12-07",
   "reviewStatus": "draft",
   "references": [

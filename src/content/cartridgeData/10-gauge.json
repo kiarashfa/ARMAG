@@ -7,18 +7,18 @@
   "boreDiameter": {
     "value": 19.69,
     "unit": "mm",
-    "status": "estimated",
-    "source": "wp-gauge-firearms",
-    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1390940361",
-    "sourceNote": "Converted from the nominal 10 gauge bore of 0.775 in."
+    "status": "verified",
+    "source": "book-cartridge-10-gauge",
+    "sourceSection": "Chapter 10: Shotgun Shells, 10-Gauge",
+    "sourceNote": "Cartridges of the World gives a bore diameter of 0.775 inch, converted at 25.4 mm to the inch."
   },
   "caseLength": {
     "value": 88.9,
     "unit": "mm",
-    "status": "estimated",
-    "source": "wp-gauge-firearms",
-    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1390940361",
-    "sourceNote": "The common 3½ in shell length, converted to millimetres."
+    "status": "verified",
+    "source": "book-cartridge-10-gauge",
+    "sourceSection": "Chapter 10: Shotgun Shells, 10-Gauge",
+    "sourceNote": "Cartridges of the World lists the 3½-inch shell among the common 10-gauge sizes, converted at 25.4 mm to the inch."
   },
   "overallLength": {
     "value": null,
@@ -58,6 +58,16 @@
       "revision": "1390940361",
       "accessed": "2026-12-22",
       "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "book-cartridge-10-gauge",
+      "type": "book",
+      "title": "Cartridges of the World",
+      "author": "Frank C. Barnes, edited by W. Todd Woodard",
+      "edition": "14th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2014,
+      "section": "Chapter 10: Shotgun Shells, 10-Gauge"
     }
   ]
 }

@@ -1,0 +1,109 @@
+{
+  "id": "5-56x30mm-minsas",
+  "name": "5.56×30mm MINSAS",
+  "wikidataId": "Q4639683",
+  "aliases": [],
+  "caseType": "not-recorded",
+  "standard": "none",
+  "caseLength": {
+    "value": 30,
+    "unit": "mm",
+    "status": "verified",
+    "source": "mf-msmc",
+    "sourceUrl": "https://modernfirearms.net/en/submachine-guns/india-submachine-guns/msmc-eng/",
+    "sourceNote": "Modern Firearms describes the case as 30 mm long."
+  },
+  "overallLength": {
+    "value": 42,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-5-56-30mm-minsas",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1274673933",
+    "sourceNote": "Overall length from the Wikipedia article on the cartridge."
+  },
+  "bulletDiameter": {
+    "value": 5.56,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-5-56-30mm-minsas",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1274673933",
+    "sourceNote": "The calibre designation, which the Wikipedia infobox repeats as the bullet diameter."
+  },
+  "loads": [
+    {
+      "id": "msmc-ball",
+      "name": "2.6 g steel-core ball",
+      "bulletMass": {
+        "value": 2.6,
+        "unit": "g",
+        "status": "verified",
+        "source": "mf-msmc",
+        "sourceUrl": "https://modernfirearms.net/en/submachine-guns/india-submachine-guns/msmc-eng/",
+        "sourceNote": "Bullet weight given by Modern Firearms."
+      },
+      "velocityByBarrel": [
+        {
+          "barrelLength": {
+            "value": 300,
+            "unit": "mm",
+            "status": "verified",
+            "source": "mf-msmc",
+            "sourceUrl": "https://modernfirearms.net/en/submachine-guns/india-submachine-guns/msmc-eng/",
+            "sourceNote": "Carbine barrel named by Modern Firearms with the velocity."
+          },
+          "velocity": {
+            "value": 650,
+            "unit": "m/s",
+            "status": "verified",
+            "source": "mf-msmc",
+            "sourceUrl": "https://modernfirearms.net/en/submachine-guns/india-submachine-guns/msmc-eng/",
+            "sourceNote": "Modern Firearms gives 650 m/s from the carbine barrel. A figure close to 900 m/s has also been reported, without a barrel length."
+          }
+        }
+      ]
+    }
+  ],
+  "images": [
+    {
+      "src": "images/cartridges/5-56x30mm-minsas/hero.webp",
+      "alt": "A compact black carbine with its butt folded and a curved translucent magazine, mounted on a white display board.",
+      "caption": "The Amogh carbine, one of the arms chambered for this cartridge, with its butt folded.",
+      "width": 1600,
+      "height": 789,
+      "credit": {
+        "author": "Abhiak47",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:AMOGH_-_Carbine.jpg",
+        "title": "File:AMOGH - Carbine.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "view": "variant"
+    }
+  ],
+  "lastVerified": "2026-12-29",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-5-56-30mm-minsas",
+      "type": "wikipedia",
+      "title": "5.56×30mm MINSAS",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1274673933",
+      "lang": "en",
+      "revision": "1274673933",
+      "accessed": "2026-12-29",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "mf-msmc",
+      "type": "web",
+      "title": "MSMC submachine gun",
+      "publisher": "Modern Firearms",
+      "url": "https://modernfirearms.net/en/submachine-guns/india-submachine-guns/msmc-eng/",
+      "lang": "en",
+      "accessed": "2026-12-29"
+    }
+  ],
+  "caseShape": "bottleneck"
+}

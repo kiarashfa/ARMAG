@@ -105,6 +105,21 @@
       },
       "bulletType": "Speer Grand Slam",
       "velocityByBarrel": []
+    },
+    {
+      "id": "300gr-dgx-hornady",
+      "name": "300 gr DGX Hornady",
+      "manufacturer": "Hornady",
+      "bulletType": "DGX",
+      "bulletMass": {
+        "value": 19.44,
+        "unit": "g",
+        "status": "verified",
+        "source": "book-cartridge-375-ruger-factory-ballistics",
+        "sourceSection": "Tables, .375 Ruger Factory Ballistics",
+        "sourceNote": "Cartridges of the World lists a 300 grain Hornady DGX factory load, converted at 15.432 grains to the gram. Its velocity is not recorded because the table names no barrel length."
+      },
+      "velocityByBarrel": []
     }
   ],
   "images": [
@@ -146,6 +161,26 @@
       "url": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page143.pdf",
       "revision": "2009-05-05",
       "accessed": "2026-09-09"
+    },
+    {
+      "key": "book-cartridge-375-ruger-factory-ballistics",
+      "type": "book",
+      "title": "Cartridges of the World",
+      "author": "Frank C. Barnes, edited by W. Todd Woodard",
+      "edition": "14th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2014,
+      "section": "Tables, .375 Ruger Factory Ballistics"
+    },
+    {
+      "key": "book-cartridge-375-ruger",
+      "type": "book",
+      "title": "Cartridges of the World",
+      "author": "Frank C. Barnes, edited by W. Todd Woodard",
+      "edition": "14th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2014,
+      "section": "Cartridge Information, .375 Ruger"
     }
   ]
 }

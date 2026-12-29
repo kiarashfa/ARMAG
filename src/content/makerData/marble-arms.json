@@ -18,5 +18,17 @@
       "license": "CC BY-SA 4.0",
       "accessed": "2026-12-17"
     }
-  ]
+  ],
+  "logo": {
+    "src": "images/makers/marble-arms/logo.webp",
+    "alt": "A black circle enclosing the letters MA, beside the words Marble Arms, the leader in iron gun sights.",
+    "caption": "The Marble Arms logo, from the company’s website.",
+    "width": 900,
+    "height": 300,
+    "credit": {
+      "sourceUrl": "https://www.marblearms.com/",
+      "licenseType": "trademark-nominative-use",
+      "licenseNote": "The mark itself is its owner's trademark, reproduced here to identify the manufacturer whose entry it appears on, which is nominative use."
+    }
+  }
 }

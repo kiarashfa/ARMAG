@@ -96,10 +96,10 @@
           "velocity": {
             "value": 442,
             "unit": "m/s",
-            "status": "verified",
+            "status": "estimated",
             "source": "wp-357-magnum",
             "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1368987349",
-            "sourceNote": "Published as 1,450 ft/s."
+            "sourceNote": "Published as 1,450 ft/s. Not confirmed against a maker or service document."
           }
         }
       ]
@@ -130,10 +130,10 @@
           "velocity": {
             "value": 378,
             "unit": "m/s",
-            "status": "verified",
+            "status": "estimated",
             "source": "wp-357-magnum",
             "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1368987349",
-            "sourceNote": "Published as 1,240 ft/s."
+            "sourceNote": "Published as 1,240 ft/s. Not confirmed against a maker or service document."
           }
         }
       ]

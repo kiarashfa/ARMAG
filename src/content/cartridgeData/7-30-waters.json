@@ -5,7 +5,10 @@
   "aliases": [],
   "designedBy": "Ken Waters",
   "introduced": 1984,
-  "productionYears": { "start": 1984, "end": null },
+  "productionYears": {
+    "start": 1984,
+    "end": null
+  },
   "standard": "cip",
   "caseType": "rimmed",
   "caseShape": "bottleneck",
@@ -80,10 +83,43 @@
         "sourceNote": "120 grain (7.78 g) Sierra GameKing boat-tail soft point, as the Wikipedia article gives it for the Federal factory load"
       },
       "bulletType": "Sierra GameKing boat-tail soft point"
+    },
+    {
+      "id": "commercial-120gr-partition",
+      "name": "Commercial load, 120 gr Nosler Partition",
+      "bulletType": "Nosler Partition",
+      "bulletMass": {
+        "value": 7.78,
+        "unit": "g",
+        "status": "verified",
+        "source": "book-cartridge-7-30-waters",
+        "sourceSection": "Cartridge Information, 7-30 Waters",
+        "sourceNote": "Printed as 120 grains."
+      },
+      "velocityByBarrel": [
+        {
+          "barrelLength": {
+            "value": 609.6,
+            "unit": "mm",
+            "status": "verified",
+            "source": "book-cartridge-7-30-waters",
+            "sourceSection": "Cartridge Information, 7-30 Waters",
+            "sourceNote": "Printed as 24 inches."
+          },
+          "velocity": {
+            "value": 823,
+            "unit": "m/s",
+            "status": "verified",
+            "source": "book-cartridge-7-30-waters",
+            "sourceSection": "Cartridge Information, 7-30 Waters",
+            "sourceNote": "Printed as 2,700 feet per second."
+          }
+        }
+      ]
     }
   ],
   "images": [],
-  "lastVerified": "2026-12-10",
+  "lastVerified": "2026-12-28",
   "reviewStatus": "draft",
   "references": [
     {
@@ -105,6 +141,16 @@
       "url": "https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/tabiical-en-page20.pdf",
       "revision": "2002-05-15",
       "accessed": "2026-12-10"
+    },
+    {
+      "key": "book-cartridge-7-30-waters",
+      "type": "book",
+      "title": "Cartridges of the World",
+      "author": "Frank C. Barnes, edited by W. Todd Woodard",
+      "edition": "14th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2014,
+      "section": "Cartridge Information, 7-30 Waters"
     }
   ]
 }

@@ -18,5 +18,17 @@
       "accessed": "2026-12-10",
       "license": "CC BY-SA 4.0"
     }
-  ]
+  ],
+  "logo": {
+    "src": "images/makers/kriss-usa/logo.webp",
+    "alt": "The word KRISS in wide red capitals.",
+    "caption": "The KRISS logo, from the company’s website.",
+    "width": 1169,
+    "height": 187,
+    "credit": {
+      "sourceUrl": "https://kriss-usa.com/",
+      "licenseType": "trademark-nominative-use",
+      "licenseNote": "The mark itself is its owner's trademark, reproduced here to identify the manufacturer whose entry it appears on, which is nominative use."
+    }
+  }
 }

@@ -46,7 +46,24 @@
         "sourceNote": "The projectile weight of the earliest version in the encyclopedia article's text. No standards sheet covers the round, so the figure is recorded as estimated."
       },
       "bulletType": "paper-wrapped lead",
-      "velocityByBarrel": []
+      "velocityByBarrel": [
+        {
+          "barrelLength": {
+            "value": 850,
+            "unit": "mm",
+            "status": "guess",
+            "sourceNote": "The barrel length of the Jarmann M1884 rifle, picked to go with the velocity. No source says what barrel the velocity was measured from."
+          },
+          "velocity": {
+            "value": 500,
+            "unit": "m/s",
+            "status": "guess",
+            "source": "wp-10-15-61mmr",
+            "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1257281666",
+            "sourceNote": "Wikipedia lists 500 m/s for this loading without a barrel length."
+          }
+        }
+      ]
     }
   ],
   "images": [

@@ -44,10 +44,10 @@
   "massEmpty": {
     "value": 3.47,
     "unit": "kg",
-    "status": "verified",
+    "status": "estimated",
     "source": "wp-ak-47",
     "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1371468711",
-    "sourceNote": "Without magazine, Type 3 receiver."
+    "sourceNote": "Without magazine, Type 3 receiver. Not matched by a second source: Modern Firearms gives 4.3 kg with an empty magazine."
   },
   "massMagazineEmpty": {
     "value": 0.43,

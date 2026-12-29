@@ -73,7 +73,50 @@
     "sourceNote": "C.I.P. Pmax 3800 bar; 1 bar = 0.1 MPa exactly."
   },
   "pressureStandard": "cip",
-  "loads": [],
+  "loads": [
+    {
+      "id": "sb7555a-174-fmj",
+      "name": "Sellier & Bellot 174 gr FMJ",
+      "manufacturer": "Sellier & Bellot",
+      "bulletType": "FMJ",
+      "bulletMass": {
+        "value": 11.275,
+        "unit": "g",
+        "status": "verified",
+        "source": "sellier-bellot-sb7555a-174-fmj",
+        "sourceUrl": "https://www.sellierbellot.us/products/rifle-ammunition/rifle-ammunition-fmj/detail/744/",
+        "sourceNote": "174 gr as published, converted to grams."
+      },
+      "bcG1": {
+        "value": 0.501,
+        "unit": "",
+        "status": "verified",
+        "source": "sellier-bellot-sb7555a-174-fmj",
+        "sourceUrl": "https://www.sellierbellot.us/products/rifle-ammunition/rifle-ammunition-fmj/detail/744/",
+        "sourceNote": "G1 ballistic coefficient as published."
+      },
+      "velocityByBarrel": [
+        {
+          "barrelLength": {
+            "value": 596.9,
+            "unit": "mm",
+            "status": "verified",
+            "source": "sellier-bellot-sb7555a-174-fmj",
+            "sourceUrl": "https://www.sellierbellot.us/products/rifle-ammunition/rifle-ammunition-fmj/detail/744/",
+            "sourceNote": "Test barrel length as published: 23½ inches."
+          },
+          "velocity": {
+            "value": 769.9,
+            "unit": "m/s",
+            "status": "verified",
+            "source": "sellier-bellot-sb7555a-174-fmj",
+            "sourceUrl": "https://www.sellierbellot.us/products/rifle-ammunition/rifle-ammunition-fmj/detail/744/",
+            "sourceNote": "2526 fps as published."
+          }
+        }
+      ]
+    }
+  ],
   "references": [
     {
       "key": "cip-7-5-x-55-suisse",
@@ -94,6 +137,14 @@
       "revision": "1340949012",
       "license": "CC BY-SA 4.0",
       "accessed": "2026-08-31"
+    },
+    {
+      "key": "sellier-bellot-sb7555a-174-fmj",
+      "type": "manufacturer-spec",
+      "title": "7,5 x 55 Swiss FMJ 174 grs (SB7555A)",
+      "publisher": "Sellier & Bellot",
+      "url": "https://www.sellierbellot.us/products/rifle-ammunition/rifle-ammunition-fmj/detail/744/",
+      "accessed": "2026-12-29"
     }
   ],
   "images": [
@@ -111,7 +162,7 @@
       }
     }
   ],
-  "lastVerified": "2026-08-31",
+  "lastVerified": "2026-12-29",
   "reviewStatus": "compiled",
   "wikidataId": "Q259142"
 }

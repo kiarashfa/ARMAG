@@ -163,7 +163,7 @@
       }
     }
   ],
-  "lastVerified": "2026-09-24",
+  "lastVerified": "2026-12-28",
   "reviewStatus": "draft",
   "references": [
     {
@@ -201,6 +201,16 @@
       "publisher": "Hornady Manufacturing, Inc.",
       "url": "https://www.hornady.com/ammunition/handgun/454-casull-300-gr-xtp-mag",
       "accessed": "2026-09-24"
+    },
+    {
+      "key": "book-cartridge-454-casull",
+      "type": "book",
+      "title": "Cartridges of the World",
+      "author": "Frank C. Barnes, edited by W. Todd Woodard",
+      "edition": "14th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2014,
+      "section": "Chapter 5: Handgun Cartridges of the World, .454 Casull"
     }
   ]
 }

@@ -60,7 +60,70 @@
         "licenseType": "cc-by-sa",
         "licenseVersion": "4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-      }
+      },
+      "view": "left"
+    },
+    {
+      "src": "images/guns/dragunov-svd/in-use.webp",
+      "alt": "A soldier lies prone on desert sand aiming a long scoped rifle with a wooden handguard, a cloth bag supporting it",
+      "caption": "A shooter fires from the prone position with an SVD during a US Marine Corps instruction.",
+      "width": 1200,
+      "height": 800,
+      "credit": {
+        "author": "Cpl. Albert F. Hunt",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:USMC_Dragunov_Instruction.JPG",
+        "title": "File:USMC Dragunov Instruction.JPG",
+        "licenseType": "public-domain"
+      },
+      "view": "in-use"
+    },
+    {
+      "src": "images/guns/dragunov-svd/sight-view.webp",
+      "alt": "A view through the rear of a round telescopic sight, showing its reticle with open country beyond",
+      "caption": "The view through a PSO-1 sight mounted on an SVD.",
+      "width": 1200,
+      "height": 895,
+      "credit": {
+        "author": "Chabster",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pso-1onsvd.jpg",
+        "title": "File:Pso-1onsvd.jpg",
+        "licenseType": "cc-by",
+        "licenseVersion": "3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+      },
+      "view": "detail"
+    },
+    {
+      "src": "images/guns/dragunov-svd/right-side.webp",
+      "alt": "A long rifle with a wooden stock and slotted wooden handguard and a telescopic sight lies on a pale wooden table, muzzle to the right",
+      "caption": "An SVD with wooden furniture and PSO-1 sight on display at TsNIITochMash in Russia.",
+      "width": 1200,
+      "height": 773,
+      "credit": {
+        "author": "Vitaly V. Kuzmin",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:7,62-мм_снайперская_винтовка_Драгунова_СВД_-_70-летию_победы_в_Сталинградской_битве_на_территории_ФГУП_\"ЦНИИТОЧМАШ\".jpg",
+        "title": "File:7,62-мм снайперская винтовка Драгунова СВД - 70-летию победы в Сталинградской битве на территории ФГУП \"ЦНИИТОЧМАШ\".jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "view": "right"
+    },
+    {
+      "src": "images/guns/dragunov-svd/receiver.webp",
+      "alt": "Close view of a black receiver with a telescopic sight, pistol grip and ribbed box magazine, on a green cloth",
+      "caption": "Receiver, magazine and telescopic sight of a rifle with a folding stock and black furniture, the arrangement of the SVDS version.",
+      "width": 1200,
+      "height": 900,
+      "credit": {
+        "author": "Michal Maňas",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:SVD_rifle_detail.jpg",
+        "title": "File:SVD rifle detail.jpg",
+        "licenseType": "cc-by",
+        "licenseVersion": "2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.5"
+      },
+      "view": "detail"
     }
   ],
   "id": "dragunov-svd",
@@ -75,6 +138,29 @@
   "productionYears": {
     "start": 1963,
     "end": null
+  },
+  "massEmpty": {
+    "value": 3.9,
+    "unit": "kg",
+    "status": "verified",
+    "source": "mf-svd",
+    "sourceUrl": "https://modernfirearms.net/en/sniper-rifles/standart-caliber-rifles/russia-standart-caliber-rifles/dragunov-svd-eng/",
+    "sourceNote": "Without the sight and ammunition. The Standard Catalog of Military Firearms gives about 9.5 lb without saying whether the sight is fitted."
+  },
+  "length": {
+    "value": 1225,
+    "unit": "mm",
+    "status": "verified",
+    "source": "mf-svd",
+    "sourceUrl": "https://modernfirearms.net/en/sniper-rifles/standart-caliber-rifles/russia-standart-caliber-rifles/dragunov-svd-eng/"
+  },
+  "barrelLength": {
+    "value": 620,
+    "unit": "mm",
+    "status": "verified",
+    "source": "mf-svd",
+    "sourceUrl": "https://modernfirearms.net/en/sniper-rifles/standart-caliber-rifles/russia-standart-caliber-rifles/dragunov-svd-eng/",
+    "sourceNote": "The folding-stock SVDS has a shorter 565 mm barrel. The Standard Catalog of Military Firearms prints 24.5 in."
   },
   "effectiveRange": {
     "value": 800,
@@ -94,9 +180,39 @@
       "revision": "1371794895",
       "license": "CC BY-SA 4.0",
       "accessed": "2026-08-31"
+    },
+    {
+      "key": "mf-svd",
+      "type": "web",
+      "title": "Dragunov SVD sniper rifle (Russia)",
+      "author": "Maxim Popenker",
+      "publisher": "Modern Firearms",
+      "url": "https://modernfirearms.net/en/sniper-rifles/standart-caliber-rifles/russia-standart-caliber-rifles/dragunov-svd-eng/",
+      "lang": "en",
+      "accessed": "2026-12-28"
+    },
+    {
+      "key": "book-military-svd-sniper-rifle",
+      "type": "book",
+      "title": "Standard Catalog of Military Firearms",
+      "author": "Phillip Peterson",
+      "edition": "9th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2020,
+      "section": "Russia, SVD Sniper Rifle"
+    },
+    {
+      "key": "book-military-dragunov",
+      "type": "book",
+      "title": "Standard Catalog of Military Firearms",
+      "author": "Phillip Peterson",
+      "edition": "9th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2020,
+      "section": "Russia, DRAGUNOV"
     }
   ],
-  "lastVerified": "2026-08-31",
+  "lastVerified": "2026-12-28",
   "reviewStatus": "compiled",
   "wikidataId": "Q159509"
 }

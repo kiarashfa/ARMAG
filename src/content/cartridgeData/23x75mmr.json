@@ -28,7 +28,35 @@
     "status": "placeholder",
     "sourceNote": "No published source gives the overall length of the shell."
   },
-  "loads": [],
+  "loads": [
+    {
+      "id": "steel-slug",
+      "name": "Solid slug",
+      "bulletMass": {
+        "value": 40,
+        "unit": "g",
+        "status": "guess",
+        "sourceNote": "A guess for a solid 23 mm slug. No published mass was found for one."
+      },
+      "bulletType": "slug",
+      "velocityByBarrel": [
+        {
+          "barrelLength": {
+            "value": 510,
+            "unit": "mm",
+            "status": "guess",
+            "sourceNote": "The barrel length of the KS-23 carbine, picked to go with the velocity. No source says what barrel the velocity was measured from."
+          },
+          "velocity": {
+            "value": 300,
+            "unit": "m/s",
+            "status": "guess",
+            "sourceNote": "A guess from the behaviour of heavy smoothbore slugs. No measured velocity for a 23 mm KS-23 load was found."
+          }
+        }
+      ]
+    }
+  ],
   "images": [],
   "lastVerified": "2026-12-22",
   "reviewStatus": "draft",

@@ -1,0 +1,216 @@
+{
+  "id": "denel-ntw-20",
+  "name": "Denel NTW-20",
+  "kind": "model",
+  "wikidataId": "Q1372442",
+  "makerRef": "denel-land-systems",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [],
+  "lineage": {},
+  "type": "rifle",
+  "action": "bolt",
+  "operatingSystem": "manual",
+  "designedIn": "south-africa",
+  "producedIn": [
+    "south-africa"
+  ],
+  "fireModes": [],
+  "feedSystem": [
+    "detachable-box"
+  ],
+  "roles": [
+    "sniper"
+  ],
+  "massEmpty": {
+    "value": null,
+    "unit": "kg",
+    "status": "conflicting-sources",
+    "source": "mf-ntw-20",
+    "sourceUrl": "https://modernfirearms.net/en/sniper-rifles/large-caliber-rifles/south-africa-large-caliber-rifles/mechem-ntw-20-eng/",
+    "sourceNote": "Modern Firearms gives 26 kg, the Wikipedia infobox 31 kg and the variant table in the same article 30 kg."
+  },
+  "length": {
+    "value": 1795,
+    "unit": "mm",
+    "status": "verified",
+    "source": "mf-ntw-20",
+    "sourceNote": "Modern Firearms, 20 mm version.",
+    "sourceUrl": "https://modernfirearms.net/en/sniper-rifles/large-caliber-rifles/south-africa-large-caliber-rifles/mechem-ntw-20-eng/"
+  },
+  "barrelLength": {
+    "value": 1000,
+    "unit": "mm",
+    "status": "verified",
+    "source": "mf-ntw-20",
+    "sourceNote": "Modern Firearms, 20 mm version.",
+    "sourceUrl": "https://modernfirearms.net/en/sniper-rifles/large-caliber-rifles/south-africa-large-caliber-rifles/mechem-ntw-20-eng/"
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "20x82mm",
+      "capacity": {
+        "value": 3,
+        "unit": "",
+        "status": "verified",
+        "source": "mf-ntw-20",
+        "sourceUrl": "https://modernfirearms.net/en/sniper-rifles/large-caliber-rifles/south-africa-large-caliber-rifles/mechem-ntw-20-eng/",
+        "sourceNote": "Three-round box magazine, as Modern Firearms gives it."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [
+    {
+      "id": "ntw-14-5",
+      "name": "NTW 14.5",
+      "summary": "The long-range configuration in 14.5×114mm, made by changing the barrel, bolt, magazine and sight.",
+      "overrides": {
+        "length": {
+          "value": 2015,
+          "unit": "mm",
+          "status": "verified",
+          "source": "mf-ntw-20",
+          "sourceNote": "Modern Firearms, 14.5 mm version.",
+          "sourceUrl": "https://modernfirearms.net/en/sniper-rifles/large-caliber-rifles/south-africa-large-caliber-rifles/mechem-ntw-20-eng/"
+        },
+        "barrelLength": {
+          "value": 1220,
+          "unit": "mm",
+          "status": "verified",
+          "source": "mf-ntw-20",
+          "sourceNote": "Modern Firearms, 14.5 mm version.",
+          "sourceUrl": "https://modernfirearms.net/en/sniper-rifles/large-caliber-rifles/south-africa-large-caliber-rifles/mechem-ntw-20-eng/"
+        },
+        "massEmpty": {
+          "value": null,
+          "unit": "kg",
+          "status": "conflicting-sources",
+          "source": "mf-ntw-20",
+          "sourceUrl": "https://modernfirearms.net/en/sniper-rifles/large-caliber-rifles/south-africa-large-caliber-rifles/mechem-ntw-20-eng/",
+          "sourceNote": "Modern Firearms gives 29 kg and the Wikipedia article 34 kg."
+        },
+        "riflingTwist": {
+          "value": 408,
+          "unit": "mm",
+          "status": "estimated",
+          "source": "wp-denel-ntw-20",
+          "sourceNote": "One turn, from the variant table in the Wikipedia article.",
+          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1384817221"
+        },
+        "effectiveRange": {
+          "value": 2300,
+          "unit": "m",
+          "status": "verified",
+          "source": "mf-ntw-20",
+          "sourceNote": "Modern Firearms gives 2300 m or more.",
+          "sourceUrl": "https://modernfirearms.net/en/sniper-rifles/large-caliber-rifles/south-africa-large-caliber-rifles/mechem-ntw-20-eng/"
+        },
+        "chamberings": [
+          {
+            "cartridgeRef": "14-5-x-114-mm",
+            "capacity": {
+              "value": 3,
+              "unit": "",
+              "status": "verified",
+              "source": "mf-ntw-20",
+              "sourceUrl": "https://modernfirearms.net/en/sniper-rifles/large-caliber-rifles/south-africa-large-caliber-rifles/mechem-ntw-20-eng/",
+              "sourceNote": "Three-round box magazine, as Modern Firearms gives it."
+            },
+            "primary": true
+          }
+        ]
+      }
+    }
+  ],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/denel-ntw-20/hero.webp",
+      "alt": "A long black bolt-action rifle with a telescopic sight and bipod on a cloth-covered bench, with two large blue-tipped cartridges in front of it.",
+      "caption": "The 20×110mm form of the NTW, a rifle procured for evaluation in the United States, with two of its rounds beside it.",
+      "width": 930,
+      "height": 606,
+      "view": "right",
+      "credit": {
+        "author": "Dave Armstrong - SOF Weapons Section, Crane Division, Naval Surface Warfare Center, Small Arms Weapons Systems Division, Joint Weapons Engineering Branch, Joint Special Operations Response Department",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:NTW-20_rifle.jpg",
+        "title": "File:NTW-20 rifle.jpg",
+        "licenseType": "public-domain"
+      }
+    },
+    {
+      "src": "images/guns/denel-ntw-20/malaysian-display.webp",
+      "alt": "Two long rifles lying on camouflage netting with a green card reading Sniper 20mm and another reading Sniper 12.7mm.",
+      "caption": "An NTW-20 of the Malaysian Army (front) displayed with a 12.7 mm rifle in 2022.",
+      "width": 864,
+      "height": 648,
+      "view": "variant",
+      "credit": {
+        "author": "Kistara",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Denel_NTW-20_(20mm)_and_Harris_Gun_Works_M-96_(12.7mm)_of_Malaysian_Army_in_display_during_2022_exhibition.jpg",
+        "title": "File:Denel NTW-20 (20mm) and Harris Gun Works M-96 (12.7mm) of Malaysian Army in display during 2022 exhibition.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "src": "images/guns/denel-ntw-20/malaysian-soldier.webp",
+      "alt": "A soldier in camouflage standing behind a long rifle on a bipod, with a card reading Sniper 20mm in front.",
+      "caption": "A Malaysian Army soldier with an NTW-20 at an exhibition in 2022.",
+      "width": 900,
+      "height": 1200,
+      "view": "variant",
+      "credit": {
+        "author": "Kistara",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Denel_NTW-20_sniper_of_Malaysian_Army_in_display_in_AKM_Pahang_2022.jpg",
+        "title": "File:Denel NTW-20 sniper of Malaysian Army in display in AKM Pahang 2022.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-29",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-denel-ntw-20",
+      "type": "wikipedia",
+      "title": "Denel NTW-20",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1384817221",
+      "lang": "en",
+      "revision": "1384817221",
+      "accessed": "2026-12-29",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "mf-ntw-20",
+      "type": "web",
+      "title": "Mechem NTW-20",
+      "publisher": "Modern Firearms",
+      "url": "https://modernfirearms.net/en/sniper-rifles/large-caliber-rifles/south-africa-large-caliber-rifles/mechem-ntw-20-eng/",
+      "lang": "en",
+      "accessed": "2026-12-29"
+    }
+  ],
+  "introduced": 1998,
+  "riflingTwist": {
+    "value": 560,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-denel-ntw-20",
+    "sourceNote": "One turn, from the variant table in the Wikipedia article.",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1384817221"
+  },
+  "effectiveRange": {
+    "value": 1500,
+    "unit": "m",
+    "status": "verified",
+    "source": "mf-ntw-20",
+    "sourceNote": "Modern Firearms gives a maximum effective range of 1500 m or more for the 20 mm version.",
+    "sourceUrl": "https://modernfirearms.net/en/sniper-rifles/large-caliber-rifles/south-africa-large-caliber-rifles/mechem-ntw-20-eng/"
+  }
+}

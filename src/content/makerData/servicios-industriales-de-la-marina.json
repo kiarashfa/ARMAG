@@ -18,5 +18,17 @@
       "accessed": "2026-11-19",
       "license": "CC BY-SA 4.0"
     }
-  ]
+  ],
+  "logo": {
+    "src": "images/makers/servicios-industriales-de-la-marina/logo.webp",
+    "alt": "A dark blue diamond emblem beside the word SIMA in slanted capitals.",
+    "caption": "The SIMA Peru logo, taken from Wikipedia.",
+    "width": 250,
+    "height": 103,
+    "credit": {
+      "sourceUrl": "https://en.wikipedia.org/wiki/Servicios_Industriales_de_la_Marina",
+      "licenseType": "trademark-nominative-use",
+      "licenseNote": "The mark itself is its owner's trademark, reproduced here to identify the manufacturer whose entry it appears on, which is nominative use."
+    }
+  }
 }

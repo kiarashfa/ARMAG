@@ -1,0 +1,190 @@
+{
+  "id": "heckler-koch-g11",
+  "name": "Heckler & Koch G11",
+  "kind": "model",
+  "wikidataId": "Q601141",
+  "makerRef": "heckler-koch",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [],
+  "lineage": {},
+  "type": "rifle",
+  "action": "self-loading",
+  "operatingSystem": "gas-operated",
+  "designedIn": "germany",
+  "producedIn": [
+    "germany"
+  ],
+  "fireModes": [
+    "semi",
+    "burst",
+    "automatic"
+  ],
+  "feedSystem": [
+    "detachable-box"
+  ],
+  "roles": [
+    "assault-rifle"
+  ],
+  "massEmpty": {
+    "value": 3.6,
+    "unit": "kg",
+    "status": "verified",
+    "source": "mf-g11",
+    "sourceNote": "Weight empty from Modern Firearms.",
+    "sourceUrl": "https://modernfirearms.net/en/assault-rifles/germany-assault-rifles/hk-g11-eng/"
+  },
+  "length": {
+    "value": 750,
+    "unit": "mm",
+    "status": "verified",
+    "source": "mf-g11",
+    "sourceNote": "Overall length from Modern Firearms.",
+    "sourceUrl": "https://modernfirearms.net/en/assault-rifles/germany-assault-rifles/hk-g11-eng/"
+  },
+  "barrelLength": {
+    "value": 540,
+    "unit": "mm",
+    "status": "verified",
+    "source": "mf-g11",
+    "sourceNote": "Barrel length from Modern Firearms.",
+    "sourceUrl": "https://modernfirearms.net/en/assault-rifles/germany-assault-rifles/hk-g11-eng/"
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "4-73x33mm-caseless",
+      "capacity": {
+        "value": 45,
+        "unit": "",
+        "status": "verified",
+        "source": "mf-g11",
+        "sourceUrl": "https://modernfirearms.net/en/assault-rifles/germany-assault-rifles/hk-g11-eng/",
+        "sourceNote": "45-round magazine of the later versions, from Modern Firearms."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/heckler-koch-g11/hero.webp",
+      "alt": "A smooth, boxy bullpup rifle with a long optical sight on a carrying handle and a pistol grip under its middle, seen from the side against black.",
+      "caption": "The G11 rifle in side view.",
+      "width": 1600,
+      "height": 772,
+      "view": "left",
+      "credit": {
+        "author": "Clemens Vasters from Viersen, Germany, Germany",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:HK_G11_noBG.png",
+        "title": "File:HK G11 noBG.png",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "src": "images/guns/heckler-koch-g11/cutaway.webp",
+      "alt": "A rifle with part of its outer shell cut away to show the rotary breech and internal mechanism, against white.",
+      "caption": "A sectioned G11 showing the mechanism inside its housing.",
+      "width": 1200,
+      "height": 800,
+      "view": "detail",
+      "credit": {
+        "author": "Bojoe",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:G11_Schnittmodell.jpg",
+        "title": "File:G11 Schnittmodell.jpg",
+        "licenseType": "cc-by",
+        "licenseVersion": "3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+      }
+    },
+    {
+      "src": "images/guns/heckler-koch-g11/prototypes.webp",
+      "alt": "Two boxy rifles mounted one above the other in a museum case with yellow information cards.",
+      "caption": "Two G11 prototypes, numbers 13 and 14, in the military study collection at Koblenz.",
+      "width": 1200,
+      "height": 893,
+      "view": "variant",
+      "credit": {
+        "author": "Clemens Vasters from Viersen, Germany, Germany",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wehrtechnische_Sammlung_der_Bundeswehr_(24769575197).jpg",
+        "title": "File:Wehrtechnische Sammlung der Bundeswehr (24769575197).jpg",
+        "licenseType": "cc-by",
+        "licenseVersion": "2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+      }
+    },
+    {
+      "src": "images/guns/heckler-koch-g11/acr.webp",
+      "alt": "A black and white photograph of a boxy bullpup rifle with a raised optical sight and a muzzle extension.",
+      "caption": "The G11 version entered in the United States Advanced Combat Rifle program.",
+      "width": 895,
+      "height": 344,
+      "view": "variant",
+      "credit": {
+        "author": "U.S. Army",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Heckler_&_Koch_ACR_Rifle.jpg",
+        "title": "File:Heckler & Koch ACR Rifle.jpg",
+        "licenseType": "public-domain"
+      }
+    },
+    {
+      "src": "images/guns/heckler-koch-g11/mechanism.webp",
+      "alt": "A bare rifle mechanism with a coiled spring and barrel held on a grey frame, beside yellow information cards.",
+      "caption": "An early functioning prototype of the G11 mechanism.",
+      "width": 1200,
+      "height": 471,
+      "view": "disassembled",
+      "credit": {
+        "author": "Bojoe",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:G11_Prototyp_1.jpg",
+        "title": "File:G11 Prototyp 1.jpg",
+        "licenseType": "cc-by",
+        "licenseVersion": "3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-29",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-heckler-koch-g11",
+      "type": "wikipedia",
+      "title": "Heckler & Koch G11",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1391056037",
+      "lang": "en",
+      "revision": "1391056037",
+      "accessed": "2026-12-29",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "mf-g11",
+      "type": "web",
+      "title": "Heckler und Koch G11",
+      "publisher": "Modern Firearms",
+      "url": "https://modernfirearms.net/en/assault-rifles/germany-assault-rifles/hk-g11-eng/",
+      "lang": "en",
+      "accessed": "2026-12-29"
+    }
+  ],
+  "introduced": 1990,
+  "cyclicRate": {
+    "value": null,
+    "unit": "rpm",
+    "status": "conflicting-sources",
+    "source": "wp-heckler-koch-g11",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1391056037",
+    "sourceNote": "For full automatic fire the Wikipedia article gives 460 rounds per minute and Modern Firearms about 600. Three-round bursts run far faster, at about 2000 rounds per minute or more."
+  },
+  "productionTotal": {
+    "value": 1000,
+    "unit": "",
+    "status": "estimated",
+    "source": "wp-heckler-koch-g11",
+    "sourceNote": "The Wikipedia article says only 1000 were produced.",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1391056037"
+  }
+}

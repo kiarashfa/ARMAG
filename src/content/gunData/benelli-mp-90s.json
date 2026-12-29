@@ -1,0 +1,166 @@
+{
+  "id": "benelli-mp-90s",
+  "name": "Benelli MP 90S",
+  "kind": "model",
+  "wikidataId": "Q4887487",
+  "makerRef": "benelli-armi",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [],
+  "lineage": {},
+  "type": "pistol",
+  "action": "self-loading",
+  "operatingSystem": "blowback-simple",
+  "designedIn": "italy",
+  "producedIn": [
+    "italy"
+  ],
+  "fireModes": [
+    "semi"
+  ],
+  "feedSystem": [
+    "detachable-box"
+  ],
+  "roles": [
+    "target"
+  ],
+  "massEmpty": {
+    "value": 1.1,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "benelli-mp90s",
+    "sourceNote": "Benelli states approximately 1,100 g.",
+    "sourceUrl": "https://benelli.it/en/arma/mp-90-s-world-cup-cal-22-l-r-"
+  },
+  "barrelLength": {
+    "value": 110,
+    "unit": "mm",
+    "status": "verified",
+    "source": "benelli-mp90s",
+    "sourceNote": "Benelli technical sheet.",
+    "sourceUrl": "https://benelli.it/en/arma/mp-90-s-world-cup-cal-22-l-r-"
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "22-long-rifle",
+      "capacity": {
+        "value": 6,
+        "unit": "",
+        "status": "verified",
+        "source": "benelli-mp90s",
+        "sourceUrl": "https://benelli.it/en/arma/mp-90-s-world-cup-cal-22-l-r-",
+        "sourceNote": "Six-round magazine, from the Benelli technical sheet."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [
+    {
+      "id": "mp-90s-32-wadcutter",
+      "name": "MP 90S in .32 S&W Long",
+      "summary": "The centerfire version, firing .32 S&W Long wadcutter ammunition from a five-round magazine.",
+      "overrides": {
+        "chamberings": [
+          {
+            "cartridgeRef": "32-s-w-long",
+            "capacity": {
+              "value": 5,
+              "unit": "",
+              "status": "estimated",
+              "source": "wp-benelli-mp-90s",
+              "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1347537750",
+              "sourceNote": "Five-round magazine, from the Wikipedia infobox."
+            },
+            "primary": true
+          }
+        ]
+      }
+    }
+  ],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/benelli-mp-90s/hero.webp",
+      "alt": "A black target pistol seen from the side, with a magazine well ahead of the trigger guard, a long adjustable wooden grip and a chrome bolt.",
+      "caption": "A Benelli MP 90 S World Cup in .22 Long Rifle.",
+      "width": 650,
+      "height": 323,
+      "view": "right",
+      "credit": {
+        "author": "Benelli Armi SpA",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:MP_90_S_World_Cup_22_gauge.jpg",
+        "title": "File:MP 90 S World Cup 22 gauge.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-29",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-benelli-mp-90s",
+      "type": "wikipedia",
+      "title": "Benelli MP 90S",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1347537750",
+      "lang": "en",
+      "revision": "1347537750",
+      "accessed": "2026-12-29",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "benelli-mp90s",
+      "type": "web",
+      "title": "MP 90 S World Cup cal.22 L.R.",
+      "publisher": "Benelli Armi",
+      "url": "https://benelli.it/en/arma/mp-90-s-world-cup-cal-22-l-r-",
+      "lang": "en",
+      "accessed": "2026-12-29"
+    },
+    {
+      "key": "gunbuy-mp90s",
+      "type": "web",
+      "title": "Benelli MP90S",
+      "publisher": "Gunbuy",
+      "url": "https://gunbuy.com.au/guns/benelli/benelli-mp90s",
+      "lang": "en",
+      "accessed": "2026-12-29"
+    },
+    {
+      "key": "bluebook-mp90s",
+      "type": "web",
+      "title": "Benelli Model MP90S (World Cup)",
+      "publisher": "Blue Book of Gun Values",
+      "url": "https://bluebookofgunvalues.com/products/benelli-mp90s-world-cup",
+      "lang": "en",
+      "accessed": "2026-12-29"
+    }
+  ],
+  "introduced": 1990,
+  "height": {
+    "value": 132,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-benelli-mp-90s",
+    "sourceNote": "From the Wikipedia infobox.",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1347537750"
+  },
+  "width": {
+    "value": 50,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-benelli-mp-90s",
+    "sourceNote": "From the Wikipedia infobox.",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1347537750"
+  },
+  "sightRadius": {
+    "value": 218,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-benelli-mp-90s",
+    "sourceNote": "From the Wikipedia article.",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1347537750"
+  }
+}

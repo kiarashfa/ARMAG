@@ -19,5 +19,17 @@
       "accessed": "2026-12-22",
       "license": "CC BY-SA 4.0"
     }
-  ]
+  ],
+  "logo": {
+    "src": "images/makers/hispano-argentina/logo.webp",
+    "alt": "A pair of blue and gold wings around a diamond bearing the letters HA.",
+    "caption": "The Hispano-Argentina badge, taken from Spanish Wikipedia.",
+    "width": 1200,
+    "height": 452,
+    "credit": {
+      "sourceUrl": "https://es.wikipedia.org/wiki/Hispano-Argentina",
+      "licenseType": "trademark-nominative-use",
+      "licenseNote": "The mark itself is its owner's trademark, reproduced here to identify the manufacturer whose entry it appears on, which is nominative use."
+    }
+  }
 }

@@ -3,7 +3,11 @@
   "name": "9.3×64mm Brenneke",
   "wikidataId": "Q274998",
   "aliases": [
-    { "name": "9,3 x 64 Brenneke", "kind": "commercial", "note": "The C.I.P. designation." }
+    {
+      "name": "9,3 x 64 Brenneke",
+      "kind": "commercial",
+      "note": "The C.I.P. designation."
+    }
   ],
   "designedBy": "Wilhelm Brenneke",
   "introduced": 1927,
@@ -75,10 +79,10 @@
       "bulletMass": {
         "value": 19.0,
         "unit": "g",
-        "status": "estimated",
-        "source": "wp-9-3x64mm-brenneke",
-        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1380511386",
-        "sourceNote": "19 g as given in Wikipedia's ballistic table, which the article attributes to RWS and RUAG Ammotec"
+        "status": "verified",
+        "source": "brenneke-catalog-2010",
+        "sourceUrl": "https://www.frankonia.at/images/multimedia/pdf/brenneke.pdf",
+        "sourceNote": "19.0 g as Brenneke's March 2010 brochure lists the 9.3×64 TUG load. The brochure states no test barrel length, so its velocity is not recorded."
       },
       "bulletType": "Torpedo Universal (TUG), lead tip"
     },
@@ -94,6 +98,40 @@
         "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1380511386",
         "sourceNote": "14.6 g as given in Wikipedia's ballistic table, which the article attributes to RWS and RUAG Ammotec"
       }
+    },
+    {
+      "id": "rws-uni-classic-19g",
+      "name": "RWS UNI Classic 19.0 g",
+      "manufacturer": "RWS",
+      "bulletType": "UNI Classic",
+      "bulletMass": {
+        "value": 19.0,
+        "unit": "g",
+        "status": "verified",
+        "source": "rws-9-3x64-uni-19",
+        "sourceUrl": "https://rws-ammunition.com/en/products/centerfire-rifle-cartridges/rws-9-3x64-uni-classic-19-0g",
+        "sourceNote": "As RWS lists it."
+      },
+      "velocityByBarrel": [
+        {
+          "barrelLength": {
+            "value": 650,
+            "unit": "mm",
+            "status": "verified",
+            "source": "rws-9-3x64-uni-19",
+            "sourceUrl": "https://rws-ammunition.com/en/products/centerfire-rifle-cartridges/rws-9-3x64-uni-classic-19-0g",
+            "sourceNote": "RWS test barrel, as stated."
+          },
+          "velocity": {
+            "value": 765,
+            "unit": "m/s",
+            "status": "verified",
+            "source": "rws-9-3x64-uni-19",
+            "sourceUrl": "https://rws-ammunition.com/en/products/centerfire-rifle-cartridges/rws-9-3x64-uni-classic-19-0g",
+            "sourceNote": "V0 as RWS lists it."
+          }
+        }
+      ]
     }
   ],
   "images": [
@@ -112,7 +150,7 @@
       }
     }
   ],
-  "lastVerified": "2026-12-10",
+  "lastVerified": "2026-12-28",
   "reviewStatus": "draft",
   "references": [
     {
@@ -134,6 +172,32 @@
       "url": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page70.pdf",
       "revision": "2002-05-15",
       "accessed": "2026-12-10"
+    },
+    {
+      "key": "brenneke-catalog-2010",
+      "type": "manufacturer-spec",
+      "title": "Brenneke product brochure, March 2010",
+      "publisher": "Brenneke",
+      "url": "https://www.frankonia.at/images/multimedia/pdf/brenneke.pdf",
+      "accessed": "2026-12-28"
+    },
+    {
+      "key": "rws-9-3x64-uni-19",
+      "type": "manufacturer-spec",
+      "title": "RWS 9,3x64 UNI Classic 19,0g",
+      "publisher": "RWS",
+      "url": "https://rws-ammunition.com/en/products/centerfire-rifle-cartridges/rws-9-3x64-uni-classic-19-0g",
+      "accessed": "2026-12-28"
+    },
+    {
+      "key": "book-cartridge-9-3x64mm-brenneke",
+      "type": "book",
+      "title": "Cartridges of the World",
+      "author": "Frank C. Barnes, edited by W. Todd Woodard",
+      "edition": "14th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2014,
+      "section": "Chapter 8: European Sporting Rifle Cartridges, 9.3x64mm Brenneke"
     }
   ]
 }

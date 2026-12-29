@@ -12,22 +12,33 @@
   "action": "self-loading",
   "operatingSystem": "gas-long-stroke",
   "designedIn": "belgium",
-  "producedIn": ["belgium"],
+  "producedIn": [
+    "belgium"
+  ],
   "introduced": 1966,
   "productionYears": {
     "start": 1966,
     "end": 1975
   },
-  "fireModes": ["semi", "burst", "automatic"],
-  "feedSystem": ["detachable-box"],
-  "roles": ["service-rifle", "assault-rifle"],
+  "fireModes": [
+    "semi",
+    "burst",
+    "automatic"
+  ],
+  "feedSystem": [
+    "detachable-box"
+  ],
+  "roles": [
+    "service-rifle",
+    "assault-rifle"
+  ],
   "massEmpty": {
     "value": 3,
     "unit": "kg",
     "status": "verified",
     "source": "weaponsystems-fn-cal",
     "sourceUrl": "https://weaponsystems.net/system/179-FN+CAL",
-    "sourceNote": "Empty, as published on Weaponsystems.net."
+    "sourceNote": "Empty, as published on Weaponsystems.net. The Standard Catalog of Military Firearms gives about 6 lb."
   },
   "length": {
     "value": 926,
@@ -43,7 +54,7 @@
     "status": "verified",
     "source": "weaponsystems-fn-cal",
     "sourceUrl": "https://weaponsystems.net/system/179-FN+CAL",
-    "sourceNote": "As published on Weaponsystems.net, matching the same figure cited to it in Wikipedia's infobox."
+    "sourceNote": "As published on Weaponsystems.net, matching the same figure cited to it in Wikipedia's infobox. The Standard Catalog of Military Firearms prints 18.2 in."
   },
   "cyclicRate": {
     "value": 850,
@@ -51,7 +62,7 @@
     "status": "verified",
     "source": "weaponsystems-fn-cal",
     "sourceUrl": "https://weaponsystems.net/system/179-FN+CAL",
-    "sourceNote": "As published on Weaponsystems.net."
+    "sourceNote": "As published on Weaponsystems.net. The Standard Catalog of Military Firearms gives 650 rounds per minute."
   },
   "chamberings": [
     {
@@ -72,8 +83,8 @@
   "images": [
     {
       "src": "images/guns/fn-cal/hero.webp",
-      "alt": "A black rifle with a distinctive rounded carrying handle over the receiver, a ribbed handguard and a straight detachable magazine, shown on a transparent background",
-      "caption": "An FN CAL rifle, showing its carrying handle and gas-operated action.",
+      "alt": "A black rifle with a fixed stock, pistol grip, ribbed handguard and straight detachable magazine, seen from the left and cut out from its background",
+      "caption": "A fixed-stock FN CAL.",
       "width": 1000,
       "height": 350,
       "credit": {
@@ -83,11 +94,12 @@
         "licenseType": "cc-by-sa",
         "licenseVersion": "4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-      }
+      },
+      "view": "left"
     },
     {
       "src": "images/guns/fn-cal/demonstration.webp",
-      "alt": "A man in civilian clothes holds an FN CAL rifle at port arms outdoors, demonstrating it to an unseen audience",
+      "alt": "A black-and-white picture of a man in sunglasses and a pale shirt holding a long rifle across his body outdoors",
       "caption": "A U.S. Army Foreign Science and Technology Center specialist demonstrates the FN CAL to Special Forces personnel at Fort Bragg.",
       "width": 639,
       "height": 432,
@@ -96,10 +108,11 @@
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Harold_Johnson_holds_FN_CAL.jpg",
         "title": "File:Harold Johnson holds FN CAL.jpg",
         "licenseType": "public-domain"
-      }
+      },
+      "view": "in-use"
     }
   ],
-  "lastVerified": "2026-09-24",
+  "lastVerified": "2026-12-28",
   "reviewStatus": "draft",
   "references": [
     {
@@ -120,6 +133,26 @@
       "publisher": "Weaponsystems.net",
       "url": "https://weaponsystems.net/system/179-FN+CAL",
       "accessed": "2026-09-24"
+    },
+    {
+      "key": "book-military-fn-cal",
+      "type": "book",
+      "title": "Standard Catalog of Military Firearms",
+      "author": "Phillip Peterson",
+      "edition": "9th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2020,
+      "section": "Belgium, FN CAL"
+    },
+    {
+      "key": "book-military-fn-cal-select-fire-assault-rifle",
+      "type": "book",
+      "title": "Standard Catalog of Military Firearms",
+      "author": "Phillip Peterson",
+      "edition": "9th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2020,
+      "section": "Belgium, FN CAL-Select Fire Assault Rifle"
     }
   ]
 }

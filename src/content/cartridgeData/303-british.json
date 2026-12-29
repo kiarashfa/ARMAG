@@ -68,7 +68,64 @@
     "sourceNote": "C.I.P. Pmax 3650 bar; 1 bar = 0.1 MPa exactly."
   },
   "pressureStandard": "cip",
-  "loads": [],
+  "loads": [
+    {
+      "id": "mk7-ball",
+      "name": "Mk VII ball, 174 gr",
+      "bulletType": "Pointed flat base",
+      "bulletMass": {
+        "value": 11.275,
+        "unit": "g",
+        "status": "verified",
+        "source": "book-cartridge-303-british-military",
+        "sourceSection": "Chapter 6: Military Rifle Cartridges of the World, .303 British",
+        "sourceNote": "Printed as 174 grains."
+      },
+      "velocityByBarrel": []
+    },
+    {
+      "id": "sb303a-180-fmj",
+      "name": "Sellier & Bellot 180 gr FMJ",
+      "manufacturer": "Sellier & Bellot",
+      "bulletType": "FMJ",
+      "bulletMass": {
+        "value": 11.664,
+        "unit": "g",
+        "status": "verified",
+        "source": "sellier-bellot-sb303a-180-fmj",
+        "sourceUrl": "https://www.sellierbellot.us/products/rifle-ammunition/rifle-ammunition-fmj/detail/149/",
+        "sourceNote": "180 gr as published, converted to grams."
+      },
+      "bcG1": {
+        "value": 0.506,
+        "unit": "",
+        "status": "verified",
+        "source": "sellier-bellot-sb303a-180-fmj",
+        "sourceUrl": "https://www.sellierbellot.us/products/rifle-ammunition/rifle-ammunition-fmj/detail/149/",
+        "sourceNote": "G1 ballistic coefficient as published."
+      },
+      "velocityByBarrel": [
+        {
+          "barrelLength": {
+            "value": 596.9,
+            "unit": "mm",
+            "status": "verified",
+            "source": "sellier-bellot-sb303a-180-fmj",
+            "sourceUrl": "https://www.sellierbellot.us/products/rifle-ammunition/rifle-ammunition-fmj/detail/149/",
+            "sourceNote": "Test barrel length as published: 23½ inches."
+          },
+          "velocity": {
+            "value": 755.0,
+            "unit": "m/s",
+            "status": "verified",
+            "source": "sellier-bellot-sb303a-180-fmj",
+            "sourceUrl": "https://www.sellierbellot.us/products/rifle-ammunition/rifle-ammunition-fmj/detail/149/",
+            "sourceNote": "2477 fps as published."
+          }
+        }
+      ]
+    }
+  ],
   "references": [
     {
       "key": "cip-303-british",
@@ -89,6 +146,24 @@
       "revision": "1362890994",
       "license": "CC BY-SA 4.0",
       "accessed": "2026-08-31"
+    },
+    {
+      "key": "book-cartridge-303-british-military",
+      "type": "book",
+      "title": "Cartridges of the World",
+      "author": "Frank C. Barnes, edited by W. Todd Woodard",
+      "edition": "14th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2014,
+      "section": "Chapter 6: Military Rifle Cartridges of the World, .303 British"
+    },
+    {
+      "key": "sellier-bellot-sb303a-180-fmj",
+      "type": "manufacturer-spec",
+      "title": "303 British FMJ 180 grs (SB303A)",
+      "publisher": "Sellier & Bellot",
+      "url": "https://www.sellierbellot.us/products/rifle-ammunition/rifle-ammunition-fmj/detail/149/",
+      "accessed": "2026-12-29"
     }
   ],
   "images": [
@@ -108,7 +183,7 @@
       }
     }
   ],
-  "lastVerified": "2026-08-31",
+  "lastVerified": "2026-12-29",
   "reviewStatus": "compiled",
   "wikidataId": "Q259255"
 }

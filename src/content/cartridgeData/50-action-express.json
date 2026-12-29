@@ -161,6 +161,53 @@
           }
         }
       ]
+    },
+    {
+      "id": "hornady-300gr-xtp",
+      "name": "Hornady 300 gr XTP HP",
+      "manufacturer": "Hornady",
+      "bulletType": "XTP hollow point",
+      "bulletMass": {
+        "value": 19.44,
+        "unit": "g",
+        "status": "verified",
+        "source": "hornady-50-ae-300-xtp",
+        "sourceUrl": "https://www.hornady.com/ammunition/handgun/50-action-express-300-gr-xtp-hp",
+        "sourceNote": "300 grains as Hornady lists it, converted."
+      },
+      "velocityByBarrel": [
+        {
+          "barrelLength": {
+            "value": 152.4,
+            "unit": "mm",
+            "status": "verified",
+            "source": "hornady-50-ae-300-xtp",
+            "sourceUrl": "https://www.hornady.com/ammunition/handgun/50-action-express-300-gr-xtp-hp",
+            "sourceNote": "6 in test barrel, as Hornady states."
+          },
+          "velocity": {
+            "value": 449.6,
+            "unit": "m/s",
+            "status": "verified",
+            "source": "hornady-50-ae-300-xtp",
+            "sourceUrl": "https://www.hornady.com/ammunition/handgun/50-action-express-300-gr-xtp-hp",
+            "sourceNote": "1,475 ft/s as Hornady lists it, converted."
+          }
+        }
+      ]
+    },
+    {
+      "id": "book-325gr-jhp",
+      "name": "325 gr JHP factory load",
+      "bulletType": "JHP",
+      "bulletMass": {
+        "value": 21.06,
+        "unit": "g",
+        "status": "verified",
+        "source": "book-cartridge-50-action-express-factory-ballistics",
+        "sourceSection": "Tables, .50 Action Express Factory Ballistics",
+        "sourceNote": "325 grains, converted."
+      }
     }
   ],
   "images": [
@@ -195,7 +242,7 @@
       }
     }
   ],
-  "lastVerified": "2026-12-26",
+  "lastVerified": "2026-12-28",
   "reviewStatus": "compiled",
   "references": [
     {
@@ -225,6 +272,24 @@
       "publisher": "TII Armory",
       "url": "https://tiiarmory.com/50ae400",
       "accessed": "2026-09-24"
+    },
+    {
+      "key": "hornady-50-ae-300-xtp",
+      "type": "manufacturer-spec",
+      "title": "50 Action Express 300 gr XTP HP",
+      "publisher": "Hornady",
+      "url": "https://www.hornady.com/ammunition/handgun/50-action-express-300-gr-xtp-hp",
+      "accessed": "2026-12-28"
+    },
+    {
+      "key": "book-cartridge-50-action-express-factory-ballistics",
+      "type": "book",
+      "title": "Cartridges of the World",
+      "author": "Frank C. Barnes, edited by W. Todd Woodard",
+      "edition": "14th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2014,
+      "section": "Tables, .50 Action Express Factory Ballistics"
     }
   ]
 }

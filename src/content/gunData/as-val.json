@@ -45,10 +45,10 @@
   "massEmpty": {
     "value": 2.5,
     "unit": "kg",
-    "status": "verified",
+    "status": "estimated",
     "source": "wp-as-val-and-vss-vintorez",
     "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1368925037",
-    "sourceNote": "AS Val, unloaded. The same source gives 5.7 kg with the NSP-3 night sight fitted."
+    "sourceNote": "AS Val, unloaded. The same source gives 5.7 kg with the NSP-3 night sight fitted. Not matched by a second source: Modern Firearms gives 2.96 kg empty."
   },
   "length": {
     "value": 875,

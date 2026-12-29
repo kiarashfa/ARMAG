@@ -85,8 +85,26 @@
         "status": "estimated",
         "source": "wp-455-webley",
         "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1368405372",
-        "sourceNote": "Cited article's ballistics table publishes 265 grains; converted here. No test barrel length is stated anywhere in the article for any load, so no velocity is recorded."
-      }
+        "sourceNote": "The cited article's ballistics table gives 265 grains, converted here."
+      },
+      "velocityByBarrel": [
+        {
+          "barrelLength": {
+            "value": 152.4,
+            "unit": "mm",
+            "status": "guess",
+            "sourceNote": "The barrel length of the Webley revolver, picked to go with the velocity. No source says what barrel the velocity was measured from."
+          },
+          "velocity": {
+            "value": 182.9,
+            "unit": "m/s",
+            "status": "guess",
+            "source": "wp-455-webley",
+            "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1368405372",
+            "sourceNote": "Wikipedia lists 600 ft/s for a 265 grain load without a barrel length."
+          }
+        }
+      ]
     }
   ],
   "images": [

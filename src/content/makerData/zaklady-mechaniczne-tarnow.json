@@ -17,5 +17,17 @@
       "accessed": "2026-12-22",
       "license": "CC BY-SA 4.0"
     }
-  ]
+  ],
+  "logo": {
+    "src": "images/makers/zaklady-mechaniczne-tarnow/logo.webp",
+    "alt": "Three blue and black triangles above the words Zakłady Mechaniczne Tarnów.",
+    "caption": "The company logo, as published by the Cracow University of Technology.",
+    "width": 300,
+    "height": 300,
+    "credit": {
+      "sourceUrl": "https://targi.pk.edu.pl/zaklady-mechaniczne-tarnow/",
+      "licenseType": "trademark-nominative-use",
+      "licenseNote": "The mark itself is its owner's trademark, reproduced here to identify the manufacturer whose entry it appears on, which is nominative use."
+    }
+  }
 }

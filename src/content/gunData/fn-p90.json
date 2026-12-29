@@ -53,6 +53,87 @@
         "title": "File:FN P90 PDW.jpg",
         "licenseType": "cc0",
         "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+      },
+      "view": "right"
+    },
+    {
+      "src": "images/guns/fn-p90/left-side.webp",
+      "alt": "Left side of a black bullpup weapon with a thumbhole stock, a top rail and sight block and a flat translucent magazine, on a white background",
+      "caption": "A P90 LV, a version with a built-in Laserex aiming system, left side.",
+      "view": "left",
+      "width": 1200,
+      "height": 595,
+      "credit": {
+        "author": "FN Herstal",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:FN_P90_LV_Submachine_Gun_with_Tri_Rail_Left.jpg",
+        "title": "File:FN P90 LV Submachine Gun with Tri Rail Left.jpg",
+        "licenseType": "cc-by",
+        "licenseVersion": "2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+      }
+    },
+    {
+      "src": "images/guns/fn-p90/magazine.webp",
+      "alt": "A long translucent magazine lying on black leather with a rotary feed housing at one end holding a cartridge, and three loose bottlenecked cartridges beside it",
+      "caption": "The 50-round P90 magazine loaded with 5.7×28mm cartridges.",
+      "view": "detail",
+      "width": 925,
+      "height": 1200,
+      "credit": {
+        "author": "ROG5728",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:FNP90MAG02.jpg",
+        "title": "File:FNP90MAG02.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    },
+    {
+      "src": "images/guns/fn-p90/ps90.webp",
+      "alt": "Side view of a black bullpup carbine with a long thin barrel and a translucent magazine lying on top, on dark fabric",
+      "caption": "The PS90, the semi-automatic civilian version with a longer barrel.",
+      "view": "variant",
+      "width": 1200,
+      "height": 405,
+      "credit": {
+        "author": "ROG5728",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:FNPS9002.jpg",
+        "title": "File:FNPS9002.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    },
+    {
+      "src": "images/guns/fn-p90/training.webp",
+      "alt": "Soldiers in camouflage and helmets with night vision mounts move through tall grass, one aiming a compact weapon with a suppressor",
+      "caption": "Austrian Jagdkommando special forces training with the P90.",
+      "view": "in-use",
+      "width": 1200,
+      "height": 817,
+      "credit": {
+        "author": "Bundesheer Fotos",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jagdkommando_trainiert_(29562868722).jpg",
+        "title": "File:Jagdkommando trainiert (29562868722).jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+      }
+    },
+    {
+      "src": "images/guns/fn-p90/cyprus.webp",
+      "alt": "A rank of soldiers in green berets and camouflage with raised fists, each holding a black bullpup weapon across the chest",
+      "caption": "Cyprus National Guard soldiers on parade with P90s, 2004.",
+      "view": "in-use",
+      "width": 1200,
+      "height": 800,
+      "credit": {
+        "author": "Leonid Mamchenkov",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cyprus_National_Guard_soldiers_2004.jpg",
+        "title": "File:Cyprus National Guard soldiers 2004.jpg",
+        "licenseType": "cc-by",
+        "licenseVersion": "2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
       }
     }
   ],
@@ -110,9 +191,9 @@
     "value": 975,
     "unit": "rpm",
     "status": "estimated",
-    "source": "wp-fn-p90",
-    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1368378586",
-    "sourceNote": "The article publishes 850–1,100 rounds/min. Recorded as the midpoint of that range."
+    "source": "fn-p90-data",
+    "sourceUrl": "https://fnherstal.com/app/uploads/Technical-Data_fnp90.pdf",
+    "sourceNote": "FN Herstal publishes a range of 850–1,100 rounds per minute. Recorded as the midpoint of that range."
   },
   "effectiveRange": {
     "value": 200,
@@ -132,9 +213,27 @@
       "revision": "1368378586",
       "license": "CC BY-SA 4.0",
       "accessed": "2026-08-31"
+    },
+    {
+      "key": "fn-p90-data",
+      "type": "manufacturer-spec",
+      "title": "FN P90 technical data",
+      "publisher": "FN Herstal",
+      "url": "https://fnherstal.com/app/uploads/Technical-Data_fnp90.pdf",
+      "accessed": "2026-12-28"
+    },
+    {
+      "key": "book-military-fn-p90",
+      "type": "book",
+      "title": "Standard Catalog of Military Firearms",
+      "author": "Phillip Peterson",
+      "edition": "9th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2020,
+      "section": "Belgium, FN P90"
     }
   ],
-  "lastVerified": "2026-08-31",
+  "lastVerified": "2026-12-28",
   "reviewStatus": "compiled",
   "wikidataId": "Q318588"
 }

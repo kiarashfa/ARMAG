@@ -38,6 +38,12 @@ export const caseType = z.enum([
   'shotshell',
   /** Combustible paper case with no head or rim, as in the needle guns. */
   'paper',
+  /** No case at all: there is no head or rim to describe. */
+  'caseless',
+  /** A sealed charge that is loaded and discharged as part of a barrel pack. */
+  'barrel-pack',
+  /** A conventional case whose head no source describes. */
+  'not-recorded',
 ]);
 export type CaseType = z.infer<typeof caseType>;
 

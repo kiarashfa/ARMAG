@@ -41,35 +41,33 @@
     "end": 1949
   },
   "massEmpty": {
-    "value": 2.87,
+    "value": null,
     "unit": "kg",
-    "status": "estimated",
-    "source": "wp-mas-38",
-    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1377983622",
-    "sourceNote": "The 2.87 kg the Wikipedia infobox gives for the gun empty, which cites no primary source for it."
+    "status": "conflicting-sources",
+    "source": "mf-mas-38",
+    "sourceNote": "Modern Firearms gives 2.83 kg empty and Wikipedia's infobox 2.87 kg, which cites no primary source. The Standard Catalog of Military Firearms gives approximately 6.5 lb. The published weights differ, so no single figure is recorded."
   },
   "length": {
     "value": null,
     "unit": "mm",
     "status": "conflicting-sources",
-    "source": "wp-mas-38",
-    "sourceNote": "Wikipedia's infobox gives 630 mm and its text gives 623 mm. The sources disagree, so no single figure is recorded."
+    "source": "mf-mas-38",
+    "sourceNote": "Modern Firearms gives 635 mm. Wikipedia's infobox gives 630 mm and its text gives 623 mm. The published lengths differ, so no single figure is recorded."
   },
   "barrelLength": {
-    "value": 224,
+    "value": 222,
     "unit": "mm",
-    "status": "estimated",
-    "source": "wp-mas-38",
-    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1377983622",
-    "sourceNote": "The 224 mm barrel in the Wikipedia infobox and text, which cite no primary source for it."
+    "status": "verified",
+    "source": "mf-mas-38",
+    "sourceUrl": "https://modernfirearms.net/en/submachine-guns/france-submachine-guns/mas-38-eng/",
+    "sourceNote": "Modern Firearms gives a barrel of 222 mm, and the Standard Catalog of Military Firearms gives 8.75 inches (222.25 mm). Wikipedia's infobox and text give 224 mm, which cites no primary source."
   },
   "cyclicRate": {
-    "value": 650,
+    "value": null,
     "unit": "rpm",
-    "status": "estimated",
-    "source": "wp-mas-38",
-    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1377983622",
-    "sourceNote": "The midpoint of the 600 to 700 rounds per minute range in the Wikipedia infobox, which cites no primary source for it."
+    "status": "conflicting-sources",
+    "source": "mf-mas-38",
+    "sourceNote": "Modern Firearms gives 600 rounds per minute, the Standard Catalog of Military Firearms gives about 650, and Wikipedia's infobox gives a range of 600 to 700. The published rates differ, so no single figure is recorded."
   },
   "chamberings": [
     {
@@ -77,10 +75,10 @@
       "capacity": {
         "value": 32,
         "unit": "",
-        "status": "estimated",
-        "source": "wp-mas-38",
-        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1377983622",
-        "sourceNote": "The 32-round detachable box magazine in the Wikipedia article's design section and infobox."
+        "status": "verified",
+        "source": "mf-mas-38",
+        "sourceUrl": "https://modernfirearms.net/en/submachine-guns/france-submachine-guns/mas-38-eng/",
+        "sourceNote": "Modern Firearms gives a 32-round magazine, the same figure as the Standard Catalog of Military Firearms."
       },
       "primary": true
     }
@@ -99,7 +97,8 @@
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:MAS-38.jpg",
         "title": "File:MAS-38.jpg",
         "licenseType": "public-domain"
-      }
+      },
+      "view": "left"
     },
     {
       "src": "images/guns/mas-38/feed-diagram.webp",
@@ -111,6 +110,37 @@
         "author": "Unknown author",
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:MAS_38-sch%C3%A9ma_de_montage-alimentation.jpg",
         "title": "File:MAS 38-schéma de montage-alimentation.jpg",
+        "licenseType": "public-domain"
+      },
+      "view": "detail"
+    },
+    {
+      "src": "images/guns/mas-38/side.webp",
+      "alt": "A dark grey submachine gun with a wooden butt and pistol grip and a long curved box magazine below the receiver, seen from the side with the muzzle pointing to the right, on a brown ground.",
+      "caption": "A MAS 1938 submachine gun in a museum case, with a printed label beside it.",
+      "width": 1200,
+      "height": 900,
+      "view": "right",
+      "credit": {
+        "author": "Natan Flayer",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:MAS38.JPG",
+        "title": "File:MAS38.JPG",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    },
+    {
+      "src": "images/guns/mas-38/exploded.webp",
+      "alt": "A numbered line drawing of a submachine gun in cutaway, with its parts numbered in a legend below the drawing.",
+      "caption": "A French numbered parts diagram of the MAS 1938 submachine gun, with its legend printed below.",
+      "width": 800,
+      "height": 514,
+      "view": "disassembled",
+      "credit": {
+        "author": "unknown draftsman",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:MAS38sheme.jpg",
+        "title": "File:MAS38sheme.jpg",
         "licenseType": "public-domain"
       }
     }
@@ -128,6 +158,25 @@
       "revision": "1377983622",
       "accessed": "2026-12-22",
       "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "mf-mas-38",
+      "type": "web",
+      "title": "MAS-38",
+      "publisher": "Modern Firearms",
+      "url": "https://modernfirearms.net/en/submachine-guns/france-submachine-guns/mas-38-eng/",
+      "lang": "en",
+      "accessed": "2026-12-28"
+    },
+    {
+      "key": "book-military-mas-38",
+      "type": "book",
+      "title": "Standard Catalog of Military Firearms",
+      "author": "Phillip Peterson",
+      "edition": "9th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2020,
+      "section": "France, MAS 38"
     }
   ]
 }

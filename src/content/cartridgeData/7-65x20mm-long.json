@@ -3,11 +3,17 @@
   "name": "7.65×20mm Long",
   "wikidataId": "Q2818192",
   "aliases": [
-    { "name": "7.65mm Longue", "kind": "military" }
+    {
+      "name": "7.65mm Longue",
+      "kind": "military"
+    }
   ],
   "designedBy": "Remington Arms (John Pedersen)",
   "introduced": 1917,
-  "productionYears": { "start": 1918, "end": 1960 },
+  "productionYears": {
+    "start": 1918,
+    "end": 1960
+  },
   "standard": "none",
   "caseType": "rimless",
   "caseShape": "straight",
@@ -69,10 +75,27 @@
         "status": "estimated",
         "source": "wp-7-65x20mm-long",
         "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1324901236",
-        "sourceNote": "77 gr full metal jacket, from the infobox ballistics table, uncited on Wikipedia; the same table states no test-barrel length so no velocity point is recorded"
+        "sourceNote": "77 gr full metal jacket from the Wikipedia infobox ballistics table, which cites nothing for it."
       },
       "bulletType": "FMJ",
-      "velocityByBarrel": []
+      "velocityByBarrel": [
+        {
+          "barrelLength": {
+            "value": 222,
+            "unit": "mm",
+            "status": "guess",
+            "sourceNote": "The barrel length of the MAS-38 submachine gun, picked to go with the velocity. No source says what barrel the velocity was measured from."
+          },
+          "velocity": {
+            "value": 345,
+            "unit": "m/s",
+            "status": "guess",
+            "source": "wp-7-65x20mm-long",
+            "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1324901236",
+            "sourceNote": "Wikipedia lists 1,132 ft/s for a 77 grain load without a barrel length."
+          }
+        }
+      ]
     }
   ],
   "images": [

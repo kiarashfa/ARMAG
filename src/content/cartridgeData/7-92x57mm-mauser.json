@@ -61,7 +61,7 @@
     "status": "verified",
     "source": "cip-8x57",
     "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/8-x-57-is-en.pdf",
-    "sourceNote": "Dimension H2."
+    "sourceNote": "Dimension H2. Cartridges of the World prints 0.350 in."
   },
   "baseDiameter": {
     "value": 11.94,
@@ -81,6 +81,21 @@
   },
   "pressureStandard": "cip",
   "loads": [
+    {
+      "id": "j-patrone-1888",
+      "name": "J Patrone, 1888 pattern ball",
+      "manufacturer": "German Empire",
+      "bulletType": "Round-nose",
+      "bulletMass": {
+        "value": 14.64,
+        "unit": "g",
+        "status": "verified",
+        "source": "book-cartridge-7-9x57mmj-and-7-9x57mm-js-8mm-german-mau",
+        "sourceSection": "Chapter 6: Military Rifle Cartridges of the World, 7.9x57mmJ and 7.9x57mm JS (8mm German Mauser)",
+        "sourceNote": "Printed as 226 grains, converted at 0.06479891 g to the grain."
+      },
+      "velocityByBarrel": []
+    },
     {
       "id": "s-patrone-1903",
       "name": "S Patrone, 1903 pattern ball",
@@ -107,10 +122,10 @@
           "velocity": {
             "value": 878.0,
             "unit": "m/s",
-            "status": "verified",
+            "status": "estimated",
             "source": "wp-gewehr-98",
             "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1368993010",
-            "sourceNote": "Muzzle velocity with 1903-pattern ball ammunition from the Gewehr 98."
+            "sourceNote": "Muzzle velocity with 1903-pattern ball ammunition from the Gewehr 98. Not confirmed against a maker or service document."
           }
         }
       ]
@@ -141,10 +156,10 @@
           "velocity": {
             "value": 820.0,
             "unit": "m/s",
-            "status": "verified",
+            "status": "estimated",
             "source": "wp-8x57",
             "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1362896740",
-            "sourceNote": "Ballistics table of the cited article."
+            "sourceNote": "Ballistics table of the cited article. Not confirmed against a maker or service document."
           }
         }
       ]
@@ -198,6 +213,26 @@
       "revision": "1368993010",
       "license": "CC BY-SA 4.0",
       "accessed": "2026-08-27"
+    },
+    {
+      "key": "book-cartridge-7-9x57mmj-and-7-9x57mm-js-8mm-german-mau",
+      "type": "book",
+      "title": "Cartridges of the World",
+      "author": "Frank C. Barnes, edited by W. Todd Woodard",
+      "edition": "14th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2014,
+      "section": "Chapter 6: Military Rifle Cartridges of the World, 7.9x57mmJ and 7.9x57mm JS (8mm German Mauser)"
+    },
+    {
+      "key": "book-cartridge-dimensional-data-saami-maximum-cartridge",
+      "type": "book",
+      "title": "Cartridges of the World",
+      "author": "Frank C. Barnes, edited by W. Todd Woodard",
+      "edition": "14th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2014,
+      "section": "Tables, Dimensional Data (SAAMI Maximum Cartridge Data): .17 Hornet to .50 BMG"
     }
   ]
 }

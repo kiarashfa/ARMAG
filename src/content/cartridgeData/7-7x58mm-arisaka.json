@@ -67,13 +67,29 @@
       "manufacturer": "Imperial Japanese Army arsenals",
       "bulletType": "FMJ",
       "bulletMass": {
-        "value": 11.80,
+        "value": 11.8,
         "unit": "g",
         "status": "estimated",
         "source": "wp-7-7x58mm-arisaka",
         "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1334982778",
-        "sourceNote": "Cited article's ballistics table publishes 182 grains, sourced there to a ballistics-reference website rather than a factory or standards document; converted here. No test barrel length is stated anywhere in the article, so no velocity is recorded."
-      }
+        "sourceNote": "The cited article's ballistics table gives 182 grains, converted here."
+      },
+      "velocityByBarrel": [
+        {
+          "barrelLength": {
+            "value": 657,
+            "unit": "mm",
+            "status": "guess",
+            "sourceNote": "The barrel length of the Type 99 rifle, picked to go with the velocity. No source says what barrel the velocity was measured from."
+          },
+          "velocity": {
+            "value": 701,
+            "unit": "m/s",
+            "status": "guess",
+            "sourceNote": "The US War Department handbook TM-E 30-480 gives 2,300 ft/s for the Type 99 rifle but does not state the barrel length it was fired from."
+          }
+        }
+      ]
     }
   ],
   "images": [

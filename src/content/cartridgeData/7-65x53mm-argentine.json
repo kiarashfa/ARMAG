@@ -93,6 +93,40 @@
         "status": "estimated",
         "sourceNote": "174 gr bullet, Cartridges of the World 11th ed., via the Wikipedia infobox. No test-barrel length is stated, so velocity is not recorded."
       }
+    },
+    {
+      "id": "ppu-150-sp-bt",
+      "name": "PPU 150 gr SP boat tail",
+      "manufacturer": "Prvi Partizan",
+      "bulletType": "Soft point boat tail",
+      "bulletMass": {
+        "value": 9.7,
+        "unit": "g",
+        "status": "verified",
+        "source": "ppu-catalogue-2023",
+        "sourceUrl": "https://www.prvipartizan.com/download/PPU_2023.pdf",
+        "sourceNote": "9,7 g (150 gr) as printed in the catalogue."
+      },
+      "velocityByBarrel": [
+        {
+          "barrelLength": {
+            "value": 610,
+            "unit": "mm",
+            "status": "verified",
+            "source": "ppu-catalogue-2023",
+            "sourceUrl": "https://www.prvipartizan.com/download/PPU_2023.pdf",
+            "sourceNote": "Test barrel length as printed: 610 mm."
+          },
+          "velocity": {
+            "value": 860,
+            "unit": "m/s",
+            "status": "verified",
+            "source": "ppu-catalogue-2023",
+            "sourceUrl": "https://www.prvipartizan.com/download/PPU_2023.pdf",
+            "sourceNote": "860 m/s as printed."
+          }
+        }
+      ]
     }
   ],
   "images": [
@@ -112,7 +146,7 @@
       }
     }
   ],
-  "lastVerified": "2026-09-24",
+  "lastVerified": "2026-12-29",
   "reviewStatus": "compiled",
   "references": [
     {
@@ -134,6 +168,14 @@
       "url": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page50.pdf",
       "revision": "2002-05-15",
       "accessed": "2026-09-24"
+    },
+    {
+      "key": "ppu-catalogue-2023",
+      "type": "manufacturer-spec",
+      "title": "PPU ammunition catalogue 2023",
+      "publisher": "Prvi Partizan",
+      "url": "https://www.prvipartizan.com/download/PPU_2023.pdf",
+      "accessed": "2026-12-29"
     }
   ]
 }

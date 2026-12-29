@@ -287,6 +287,11 @@ export const gunDataSchema = gunSpec
 
     /** Era is COMPUTED from this and must never be authored. */
     introduced: introducedYear.optional(),
+    /**
+     * Set only when no source gives a model an introduction year. It has to be
+     * stated, so that a year left out by oversight still fails the build.
+     */
+    introducedUnrecorded: z.literal(true).optional(),
     productionYears: yearRange.optional(),
 
     chamberings: z.array(chambering).default([]),
@@ -313,6 +318,7 @@ export const gunDataSchema = gunSpec
     // is a platform and must not, because it has no single answer.
     if (gun.kind === 'model') {
       for (const field of ['type', 'action', 'introduced', 'designedIn'] as const) {
+        if (field === 'introduced' && gun.introducedUnrecorded) continue;
         if (gun[field] === undefined) {
           ctx.addIssue({
             code: 'custom',
@@ -321,6 +327,14 @@ export const gunDataSchema = gunSpec
           });
         }
       }
+    }
+
+    if (gun.introducedUnrecorded && gun.introduced !== undefined) {
+      ctx.addIssue({
+        code: 'custom',
+        path: ['introducedUnrecorded'],
+        message: 'an entry with an `introduced` year cannot also say it is unrecorded',
+      });
     }
 
     if (gun.kind === 'family' && gun.familyRef !== null) {

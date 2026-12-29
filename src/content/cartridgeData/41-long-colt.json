@@ -80,8 +80,26 @@
         "status": "verified",
         "source": "book-cartridge-41-long-colt-factory-ballistics",
         "sourceSection": "Tables, .41 Long Colt Factory Ballistics",
-        "sourceNote": "The 200 grain lead bullet in the factory ballistics table, converted to grams. The table gives no barrel length, so no velocity is recorded for this load."
-      }
+        "sourceNote": "The 200 grain lead bullet in the factory ballistics table, converted to grams."
+      },
+      "velocityByBarrel": [
+        {
+          "barrelLength": {
+            "value": 152.4,
+            "unit": "mm",
+            "status": "guess",
+            "sourceNote": "The barrel length of the six inch Colt Model 1892, picked to go with the velocity. No source says what barrel the velocity was measured from."
+          },
+          "velocity": {
+            "value": 222.5,
+            "unit": "m/s",
+            "status": "guess",
+            "source": "book-cartridge-41-long-colt-factory-ballistics",
+            "sourceSection": "Tables, .41 Long Colt Factory Ballistics",
+            "sourceNote": "The factory ballistics table in the book Cartridges of the World gives 730 ft/s with no barrel length."
+          }
+        }
+      ]
     }
   ],
   "images": [

@@ -75,7 +75,24 @@
         "sourceUrl": "https://www.americanrifleman.org/content/this-old-gun-model-1860-henry-rifle/",
         "sourceNote": "200 gr solid lead heeled bullet, as published by American Rifleman."
       },
-      "velocityByBarrel": []
+      "velocityByBarrel": [
+        {
+          "barrelLength": {
+            "value": 609.6,
+            "unit": "mm",
+            "status": "guess",
+            "sourceNote": "The barrel length of the Henry rifle, picked to go with the velocity. No source says what barrel the velocity was measured from."
+          },
+          "velocity": {
+            "value": 342.9,
+            "unit": "m/s",
+            "status": "guess",
+            "source": "wp-44-henry",
+            "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1356737768",
+            "sourceNote": "Wikipedia lists 1,125 ft/s for the 200 grain load without a barrel length."
+          }
+        }
+      ]
     }
   ],
   "images": [

@@ -92,10 +92,10 @@
           "velocity": {
             "value": 930,
             "unit": "m/s",
-            "status": "verified",
+            "status": "estimated",
             "source": "wp-5-8-42mm",
             "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1351746144",
-            "sourceNote": "Ballistics table of the cited article."
+            "sourceNote": "Ballistics table of the cited article. Not confirmed against a maker or service document."
           }
         }
       ]
@@ -125,10 +125,10 @@
           "velocity": {
             "value": 870,
             "unit": "m/s",
-            "status": "verified",
+            "status": "estimated",
             "source": "wp-5-8-42mm",
             "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1351746144",
-            "sourceNote": "Ballistics table of the cited article."
+            "sourceNote": "Ballistics table of the cited article. Not confirmed against a maker or service document."
           }
         }
       ]
@@ -158,10 +158,10 @@
           "velocity": {
             "value": 915,
             "unit": "m/s",
-            "status": "verified",
+            "status": "estimated",
             "source": "wp-5-8-42mm",
             "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1351746144",
-            "sourceNote": "Ballistics table of the cited article."
+            "sourceNote": "Ballistics table of the cited article. Not confirmed against a maker or service document."
           }
         }
       ]

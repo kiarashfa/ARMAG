@@ -31,7 +31,7 @@
     "status": "verified",
     "source": "cip-7-92-x-33-kurz",
     "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/7-92-x-33-kurz-en.pdf",
-    "sourceNote": "C.I.P. L6, maximum cartridge overall length."
+    "sourceNote": "C.I.P. L6, maximum cartridge overall length. Cartridges of the World prints 1.88 in."
   },
   "bulletDiameter": {
     "value": 8.22,
@@ -63,7 +63,7 @@
     "status": "verified",
     "source": "cip-7-92-x-33-kurz",
     "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/7-92-x-33-kurz-en.pdf",
-    "sourceNote": "C.I.P. H2."
+    "sourceNote": "C.I.P. H2. Cartridges of the World prints 0.352 in."
   },
   "maxPressure": {
     "value": 340,
@@ -100,10 +100,10 @@
           "velocity": {
             "value": 685,
             "unit": "m/s",
-            "status": "verified",
+            "status": "estimated",
             "source": "wp-7-92-33mm-kurz",
             "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1345370824",
-            "sourceNote": "Ballistics table of the cited article, attributed there to Cartridges of the World."
+            "sourceNote": "Ballistics table of the cited article, attributed there to Cartridges of the World. Not confirmed against a maker or service document."
           }
         }
       ]
@@ -129,6 +129,26 @@
       "revision": "1345370824",
       "license": "CC BY-SA 4.0",
       "accessed": "2026-08-31"
+    },
+    {
+      "key": "book-cartridge-7-92x33mm-kurz",
+      "type": "book",
+      "title": "Cartridges of the World",
+      "author": "Frank C. Barnes, edited by W. Todd Woodard",
+      "edition": "14th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2014,
+      "section": "Chapter 6: Military Rifle Cartridges of the World, 7.92x33mm Kurz"
+    },
+    {
+      "key": "book-cartridge-dimensional-data-4-85mm-british-to-14-5x",
+      "type": "book",
+      "title": "Cartridges of the World",
+      "author": "Frank C. Barnes, edited by W. Todd Woodard",
+      "edition": "14th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2014,
+      "section": "Tables, Dimensional Data: 4.85mm British to 14.5x114mm"
     }
   ],
   "images": [

@@ -19,5 +19,17 @@
       "accessed": "2026-12-16",
       "license": "CC BY-SA 4.0"
     }
-  ]
+  ],
+  "logo": {
+    "src": "images/makers/cetme/logo.webp",
+    "alt": "A black circular compass-like emblem with an arrowhead, beside the word CETME.",
+    "caption": "The CETME mark, as reproduced on a Hungarian reference page.",
+    "width": 1200,
+    "height": 600,
+    "credit": {
+      "sourceUrl": "https://elfnet.hu/haditechnika/kezifegyverek/centrodeestudiostecnicosdematerialesespecialesmodelo58",
+      "licenseType": "trademark-nominative-use",
+      "licenseNote": "The mark itself is its owner's trademark, reproduced here to identify the manufacturer whose entry it appears on, which is nominative use."
+    }
+  }
 }

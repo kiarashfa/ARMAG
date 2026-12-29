@@ -41,8 +41,8 @@
   "images": [
     {
       "src": "images/guns/heckler-koch-mp7/hero.webp",
-      "alt": "An MP7A1 isolated on white, seen from the left, with a folding front grip, a red-dot sight on the top rail, a telescoping stock and a short magazine in the pistol grip",
-      "caption": "An MP7A1 with a reflex sight fitted. The whole weapon is 638 mm with the stock out and holds twenty rounds in the grip.",
+      "alt": "An MP7A1 cut out from its background, seen from the right with the muzzle to the right, with its stock collapsed, a front grip folded under the barrel, a sight on the top rail and a short magazine in the pistol grip",
+      "caption": "An MP7A1 with a reflex sight fitted, its stock collapsed and front grip folded.",
       "width": 1600,
       "height": 917,
       "credit": {
@@ -52,7 +52,70 @@
         "licenseType": "cc-by-sa",
         "licenseVersion": "4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-      }
+      },
+      "view": "right"
+    },
+    {
+      "src": "images/guns/heckler-koch-mp7/on-range.webp",
+      "alt": "A police officer in a gas mask and camouflage hooded suit aims a small black weapon fitted with an optical sight on a range",
+      "caption": "A British Ministry of Defence Police officer in protective clothing aims an MP7 on a range.",
+      "width": 800,
+      "height": 575,
+      "credit": {
+        "author": "REadyphotr",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:MOD_Police_CBRN_Officer_on_range.jpg",
+        "title": "File:MOD Police CBRN Officer on range.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "view": "in-use"
+    },
+    {
+      "src": "images/guns/heckler-koch-mp7/a2-detail.webp",
+      "alt": "A black compact weapon with an optical sight, a vertical front grip with a light and a magazine in the pistol grip, lying on a gray cloth",
+      "caption": "An MP7A2 fitted with a sight, light and vertical forward grip.",
+      "width": 984,
+      "height": 747,
+      "credit": {
+        "author": "SR Tactical",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:MP7_A2_(cropped).jpg",
+        "title": "File:MP7 A2 (cropped).jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "view": "detail"
+    },
+    {
+      "src": "images/guns/heckler-koch-mp7/magazine-out.webp",
+      "alt": "A black compact weapon with its stock pulled out on a woven mat, its magazine and two small cartridges lying beside it",
+      "caption": "An MP7 with the stock extended and magazine removed, during a US Army weapons familiarization.",
+      "width": 1020,
+      "height": 681,
+      "credit": {
+        "author": "U.S. Army photo by Sgt. Kammen Taylor",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:7th_Army_NCOA_Participates_in_CBRN_and_Weapons_familiarization_for_GAFPB_(9275067).jpg",
+        "title": "File:7th Army NCOA Participates in CBRN and Weapons familiarization for GAFPB (9275067).jpg",
+        "licenseType": "public-domain"
+      },
+      "view": "variant"
+    },
+    {
+      "src": "images/guns/heckler-koch-mp7/left-side.webp",
+      "alt": "An MP7A1 seen from the left on a blue ground, muzzle to the left, with a long suppressor, a sight on the top rail and the stock collapsed",
+      "caption": "The left side of an MP7A1 fitted with a suppressor.",
+      "width": 800,
+      "height": 485,
+      "credit": {
+        "author": "Remigiusz Wilk REMOV",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Heckler_&_Koch_MP7A1.jpg",
+        "title": "File:Heckler & Koch MP7A1.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5"
+      },
+      "view": "left"
     }
   ],
   "id": "heckler-koch-mp7",
@@ -73,7 +136,7 @@
     "status": "verified",
     "source": "wp-heckler-koch-mp7",
     "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1370163649",
-    "sourceNote": "With a 20-round empty magazine. The MP7A1 with magazine is published at 2.1 kg."
+    "sourceNote": "With a 20-round empty magazine. The MP7A1 with magazine is published at 2.1 kg. Gun: A Visual History gives 4 lb (1.8 kg)."
   },
   "length": {
     "value": 638,
@@ -137,9 +200,20 @@
       "revision": "1370163649",
       "license": "CC BY-SA 4.0",
       "accessed": "2026-08-31"
+    },
+    {
+      "key": "book-gun-submachine-guns-cont",
+      "type": "book",
+      "title": "Gun: A Visual History",
+      "author": "DK Publishing",
+      "edition": "Paperback edition",
+      "publisher": "DK Publishing",
+      "year": 2012,
+      "section": "Submachine guns (cont.)",
+      "page": "349"
     }
   ],
-  "lastVerified": "2026-08-31",
+  "lastVerified": "2026-12-28",
   "reviewStatus": "compiled",
   "wikidataId": "Q815469"
 }

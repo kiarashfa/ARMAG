@@ -18,5 +18,17 @@
       "accessed": "2026-12-15",
       "license": "CC BY-SA 4.0"
     }
-  ]
+  ],
+  "logo": {
+    "src": "images/makers/carl-gustafs-stads-gevarsfaktori/logo.webp",
+    "alt": "A black crown above a Gothic letter C, with the words Carl Gustafs Stads beneath.",
+    "caption": "The crowned C of the Carl Gustaf works, as reproduced on a dealer’s brand page.",
+    "width": 533,
+    "height": 187,
+    "credit": {
+      "sourceUrl": "https://www.waffen-ferkinghoff.com/en/b/carl-gustafs/",
+      "licenseType": "trademark-nominative-use",
+      "licenseNote": "The mark itself is its owner's trademark, reproduced here to identify the manufacturer whose entry it appears on, which is nominative use."
+    }
+  }
 }

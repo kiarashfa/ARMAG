@@ -98,6 +98,40 @@
           }
         }
       ]
+    },
+    {
+      "id": "hornady-sst-300gr",
+      "name": "Hornady SST 300 gr FTX slug",
+      "manufacturer": "Hornady",
+      "bulletType": "FTX slug",
+      "bulletMass": {
+        "value": 19.44,
+        "unit": "g",
+        "status": "verified",
+        "source": "hornady-12ga-sst-300",
+        "sourceUrl": "https://www.hornady.com/ammunition/shotgun/12-ga-sst-300-gr-ftx-slug",
+        "sourceNote": "300 grains as Hornady lists it, converted."
+      },
+      "velocityByBarrel": [
+        {
+          "barrelLength": {
+            "value": 609.6,
+            "unit": "mm",
+            "status": "verified",
+            "source": "hornady-12ga-sst-300",
+            "sourceUrl": "https://www.hornady.com/ammunition/shotgun/12-ga-sst-300-gr-ftx-slug",
+            "sourceNote": "24 in test barrel, as Hornady states."
+          },
+          "velocity": {
+            "value": 609.6,
+            "unit": "m/s",
+            "status": "verified",
+            "source": "hornady-12ga-sst-300",
+            "sourceUrl": "https://www.hornady.com/ammunition/shotgun/12-ga-sst-300-gr-ftx-slug",
+            "sourceNote": "2,000 ft/s as Hornady lists it, converted."
+          }
+        }
+      ]
     }
   ],
   "images": [
@@ -115,7 +149,7 @@
       }
     }
   ],
-  "lastVerified": "2026-08-27",
+  "lastVerified": "2026-12-28",
   "reviewStatus": "spot-checked",
   "references": [
     {
@@ -155,6 +189,24 @@
       "publisher": "Federal Ammunition",
       "url": "https://www.federalpremium.com/shotshell/power-shok-rifled-slug/11-F127+RS.html",
       "accessed": "2026-08-27"
+    },
+    {
+      "key": "hornady-12ga-sst-300",
+      "type": "manufacturer-spec",
+      "title": "12 GA SST Slug 300 gr FTX",
+      "publisher": "Hornady",
+      "url": "https://www.hornady.com/ammunition/shotgun/12-ga-sst-300-gr-ftx-slug",
+      "accessed": "2026-12-28"
+    },
+    {
+      "key": "book-cartridge-12-gauge",
+      "type": "book",
+      "title": "Cartridges of the World",
+      "author": "Frank C. Barnes, edited by W. Todd Woodard",
+      "edition": "14th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2014,
+      "section": "Chapter 10: Shotgun Shells, 12-Gauge"
     }
   ]
 }

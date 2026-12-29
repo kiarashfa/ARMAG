@@ -30,18 +30,18 @@
   "length": {
     "value": 997,
     "unit": "mm",
-    "status": "estimated",
-    "source": "wp-heckler-koch-g41",
-    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1385479638",
-    "sourceNote": "From the Wikipedia infobox, for the standard G41 with its fixed stock. The infobox gives shorter lengths for the telescoping-stock versions."
+    "status": "verified",
+    "source": "mf-hk-g41",
+    "sourceUrl": "https://modernfirearms.net/en/assault-rifles/germany-assault-rifles/hk-g41-eng/",
+    "sourceNote": "Modern Firearms gives an overall length of 997 mm with the fixed butt, matching Wikipedia's infobox. The folding-butt version is 996 mm in the same table."
   },
   "barrelLength": {
     "value": 450,
     "unit": "mm",
-    "status": "estimated",
-    "source": "wp-heckler-koch-g41",
-    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1385479638",
-    "sourceNote": "From the Wikipedia infobox, which gives 450 mm as the part length of the standard G41."
+    "status": "verified",
+    "source": "mf-hk-g41",
+    "sourceUrl": "https://modernfirearms.net/en/assault-rifles/germany-assault-rifles/hk-g41-eng/",
+    "sourceNote": "Modern Firearms gives 450 mm, matching Wikipedia's infobox. The Standard Catalog of Military Firearms rounds it to 17.5 inches."
   },
   "cyclicRate": {
     "value": 850,
@@ -49,16 +49,18 @@
     "status": "estimated",
     "source": "wp-heckler-koch-g41",
     "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1385479638",
-    "sourceNote": "From the Wikipedia infobox, which gives 850 rounds a minute without a citation."
+    "sourceNote": "Wikipedia's infobox gives 850 rounds a minute without a citation. The Standard Catalog of Military Firearms gives about 850 rounds per minute, so the figure is recorded as an estimate."
   },
   "chamberings": [
     {
       "cartridgeRef": "5-56x45mm-nato",
       "capacity": {
-        "value": null,
+        "value": 30,
         "unit": "",
-        "status": "placeholder",
-        "sourceNote": "The sources say the rifle takes STANAG magazines but give no capacity for them."
+        "status": "verified",
+        "source": "mf-hk-g41",
+        "sourceUrl": "https://modernfirearms.net/en/assault-rifles/germany-assault-rifles/hk-g41-eng/",
+        "sourceNote": "Modern Firearms gives a magazine capacity of 30 rounds, the same figure as the Standard Catalog of Military Firearms."
       },
       "primary": true
     }
@@ -79,7 +81,8 @@
         "licenseType": "cc-by-sa",
         "licenseVersion": "4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-      }
+      },
+      "view": "left"
     },
     {
       "src": "images/guns/heckler-koch-g41/selector.webp",
@@ -94,7 +97,8 @@
         "licenseType": "cc-by-sa",
         "licenseVersion": "4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-      }
+      },
+      "view": "detail"
     }
   ],
   "lastVerified": "2026-12-15",
@@ -110,6 +114,32 @@
       "revision": "1385479638",
       "accessed": "2026-12-15",
       "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "mf-hk-g41",
+      "type": "web",
+      "title": "HK G41",
+      "publisher": "Modern Firearms",
+      "url": "https://modernfirearms.net/en/assault-rifles/germany-assault-rifles/hk-g41-eng/",
+      "lang": "en",
+      "accessed": "2026-12-28"
+    },
+    {
+      "key": "book-military-hk-g41",
+      "type": "book",
+      "title": "Standard Catalog of Military Firearms",
+      "author": "Phillip Peterson",
+      "edition": "9th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2020,
+      "section": "Germany, HK G41"
     }
-  ]
+  ],
+  "massEmpty": {
+    "value": null,
+    "unit": "kg",
+    "status": "conflicting-sources",
+    "source": "mf-hk-g41",
+    "sourceNote": "Modern Firearms gives 4.1 kg empty. The Standard Catalog of Military Firearms gives 9.7 lb (4.4 kg), without saying whether a magazine is included. The published weights differ, so no single figure is recorded."
+  }
 }

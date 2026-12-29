@@ -1,0 +1,136 @@
+{
+  "id": "benelli-mp-95e",
+  "name": "Benelli MP 95E",
+  "kind": "model",
+  "wikidataId": "Q3638146",
+  "makerRef": "benelli-armi",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [
+    {
+      "name": "Atlanta",
+      "kind": "nickname"
+    }
+  ],
+  "lineage": {},
+  "type": "pistol",
+  "action": "self-loading",
+  "operatingSystem": "blowback-simple",
+  "designedIn": "italy",
+  "producedIn": [
+    "italy"
+  ],
+  "fireModes": [
+    "semi"
+  ],
+  "feedSystem": [
+    "detachable-box"
+  ],
+  "roles": [
+    "target"
+  ],
+  "massEmpty": {
+    "value": null,
+    "unit": "kg",
+    "status": "conflicting-sources",
+    "source": "benelli-mp95e",
+    "sourceUrl": "https://benelli.it/en/arma/mp-95-e-cal-22-l-r",
+    "sourceNote": "Benelli states approximately 1,000 g; the Wikipedia infobox gives 1,100."
+  },
+  "barrelLength": {
+    "value": 110,
+    "unit": "mm",
+    "status": "verified",
+    "source": "benelli-mp95e",
+    "sourceNote": "Benelli technical sheet.",
+    "sourceUrl": "https://benelli.it/en/arma/mp-95-e-cal-22-l-r"
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "22-long-rifle",
+      "capacity": {
+        "value": 6,
+        "unit": "",
+        "status": "verified",
+        "source": "benelli-mp95e",
+        "sourceUrl": "https://benelli.it/en/arma/mp-95-e-cal-22-l-r",
+        "sourceNote": "Six-round magazine, from the Benelli technical sheet."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [
+    {
+      "id": "mp-95e-32-wadcutter",
+      "name": "MP 95E in .32 S&W Long",
+      "summary": "The centerfire version, firing .32 S&W Long wadcutter ammunition from a five-round magazine.",
+      "overrides": {
+        "chamberings": [
+          {
+            "cartridgeRef": "32-s-w-long",
+            "capacity": {
+              "value": 5,
+              "unit": "",
+              "status": "estimated",
+              "source": "wp-benelli-mp-95e",
+              "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1384545403",
+              "sourceNote": "Five-round magazine, from the Wikipedia infobox."
+            },
+            "primary": true
+          }
+        ]
+      }
+    }
+  ],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/benelli-mp-95e/hero.webp",
+      "alt": "A black target pistol seen from the side, with a magazine ahead of the trigger guard, a wooden grip and a flat rail along the top.",
+      "caption": "A Benelli MP 95E in .22 Long Rifle.",
+      "width": 650,
+      "height": 325,
+      "view": "right",
+      "credit": {
+        "author": "okrim free",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:MP_95E_22_gauge_Long_Rifle.jpg",
+        "title": "File:MP 95E 22 gauge Long Rifle.jpg",
+        "licenseType": "public-domain"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-29",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-benelli-mp-95e",
+      "type": "wikipedia",
+      "title": "Benelli MP 95E",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1384545403",
+      "lang": "en",
+      "revision": "1384545403",
+      "accessed": "2026-12-29",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "benelli-mp95e",
+      "type": "web",
+      "title": "MP 95 E cal.22 L.R.",
+      "publisher": "Benelli Armi",
+      "url": "https://benelli.it/en/arma/mp-95-e-cal-22-l-r",
+      "lang": "en",
+      "accessed": "2026-12-29"
+    },
+    {
+      "key": "bluebook-mp95e",
+      "type": "web",
+      "title": "Benelli Model MP95E (Atlanta)",
+      "publisher": "Blue Book of Gun Values",
+      "url": "https://bluebookofgunvalues.com/products/benelli-model-mp95e-atlanta",
+      "lang": "en",
+      "accessed": "2026-12-29"
+    }
+  ],
+  "introduced": 1994
+}

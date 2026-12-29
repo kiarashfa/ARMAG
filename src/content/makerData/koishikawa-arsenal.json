@@ -30,5 +30,17 @@
       "accessed": "2026-09-24",
       "license": "CC BY-SA 4.0"
     }
-  ]
+  ],
+  "logo": {
+    "src": "images/makers/koishikawa-arsenal/logo.webp",
+    "alt": "Four overlapping black circles drawn in outline, one in front of three.",
+    "caption": "The Tokyo Arsenal mark, used by the Koishikawa works, drawing from Wikimedia Commons.",
+    "width": 380,
+    "height": 360,
+    "credit": {
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tokyo-Kokura_arsenal_symbol.jpg",
+      "licenseType": "trademark-nominative-use",
+      "licenseNote": "The mark itself is its owner's trademark, reproduced here to identify the manufacturer whose entry it appears on, which is nominative use."
+    }
+  }
 }

@@ -64,7 +64,21 @@
     "sourceNote": "C.I.P. Pmax 1000 bar; 1 bar = 0.1 MPa exactly."
   },
   "pressureStandard": "cip",
-  "loads": [],
+  "loads": [
+    {
+      "id": "original-29gr",
+      "name": "29 gr original loading",
+      "bulletMass": {
+        "value": 1.88,
+        "unit": "g",
+        "status": "verified",
+        "source": "book-cartridge-22-long",
+        "sourceSection": "Chapter 9: American Rimfire Cartridges, .22 Long",
+        "sourceNote": "29 grains, the bullet of the original black-powder loading, converted."
+      },
+      "velocityByBarrel": []
+    }
+  ],
   "images": [
     {
       "src": "images/cartridges/22-long/hero.webp",
@@ -80,7 +94,7 @@
       }
     }
   ],
-  "lastVerified": "2026-09-01",
+  "lastVerified": "2026-12-28",
   "reviewStatus": "compiled",
   "references": [
     {
@@ -102,6 +116,16 @@
       "url": "https://bobp.cip-bobp.org/uploads/tdcc/tab-v/22-long-en.pdf",
       "revision": "2000-06-07",
       "accessed": "2026-09-01"
+    },
+    {
+      "key": "book-cartridge-22-long",
+      "type": "book",
+      "title": "Cartridges of the World",
+      "author": "Frank C. Barnes, edited by W. Todd Woodard",
+      "edition": "14th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2014,
+      "section": "Chapter 9: American Rimfire Cartridges, .22 Long"
     }
   ]
 }

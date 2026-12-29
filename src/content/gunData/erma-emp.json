@@ -32,28 +32,26 @@
     "personal-defence"
   ],
   "massEmpty": {
-    "value": 4,
+    "value": null,
     "unit": "kg",
-    "status": "estimated",
-    "source": "wp-erma-emp",
-    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1381927898",
-    "sourceNote": "The Wikipedia infobox gives 4 kg, with no citation for that figure."
+    "status": "conflicting-sources",
+    "source": "mf-erma-emp",
+    "sourceNote": "Modern Firearms gives 4.1 kg empty, and Wikipedia's infobox gives 4 kg with no citation. The Standard Catalog of Military Firearms gives a weight of about 8.25 lb (3.74 kg). The published weights differ, so no single figure is recorded."
   },
   "length": {
     "value": 950,
     "unit": "mm",
-    "status": "estimated",
-    "source": "wp-erma-emp",
-    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1381927898",
-    "sourceNote": "The Wikipedia infobox gives 95 cm, with no citation for that figure and no stock position stated."
+    "status": "verified",
+    "source": "mf-erma-emp",
+    "sourceUrl": "https://modernfirearms.net/en/submachine-guns/germany-submachine-guns/emp-35-erma-eng/",
+    "sourceNote": "Modern Firearms gives an overall length of 950 mm, matching Wikipedia's infobox figure of 95 cm."
   },
   "cyclicRate": {
-    "value": 550,
+    "value": null,
     "unit": "rpm",
-    "status": "estimated",
-    "source": "wp-erma-emp",
-    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1381927898",
-    "sourceNote": "The Wikipedia infobox gives a rate of 550 rpm, with no citation for that figure."
+    "status": "conflicting-sources",
+    "source": "mf-erma-emp",
+    "sourceNote": "Modern Firearms gives a cyclic rate of 450 to 500 rounds a minute, the Standard Catalog of Military Firearms gives 500, and Wikipedia's infobox gives 550 rpm, uncited. The published rates differ, so no single rate is recorded."
   },
   "chamberings": [
     {
@@ -61,10 +59,10 @@
       "capacity": {
         "value": 32,
         "unit": "",
-        "status": "estimated",
-        "source": "wp-erma-emp",
-        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1381927898",
-        "sourceNote": "The Wikipedia infobox gives a 32-round magazine, with no citation for that figure."
+        "status": "verified",
+        "source": "mf-erma-emp",
+        "sourceUrl": "https://modernfirearms.net/en/submachine-guns/germany-submachine-guns/emp-35-erma-eng/",
+        "sourceNote": "Modern Firearms gives a magazine capacity of 32 rounds. The Standard Catalog of Military Firearms also lists a 20-round magazine."
       },
       "primary": true
     }
@@ -85,7 +83,8 @@
         "licenseType": "cc-by",
         "licenseVersion": "3.0 PL",
         "licenseUrl": "https://creativecommons.org/licenses/by/3.0/pl/deed.en"
-      }
+      },
+      "view": "right"
     }
   ],
   "lastVerified": "2026-12-15",
@@ -101,6 +100,33 @@
       "revision": "1381927898",
       "accessed": "2026-12-15",
       "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "mf-erma-emp",
+      "type": "web",
+      "title": "EMP.35 Erma",
+      "publisher": "Modern Firearms",
+      "url": "https://modernfirearms.net/en/submachine-guns/germany-submachine-guns/emp-35-erma-eng/",
+      "lang": "en",
+      "accessed": "2026-12-28"
+    },
+    {
+      "key": "book-military-erma-emp",
+      "type": "book",
+      "title": "Standard Catalog of Military Firearms",
+      "author": "Phillip Peterson",
+      "edition": "9th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2020,
+      "section": "Germany, Erma EMP"
     }
-  ]
+  ],
+  "barrelLength": {
+    "value": 250,
+    "unit": "mm",
+    "status": "verified",
+    "source": "mf-erma-emp",
+    "sourceUrl": "https://modernfirearms.net/en/submachine-guns/germany-submachine-guns/emp-35-erma-eng/",
+    "sourceNote": "Modern Firearms gives 250 mm for the standard gun, and the Standard Catalog of Military Firearms gives 9.75 inches (248 mm)."
+  }
 }

@@ -17,5 +17,17 @@
       "accessed": "2026-12-10",
       "license": "CC BY-SA 4.0"
     }
-  ]
+  ],
+  "logo": {
+    "src": "images/makers/chongqing-jianshe/logo.webp",
+    "alt": "A round blue emblem with a four-pointed white star between two curved white shapes, inside a grey ring.",
+    "caption": "The Jianshe Industry emblem, taken from Baidu Baike.",
+    "width": 507,
+    "height": 409,
+    "credit": {
+      "sourceUrl": "https://baike.baidu.com/en/item/Chongqing%20Jianshe%20Industry%20(Group)%20Co.",
+      "licenseType": "trademark-nominative-use",
+      "licenseNote": "The mark itself is its owner's trademark, reproduced here to identify the manufacturer whose entry it appears on, which is nominative use."
+    }
+  }
 }

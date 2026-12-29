@@ -8,8 +8,8 @@
  * copy, so `defineCollection` gets the instance it expects.
  *
  * The refinements in this file are the site's anti-fabrication mechanism.
- * the design says a missing figure is an honest gap and that "if
- * the schema would let a guess through, the schema is wrong" — so the rules
+ * the design says a missing figure is an honest gap, and that no number may
+ * pass for a sourced one when it is not — so the rules
  * live here, where they fire at the exact field, rather than in a document
  * somebody has to remember.
  */
@@ -87,7 +87,13 @@ export const nativeName = z.string().min(1);
 // PropertyValue
 // ---------------------------------------------------------------------------
 
-export const valueStatus = z.enum(['verified', 'estimated', 'placeholder', 'conflicting-sources']);
+export const valueStatus = z.enum([
+  'verified',
+  'estimated',
+  'placeholder',
+  'conflicting-sources',
+  'guess',
+]);
 export type ValueStatus = z.infer<typeof valueStatus>;
 
 /**
@@ -171,6 +177,9 @@ export function hedgeWordsIn(note: string | undefined): string[] {
  *  - `placeholder` requires `value: null`. This is the important one: it makes
  *    it structurally impossible to leave an invented figure sitting behind a
  *    placeholder status.
+ *  - `guess` is a figure no source gives. It is allowed only under its own
+ *    name, never as `estimated`, and needs a `sourceNote` saying what it was
+ *    guessed from; the page labels it and every figure computed from it.
  *  - `estimated` requires a `sourceNote` stating the basis of the estimate,
  *    because the reader is owed the reasoning, and because the math engine
  *    will propagate that estimate into every derived figure downstream.
@@ -219,6 +228,13 @@ function propertyValueRules<T extends z.ZodType<PropertyValueShape>>(schema: T) 
         code: 'custom',
         path: ['sourceNote'],
         message: "status 'estimated' requires a `sourceNote` stating what it was estimated from",
+      });
+    }
+    if (v.status === 'guess' && !v.sourceNote) {
+      ctx.addIssue({
+        code: 'custom',
+        path: ['sourceNote'],
+        message: "status 'guess' requires a `sourceNote` saying what it was guessed from",
       });
     }
     if (v.status === 'conflicting-sources') {

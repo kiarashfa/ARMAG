@@ -76,10 +76,10 @@
   "massEmpty": {
     "value": 4,
     "unit": "kg",
-    "status": "verified",
+    "status": "estimated",
     "source": "wp-k31",
     "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1368980364",
-    "sourceNote": "Empty."
+    "sourceNote": "Empty. Not matched by a second source."
   },
   "length": {
     "value": 1105,

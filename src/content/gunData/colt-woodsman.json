@@ -43,7 +43,7 @@
     "status": "estimated",
     "source": "wp-colt-woodsman",
     "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388037913",
-    "sourceNote": "The Wikipedia article gives a six-inch barrel for the Target model, the base model of the series, with no citation for that figure."
+    "sourceNote": "Wikipedia gives a six-inch barrel for the Target model, the base model of the series. Gun Digest gives 6 5/8 inch for the first-series Target and 6 inch for the second and third series, so no single figure is verified for the whole run."
   },
   "chamberings": [
     {
@@ -68,10 +68,10 @@
         "barrelLength": {
           "value": 114.3,
           "unit": "mm",
-          "status": "estimated",
-          "source": "wp-colt-woodsman",
-          "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388037913",
-          "sourceNote": "The Wikipedia article gives a 4.5-inch barrel for the Sport model, with no citation for that figure."
+          "status": "verified",
+          "source": "gd-colt-woodsman",
+          "sourceUrl": "https://gundigest.com/gun-collecting/the-quintessential-22-pistol-the-colt-woodsman/amp",
+          "sourceNote": "Gun Digest gives a 4½-inch barrel for the Woodsman Sport in each series."
         }
       }
     }
@@ -91,6 +91,39 @@
         "licenseType": "cc-by-sa",
         "licenseVersion": "4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "view": "left"
+    },
+    {
+      "src": "images/guns/colt-woodsman/side.webp",
+      "alt": "A blued pistol with a long slender barrel and dark chequered grips, seen from the side with the muzzle pointing to the left, on a pale ground.",
+      "caption": "A Colt Woodsman in .22 Long Rifle, shown in side view without its magazine.",
+      "width": 1200,
+      "height": 900,
+      "view": "left",
+      "credit": {
+        "author": "Askild Antonsen",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Colt_woodsmann_(6825669618).jpg",
+        "title": "File:Colt woodsmann (6825669618).jpg",
+        "licenseType": "cc-by",
+        "licenseVersion": "2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+      }
+    },
+    {
+      "src": "images/guns/colt-woodsman/match-target.webp",
+      "alt": "A blue-black pistol with a long barrel and brown wooden grips, lying on a wooden surface with a cartridge standing in front of the grip.",
+      "caption": "A Colt Woodsman Match Target, the heavier-barrelled model with wooden grips, shown with a cartridge beside it.",
+      "width": 623,
+      "height": 333,
+      "view": "variant",
+      "credit": {
+        "author": "Dataproducts",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Colt_Woodsman_Match_Target_.22_Rimfire_Pistol.jpg",
+        "title": "File:Colt Woodsman Match Target .22 Rimfire Pistol.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
       }
     }
   ],
@@ -107,6 +140,25 @@
       "revision": "1388037913",
       "accessed": "2026-12-16",
       "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "gd-colt-woodsman",
+      "type": "web",
+      "title": "The Quintessential 22 Pistol: The Colt Woodsman",
+      "publisher": "Gun Digest",
+      "url": "https://gundigest.com/gun-collecting/the-quintessential-22-pistol-the-colt-woodsman/amp",
+      "lang": "en",
+      "accessed": "2026-12-28"
+    },
+    {
+      "key": "book-military-military-woodsman-match-target-with-6-5",
+      "type": "book",
+      "title": "Standard Catalog of Military Firearms",
+      "author": "Phillip Peterson",
+      "edition": "9th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2020,
+      "section": "United States, Military Woodsman Match Target with 6 5/8-inch barrel"
     }
   ]
 }

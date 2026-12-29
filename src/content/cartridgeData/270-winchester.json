@@ -136,8 +136,24 @@
       "bulletMass": {
         "value": 9.72,
         "unit": "g",
-        "status": "estimated",
-        "sourceNote": "From the Wikipedia infobox, uncited there. No test barrel length is stated for this ballistics table, so no velocity is recorded for it."
+        "status": "verified",
+        "source": "book-cartridge-270-winchester-factory-ballistics",
+        "sourceSection": "Tables, .270 Winchester Factory Ballistics",
+        "sourceNote": "Cartridges of the World lists a 150 grain soft-point factory load, converted at 15.432 grains to the gram. Its velocity is not recorded because the table names no barrel length."
+      },
+      "velocityByBarrel": []
+    },
+    {
+      "id": "100gr-sp-factory",
+      "name": "100 gr SP factory load",
+      "bulletType": "SP",
+      "bulletMass": {
+        "value": 6.48,
+        "unit": "g",
+        "status": "verified",
+        "source": "book-cartridge-270-winchester-factory-ballistics",
+        "sourceSection": "Tables, .270 Winchester Factory Ballistics",
+        "sourceNote": "Cartridges of the World lists a 100 grain soft-point factory load, converted at 15.432 grains to the gram. Its velocity is not recorded because the table names no barrel length."
       },
       "velocityByBarrel": []
     }
@@ -202,6 +218,26 @@
       "publisher": "Hornady Manufacturing, Inc.",
       "url": "https://www.hornady.com/ammunition/rifle/270-win-130-gr-sst-superformance",
       "accessed": "2026-09-24"
+    },
+    {
+      "key": "book-cartridge-270-winchester-factory-ballistics",
+      "type": "book",
+      "title": "Cartridges of the World",
+      "author": "Frank C. Barnes, edited by W. Todd Woodard",
+      "edition": "14th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2014,
+      "section": "Tables, .270 Winchester Factory Ballistics"
+    },
+    {
+      "key": "book-cartridge-270-winchester",
+      "type": "book",
+      "title": "Cartridges of the World",
+      "author": "Frank C. Barnes, edited by W. Todd Woodard",
+      "edition": "14th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2014,
+      "section": "Cartridge Information, .270 Winchester"
     }
   ]
 }

@@ -58,6 +58,39 @@
     "status": "estimated",
     "sourceNote": "The overall length in the Wikipedia infobox, which takes its dimensions from Frank C. Barnes, Cartridges of the World (1972), p. 178."
   },
+  "loads": [
+    {
+      "id": "m77-lead",
+      "name": "M.77 lead bullet",
+      "bulletMass": {
+        "value": 24.11,
+        "unit": "g",
+        "status": "estimated",
+        "source": "web-militaryrifles-m1867-werndl",
+        "sourceUrl": "https://www.militaryrifles.com/austria/m1867werndl",
+        "sourceNote": "MilitaryRifles.com gives a 372 grain lead bullet, converted to grams."
+      },
+      "bulletType": "lead",
+      "velocityByBarrel": [
+        {
+          "barrelLength": {
+            "value": 845.8,
+            "unit": "mm",
+            "status": "guess",
+            "sourceNote": "The barrel length of the Werndl-Holub rifle, picked to go with the velocity. No source says what barrel the velocity was measured from."
+          },
+          "velocity": {
+            "value": 440,
+            "unit": "m/s",
+            "status": "guess",
+            "source": "web-militaryrifles-m1867-werndl",
+            "sourceUrl": "https://www.militaryrifles.com/austria/m1867werndl",
+            "sourceNote": "MilitaryRifles.com gives 440 m/s for the M.77 cartridge without a barrel length."
+          }
+        }
+      ]
+    }
+  ],
   "images": [
     {
       "src": "images/cartridges/11-15x58mmr-werndl/hero.webp",
@@ -88,6 +121,15 @@
       "revision": "1257281714",
       "accessed": "2026-12-22",
       "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "web-militaryrifles-m1867-werndl",
+      "type": "web",
+      "title": "M1867 Werndl",
+      "publisher": "MilitaryRifles.com",
+      "url": "https://www.militaryrifles.com/austria/m1867werndl",
+      "lang": "en",
+      "accessed": "2026-12-29"
     }
   ]
 }

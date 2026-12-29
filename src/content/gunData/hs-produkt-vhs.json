@@ -125,24 +125,24 @@
           "unit": "mm",
           "status": "verified",
           "source": "hs-catalogue-2025",
-          "sourceUrl": "https://downloads.hs-produkt.com/catalogue/HS_CATALOGUE_2025.pdf",
-          "sourceNote": "The maker's 2025 catalogue gives an overall length of 800 mm, with 850 mm for the stock drawn out."
+          "sourceUrl": "https://hs-produkt.hr/military-led/vhs-d2",
+          "sourceNote": "The maker's product page gives an overall length of 800 mm, with 850 mm for the stock drawn out."
         },
         "barrelLength": {
           "value": 500,
           "unit": "mm",
           "status": "verified",
           "source": "hs-catalogue-2025",
-          "sourceUrl": "https://downloads.hs-produkt.com/catalogue/HS_CATALOGUE_2025.pdf",
-          "sourceNote": "The maker's 2025 catalogue gives a 500 mm barrel for the VHS-D2."
+          "sourceUrl": "https://hs-produkt.hr/military-led/vhs-d2",
+          "sourceNote": "The maker's product page gives a 500 mm barrel for the VHS-D2."
         },
         "effectiveRange": {
           "value": 800,
           "unit": "m",
           "status": "verified",
           "source": "hs-catalogue-2025",
-          "sourceUrl": "https://downloads.hs-produkt.com/catalogue/HS_CATALOGUE_2025.pdf",
-          "sourceNote": "The maker's 2025 catalogue states an effective range of up to 800 m for the VHS-D2 designated marksman version."
+          "sourceUrl": "https://hs-produkt.hr/military-led/vhs-d2",
+          "sourceNote": "The maker's product page states an effective range of up to 800 m for the VHS-D2 designated marksman version."
         },
         "cyclicRate": {
           "value": 850,
@@ -223,11 +223,11 @@
     {
       "key": "hs-catalogue-2025",
       "type": "manufacturer-spec",
-      "title": "HS Produkt catalogue 2025",
+      "title": "HS Produkt VHS-D2 product page",
       "publisher": "HS Produkt",
-      "url": "https://downloads.hs-produkt.com/catalogue/HS_CATALOGUE_2025.pdf",
+      "url": "https://hs-produkt.hr/military-led/vhs-d2",
       "lang": "en",
-      "accessed": "2026-12-10"
+      "accessed": "2026-12-29"
     }
   ]
 }

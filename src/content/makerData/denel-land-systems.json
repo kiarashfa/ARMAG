@@ -18,5 +18,17 @@
       "license": "CC BY-SA 4.0",
       "accessed": "2026-09-09"
     }
-  ]
+  ],
+  "logo": {
+    "src": "images/makers/denel-land-systems/logo.webp",
+    "alt": "The word DENEL in blue across a large letter D made of horizontal stripes.",
+    "caption": "The mark of the Denel group, of which Denel Land Systems is a division.",
+    "width": 1200,
+    "height": 492,
+    "credit": {
+      "sourceUrl": "https://en.wikipedia.org/wiki/Denel",
+      "licenseType": "trademark-nominative-use",
+      "licenseNote": "The mark itself is its owner's trademark, reproduced here to identify the manufacturer whose entry it appears on, which is nominative use."
+    }
+  }
 }

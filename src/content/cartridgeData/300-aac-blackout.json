@@ -1,6 +1,7 @@
 {
   "id": "300-aac-blackout",
   "name": ".300 AAC Blackout",
+  "designedBy": "Advanced Armament Corporation",
   "wikidataId": "Q1579701",
   "aliases": [
     {
@@ -100,10 +101,10 @@
           "velocity": {
             "value": 723.9,
             "unit": "m/s",
-            "status": "verified",
+            "status": "estimated",
             "source": "wp-300-aac-blackout",
             "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1371931949",
-            "sourceNote": "2375 ft/s as published in the article's ballistics table."
+            "sourceNote": "2375 ft/s as published in the article's ballistics table. Not confirmed against a maker or service document."
           }
         }
       ]
@@ -133,10 +134,10 @@
           "velocity": {
             "value": 307.8,
             "unit": "m/s",
-            "status": "verified",
+            "status": "estimated",
             "source": "wp-300-aac-blackout",
             "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1371931949",
-            "sourceNote": "1010 ft/s as published in the article's ballistics table: a subsonic load, well below the round's supersonic loads."
+            "sourceNote": "1010 ft/s as published in the article's ballistics table: a subsonic load, well below the round's supersonic loads. Not confirmed against a maker or service document."
           }
         }
       ]
@@ -187,7 +188,7 @@
       }
     }
   ],
-  "lastVerified": "2026-09-01",
+  "lastVerified": "2026-12-28",
   "reviewStatus": "compiled",
   "references": [
     {
@@ -209,6 +210,16 @@
       "url": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/300-aac-blackout-180801-en.pdf",
       "revision": "2018-10-17",
       "accessed": "2026-09-01"
+    },
+    {
+      "key": "book-cartridge-300-aac-blackout",
+      "type": "book",
+      "title": "Cartridges of the World",
+      "author": "Frank C. Barnes, edited by W. Todd Woodard",
+      "edition": "14th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2014,
+      "section": "Cartridge Information, .300 AAC Blackout"
     }
   ]
 }

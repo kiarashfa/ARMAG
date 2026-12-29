@@ -62,7 +62,38 @@
     "sourceSection": "Tables, Dimensional Data: 4.85mm British to 14.5x114mm",
     "sourceNote": "Printed as 3.25 in, converted at 25.4 mm to the inch. Wikipedia's infobox gives 3.23 in, uncited."
   },
-  "loads": [],
+  "loads": [
+    {
+      "id": "165gr",
+      "name": "165 gr",
+      "bulletMass": {
+        "value": 10.69,
+        "unit": "g",
+        "status": "estimated",
+        "source": "wp-276-enfield",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1360021941",
+        "sourceNote": "Wikipedia lists a 165 grain bullet; published weights for this trial round vary."
+      },
+      "velocityByBarrel": [
+        {
+          "barrelLength": {
+            "value": 660.4,
+            "unit": "mm",
+            "status": "guess",
+            "sourceNote": "The barrel length of the Pattern 1913 Enfield rifle, picked to go with the velocity. No source says what barrel the velocity was measured from."
+          },
+          "velocity": {
+            "value": 848.9,
+            "unit": "m/s",
+            "status": "guess",
+            "source": "wp-276-enfield",
+            "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1360021941",
+            "sourceNote": "Wikipedia lists 2,785 ft/s for a 165 grain load without a barrel length."
+          }
+        }
+      ]
+    }
+  ],
   "images": [],
   "lastVerified": "2026-12-26",
   "reviewStatus": "draft",

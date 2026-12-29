@@ -20,5 +20,17 @@
       "accessed": "2026-12-10",
       "license": "CC BY-SA 4.0"
     }
-  ]
+  ],
+  "logo": {
+    "src": "images/makers/lysaght/logo.webp",
+    "alt": "The word LYSAGHT in blue gradient capitals above a curved blue line.",
+    "caption": "The Lysaght name as the company’s successor uses it, from lysaght.com.",
+    "width": 1200,
+    "height": 435,
+    "credit": {
+      "sourceUrl": "https://lysaght.com/inspiration/blog/covid-19-update",
+      "licenseType": "trademark-nominative-use",
+      "licenseNote": "The mark itself is its owner's trademark, reproduced here to identify the manufacturer whose entry it appears on, which is nominative use."
+    }
+  }
 }

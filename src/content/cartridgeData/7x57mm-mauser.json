@@ -203,8 +203,10 @@
       "bulletMass": {
         "value": 11.2,
         "unit": "g",
-        "status": "estimated",
-        "sourceNote": "Wikipedia infobox, uncited on Wikipedia itself; no manufacturer or archival military source located to independently confirm"
+        "status": "verified",
+        "source": "book-cartridge-7x57mm-mauser",
+        "sourceSection": "Chapter 6: Military Rifle Cartridges of the World, 7x57mm Mauser",
+        "sourceNote": "173 grains, the bullet of the original 7 mm military round, converted."
       },
       "bulletType": "military ball",
       "velocityByBarrel": [
@@ -213,13 +215,13 @@
             "value": 600,
             "unit": "mm",
             "status": "estimated",
-            "sourceNote": "the Wikipedia infobox's own text specifies a 600 mm barrel for this 173-grain military loading specifically, distinct from the 735 mm figure it gives generically; uncited on Wikipedia itself"
+            "sourceNote": "The 600 mm barrel Wikipedia's infobox states for this 173-grain military load."
           },
           "velocity": {
             "value": 700,
             "unit": "m/s",
             "status": "estimated",
-            "sourceNote": "Wikipedia infobox, uncited on Wikipedia itself; ½mv² reproduces the article's own 2746 J energy figure to 0.1%, confirming the m/s reading"
+            "sourceNote": "Wikipedia's infobox figure. Cartridges of the World gives the same speed as 2,296 ft/s for the original military round but states no barrel length."
           }
         }
       ]
@@ -253,7 +255,7 @@
       }
     }
   ],
-  "lastVerified": "2026-09-01",
+  "lastVerified": "2026-12-28",
   "reviewStatus": "draft",
   "references": [
     {
@@ -284,6 +286,8 @@
       "url": "https://web.archive.org/web/20090831085149/http://www.rws-munition.de/en/rifle_cartridges/ballistic_data.htm?navid=10",
       "revision": "2009-08-31",
       "accessed": "2026-09-01"
-    }
+    },
+    { "key": "book-cartridge-7x57mm-mauser", "type": "book", "title": "Cartridges of the World", "author": "Frank C. Barnes, edited by W. Todd Woodard", "edition": "14th edition", "publisher": "Gun Digest Books", "year": 2014, "section": "Chapter 6: Military Rifle Cartridges of the World, 7x57mm Mauser" },
+    { "key": "book-cartridge-275-rigby-7x57mm", "type": "book", "title": "Cartridges of the World", "author": "Frank C. Barnes, edited by W. Todd Woodard", "edition": "14th edition", "publisher": "Gun Digest Books", "year": 2014, "section": "Chapter 7: British Sporting Rifle Cartridges, .275 Rigby (7x57mm)" }
   ]
 }

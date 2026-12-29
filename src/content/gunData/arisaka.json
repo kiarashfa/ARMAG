@@ -39,22 +39,27 @@
     "end": 1945
   },
   "massEmpty": {
-    "value": 4.19,
+    "value": null,
     "unit": "kg",
-    "status": "estimated",
-    "sourceNote": "From the Wikipedia infobox for the Type 38 rifle, uncited there. No arm-mass source states whether a magazine is included."
+    "status": "conflicting-sources",
+    "source": "mf-arisaka-type-38",
+    "sourceNote": "Modern Firearms gives a weight of 4.12 kg without saying whether it is empty. Wikipedia's infobox gives 4.19 kg, uncited, and the Standard Catalog of Military Firearms gives about 9 lb. The published weights differ, so no single figure is recorded."
   },
   "length": {
     "value": 1275,
     "unit": "mm",
-    "status": "estimated",
-    "sourceNote": "From the Wikipedia infobox for the Type 38 rifle, uncited there. Full-length rifle configuration; the Type 38 carbine measured 966 mm."
+    "status": "verified",
+    "source": "mf-arisaka-type-38",
+    "sourceUrl": "https://modernfirearms.net/en/military-rifles/bolt-action-rifles/japan-bolt-action-rifles/arisaka-38-i-99-eng/",
+    "sourceNote": "Modern Firearms gives 1275 mm for the long rifle, matching Wikipedia's infobox figure for the full-length rifle."
   },
   "barrelLength": {
-    "value": 797,
+    "value": 800,
     "unit": "mm",
-    "status": "estimated",
-    "sourceNote": "From the Wikipedia infobox for the Type 38 rifle, uncited there. Full-length rifle configuration; the Type 38 carbine measured 487 mm."
+    "status": "verified",
+    "source": "mf-arisaka-type-38",
+    "sourceUrl": "https://modernfirearms.net/en/military-rifles/bolt-action-rifles/japan-bolt-action-rifles/arisaka-38-i-99-eng/",
+    "sourceNote": "Modern Firearms gives 800 mm for the long rifle, and the Standard Catalog of Military Firearms gives 31.5 inches (800 mm). Wikipedia's infobox gives 797 mm, uncited."
   },
   "chamberings": [
     {
@@ -63,9 +68,9 @@
         "value": 5,
         "unit": "",
         "status": "verified",
-        "source": "si-arisaka-type38",
-        "sourceUrl": "https://n2t.net/ark:/65665/ng49ca746a2-1bc5-704b-e053-15f76fa0b4fa",
-        "sourceNote": "Stated for the Type 38 rifle: a non-detachable staggered-row box magazine loaded from a five-round stripper clip."
+        "source": "book-military-arisaka-type-38",
+        "sourceSection": "Japan, Arisaka Type 38 Rifle (M.1905)",
+        "sourceNote": "Stated for the Type 38 rifle: a five-round magazine. Modern Firearms gives the same figure."
       },
       "primary": true
     }
@@ -75,7 +80,7 @@
   "images": [
     {
       "src": "images/guns/arisaka/hero.webp",
-      "alt": "Four Arisaka rifles racked upright behind glass, wood stocks and long barrels visible",
+      "alt": "Five rifles of several generations hung upright on a rack behind glass, their wooden stocks and long barrels visible, with a Chinese museum label beside each.",
       "caption": "Arisaka rifles of several generations on display at the Military Museum of the Chinese People's Revolution, Beijing.",
       "width": 1328,
       "height": 1600,
@@ -85,7 +90,8 @@
         "title": "File:ArisakaDisplay.jpg",
         "licenseType": "cc0",
         "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
-      }
+      },
+      "view": "variant"
     },
     {
       "src": "images/guns/arisaka/specimen.webp",
@@ -99,6 +105,23 @@
         "title": "Japanese Arisaka Rifle with Bayonet",
         "licenseType": "cc0",
         "licenseNote": "Smithsonian Open Access, released CC0 by the NMAH. Museum identifier: AF.59478M; 59478M; 214893."
+      },
+      "view": "right"
+    },
+    {
+      "src": "images/guns/arisaka/carbine.webp",
+      "alt": "A bolt-action carbine with a wooden stock and a short barrel with its sling swivel, lying in a museum case above a second rifle.",
+      "caption": "A Japanese Type 38 carbine in a museum case, the shorter-barrelled form of the rifle.",
+      "width": 1200,
+      "height": 797,
+      "view": "variant",
+      "credit": {
+        "author": "Joe Mabel",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Japanese_Type_38_carbine.jpg",
+        "title": "File:Japanese Type 38 carbine.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
       }
     },
     {
@@ -111,6 +134,39 @@
         "author": "Ca.garcia.s",
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arisaka_Type_38_rifle_action.JPG",
         "title": "File:Arisaka Type 38 rifle action.JPG",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "view": "detail"
+    },
+    {
+      "src": "images/guns/arisaka/inscriptions.webp",
+      "alt": "A close view of a receiver ring with stamped characters above a scratched-out chrysanthemum, with the wooden stock beside it.",
+      "caption": "Characters stamped on the receiver of an Arisaka Type 38 rifle, above a partly ground-off chrysanthemum.",
+      "width": 900,
+      "height": 1200,
+      "view": "detail",
+      "credit": {
+        "author": "Ca.garcia.s",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arisaka_Type_38_rifle_action_inscriptions.JPG",
+        "title": "File:Arisaka Type 38 rifle action inscriptions.JPG",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    },
+    {
+      "src": "images/guns/arisaka/rear-sight.webp",
+      "alt": "A close view of a rear sight leaf with its graduated scale, mounted on the wooden stock of a rifle on a grey ground.",
+      "caption": "The graduated rear sight of an Arisaka Type 38 rifle, seen from above.",
+      "width": 1200,
+      "height": 900,
+      "view": "detail",
+      "credit": {
+        "author": "Ca.garcia.s",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arisaka_Type_38_rifle_rear_sight_(top_view).JPG",
+        "title": "File:Arisaka Type 38 rifle rear sight (top view).JPG",
         "licenseType": "cc-by-sa",
         "licenseVersion": "3.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
@@ -143,14 +199,33 @@
       "license": "CC BY-SA 4.0"
     },
     {
-      "key": "si-arisaka-type38",
+      "key": "book-military-arisaka-type-38",
+      "type": "book",
+      "title": "Standard Catalog of Military Firearms",
+      "author": "Phillip Peterson",
+      "edition": "9th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2020,
+      "section": "Japan, Arisaka Type 38 Rifle (M.1905)"
+    },
+    {
+      "key": "mf-arisaka-type-38",
       "type": "web",
-      "title": "Japanese Arisaka Rifle with Bayonet",
-      "publisher": "Smithsonian National Museum of American History",
-      "url": "https://n2t.net/ark:/65665/ng49ca746a2-1bc5-704b-e053-15f76fa0b4fa",
+      "title": "Arisaka 38 and 99",
+      "publisher": "Modern Firearms",
+      "url": "https://modernfirearms.net/en/military-rifles/bolt-action-rifles/japan-bolt-action-rifles/arisaka-38-i-99-eng/",
       "lang": "en",
-      "accessed": "2026-09-24",
-      "license": "CC0"
+      "accessed": "2026-12-28"
+    },
+    {
+      "key": "book-military-arisaka-type-38-rifle-m-1905",
+      "type": "book",
+      "title": "Standard Catalog of Military Firearms",
+      "author": "Phillip Peterson",
+      "edition": "9th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2020,
+      "section": "Japan, Arisaka Type 38 Rifle (M.1905)"
     }
   ]
 }

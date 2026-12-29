@@ -95,7 +95,70 @@
         "licenseType": "cc-by-sa",
         "licenseVersion": "4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-      }
+      },
+      "view": "disassembled"
+    },
+    {
+      "src": "images/guns/fn-scar/left-side.webp",
+      "alt": "A tan and black rifle seen from the left on white, muzzle to the left, with a folded bipod, a straight magazine and a black adjustable stock",
+      "caption": "A SCAR on a plain ground, carrying an aftermarket-style stock on a prototype adapter in place of the factory folding stock.",
+      "width": 1200,
+      "height": 450,
+      "credit": {
+        "author": "Mitch Barrie from Costa Mesa, CA, USA",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stock_adapter_prototype_(13091643494).jpg",
+        "title": "File:Stock adapter prototype (13091643494).jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+      },
+      "view": "left"
+    },
+    {
+      "src": "images/guns/fn-scar/in-use.webp",
+      "alt": "A soldier in desert camouflage and a boonie hat aims a tan rifle with a box sight and a short forward grip",
+      "caption": "A US Navy SEAL aims a SCAR during training.",
+      "width": 1200,
+      "height": 800,
+      "credit": {
+        "author": "United States Navy SEALs",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:United_States_Navy_SEALs_121.jpg",
+        "title": "File:United States Navy SEALs 121.jpg",
+        "licenseType": "public-domain"
+      },
+      "view": "in-use"
+    },
+    {
+      "src": "images/guns/fn-scar/markings.webp",
+      "alt": "Close view of the rear of a tan receiver with the FN Herstal maker markings and SCAR designation, a selector lever, and the hinge of a black stock",
+      "caption": "Maker markings on the receiver of a SCAR, fitted here with an aftermarket stock adapter.",
+      "width": 1200,
+      "height": 900,
+      "credit": {
+        "author": "Mitch Barrie",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Reyes_Mk_II.jpg",
+        "title": "File:Reyes Mk II.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+      },
+      "view": "detail"
+    },
+    {
+      "src": "images/guns/fn-scar/variants.webp",
+      "alt": "Two tan and black rifles lying on a wooden bench, the rear one with a smaller magazine and the front one in black with a longer receiver",
+      "caption": "The SCAR 16S and 17S, semi-automatic commercial versions in the two calibres.",
+      "width": 1200,
+      "height": 900,
+      "credit": {
+        "author": "Mitch Barrie",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:FN_SCAR_16S_and_SCAR_17S.jpg",
+        "title": "File:FN SCAR 16S and SCAR 17S.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+      },
+      "view": "variant"
     }
   ],
   "id": "fn-scar",
@@ -113,10 +176,10 @@
   "massEmpty": {
     "value": 3.29,
     "unit": "kg",
-    "status": "verified",
+    "status": "estimated",
     "source": "wp-fn-scar",
     "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1362919440",
-    "sourceNote": "SCAR-L. The SCAR-H is published at 3.58 kg."
+    "sourceNote": "SCAR-L. The SCAR-H is published at 3.58 kg. Not matched by a second source: Modern Firearms gives 3.5 kg for the SCAR-L."
   },
   "length": {
     "value": 889,
@@ -169,6 +232,26 @@
       "revision": "1362919440",
       "license": "CC BY-SA 4.0",
       "accessed": "2026-08-31"
+    },
+    {
+      "key": "book-military-fn-scar",
+      "type": "book",
+      "title": "Standard Catalog of Military Firearms",
+      "author": "Phillip Peterson",
+      "edition": "9th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2020,
+      "section": "United States, FN SCAR"
+    },
+    {
+      "key": "book-military-fnh-scar-l-scar-h",
+      "type": "book",
+      "title": "Standard Catalog of Military Firearms",
+      "author": "Phillip Peterson",
+      "edition": "9th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2020,
+      "section": "Belgium, FNH SCAR L, SCAR H"
     }
   ],
   "lastVerified": "2026-08-31",

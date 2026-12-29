@@ -50,6 +50,81 @@
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:M1_Carbine_Mk_I_-_USA_-_Armémuseum.jpg",
         "title": "File:M1 Carbine Mk I - USA - Armémuseum.jpg",
         "licenseType": "public-domain"
+      },
+      "view": "right"
+    },
+    {
+      "src": "images/guns/m1-carbine/receiver.webp",
+      "alt": "Close view of a rifle action in a wooden stock, showing the rear sight, bolt handle, trigger guard and the top of a box magazine",
+      "caption": "The receiver and magazine of an M1 carbine.",
+      "view": "detail",
+      "width": 1200,
+      "height": 800,
+      "credit": {
+        "author": "Rama",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Carbin_IMG_2593.JPG",
+        "title": "File:Carbin IMG 2593.JPG",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+      }
+    },
+    {
+      "src": "images/guns/m1-carbine/exploded.webp",
+      "alt": "A printed training chart headed Detail Stripping showing a carbine pulled apart into numbered parts above a key",
+      "caption": "A US Army training chart of the parts of the M2, the selective-fire version of the carbine.",
+      "view": "disassembled",
+      "width": 1061,
+      "height": 833,
+      "credit": {
+        "author": "USA",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:M2CarbineGTAPage3.jpg",
+        "title": "File:M2CarbineGTAPage3.jpg",
+        "licenseType": "public-domain"
+      }
+    },
+    {
+      "src": "images/guns/m1-carbine/sniperscope.webp",
+      "alt": "A carbine fitted with a large tubular infrared sight and a pistol grip, beside a canvas backpack, cartridges and a pouch",
+      "caption": "An M1 carbine with the M3 Sniperscope, an infrared night sight of the Korean War period.",
+      "view": "variant",
+      "width": 1200,
+      "height": 694,
+      "credit": {
+        "author": "Curiosandrelics",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:M3_Sniperscope.jpg",
+        "title": "File:M3 Sniperscope.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    },
+    {
+      "src": "images/guns/m1-carbine/churchill.webp",
+      "alt": "A man in a tall black hat and dark suit aims a carbine from the shoulder while soldiers watch on an open field",
+      "caption": "Winston Churchill firing an American carbine during a visit to the US 2nd Armoured Division on Salisbury Plain, March 1944.",
+      "view": "in-use",
+      "width": 1200,
+      "height": 1192,
+      "credit": {
+        "author": "Horton (Capt), War Office official photographer",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_British_Army_in_the_United_Kingdom_1939-45_H36961.jpg",
+        "title": "File:The British Army in the United Kingdom 1939-45 H36961.jpg",
+        "licenseType": "public-domain"
+      }
+    },
+    {
+      "src": "images/guns/m1-carbine/iwo-jima.webp",
+      "alt": "Black and white photograph of US Marines raising a flag on a rocky summit, one kneeling in front holding a carbine",
+      "caption": "The first flag raising on Mount Suribachi, Iwo Jima, 23 February 1945, with a Marine holding a carbine in the foreground.",
+      "view": "in-use",
+      "width": 944,
+      "height": 1200,
+      "credit": {
+        "author": "Staff Sergeant Louis R. Lowery, USMC, staff photographer for \"Leatherneck\" magazine",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:First_Iwo_Jima_Flag_Raising.jpg",
+        "title": "File:First Iwo Jima Flag Raising.jpg",
+        "licenseType": "public-domain"
       }
     }
   ],
@@ -125,9 +200,19 @@
       "revision": "1370823947",
       "license": "CC BY-SA 4.0",
       "accessed": "2026-08-31"
+    },
+    {
+      "key": "book-military-u-s-m1-carbine",
+      "type": "book",
+      "title": "Standard Catalog of Military Firearms",
+      "author": "Phillip Peterson",
+      "edition": "9th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2020,
+      "section": "United States, U.S. M1 Carbine"
     }
   ],
-  "lastVerified": "2026-08-31",
+  "lastVerified": "2026-12-28",
   "reviewStatus": "compiled",
   "wikidataId": "Q695988"
 }

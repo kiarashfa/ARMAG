@@ -96,10 +96,10 @@
           "velocity": {
             "value": 300.2,
             "unit": "m/s",
-            "status": "verified",
+            "status": "estimated",
             "source": "wp-40-s-w",
             "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1371072783",
-            "sourceNote": "Published as 985 ft/s."
+            "sourceNote": "Published as 985 ft/s. Not confirmed against a maker or service document."
           }
         }
       ]
@@ -130,10 +130,10 @@
           "velocity": {
             "value": 344.4,
             "unit": "m/s",
-            "status": "verified",
+            "status": "estimated",
             "source": "wp-40-s-w",
             "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1371072783",
-            "sourceNote": "Published as 1,130 ft/s."
+            "sourceNote": "Published as 1,130 ft/s. Not confirmed against a maker or service document."
           }
         }
       ]

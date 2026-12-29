@@ -35,10 +35,11 @@
     "end": 1945
   },
   "massEmpty": {
-    "value": 3.74,
+    "value": 3.4,
     "unit": "kg",
     "status": "estimated",
-    "sourceNote": "From Philip Peterson, Standard Catalog of Military Firearms (2011), p. 220. The source is a book, so the figure is recorded as estimated rather than verified per this site's sourcing rule. Given unloaded."
+    "source": "book-military-de-lisle-carbine",
+    "sourceNote": "The Standard Catalog of Military Firearms (9th edition) gives a weight of about 7.5 lb, converted here, with no statement of whether a magazine is included. The 2011 edition gives 3.74 kg, so the figure is recorded as an estimate."
   },
   "length": {
     "value": 902,
@@ -49,8 +50,10 @@
   "barrelLength": {
     "value": 210,
     "unit": "mm",
-    "status": "estimated",
-    "sourceNote": "From Philip Peterson, Standard Catalog of Military Firearms (2011). The source is a book, so the figure is recorded as estimated rather than verified."
+    "status": "verified",
+    "source": "book-military-de-lisle-carbine",
+    "sourceSection": "Great Britain, De Lisle Carbine",
+    "sourceNote": "Standard Catalog of Military Firearms prints a barrel of 8.25 inches, converted at 25.4 mm to the inch."
   },
   "effectiveRange": {
     "value": 185,
@@ -77,7 +80,7 @@
   "images": [
     {
       "src": "images/guns/de-lisle-carbine/hero.webp",
-      "alt": "A De Lisle carbine with wooden Lee-Enfield-style stock and a thick cylindrical suppressor housing running most of the barrel's length",
+      "alt": "A De Lisle carbine with a wooden Lee-Enfield-style stock, a magazine in the well and a thick cylindrical suppressor housing running most of the barrel's length, on a white ground.",
       "caption": "A De Lisle carbine, showing the integral suppressor housing that makes up more than half its overall length.",
       "width": 1600,
       "height": 634,
@@ -88,7 +91,8 @@
         "licenseType": "cc-by-sa",
         "licenseVersion": "3.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
-      }
+      },
+      "view": "right"
     }
   ],
   "lastVerified": "2026-09-24",
@@ -113,6 +117,16 @@
       "url": "https://web.archive.org/web/20191021011937/https://sofrep.com/specialoperations/de-lisle-carbine-forgotten-reaper/",
       "lang": "en",
       "accessed": "2026-09-24"
+    },
+    {
+      "key": "book-military-de-lisle-carbine",
+      "type": "book",
+      "title": "Standard Catalog of Military Firearms",
+      "author": "Phillip Peterson",
+      "edition": "9th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2020,
+      "section": "Great Britain, De Lisle Carbine"
     }
   ]
 }

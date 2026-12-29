@@ -71,8 +71,26 @@
         "value": 27.54,
         "unit": "g",
         "status": "estimated",
-        "sourceNote": "425 gr bullet, from a handloading data page (Accurate Powder), via the Wikipedia infobox. The published velocity on that page is a maximum-handload result tied to a specific powder charge, not a factory-ammunition figure, so it is not recorded."
-      }
+        "sourceNote": "425 gr bullet, from a handloading data page by way of the Wikipedia infobox."
+      },
+      "velocityByBarrel": [
+        {
+          "barrelLength": {
+            "value": 762,
+            "unit": "mm",
+            "status": "guess",
+            "sourceNote": "The barrel length of the Sharps rifle, picked to go with the velocity. No source says what barrel the velocity was measured from."
+          },
+          "velocity": {
+            "value": 388.6,
+            "unit": "m/s",
+            "status": "guess",
+            "source": "book-cartridge-50-70-musket-50-govt-factory-ballistics",
+            "sourceSection": "Tables, .50-70 Musket (.50 Gov't.) Factory Ballistics",
+            "sourceNote": "The factory ballistics table in the book Cartridges of the World gives 1,275 ft/s for a 425 grain load with no barrel length."
+          }
+        }
+      ]
     },
     {
       "id": "550gr-lead-fn",
@@ -82,7 +100,7 @@
         "value": 35.64,
         "unit": "g",
         "status": "estimated",
-        "sourceNote": "550 gr bullet, from the same handloading data page, via the Wikipedia infobox. Velocity not recorded for the same reason."
+        "sourceNote": "550 gr bullet, from a handloading data page by way of the Wikipedia infobox."
       }
     },
     {
@@ -93,7 +111,7 @@
         "value": 25.92,
         "unit": "g",
         "status": "estimated",
-        "sourceNote": "400 gr bullet, from the same handloading data page, via the Wikipedia infobox. Velocity not recorded for the same reason."
+        "sourceNote": "400 gr bullet, from a handloading data page by way of the Wikipedia infobox."
       }
     }
   ],
@@ -136,6 +154,16 @@
       "url": "https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/50-70-govt-170428-en.pdf",
       "revision": "2017-05-17",
       "accessed": "2026-09-24"
+    },
+    {
+      "key": "book-cartridge-50-70-musket-50-govt-factory-ballistics",
+      "type": "book",
+      "title": "Cartridges of the World",
+      "author": "Frank C. Barnes, edited by W. Todd Woodard",
+      "edition": "14th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2014,
+      "section": "Tables, .50-70 Musket (.50 Gov't.) Factory Ballistics"
     }
   ]
 }

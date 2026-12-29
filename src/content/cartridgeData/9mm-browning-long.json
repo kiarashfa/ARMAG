@@ -22,13 +22,33 @@
       "manufacturer": "Prvi Partizan",
       "bulletType": "FMJ",
       "bulletMass": {
-        "value": 7,
+        "value": 7.0,
         "unit": "g",
-        "status": "estimated",
-        "source": "wp-9mm-browning-long",
-        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1319290089",
-        "sourceNote": "Published in the article as a 7 gram (108 grain) bullet; the article's velocity of 350 m/s has no stated barrel length, so none is recorded."
-      }
+        "status": "verified",
+        "source": "ppu-catalog-2023",
+        "sourceUrl": "https://www.prvipartizan.com/download/PPU_2023.pdf",
+        "sourceNote": "7.0 g (108 grains), as the Prvi Partizan catalog lists this load."
+      },
+      "velocityByBarrel": [
+        {
+          "barrelLength": {
+            "value": 128,
+            "unit": "mm",
+            "status": "verified",
+            "source": "ppu-catalog-2023",
+            "sourceUrl": "https://www.prvipartizan.com/download/PPU_2023.pdf",
+            "sourceNote": "Barrel length the catalog states."
+          },
+          "velocity": {
+            "value": 350,
+            "unit": "m/s",
+            "status": "verified",
+            "source": "ppu-catalog-2023",
+            "sourceUrl": "https://www.prvipartizan.com/download/PPU_2023.pdf",
+            "sourceNote": "Muzzle velocity the catalog states."
+          }
+        }
+      ]
     },
     {
       "id": "110gr-fmj",
@@ -37,10 +57,10 @@
       "bulletMass": {
         "value": 7.13,
         "unit": "g",
-        "status": "estimated",
-        "source": "wp-9mm-browning-long",
-        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1319290089",
-        "sourceNote": "110 grains from the infobox, converted. No test barrel is stated, so no velocity is recorded."
+        "status": "verified",
+        "source": "book-cartridge-9mm-browning-long-factory-ballistics",
+        "sourceSection": "Tables, 9mm Browning Long Factory Ballistics",
+        "sourceNote": "110 grains, factory load, converted."
       }
     }
   ],
@@ -76,7 +96,7 @@
       }
     }
   ],
-  "lastVerified": "2026-11-19",
+  "lastVerified": "2026-12-28",
   "reviewStatus": "draft",
   "references": [
     {
@@ -98,6 +118,34 @@
       "url": "https://bobp.cip-bobp.org/uploads/tdcc/tab-iv/tabivcal-en-page25.pdf",
       "revision": "2008-09-23",
       "accessed": "2026-11-19"
+    },
+    {
+      "key": "ppu-catalog-2023",
+      "type": "manufacturer-spec",
+      "title": "PPU ammunition catalogue 2023",
+      "publisher": "Prvi Partizan",
+      "url": "https://www.prvipartizan.com/download/PPU_2023.pdf",
+      "accessed": "2026-12-28"
+    },
+    {
+      "key": "book-cartridge-9mm-browning-long-factory-ballistics",
+      "type": "book",
+      "title": "Cartridges of the World",
+      "author": "Frank C. Barnes, edited by W. Todd Woodard",
+      "edition": "14th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2014,
+      "section": "Tables, 9mm Browning Long Factory Ballistics"
+    },
+    {
+      "key": "book-cartridge-9mm-browning-long",
+      "type": "book",
+      "title": "Cartridges of the World",
+      "author": "Frank C. Barnes, edited by W. Todd Woodard",
+      "edition": "14th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2014,
+      "section": "Chapter 5: Handgun Cartridges of the World, 9mm Browning Long"
     }
   ],
   "caseLength": {

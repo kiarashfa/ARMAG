@@ -57,7 +57,7 @@
     "status": "verified",
     "source": "cip-25-06-rem",
     "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page92.pdf",
-    "sourceNote": "Cartridge maximum, dimension L3."
+    "sourceNote": "Cartridge maximum, dimension L3. Cartridges of the World prints 2.49 in."
   },
   "overallLength": {
     "value": 82.55,
@@ -65,7 +65,7 @@
     "status": "verified",
     "source": "cip-25-06-rem",
     "sourceUrl": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page92.pdf",
-    "sourceNote": "Cartridge maximum, dimension L6."
+    "sourceNote": "Cartridge maximum, dimension L6. Cartridges of the World prints 3.00 in."
   },
   "maxPressure": {
     "value": 440,
@@ -102,7 +102,41 @@
             "value": 984.5,
             "unit": "m/s",
             "status": "estimated",
-            "sourceNote": "3,230 ft/s from the Wikipedia infobox, converted. The manufacturer's current listing repeats 3,230 ft/s but gives no test barrel length."
+            "sourceNote": "3,230 ft/s from the Wikipedia infobox, converted. The manufacturer's current listing repeats 3,230 ft/s but gives no test barrel length. Cartridges of the World also lists 3,230 ft/s for a 100-grain soft point, without a barrel length."
+          }
+        }
+      ]
+    },
+    {
+      "id": "hornady-117gr-btsp",
+      "name": "Hornady American Whitetail 117 gr InterLock BTSP",
+      "manufacturer": "Hornady",
+      "bulletType": "InterLock boat-tail soft point",
+      "bulletMass": {
+        "value": 7.58,
+        "unit": "g",
+        "status": "verified",
+        "source": "hornady-25-06-aw-117",
+        "sourceUrl": "https://www.hornady.com/ammunition/rifle/25-06-rem-117-gr-interlock-btsp-american-whitetail",
+        "sourceNote": "117 grains as Hornady lists it, converted."
+      },
+      "velocityByBarrel": [
+        {
+          "barrelLength": {
+            "value": 609.6,
+            "unit": "mm",
+            "status": "verified",
+            "source": "hornady-25-06-aw-117",
+            "sourceUrl": "https://www.hornady.com/ammunition/rifle/25-06-rem-117-gr-interlock-btsp-american-whitetail",
+            "sourceNote": "24 in test barrel, as Hornady states."
+          },
+          "velocity": {
+            "value": 911.4,
+            "unit": "m/s",
+            "status": "verified",
+            "source": "hornady-25-06-aw-117",
+            "sourceUrl": "https://www.hornady.com/ammunition/rifle/25-06-rem-117-gr-interlock-btsp-american-whitetail",
+            "sourceNote": "2,990 ft/s as Hornady lists it, converted."
           }
         }
       ]
@@ -123,7 +157,7 @@
       }
     }
   ],
-  "lastVerified": "2026-12-10",
+  "lastVerified": "2026-12-28",
   "reviewStatus": "draft",
   "references": [
     {
@@ -153,6 +187,44 @@
       "publisher": "Remington",
       "url": "https://www.remington.com/rifle/core-lokt/29-21507.html",
       "accessed": "2026-12-10"
+    },
+    {
+      "key": "hornady-25-06-aw-117",
+      "type": "manufacturer-spec",
+      "title": "25-06 Rem 117 gr InterLock BTSP American Whitetail",
+      "publisher": "Hornady",
+      "url": "https://www.hornady.com/ammunition/rifle/25-06-rem-117-gr-interlock-btsp-american-whitetail",
+      "accessed": "2026-12-28"
+    },
+    {
+      "key": "book-cartridge-25-06-remington",
+      "type": "book",
+      "title": "Cartridges of the World",
+      "author": "Frank C. Barnes, edited by W. Todd Woodard",
+      "edition": "14th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2014,
+      "section": "Cartridge Information, .25-06 Remington"
+    },
+    {
+      "key": "book-cartridge-25-06-remington-factory-ballistics",
+      "type": "book",
+      "title": "Cartridges of the World",
+      "author": "Frank C. Barnes, edited by W. Todd Woodard",
+      "edition": "14th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2014,
+      "section": "Tables, .25-06 Remington Factory Ballistics"
+    },
+    {
+      "key": "book-cartridge-dimensional-data-saami-maximum-cartridge",
+      "type": "book",
+      "title": "Cartridges of the World",
+      "author": "Frank C. Barnes, edited by W. Todd Woodard",
+      "edition": "14th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2014,
+      "section": "Tables, Dimensional Data (SAAMI Maximum Cartridge Data): .17 Hornet to .50 BMG"
     }
   ]
 }

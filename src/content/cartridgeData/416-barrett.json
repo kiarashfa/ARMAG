@@ -83,6 +83,53 @@
       },
       "bulletType": "solid brass boat-tail spitzer",
       "velocityByBarrel": []
+    },
+    {
+      "id": "barrett-400gr-brass",
+      "name": "Barrett 400 gr solid brass",
+      "manufacturer": "Barrett",
+      "bulletType": "machine-turned solid brass",
+      "bulletMass": {
+        "value": 25.92,
+        "unit": "g",
+        "status": "verified",
+        "source": "barrett-faq",
+        "sourceUrl": "https://barrett.net/support/faq/",
+        "sourceNote": "400 grains as Barrett states, converted."
+      },
+      "velocityByBarrel": [
+        {
+          "barrelLength": {
+            "value": 812.8,
+            "unit": "mm",
+            "status": "verified",
+            "source": "barrett-faq",
+            "sourceUrl": "https://barrett.net/support/faq/",
+            "sourceNote": "32 in Model 99 barrel, as Barrett states."
+          },
+          "velocity": {
+            "value": 990.6,
+            "unit": "m/s",
+            "status": "verified",
+            "source": "barrett-faq",
+            "sourceUrl": "https://barrett.net/support/faq/",
+            "sourceNote": "About 3,250 ft/s as Barrett states, converted."
+          }
+        }
+      ]
+    },
+    {
+      "id": "barrett-395gr-vld",
+      "name": "395 gr solid VLD factory load",
+      "bulletType": "solid VLD",
+      "bulletMass": {
+        "value": 25.6,
+        "unit": "g",
+        "status": "verified",
+        "source": "book-cartridge-416-barrett-factory-ballistics",
+        "sourceSection": "Tables, .416 Barrett Factory Ballistics",
+        "sourceNote": "395 grains, converted."
+      }
     }
   ],
   "images": [
@@ -116,7 +163,7 @@
       }
     }
   ],
-  "lastVerified": "2026-12-17",
+  "lastVerified": "2026-12-28",
   "reviewStatus": "draft",
   "references": [
     {
@@ -138,6 +185,34 @@
       "url": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/416-barrett-250313-en.pdf",
       "revision": "2025-05-13",
       "accessed": "2026-12-17"
+    },
+    {
+      "key": "barrett-faq",
+      "type": "manufacturer-spec",
+      "title": "Barrett frequently asked questions",
+      "publisher": "Barrett",
+      "url": "https://barrett.net/support/faq/",
+      "accessed": "2026-12-28"
+    },
+    {
+      "key": "book-cartridge-416-barrett-factory-ballistics",
+      "type": "book",
+      "title": "Cartridges of the World",
+      "author": "Frank C. Barnes, edited by W. Todd Woodard",
+      "edition": "14th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2014,
+      "section": "Tables, .416 Barrett Factory Ballistics"
+    },
+    {
+      "key": "book-cartridge-416-barrett",
+      "type": "book",
+      "title": "Cartridges of the World",
+      "author": "Frank C. Barnes, edited by W. Todd Woodard",
+      "edition": "14th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2014,
+      "section": "Chapter 4: Proprietary Cartridges, .416 Barrett"
     }
   ]
 }

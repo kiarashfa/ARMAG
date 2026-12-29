@@ -122,7 +122,7 @@
       }
     }
   ],
-  "lastVerified": "2026-12-10",
+  "lastVerified": "2026-12-28",
   "reviewStatus": "draft",
   "references": [
     {
@@ -152,6 +152,26 @@
       "publisher": "Winchester",
       "url": "https://winchester.com/Products/Ammunition/Rifle/Ballistic-Silvertip",
       "accessed": "2026-12-10"
+    },
+    {
+      "key": "book-cartridge-25-winchester-super-short-magnum",
+      "type": "book",
+      "title": "Cartridges of the World",
+      "author": "Frank C. Barnes, edited by W. Todd Woodard",
+      "edition": "14th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2014,
+      "section": "Cartridge Information, .25 Winchester Super Short Magnum"
+    },
+    {
+      "key": "book-cartridge-25-winchester-super-short-magnum-factory",
+      "type": "book",
+      "title": "Cartridges of the World",
+      "author": "Frank C. Barnes, edited by W. Todd Woodard",
+      "edition": "14th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2014,
+      "section": "Tables, .25 Winchester Super Short Magnum Factory Ballistics"
     }
   ]
 }

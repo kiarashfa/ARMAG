@@ -5,7 +5,10 @@
   "aliases": [],
   "designedBy": "Jack Lott",
   "introduced": 1989,
-  "productionYears": { "start": 1989, "end": null },
+  "productionYears": {
+    "start": 1989,
+    "end": null
+  },
   "standard": "cip",
   "caseType": "belted",
   "caseShape": "straight",
@@ -136,6 +139,20 @@
         "sourceNote": "500 gr as given in Wikipedia's ballistic table, which draws on Cartridges of the World"
       },
       "bulletType": "solid"
+    },
+    {
+      "id": "500gr-rn-factory",
+      "name": "500 gr RN factory load",
+      "bulletType": "round nose",
+      "bulletMass": {
+        "value": 32.4,
+        "unit": "g",
+        "status": "verified",
+        "source": "book-cartridge-458-lott-factory-ballistics",
+        "sourceSection": "Tables, .458 Lott Factory Ballistics",
+        "sourceNote": "Cartridges of the World lists the 500 grain round-nose factory load, converted at 15.432 grains to the gram. Its velocity is not recorded because the table names no barrel length."
+      },
+      "velocityByBarrel": []
     }
   ],
   "images": [
@@ -175,6 +192,16 @@
       "url": "https://bobp.cip-bobp.org/uploads/tdcc/tab-iii/458-lott-en.pdf",
       "revision": "2006-05-16",
       "accessed": "2026-12-10"
+    },
+    {
+      "key": "book-cartridge-458-lott-factory-ballistics",
+      "type": "book",
+      "title": "Cartridges of the World",
+      "author": "Frank C. Barnes, edited by W. Todd Woodard",
+      "edition": "14th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2014,
+      "section": "Tables, .458 Lott Factory Ballistics"
     }
   ]
 }

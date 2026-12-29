@@ -60,6 +60,18 @@
         "sourceNote": "MP5/40."
       },
       "primary": false
+    },
+    {
+      "cartridgeRef": "10mm-auto",
+      "capacity": {
+        "value": 30,
+        "unit": "",
+        "status": "verified",
+        "source": "wp-heckler-koch-mp5",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1367066672",
+        "sourceNote": "MP5/10, introduced in 1992 and discontinued in 2000."
+      },
+      "primary": false
     }
   ],
   "variants": [],
@@ -78,7 +90,70 @@
         "licenseType": "cc-by-sa",
         "licenseVersion": "3.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
-      }
+      },
+      "view": "left"
+    },
+    {
+      "src": "images/guns/heckler-koch-mp5/right-side.webp",
+      "alt": "An MP5 seen from the right on a white ground, muzzle to the right, with an extended retractable stock, pistol grip and curved magazine",
+      "caption": "An MP5 with a retractable stock extended.",
+      "width": 1200,
+      "height": 528,
+      "credit": {
+        "author": "Dybdal / Mattes",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:MP5.jpg",
+        "title": "File:MP5.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      "view": "right"
+    },
+    {
+      "src": "images/guns/heckler-koch-mp5/selector.webp",
+      "alt": "Close view of the fire selector lever on a black trigger group, with red bullet pictograms showing the settings",
+      "caption": "The fire selector of an MP5, its settings marked with red pictograms.",
+      "width": 1200,
+      "height": 768,
+      "credit": {
+        "author": "Andre Gustavo Stumpf Filho from Brasil",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:HK_MP5_(6110432280).jpg",
+        "title": "File:HK MP5 (6110432280).jpg",
+        "licenseType": "cc-by",
+        "licenseVersion": "2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+      },
+      "view": "detail"
+    },
+    {
+      "src": "images/guns/heckler-koch-mp5/firing.webp",
+      "alt": "A man in desert uniform and cap fires a compact submachine gun at paper targets on a sand range, spent cases in the air",
+      "caption": "A US Marine fires an MP5 on a range.",
+      "width": 1200,
+      "height": 800,
+      "credit": {
+        "author": "Lance Cpl. Daniel R. Lowndes, Submitting Unit: 26th MEU",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:USMC_MP5_Submachine_Gun.jpg",
+        "title": "File:USMC MP5 Submachine Gun.jpg",
+        "licenseType": "public-domain"
+      },
+      "view": "in-use"
+    },
+    {
+      "src": "images/guns/heckler-koch-mp5/mp5k.webp",
+      "alt": "A very short black submachine gun with a vertical forward grip and no stock, lying on a white surface with its magazine removed",
+      "caption": "The MP5K, the compact version with a short barrel and a forward grip.",
+      "width": 1200,
+      "height": 772,
+      "credit": {
+        "author": "Andre Gustavo Stumpf Filho from Brasil",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:HK_MP5K_(6109885573).jpg",
+        "title": "File:HK MP5K (6109885573).jpg",
+        "licenseType": "cc-by",
+        "licenseVersion": "2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+      },
+      "view": "variant"
     }
   ],
   "id": "heckler-koch-mp5",
@@ -115,7 +190,7 @@
     "status": "verified",
     "source": "wp-heckler-koch-mp5",
     "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1367066672",
-    "sourceNote": "The MP5K barrel is 115 mm."
+    "sourceNote": "The MP5K barrel is 115 mm. The Standard Catalog of Military Firearms prints 8.75 in."
   },
   "width": {
     "value": 50,
@@ -157,9 +232,41 @@
       "revision": "1367066672",
       "license": "CC BY-SA 4.0",
       "accessed": "2026-08-31"
+    },
+    {
+      "key": "book-gun-heckler-koch-mp5",
+      "type": "book",
+      "title": "Gun: A Visual History",
+      "author": "DK Publishing",
+      "edition": "Paperback edition",
+      "publisher": "DK Publishing",
+      "year": 2012,
+      "section": "Heckler & Koch MP5",
+      "page": "352"
+    },
+    {
+      "key": "book-gun-heckler-koch-mp5-navy",
+      "type": "book",
+      "title": "Gun: A Visual History",
+      "author": "DK Publishing",
+      "edition": "Paperback edition",
+      "publisher": "DK Publishing",
+      "year": 2012,
+      "section": "Heckler & Koch MP5, HECKLER & KOCH MP5",
+      "page": "353"
+    },
+    {
+      "key": "book-military-hk-mp5",
+      "type": "book",
+      "title": "Standard Catalog of Military Firearms",
+      "author": "Phillip Peterson",
+      "edition": "9th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2020,
+      "section": "Germany, HK MP5"
     }
   ],
-  "lastVerified": "2026-08-31",
+  "lastVerified": "2026-12-28",
   "reviewStatus": "compiled",
   "wikidataId": "Q155901"
 }

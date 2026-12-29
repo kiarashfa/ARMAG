@@ -2,7 +2,7 @@
 /**
  * The data-trust badge.
  *
- * Four states, four colours, and a word. The colour is not the message: a
+ * Five states, five colours, and a word. The colour is not the message: a
  * reader who cannot distinguish amber from green still reads "estimated", which
  * is why the label is never replaced by a dot.
  *
@@ -35,6 +35,11 @@ const STATUS = {
     label: 'not recorded',
     className: 'text-status-placeholder',
     title: 'No sourced figure exists yet. An honest gap, not a zero.',
+  },
+  guess: {
+    label: 'guess',
+    className: 'text-status-guess',
+    title: 'No source gives this figure. It is a guess, and the source note says from what.',
   },
   'conflicting-sources': {
     label: 'sources disagree',

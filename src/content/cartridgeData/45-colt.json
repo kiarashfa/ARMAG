@@ -70,7 +70,64 @@
     "sourceNote": "C.I.P. Pmax 1100 bar; 1 bar = 0.1 MPa exactly."
   },
   "pressureStandard": "cip",
-  "loads": [],
+  "loads": [
+    {
+      "id": "original-255gr",
+      "name": "255 gr original loading",
+      "bulletMass": {
+        "value": 16.52,
+        "unit": "g",
+        "status": "verified",
+        "source": "book-cartridge-45-colt",
+        "sourceSection": "Chapter 5: Handgun Cartridges of the World, .45 Colt",
+        "sourceNote": "255 grains, the lead bullet of the original black-powder loading, converted."
+      },
+      "bulletType": "Lead",
+      "velocityByBarrel": []
+    },
+    {
+      "id": "sb45d-250-lfn",
+      "name": "Sellier & Bellot 250 gr LFN",
+      "manufacturer": "Sellier & Bellot",
+      "bulletType": "Lead flat nose",
+      "bulletMass": {
+        "value": 16.2,
+        "unit": "g",
+        "status": "verified",
+        "source": "sellier-bellot-sb45d-250-lfn",
+        "sourceUrl": "https://www.sellierbellot.us/products/pistol-and-revolver-ammunition/pistol-and-revolver-cartridges/detail/299/",
+        "sourceNote": "250 gr as published, converted to grams."
+      },
+      "bcG1": {
+        "value": 0.206,
+        "unit": "",
+        "status": "verified",
+        "source": "sellier-bellot-sb45d-250-lfn",
+        "sourceUrl": "https://www.sellierbellot.us/products/pistol-and-revolver-ammunition/pistol-and-revolver-cartridges/detail/299/",
+        "sourceNote": "G1 ballistic coefficient as published."
+      },
+      "velocityByBarrel": [
+        {
+          "barrelLength": {
+            "value": 101.6,
+            "unit": "mm",
+            "status": "verified",
+            "source": "sellier-bellot-sb45d-250-lfn",
+            "sourceUrl": "https://www.sellierbellot.us/products/pistol-and-revolver-ammunition/pistol-and-revolver-cartridges/detail/299/",
+            "sourceNote": "Test barrel length as published: 4 inches."
+          },
+          "velocity": {
+            "value": 216.1,
+            "unit": "m/s",
+            "status": "verified",
+            "source": "sellier-bellot-sb45d-250-lfn",
+            "sourceUrl": "https://www.sellierbellot.us/products/pistol-and-revolver-ammunition/pistol-and-revolver-cartridges/detail/299/",
+            "sourceNote": "709 fps as published."
+          }
+        }
+      ]
+    }
+  ],
   "references": [
     {
       "key": "cip-45-colt",
@@ -91,6 +148,34 @@
       "revision": "1368451355",
       "license": "CC BY-SA 4.0",
       "accessed": "2026-08-31"
+    },
+    {
+      "key": "book-cartridge-45-colt",
+      "type": "book",
+      "title": "Cartridges of the World",
+      "author": "Frank C. Barnes, edited by W. Todd Woodard",
+      "edition": "14th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2014,
+      "section": "Chapter 5: Handgun Cartridges of the World, .45 Colt"
+    },
+    {
+      "key": "book-cartridge-45-colt-government",
+      "type": "book",
+      "title": "Cartridges of the World",
+      "author": "Frank C. Barnes, edited by W. Todd Woodard",
+      "edition": "14th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2014,
+      "section": "Chapter 5: Handgun Cartridges of the World, .45 Colt Government"
+    },
+    {
+      "key": "sellier-bellot-sb45d-250-lfn",
+      "type": "manufacturer-spec",
+      "title": "45 Colt LFN 250 grs (SB45D)",
+      "publisher": "Sellier & Bellot",
+      "url": "https://www.sellierbellot.us/products/pistol-and-revolver-ammunition/pistol-and-revolver-cartridges/detail/299/",
+      "accessed": "2026-12-29"
     }
   ],
   "images": [
@@ -108,7 +193,7 @@
       }
     }
   ],
-  "lastVerified": "2026-08-31",
+  "lastVerified": "2026-12-29",
   "reviewStatus": "compiled",
   "wikidataId": "Q1820043"
 }

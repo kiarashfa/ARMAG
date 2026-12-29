@@ -16,5 +16,17 @@
       "accessed": "2026-12-22",
       "license": "CC BY-SA 4.0"
     }
-  ]
+  ],
+  "logo": {
+    "src": "images/makers/metallurgica-bresciana-gia-tempini/logo.webp",
+    "alt": "A printed heading reading Metallurgica Bresciana già Tempini, with the company’s Brescia address details below.",
+    "caption": "A heading from the company’s own stationery, taken from Wikimedia Commons.",
+    "width": 708,
+    "height": 438,
+    "credit": {
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Metallurgica_Bresciana_text_logo.jpg",
+      "licenseType": "trademark-nominative-use",
+      "licenseNote": "The mark itself is its owner's trademark, reproduced here to identify the manufacturer whose entry it appears on, which is nominative use."
+    }
+  }
 }

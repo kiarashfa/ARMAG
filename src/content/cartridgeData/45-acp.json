@@ -219,6 +219,16 @@
       "publisher": "Federal Ammunition",
       "url": "https://www.federalpremium.com/handgun/syntech/11-AE45SJ1.html",
       "accessed": "2026-09-01"
+    },
+    {
+      "key": "book-cartridge-45-automatic-colt-pistol-45-automatic-p",
+      "type": "book",
+      "title": "Cartridges of the World",
+      "author": "Frank C. Barnes, edited by W. Todd Woodard",
+      "edition": "14th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2014,
+      "section": "Chapter 5: Handgun Cartridges of the World, .45 Automatic Colt Pistol (.45 Automatic +P/.45 ACP)"
     }
   ],
   "images": [
@@ -238,7 +248,7 @@
       }
     }
   ],
-  "lastVerified": "2026-09-01",
+  "lastVerified": "2026-12-28",
   "reviewStatus": "compiled",
   "wikidataId": "Q158803"
 }

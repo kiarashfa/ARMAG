@@ -1,0 +1,110 @@
+{
+  "id": "heckler-koch-p11",
+  "name": "Heckler & Koch P11",
+  "kind": "model",
+  "wikidataId": "Q1563881",
+  "makerRef": "heckler-koch",
+  "familyRef": null,
+  "alsoInFamilies": [],
+  "aliases": [],
+  "lineage": {},
+  "type": "pistol",
+  "action": "barrel-cluster",
+  "operatingSystem": "manual",
+  "designedIn": "germany",
+  "producedIn": [
+    "germany"
+  ],
+  "fireModes": [],
+  "feedSystem": [],
+  "roles": [],
+  "length": {
+    "value": 200,
+    "unit": "mm",
+    "status": "verified",
+    "source": "mf-p11",
+    "sourceNote": "Overall length from Modern Firearms.",
+    "sourceUrl": "https://modernfirearms.net/en/handguns/handguns-en/germany-semi-automatic-pistols/hk-p11-podvodnyj-eng/"
+  },
+  "chamberings": [
+    {
+      "cartridgeRef": "7-62x36mm-p11",
+      "capacity": {
+        "value": 5,
+        "unit": "",
+        "status": "verified",
+        "source": "mf-p11",
+        "sourceUrl": "https://modernfirearms.net/en/handguns/handguns-en/germany-semi-automatic-pistols/hk-p11-podvodnyj-eng/",
+        "sourceNote": "Five rounds, one in each barrel of the detachable cluster, from Modern Firearms."
+      },
+      "primary": true
+    }
+  ],
+  "variants": [],
+  "fits": [],
+  "images": [
+    {
+      "src": "images/guns/heckler-koch-p11/hero.webp",
+      "alt": "A hand holding a squat black pistol with a thick barrel block above the grip, with a test device plugged in by orange leads.",
+      "caption": "A P11 held in the hand with a test device attached.",
+      "width": 701,
+      "height": 559,
+      "view": "in-use",
+      "credit": {
+        "author": "me",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:HK_P11_mit_pruefgeraet.jpg",
+        "title": "File:HK P11 mit pruefgeraet.jpg",
+        "licenseType": "public-domain"
+      }
+    },
+    {
+      "src": "images/guns/heckler-koch-p11/barrel-cluster.webp",
+      "alt": "A black pistol standing in an open wooden case, its barrel cluster facing the viewer with five covered muzzles around a red disc.",
+      "caption": "The barrel cluster, showing the five sealed muzzles.",
+      "width": 282,
+      "height": 387,
+      "view": "detail",
+      "credit": {
+        "author": "FoxWar81",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:P11front.jpg",
+        "title": "File:P11front.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-29",
+  "reviewStatus": "draft",
+  "references": [
+    {
+      "key": "wp-heckler-koch-p11",
+      "type": "wikipedia",
+      "title": "Heckler & Koch P11",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1384886749",
+      "lang": "en",
+      "revision": "1384886749",
+      "accessed": "2026-12-29",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "mf-p11",
+      "type": "web",
+      "title": "HK P11 underwater pistol",
+      "publisher": "Modern Firearms",
+      "url": "https://modernfirearms.net/en/handguns/handguns-en/germany-semi-automatic-pistols/hk-p11-podvodnyj-eng/",
+      "lang": "en",
+      "accessed": "2026-12-29"
+    }
+  ],
+  "introduced": 1976,
+  "width": {
+    "value": 60,
+    "unit": "mm",
+    "status": "estimated",
+    "source": "wp-heckler-koch-p11",
+    "sourceNote": "Width from the Wikipedia infobox.",
+    "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1384886749"
+  }
+}

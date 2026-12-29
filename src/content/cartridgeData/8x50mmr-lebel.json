@@ -91,6 +91,40 @@
         "sourceNote": "Wikipedia's running text on the Balle N bullet, uncited on Wikipedia itself; no barrel-length-stated velocity exists for this load, so no velocity point is recorded"
       },
       "bulletType": "lead-cored, cupro-nickel-over-steel-jacketed FMJ, spitzer boat-tail"
+    },
+    {
+      "id": "ppu-200-fmj-bt",
+      "name": "PPU 200 gr FMJ boat tail",
+      "manufacturer": "Prvi Partizan",
+      "bulletType": "FMJ boat tail",
+      "bulletMass": {
+        "value": 12.96,
+        "unit": "g",
+        "status": "verified",
+        "source": "ppu-catalogue-2023",
+        "sourceUrl": "https://www.prvipartizan.com/download/PPU_2023.pdf",
+        "sourceNote": "12,96 g (200 gr) as printed in the catalogue. The catalogue lists this cartridge as 8 x 51 R Lebel."
+      },
+      "velocityByBarrel": [
+        {
+          "barrelLength": {
+            "value": 610,
+            "unit": "mm",
+            "status": "verified",
+            "source": "ppu-catalogue-2023",
+            "sourceUrl": "https://www.prvipartizan.com/download/PPU_2023.pdf",
+            "sourceNote": "Test barrel length as printed: 610 mm."
+          },
+          "velocity": {
+            "value": 700,
+            "unit": "m/s",
+            "status": "verified",
+            "source": "ppu-catalogue-2023",
+            "sourceUrl": "https://www.prvipartizan.com/download/PPU_2023.pdf",
+            "sourceNote": "700 m/s as printed."
+          }
+        }
+      ]
     }
   ],
   "images": [
@@ -125,7 +159,7 @@
       }
     }
   ],
-  "lastVerified": "2026-09-01",
+  "lastVerified": "2026-12-29",
   "reviewStatus": "draft",
   "references": [
     {
@@ -147,6 +181,14 @@
       "url": "https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/8-x-51-r-lebel.pdf",
       "revision": "2015-05-19",
       "accessed": "2026-09-01"
+    },
+    {
+      "key": "ppu-catalogue-2023",
+      "type": "manufacturer-spec",
+      "title": "PPU ammunition catalogue 2023",
+      "publisher": "Prvi Partizan",
+      "url": "https://www.prvipartizan.com/download/PPU_2023.pdf",
+      "accessed": "2026-12-29"
     }
   ]
 }

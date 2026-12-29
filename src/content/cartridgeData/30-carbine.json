@@ -1,6 +1,7 @@
 {
   "id": "30-carbine",
   "name": ".30 Carbine",
+  "designedBy": "Winchester",
   "aliases": [
     {
       "name": "7.62×33mm",
@@ -84,20 +85,20 @@
       "velocityByBarrel": [
         {
           "barrelLength": {
-            "value": 457.2,
+            "value": 450.85,
             "unit": "mm",
             "status": "verified",
-            "source": "wp-30-carbine",
-            "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1368987336",
-            "sourceNote": "Test barrel stated as 18 inches, the M1 carbine’s own barrel length."
+            "source": "fm-23-7",
+            "sourceUrl": "https://archive.org/details/FM23-7",
+            "sourceNote": "Barrel length of the M1 carbine as the manual prints it, 17.75 in."
           },
           "velocity": {
             "value": 579,
             "unit": "m/s",
             "status": "verified",
-            "source": "wp-30-carbine",
-            "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1368987336",
-            "sourceNote": "Ballistics table of the cited article, attributed to Army Basic Field Manual FM 23-7."
+            "source": "fm-23-7",
+            "sourceUrl": "https://archive.org/details/FM23-7",
+            "sourceNote": "Muzzle velocity the manual gives for the M1 carbine with ball ammunition, 1,900 ft/s."
           }
         }
       ]
@@ -114,6 +115,17 @@
       "accessed": "2026-08-31"
     },
     {
+      "key": "fm-23-7",
+      "type": "military-manual",
+      "title": "Basic Field Manual: U.S. Carbine, Caliber .30, M1",
+      "publisher": "War Department",
+      "year": 1942,
+      "url": "https://archive.org/details/FM23-7",
+      "revision": "FM 23-7",
+      "accessed": "2026-12-29",
+      "license": "public domain"
+    },
+    {
       "key": "wp-30-carbine",
       "type": "wikipedia",
       "title": ".30 Carbine",
@@ -123,6 +135,16 @@
       "revision": "1368987336",
       "license": "CC BY-SA 4.0",
       "accessed": "2026-08-31"
+    },
+    {
+      "key": "book-cartridge-30-carbine-30-m1-carbine",
+      "type": "book",
+      "title": "Cartridges of the World",
+      "author": "Frank C. Barnes, edited by W. Todd Woodard",
+      "edition": "14th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2014,
+      "section": "Cartridge Information, .30 Carbine (.30 M1 Carbine)"
     }
   ],
   "images": [
@@ -142,7 +164,7 @@
       }
     }
   ],
-  "lastVerified": "2026-08-31",
+  "lastVerified": "2026-12-28",
   "reviewStatus": "compiled",
   "wikidataId": "Q155194"
 }

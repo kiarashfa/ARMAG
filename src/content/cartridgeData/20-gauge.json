@@ -61,7 +61,42 @@
     "sourceNote": "Pmax for the 20/70 shell, 830 bar."
   },
   "pressureStandard": "cip",
-  "loads": [],
+  "loads": [
+    {
+      "id": "hornady-sst-250gr",
+      "name": "Hornady SST 250 gr FTX slug",
+      "manufacturer": "Hornady",
+      "bulletType": "FTX slug",
+      "bulletMass": {
+        "value": 16.2,
+        "unit": "g",
+        "status": "verified",
+        "source": "hornady-20ga-sst-250",
+        "sourceUrl": "https://www.hornady.com/ammunition/shotgun/20-ga-sst-slug-250-gr-sst",
+        "sourceNote": "250 grains as Hornady lists it, converted."
+      },
+      "velocityByBarrel": [
+        {
+          "barrelLength": {
+            "value": 609.6,
+            "unit": "mm",
+            "status": "verified",
+            "source": "hornady-20ga-sst-250",
+            "sourceUrl": "https://www.hornady.com/ammunition/shotgun/20-ga-sst-slug-250-gr-sst",
+            "sourceNote": "24 in test barrel, as Hornady states."
+          },
+          "velocity": {
+            "value": 548.6,
+            "unit": "m/s",
+            "status": "verified",
+            "source": "hornady-20ga-sst-250",
+            "sourceUrl": "https://www.hornady.com/ammunition/shotgun/20-ga-sst-slug-250-gr-sst",
+            "sourceNote": "1,800 ft/s as Hornady lists it, converted."
+          }
+        }
+      ]
+    }
+  ],
   "images": [
     {
       "src": "images/cartridges/20-gauge/hero.webp",
@@ -80,7 +115,7 @@
       }
     }
   ],
-  "lastVerified": "2026-08-27",
+  "lastVerified": "2026-12-28",
   "reviewStatus": "spot-checked",
   "references": [
     {
@@ -101,6 +136,24 @@
       "revision": "Z299.2-2019, approved 2025-09-23",
       "accessed": "2026-08-27",
       "note": "Section III, standard velocity and pressure test barrel drawings."
+    },
+    {
+      "key": "hornady-20ga-sst-250",
+      "type": "manufacturer-spec",
+      "title": "20 GA SST Slug 250 gr SST",
+      "publisher": "Hornady",
+      "url": "https://www.hornady.com/ammunition/shotgun/20-ga-sst-slug-250-gr-sst",
+      "accessed": "2026-12-28"
+    },
+    {
+      "key": "book-cartridge-20-gauge",
+      "type": "book",
+      "title": "Cartridges of the World",
+      "author": "Frank C. Barnes, edited by W. Todd Woodard",
+      "edition": "14th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2014,
+      "section": "Chapter 10: Shotgun Shells, 20-Gauge"
     }
   ]
 }

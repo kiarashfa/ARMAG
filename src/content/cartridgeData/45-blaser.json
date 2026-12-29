@@ -1,11 +1,13 @@
 {
   "id": "45-blaser",
   "name": ".45 Blaser",
+  "designedBy": "Blaser",
   "aliases": [
     { "name": "45 Blaser", "kind": "commercial", "note": "The C.I.P. designation, which lists the cartridge under Germany." }
   ],
   "standard": "cip",
-  "caseType": "rimless",
+  "caseType": "rebated-rim",
+  "caseShape": "bottleneck",
   "bulletDiameter": {
     "value": 11.64,
     "unit": "mm",
@@ -63,9 +65,25 @@
     "sourceNote": "C.I.P. TDCC table 1 datasheet, Pmax 3700 bar; 1 bar = 0.1 MPa exactly."
   },
   "pressureStandard": "cip",
-  "loads": [],
+  "loads": [
+    {
+      "id": "blaser-349gr-sjsp",
+      "name": "Blaser 349 gr SJSP",
+      "manufacturer": "Blaser",
+      "bulletMass": {
+        "value": 22.61,
+        "unit": "g",
+        "status": "verified",
+        "source": "book-cartridge-45-blaser-factory-ballistics",
+        "sourceSection": "Tables, .45 Blaser Factory Ballistics",
+        "sourceNote": "349 grains, converted."
+      },
+      "bulletType": "Semi-jacketed soft point",
+      "velocityByBarrel": []
+    }
+  ],
   "images": [],
-  "lastVerified": "2026-12-10",
+  "lastVerified": "2026-12-28",
   "reviewStatus": "draft",
   "references": [
     {
@@ -76,6 +94,36 @@
       "url": "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/45-blaser-220214-en.pdf",
       "revision": "2022-04-26",
       "accessed": "2026-12-10"
+    },
+    {
+      "key": "book-cartridge-45-blaser",
+      "type": "book",
+      "title": "Cartridges of the World",
+      "author": "Frank C. Barnes, edited by W. Todd Woodard",
+      "edition": "14th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2014,
+      "section": "Chapter 8: European Sporting Rifle Cartridges, .45 Blaser"
+    },
+    {
+      "key": "book-cartridge-45-blaser-factory-ballistics",
+      "type": "book",
+      "title": "Cartridges of the World",
+      "author": "Frank C. Barnes, edited by W. Todd Woodard",
+      "edition": "14th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2014,
+      "section": "Tables, .45 Blaser Factory Ballistics"
+    },
+    {
+      "key": "book-cartridge-dimensional-data-5-6x35rmm-vierling-22-w",
+      "type": "book",
+      "title": "Cartridges of the World",
+      "author": "Frank C. Barnes, edited by W. Todd Woodard",
+      "edition": "14th edition",
+      "publisher": "Gun Digest Books",
+      "year": 2014,
+      "section": "Tables, Dimensional Data: 5.6x35Rmm Vierling (.22 WCF) to 12.50x70mm Schüler"
     }
   ]
 }

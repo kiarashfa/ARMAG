@@ -20,5 +20,17 @@
       "accessed": "2026-09-24",
       "license": "CC BY-SA 4.0"
     }
-  ]
+  ],
+  "logo": {
+    "src": "images/makers/izhevsk-mechanical-plant/logo.webp",
+    "alt": "A pale blue panel with a shield enclosing an arrow, the Russian words for Izhevsk Mechanical Plant, and the script word Baikal.",
+    "caption": "The plant’s mark with its Baikal brand, taken from the Internet Movie Firearms Database.",
+    "width": 900,
+    "height": 600,
+    "credit": {
+      "sourceUrl": "https://www.imfdb.org/wiki/Izhevsk_Mechanical_Plant",
+      "licenseType": "trademark-nominative-use",
+      "licenseNote": "The mark itself is its owner's trademark, reproduced here to identify the manufacturer whose entry it appears on, which is nominative use."
+    }
+  }
 }

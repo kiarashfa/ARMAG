@@ -67,6 +67,39 @@
       },
       "velocityByBarrel": [],
       "manufacturer": "Fiocchi"
+    },
+    {
+      "id": "glisenti-m1910-ball",
+      "name": "Ball, from the Glisenti M1910 pistol",
+      "bulletType": "FMJ",
+      "bulletMass": {
+        "value": 8.0,
+        "unit": "g",
+        "status": "verified",
+        "source": "mf-glisenti-m1910",
+        "sourceUrl": "https://modernfirearms.net/en/handguns/handguns-en/italy-semi-automatic-pistols/glisenti-m1910-brixia-m1913-eng/",
+        "sourceNote": "8 g as stated for the round fired from this pistol."
+      },
+      "velocityByBarrel": [
+        {
+          "barrelLength": {
+            "value": 95,
+            "unit": "mm",
+            "status": "verified",
+            "source": "mf-glisenti-m1910",
+            "sourceUrl": "https://modernfirearms.net/en/handguns/handguns-en/italy-semi-automatic-pistols/glisenti-m1910-brixia-m1913-eng/",
+            "sourceNote": "Barrel length of the Glisenti M1910 as tabled: 95 mm."
+          },
+          "velocity": {
+            "value": 320,
+            "unit": "m/s",
+            "status": "verified",
+            "source": "mf-glisenti-m1910",
+            "sourceUrl": "https://modernfirearms.net/en/handguns/handguns-en/italy-semi-automatic-pistols/glisenti-m1910-brixia-m1913-eng/",
+            "sourceNote": "Stated as about 320 m/s from the Glisenti M1910 pistol."
+          }
+        }
+      ]
     }
   ],
   "images": [
@@ -86,7 +119,7 @@
       }
     }
   ],
-  "lastVerified": "2026-12-07",
+  "lastVerified": "2026-12-29",
   "reviewStatus": "draft",
   "references": [
     {
@@ -119,6 +152,15 @@
       "publisher": "Gun Digest Books",
       "year": 2014,
       "section": "Tables, 9mm Glisenti Factory Ballistics"
+    },
+    {
+      "key": "mf-glisenti-m1910",
+      "type": "web",
+      "title": "Glisenti M1910, Brixia M1913",
+      "publisher": "Modern Firearms",
+      "lang": "en",
+      "url": "https://modernfirearms.net/en/handguns/handguns-en/italy-semi-automatic-pistols/glisenti-m1910-brixia-m1913-eng/",
+      "accessed": "2026-12-29"
     }
   ]
 }

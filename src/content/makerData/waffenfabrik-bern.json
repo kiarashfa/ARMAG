@@ -20,5 +20,17 @@
       "license": "CC BY-SA 4.0",
       "accessed": "2026-08-31"
     }
-  ]
+  ],
+  "logo": {
+    "src": "images/makers/waffenfabrik-bern/logo.webp",
+    "alt": "A small cross above the words WAFFENFABRIK BERN in grey capitals.",
+    "caption": "The Bern factory marking, as reproduced on a dealer’s brand page.",
+    "width": 540,
+    "height": 280,
+    "credit": {
+      "sourceUrl": "https://www.aebiwaffen.ch/fr/marken/w-f-waffenfabrik-bern",
+      "licenseType": "trademark-nominative-use",
+      "licenseNote": "The mark itself is its owner's trademark, reproduced here to identify the manufacturer whose entry it appears on, which is nominative use."
+    }
+  }
 }
