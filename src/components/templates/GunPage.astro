@@ -19,6 +19,7 @@ import BookPlace from '../blocks/BookPlace.astro';
 import BaseLayout from '../ui/BaseLayout.astro';
 import Breadcrumbs from '../blocks/Breadcrumbs.astro';
 import FigureValue from '../blocks/FigureValue.astro';
+import Gallery from '../blocks/Gallery.astro';
 import ImageFigure from '../blocks/ImageFigure.astro';
 import Section from '../blocks/Section.astro';
 import Silhouette from '../blocks/Silhouette.astro';
@@ -471,15 +472,7 @@ const jsonLd = entryArticle({
     {/* ── Gallery ──────────────────────────────────────────────────────── */}
     {gallery.length > 0 && (
       <Section id="gallery" title="Gallery">
-        <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-          {gallery.map((image, i) => (
-            <ImageFigure
-              image={image}
-              id={`img-${gun.id}-${i}`}
-              sizes="(min-width: 640px) 33vw, 100vw"
-            />
-          ))}
-        </div>
+        <Gallery images={gallery} entry={gun.id} sizes="(min-width: 640px) 33vw, 100vw" />
       </Section>
     )}
 

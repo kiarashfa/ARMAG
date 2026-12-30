@@ -16,6 +16,7 @@
 import Disclosure from './Disclosure.astro';
 import { assetUrl } from '../../lib/content/href.ts';
 import { srcsetFor } from '../../lib/content/srcset.ts';
+import { licenseLabel } from '../../lib/content/photo.ts';
 import { ATTRIBUTION_REQUIRED, type ImageRef } from '../../schemas/primitives.ts';
 
 interface Props {
@@ -26,6 +27,8 @@ interface Props {
   priority?: boolean;
   class?: string;
   sizes?: string;
+  /** In a gallery: the picture links to its file, and the viewer opens it from there. */
+  viewer?: { index: number; count: number };
 }
 
 const {
@@ -34,43 +37,37 @@ const {
   priority = false,
   class: className = '',
   sizes = '(min-width: 64rem) 28rem, 100vw',
+  viewer,
 } = Astro.props;
 
-const LICENSE_LABEL: Record<string, string> = {
-  cc0: 'CC0, public domain dedication',
-  'public-domain': 'Public domain',
-  'cc-by': 'CC BY',
-  'cc-by-sa': 'CC BY-SA',
-  'cc-by-nc': 'CC BY-NC',
-  'cc-by-nd': 'CC BY-ND',
-  gfdl: 'GFDL',
-  ogl: 'Open Government Licence',
-  'licence-ouverte': 'Licence Ouverte',
-  'manufacturer-press-grant': 'Manufacturer press grant',
-  'fair-use-editorial': 'Copyrighted, reproduced for reference',
-  'trademark-nominative-use': 'Trademark, nominative use',
-};
-
 const credit = image.credit;
-const licenseLabel = `${LICENSE_LABEL[credit.licenseType] ?? credit.licenseType}${
-  credit.licenseVersion ? ` ${credit.licenseVersion}` : ''
-}`;
+const license = licenseLabel(credit);
 const needsAttribution = ATTRIBUTION_REQUIRED.has(credit.licenseType);
+
+const Frame = viewer ? 'a' : 'div';
+const frame = viewer && {
+  href: assetUrl(image.src),
+  class: 'block rounded',
+  'data-photo': viewer.index,
+  'aria-label': `Open photo ${viewer.index + 1} of ${viewer.count}: ${image.alt}`,
+};
 ---
 
 <figure class={`relative ${className}`}>
-  <img
-    src={assetUrl(image.src)}
-    srcset={srcsetFor(assetUrl(image.src), image.width)}
-    alt={image.alt}
-    width={image.width}
-    height={image.height}
-    sizes={sizes}
-    loading={priority ? 'eager' : 'lazy'}
-    decoding={priority ? 'sync' : 'async'}
-    fetchpriority={priority ? 'high' : 'auto'}
-    class="h-auto max-h-[36rem] w-full rounded bg-surface-2 object-contain"
-  />
+  <Frame {...frame}>
+    <img
+      src={assetUrl(image.src)}
+      srcset={srcsetFor(assetUrl(image.src), image.width)}
+      alt={image.alt}
+      width={image.width}
+      height={image.height}
+      sizes={sizes}
+      loading={priority ? 'eager' : 'lazy'}
+      decoding={priority ? 'sync' : 'async'}
+      fetchpriority={priority ? 'high' : 'auto'}
+      class="h-auto max-h-[36rem] w-full rounded bg-surface-2 object-contain"
+    />
+  </Frame>
 
   <div class="absolute right-2 top-2">
     <Disclosure id={id} label={`Image credit and licence for: ${image.alt}`} title="Image credit">
@@ -98,10 +95,10 @@ const needsAttribution = ATTRIBUTION_REQUIRED.has(credit.licenseType);
         <dd class="text-ink">
           {credit.licenseUrl ? (
             <a href={credit.licenseUrl} rel="nofollow noopener" class="text-ui-accent">
-              {licenseLabel}
+              {license}
             </a>
           ) : (
-            licenseLabel
+            license
           )}
         </dd>
         <dt class="text-ink-muted">Source</dt>

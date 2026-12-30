@@ -1,0 +1,32 @@
+---
+/**
+ * A gallery: a grid of credited photographs, each a plain link to its file. With JavaScript the
+ * viewer takes the click and shows the photograph full screen.
+ */
+import ImageFigure from './ImageFigure.astro';
+import PhotoViewer from '../islands/PhotoViewer.svelte';
+import { viewerPhoto } from '../../lib/content/photo.ts';
+import type { ImageRef } from '../../schemas/primitives.ts';
+
+interface Props {
+  images: ImageRef[];
+  /** The entry's id, which keeps the popover ids unique on the page. */
+  entry: string;
+  sizes?: string;
+}
+
+const { images, entry, sizes } = Astro.props;
+const grid = `photos-${entry}`;
+---
+
+<div id={grid} class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+  {images.map((image, i) => (
+    <ImageFigure
+      image={image}
+      id={`img-${entry}-${i}`}
+      sizes={sizes}
+      viewer={{ index: i, count: images.length }}
+    />
+  ))}
+</div>
+<PhotoViewer client:idle gallery={grid} photos={images.map(viewerPhoto)} />

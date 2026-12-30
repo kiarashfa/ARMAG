@@ -1041,3 +1041,10 @@
 .avatar-dot[data-dot='auth'] {
   background: var(--color-status-conflicting);
 }
+
+/* A gallery thumbnail enlarges once its viewer is listening; before that it is a plain link. */
+@layer components {
+  [data-viewer] a[data-photo] {
+    cursor: zoom-in;
+  }
+}

@@ -16,7 +16,7 @@ import { REVIEW_STATUS_LABEL } from '../../schemas/primitives.ts';
 import BaseLayout from '../ui/BaseLayout.astro';
 import BookPlace from '../blocks/BookPlace.astro';
 import Breadcrumbs from '../blocks/Breadcrumbs.astro';
-import ImageFigure from '../blocks/ImageFigure.astro';
+import Gallery from '../blocks/Gallery.astro';
 import Section from '../blocks/Section.astro';
 import SpecRow from '../blocks/SpecRow.astro';
 import StatusBadge from '../blocks/StatusBadge.astro';
@@ -212,11 +212,7 @@ const jsonLd = entryArticle({
 
     {cartridge.images.length > 0 && (
       <Section id="gallery" title="Gallery">
-        <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-          {cartridge.images.map((image, i) => (
-            <ImageFigure image={image} id={`img-${cartridge.id}-${i}`} />
-          ))}
-        </div>
+        <Gallery images={cartridge.images} entry={cartridge.id} />
       </Section>
     )}
 
